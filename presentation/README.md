@@ -5,11 +5,11 @@ Start with Duran’s company in 1444, reclaim Amldihr and govern the holds.
 
 Europa Universalis IV · Anbennar · Public alpha · **v0.8.49**
 
-My biggest thank you goes to **haito3200**, creator of [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). When I send a company down into a hold in AKT, I want to know what they’ll find. When I get a railway working again, I start wondering where the first train ought to go. Somewhere between those two things, I found the campaign I wanted to make.
+My warmest thanks to **haito3200** for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). Every time I get an old railway running in AKT, I find myself wondering who’s waiting at the other end.
 
-To **JayBean and the entire [Anbennar](https://gitlab.com/anbennar/anbennar-eu4-dev) team**, thank you for giving the dwarves a home worth missing. To the people who wrote the histories, drew the maps, built the mission trees, fixed the interfaces and kept all these mods working together, this project owes you an enormous debt.
+**dunadan**, thank you for [Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483). You made me want to stay in Amldihr long after I’d reclaimed it. Anyone who’s played HoA will recognise your missions, events and artwork throughout the capital. I wanted to bring your work and AKT closer together and govern the holds myself. That’s one of the biggest reasons I started making Heirs.
 
-Please play the originals. Find a hold you love and tell its creators what stayed with you. I’ve linked their work and explained what I used in the [full credits](#credits).
+To **JayBean and the entire [Anbennar](https://gitlab.com/anbennar/anbennar-eu4-dev) team**, thank you for giving the dwarves a home worth missing. Please [meet the other creators](#credits), play their mods and tell them what stayed with you.
 
 ## I only meant to make a modpack
 
@@ -255,7 +255,7 @@ A save after an iron vote crashed in v0.8.48. I repeated the vote in a short v0.
 
 ### The world and the campaign
 
-Thank you to the creators who gave me permission to adapt their work. I’ve also included the projects that inspired me. Please try the originals in a separate playset and tell their creators what you enjoyed.
+Here’s what I used, what I adapted and where I found inspiration. If I’ve missed a credit or you’d like me to change or remove something of yours, please [get in touch](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new).
 
 **[Anbennar on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1385440355)**<br>
 *JayBean and the Anbennar team*<br>
@@ -267,10 +267,10 @@ AKT supplies hold exploration, research, wonders, legendary encounters and the R
 
 **[Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483)**<br>
 *dunadan*<br>
-Much of the capital’s mission tree, artwork, events and institutions comes from this mod. I adapted that material to a campaign where you govern many holds directly and hear their delegates in the Amlharaz.
+I owe much of Amldihr’s mission tree, artwork, events and institutions to dunadan. In HoA, subject holds can take seats in the Amlharaz. I wanted to own those holds directly and still have their delegates tell me “Nay”. That’s why I adapted this work inside Heirs, where I could tie it closely to AKT. Please give dunadan’s original campaign a playthrough of its own.
 
 **[ACE - Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985)**<br>
-*Slick, we live inside a dream, Zerodv and the ACE contributors*<br>
+*Slick, we live inside a dream, Zerodv, Larrius King and the ACE contributors*<br>
 Selected Amldihr material, Magmascale files and rules for monuments came through ACE. Its approach to missions also helped me decide which stories belonged to particular holds.
 
 **[The Asra Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3816621563)**<br>
@@ -310,8 +310,8 @@ The dwarven idea icon comes from Racial Idea Groups. More Artillery Names suppli
 I started by trying to get all these mods to run together. An extra button that still works after two mods change the same window is a small miracle. Thank you to the people who made that possible.
 
 **[GUIbennar: Reborn](https://steamcommunity.com/sharedfiles/filedetails/?id=3738185020) and [Larger Government Modifiers Box](https://steamcommunity.com/sharedfiles/filedetails/?id=3722813172)**<br>
-*tihla and Kaylos*<br>
-Heirs draws on GUIbennar’s interface files and icons, and on Kaylos’s work to give the government panel more room.
+*tihla, Guivarch and Kaylos*<br>
+Guivarch created the original GUIbennar. Heirs draws on the interface files and icons in tihla’s revival, and on Kaylos’s work to give the government panel more room.
 
 **[Magic on Topbar](https://steamcommunity.com/sharedfiles/filedetails/?id=3804681037) and [Anbennar Demographics](https://steamcommunity.com/sharedfiles/filedetails/?id=3542768796)**<br>
 *Fallen Angel Xy and Kvasz*<br>

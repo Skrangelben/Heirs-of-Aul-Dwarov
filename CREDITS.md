@@ -8,13 +8,18 @@ Heirs of Aul-Dwarov began as a personal modpack. Many people built the world, ru
 
 **[Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492)** deserves special thanks. haito3200’s work on exploration, technology and the railways is central to this campaign. The game launcher calls the mod *Dwarven Knowledge*. Please try AKT in its own right and leave the creator feedback on the original project.
 
+**[Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483)** by **dunadan** is one of the foundations of Heirs. Much of the mission tree, artwork, events and institutions you’ll encounter in Amldihr comes from HoA. I’m particularly grateful for the idea that the other holds deserve a voice in the capital.
+
+In dunadan’s campaign, dwarven subjects can take seats in the Amlharaz. I wanted to govern the holds directly, hear their delegates argue with me and tie the capital’s story closely to AKT. That’s why I adapted substantial parts of HoA within Heirs and why HoA isn’t a separate requirement. It’s also one of the main reasons I went from putting together a modpack to making a mod of my own.
+
+If you’ve enjoyed your time in Amldihr, please try [dunadan’s original campaign](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483) in a separate playset and let the creator know what you enjoyed.
+
 ## More projects behind Heirs
 
 The list includes projects from the original playset, adaptations, sources of inspiration and earlier compatibility work. Some contributed selected features or files. Others informed how different systems could work together. Please visit the original projects and try them in separate playsets. The [installation guide](INSTALLATION.md) lists the dependencies for this build.
 
 ### The holds, missions and institutions
 
-- [Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483)
 - [ACE - Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985)
 - [The Asra Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3816621563)
 - [Relics of Anbennar - Updated](https://steamcommunity.com/sharedfiles/filedetails/?id=3840298303)
@@ -58,3 +63,7 @@ These packs are separate downloads. This repository contains no music.
 - [Anbennar Flavour Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2621990856)
 - [Anbennar - Dwarven Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3340919612)
 - [Anbennar - Insyaa Music Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3722170708)
+
+## A note to fellow modders
+
+If I’ve missed a credit, misrepresented your contribution or included something of yours that you’d like me to change or remove, please [get in touch](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues). I’ll make it right.

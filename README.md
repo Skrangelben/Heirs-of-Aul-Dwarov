@@ -4,7 +4,9 @@ A dwarven campaign for **Europa Universalis IV** and **Anbennar**, built on **An
 
 My warmest thanks to **haito3200**, creator of [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). AKT gave me the chance to bring the railways back to life. In Heirs, you’ll also have to decide who pays the night shift before the first train leaves.
 
-Thank you to **JayBean and the [Anbennar team](https://gitlab.com/anbennar/anbennar-eu4-dev)**, to the creators who let me adapt their work and to everyone whose mods inspired this campaign. [Meet the creators and try their original mods](presentation/README.md#credits).
+**dunadan**, thank you for [Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483). You made me want to stay in Amldihr long after I’d reclaimed it. I owe much of the capital’s mission tree, artwork, events and institutions to you. I wanted to own the holds directly and still have their delegates tell me “Nay”. Finding a way to do that and bring HoA closer to AKT is one of the main reasons I started Heirs.
+
+Thank you to **JayBean and the [Anbennar team](https://gitlab.com/anbennar/anbennar-eu4-dev)** and to all the modders whose work I’ve used or drawn inspiration from. [Meet the creators and try their original mods](presentation/README.md#credits).
 
 ## I only meant to make a modpack
 
