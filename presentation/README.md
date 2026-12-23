@@ -62,28 +62,27 @@ What Duran writes next depends on your campaign. Taking Amldihr, losing it and t
 
 > I wanted the name of the next hold to change my plans.
 
-Take **Hul-Jorkad**. There’s a lake to survey, an aqueduct to restore and a group of gnomes who would like a workshop for their families. One apprentice already has an idea for a better valve.
+In **Mithradhûm**, bring the forges back to life and put your guns to the test. The captain makes each gunner choose a barrel before the founder strikes a match. You can read one gunner’s account in the archives.
 
-![The Mithradhûm mission branches leading to Barrels on Trial.](images/missions.jpg)
+![In Mithradhûm’s mission tree, an arrow runs from The Third File to Barrels on Trial.](images/missions.jpg)
 
-*Mithradhûm’s mission tree. Follow the foundry to Barrels on Trial.*
+*Mithradhûm’s mission tree. The Third File leads to Barrels on Trial.*
 
-In **Mithradhûm**, bring the forges back to life and put your guns to the test. You’ll come across the trial again in the archives, where a gunner has drawn the inside of a barrel.
+Look for **Stronger than Steel** and **The Mithril Forges** in the tree. I moved both from the Amldihr tree in [Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985) to Mithradhûm’s own branch.
 
 The campaign brings together **835 distinct missions across 25 tabs**, including work by the original modders. New hold branches sit alongside adapted missions. Some paths open as you reclaim the mountains.
 
 There are choices closer to the throne, too. The High King’s Authority and The Ancient Charters are rival idea groups. You can only take one of them.
 
-<details>
-<summary>Water for the next hold</summary>
+### Water for the next hold
 
-In the Royal Archives, you can trace the water supply back to Hul-Jorkad. A relief train needs a working route to its destination. An aqueduct alone can’t get the water there.
+At **Hul-Jorkad**, survey the lake and restore the aqueduct. The gnomes want a workshop for their families. One apprentice already has a better valve in mind.
 
 ![The Royal Archives show the aqueducts at Hul-Jorkad.](images/waters.jpg)
 
 *The Waters of Jorkad. A completed aqueduct is only part of the journey.*
 
-</details>
+Trace the water supply in the Royal Archives. A relief train still needs an open route to the next hold.
 
 ## The Amlharaz
 
@@ -271,7 +270,7 @@ I owe much of Amldihr’s mission tree, artwork, events and institutions to duna
 
 **[ACE - Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985)**<br>
 *Slick, we live inside a dream, Zerodv, Larrius King and the ACE contributors*<br>
-Selected Amldihr material, Magmascale files and rules for monuments came through ACE. Its approach to missions also helped me decide which stories belonged to particular holds.
+Thank you for giving me so much to build on. I adapted 47 missions from ACE’s Amldihr tree, which grew out of [Larrius King’s original pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2767733413). Heirs also includes all 44 Magmascale missions from ACE, along with events, artwork and monument rules.
 
 **[The Asra Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3816621563)**<br>
 *afbaloglu*<br>

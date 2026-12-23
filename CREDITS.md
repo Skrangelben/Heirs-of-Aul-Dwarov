@@ -14,13 +14,16 @@ In dunadan’s campaign, dwarven subjects can take seats in the Amlharaz. I want
 
 If you’ve enjoyed your time in Amldihr, please try [dunadan’s original campaign](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483) in a separate playset and let the creator know what you enjoyed.
 
+Thank you to **Slick**, **we live inside a dream**, **Zerodv** and everyone who contributed to **[ACE - Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985)**. I’m also grateful to **Larrius King** for [the original Amldihr mission pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2767733413) that became part of ACE.
+
+I adapted 47 missions from ACE’s Amldihr tree. You can spot two of them, *Stronger than Steel* and *The Mithril Forges*, in [Mithradhûm’s own branch](presentation/README.md#missions-and-the-holds). Heirs also includes ACE’s complete Magmascale tree with all 44 missions, along with events, artwork and monument rules.
+
 ## More projects behind Heirs
 
 The list includes projects from the original playset, adaptations, sources of inspiration and earlier compatibility work. Some contributed selected features or files. Others informed how different systems could work together. Please visit the original projects and try them in separate playsets. The [installation guide](INSTALLATION.md) lists the dependencies for this build.
 
 ### The holds, missions and institutions
 
-- [ACE - Anbennar Content Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3327090985)
 - [The Asra Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3816621563)
 - [Relics of Anbennar - Updated](https://steamcommunity.com/sharedfiles/filedetails/?id=3840298303)
 - [Anbennar - Krakdhumvror Ice-Craft Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842478438)
