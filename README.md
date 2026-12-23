@@ -6,7 +6,13 @@ My warmest thanks to **haito3200**, creator of [Ancient Knowledge & Technologies
 
 Thank you to **JayBean and the [Anbennar team](https://gitlab.com/anbennar/anbennar-eu4-dev)**, to the creators who let me adapt their work and to everyone whose mods inspired this campaign. [Meet the creators and try their original mods](presentation/README.md#credits).
 
-*I used AI tools to help with programming, writing and illustrations.*
+## I only meant to make a modpack
+
+I’ve spent over 4,800 hours in Europa Universalis IV, many of them in Anbennar. Give me the whole map and I’ll still pick my favourites, the dwarves of the Serpentspine.
+
+I had very little modding experience when I started. I was just trying to get a few mods to agree with each other. Now I’m trying to get 28 dwarven delegations to do the same.
+
+One idea led to another, and my modpack grew into Heirs, a submod for a submod. Along the way, I used AI tools to help me write and debug code, draft stories and create illustrations.
 
 **Christmas edition** · [Read the illustrated presentation](presentation/README.md) · [PDF booklet](presentation/Heirs-of-Aul-Dwarov-v0.8.49-Christmas.pdf) · [Christmas card](presentation/images/Merry-Christmas-from-Amldihr.png)
 

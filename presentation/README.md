@@ -9,10 +9,17 @@ My biggest thank you goes to **haito3200**, creator of [Ancient Knowledge & Tech
 
 To **JayBean and the entire [Anbennar](https://gitlab.com/anbennar/anbennar-eu4-dev) team**, thank you for giving the dwarves a home worth missing. To the people who wrote the histories, drew the maps, built the mission trees, fixed the interfaces and kept all these mods working together, this project owes you an enormous debt.
 
-Please play the originals. Take a company into the depths with AKT, find a hold you love and tell the people who made it what stayed with you. I’ve linked their work and explained what I used in the [full credits](#credits).
+Please play the originals. Find a hold you love and tell its creators what stayed with you. I’ve linked their work and explained what I used in the [full credits](#credits).
 
-*I used AI tools to help with programming, writing and illustrations.*<br>
-The GitHub links in this guide are for invited playtesters.
+## I only meant to make a modpack
+
+I’ve spent over 4,800 hours in Europa Universalis IV, many of them in Anbennar. Give me the whole map and I’ll still pick my favourites, the dwarves of the Serpentspine.
+
+I had very little modding experience when I started. I was just trying to get a few mods to agree with each other. Now I’m trying to get 28 dwarven delegations to do the same.
+
+One idea led to another, and my modpack grew into Heirs, a submod for a submod. Along the way, I used AI tools to help me write and debug code, draft stories and create illustrations.
+
+*The GitHub links in this guide are for invited playtesters.*
 
 [Back to the project](../README.md) · **Christmas edition** · [PDF booklet](Heirs-of-Aul-Dwarov-v0.8.49-Christmas.pdf) · [Offline gallery](Heirs-of-Aul-Dwarov-v0.8.49-Christmas.html) · [Christmas card](images/Merry-Christmas-from-Amldihr.png)
 
@@ -21,8 +28,6 @@ The GitHub links in this guide are for invited playtesters.
 [The campaign](#the-campaign) · [The Amlharaz](#the-amlharaz) · [The Asra Bank and the railways](#the-asra-bank-and-the-railways) · [Before you set out](#before-you-set-out) · [Credits](#credits) · [Christmas in Amldihr](#the-last-motion-of-the-year)
 
 ## The campaign
-
-I only meant to make a modpack. I wanted my favourite Anbennar mods to work together. Somewhere along the way I ended up making a submod for a submod, built around AKT.
 
 I kept coming back to one question. **What happens after I get home?** A century after reclaiming Amldihr, I want to open the archives and recognise my kingdom. I want to remember which hold got its railway first, who paid for it and what I promised the neighbours.
 
