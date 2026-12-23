@@ -2,11 +2,11 @@
 
 [Back to compatibility and load order](COMPATIBILITY.md) · [Download the path-by-path list](file-overlaps.csv)
 
-For **v0.8.49** we compared Heirs with locally available Workshop copies. We found shared paths in **28 additional mods and patches**. In 27 of them, at least one file differed. The remaining one, BEUA – Ages, shared identical files. These counts describe the copies checked on 23 December 2026.
+For **v0.8.49** I compared Heirs with locally available Workshop copies. I found shared paths in **28 additional mods and patches**. In 27 of them, at least one file differed. The remaining one, BEUA – Ages, shared identical files. These counts describe the copies checked on 23 December 2026.
 
-**Shared** counts matching relative file paths per mod. **Different** counts how many of those files have different contents. For example, ACE and Heirs both supply `missions/Amldihr_Missions.txt`. A file comparison can identify an overlap but cannot tell us whether the combination will crash.
+**Shared** counts matching relative file paths per mod. **Different** counts how many of those files have different contents. For example, ACE and Heirs both supply `missions/Amldihr_Missions.txt`. A file comparison can identify an overlap but cannot tell you whether the combination will crash.
 
-We excluded the required Anbennar and AKT dependencies, mod descriptors and audio files. We compared unpacked Workshop folders and ignored filename case. Mods can also define the same missions, flags or events in files with different names. An unlisted mod may still interact with Heirs.
+I excluded the required Anbennar and AKT dependencies, mod descriptors and audio files. I compared unpacked Workshop folders and ignored filename case. Mods can also define the same missions, flags or events in files with different names. An unlisted mod may still interact with Heirs.
 
 | Additional mod or patch | Workshop ID | Shared | Different | Example path in Heirs |
 |---|---|---:|---:|---|

@@ -4,7 +4,7 @@
 
 ## 1. Prepare the two dependencies
 
-Install [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) and [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) separately. Our launcher lists the latter as **Dwarven Knowledge**, version 1.6. Use the same names to check the playset. Other Anbennar builds and later dependency updates may behave differently.
+Install [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) and [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) separately. My launcher lists the latter as **Dwarven Knowledge**, version 1.6. Use the same names to check the playset. I tested the GitLab build of Anbennar-PublicFork. The Steam edition and later updates are untested.
 
 ## 2. Copy the mod
 

@@ -1,6 +1,6 @@
 # Feedback
 
-Tell us about one decision you remember. Which options did you consider, what did you expect to happen, and what actually happened?
+Tell me about one decision you remember. Which options did you consider, what did you expect to happen, and what actually happened?
 
 ## Questions for players
 

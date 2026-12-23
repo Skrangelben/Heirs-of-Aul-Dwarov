@@ -1,37 +1,37 @@
 # Heirs of Aul-Dwarov
 
-**Thank you to the [Anbennar team](https://gitlab.com/anbennar/anbennar-eu4-dev), to everyone whose mods helped shape this project, and especially to haito3200 for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492).** AKT’s hold explorations and railways gave us a world in which to ask who pays for the rails, who feeds the crews and who gets a say in the kingdom they build. [Credits and original projects](CREDITS.md)
+A dwarven campaign for **Europa Universalis IV** and **Anbennar**, built on **Ancient Knowledge & Technologies**. Start with Duran’s company in 1444, reclaim Amldihr and govern the holds.
 
-**v0.8.49** · Private alpha · Europa Universalis IV 1.37.5
+My warmest thanks to **haito3200**, creator of [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). AKT gave me the chance to bring the railways back to life. In Heirs, you’ll also have to decide who pays the night shift before the first train leaves.
 
-[Download v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip) · [Installation](INSTALLATION.md) · [Compatibility](COMPATIBILITY.md) · [Known issues](KNOWN_ISSUES.md)
+Thank you to **JayBean and the [Anbennar team](https://gitlab.com/anbennar/anbennar-eu4-dev)**, to the creators who let me adapt their work and to everyone whose mods inspired this campaign. [Meet the creators and try their original mods](presentation/README.md#credits).
 
-## A captain's field book
+*I used AI tools to help with programming, writing and illustrations.*
 
-> Any hold would give us a roof. Only Amldihr can give us back a name.
->
-> — Duran Blueshield, *First shift*, p. 197
+**Christmas edition** · [Read the illustrated presentation](presentation/README.md) · [PDF booklet](presentation/Heirs-of-Aul-Dwarov-v0.8.49-Christmas.pdf) · [Christmas card](presentation/images/Merry-Christmas-from-Amldihr.png)
 
-Start in 1444 with the **Company of Duran Blueshield**. The first page you see is numbered 174. Duran has carried that book a long way. His next entries depend on what happens in your campaign.
+![Firelight on the empty benches of the Amlharaz](presentation/images/amlharaz-hall.png)
 
-I started by trying to put my favourite mods into one playset. Somewhere along the way I ended up making a submod for a submod, about what happens after the dwarves return home.
+> “Nine sacks are bread, my king. The tenth is next year.”
 
-- **The Amlharaz.** A smith wants to keep his last bar of iron. The guard wants it for the gate. Hear both sides, bargain with the holds and decide what the Crown can afford to promise.
-- **The Grand Ledger.** The night shift wants its wages before the train leaves. The merchants pay on delivery. Decide where the Asra Bank fits into the hours between.
-- **The Royal Archives.** Follow the chronicles of the holds and visit the Hall of Reclamation. Some objects are easier to bring home than to explain.
+The pass guard needs food. Orlazam needs seed grain. Four holds back you, four oppose you and the ninth would quite like five years of tax relief. [Take your seat in the Amlharaz](presentation/README.md#the-amlharaz).
 
-## Before you play
+## Play the private alpha
 
-Create a new playset in this order.
+**v0.8.49** · EU4 1.37.5 · Windows · Single player · For invited testers
 
-1. Anbennar-PublicFork
-2. Dwarven Knowledge (Ancient Knowledge & Technologies)
-3. Heirs of Aul-Dwarov
+Start a fresh campaign with just these three mods, in this order.
 
-We recommend a fresh campaign with these three mods alone. [Read about overlapping files and script flags](COMPATIBILITY.md) before adding anything else.
+1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) from GitLab. I haven’t tested the Steam edition.
+2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher).
+3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip) (ZIP).
 
-## Help shape the next version
+[Installation](INSTALLATION.md) · [Compatibility and flag count](COMPATIBILITY.md) · [Known issues](KNOWN_ISSUES.md) · [Changes in v0.8.49](CHANGELOG.md)
 
-Did the vote make sense before you sealed it? Did you want to turn the next page? We would like to hear about the decisions that mattered to you and the ones you skipped.
+I’d love to hear about a decision that made you pause. [Share feedback](FEEDBACK.md) or [see what I’m planning](ROADMAP.md).
 
-[Feedback](FEEDBACK.md) · [Plans for the holds](ROADMAP.md) · [Changes in v0.8.49](CHANGELOG.md)
+## More from Amldihr
+
+- [Open the Christmas minutes](presentation/README.md#the-last-motion-of-the-year) for the last vote of the year.
+- [Download the offline gallery](presentation/Heirs-of-Aul-Dwarov-v0.8.49-Christmas.html) and open the HTML file in your browser to enlarge the screenshots.
+- [Browse the full list of original projects](CREDITS.md).

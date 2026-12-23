@@ -6,3 +6,8 @@ Heirs_of_Aul_Dwarov.mod -text -filter -ident
 *.md text eol=lf
 .gitattributes text eol=lf
 .gitignore text eol=lf
+# Keep the booklet and self-contained gallery intact, including embedded images.
+presentation/*.pdf binary
+presentation/*.html -text -diff
+presentation/images/*.jpg binary
+presentation/images/*.png binary
