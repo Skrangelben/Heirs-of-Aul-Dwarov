@@ -1,0 +1,73 @@
+defined_text = {
+    name = h23_wheel_get
+    random = no
+    text = { localisation_key = h23_line_wheel_0 trigger = { 4238 = { is_variable_equal = { which = hw_commission value = 1 } } } }
+    text = { localisation_key = h23_line_wheel_1 trigger = { 4238 = { is_variable_equal = { which = hw_commission value = 2 } } } }
+    text = { localisation_key = h23_line_wheel_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_guest_get
+    random = no
+    text = { localisation_key = h23_line_guest_0 trigger = { is_variable_equal = { which = h23_guest_choice value = 2 } } }
+    text = { localisation_key = h23_line_guest_1 trigger = { is_variable_equal = { which = h23_guest_choice value = 4 } } }
+    text = { localisation_key = h23_line_guest_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_chair_get
+    random = no
+    text = { localisation_key = h23_line_chair_0 trigger = { is_variable_equal = { which = h23_council_choice value = 2 } } }
+    text = { localisation_key = h23_line_chair_1 trigger = { is_variable_equal = { which = h23_council_choice value = 3 } } }
+    text = { localisation_key = h23_line_chair_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_minutes_get
+    random = no
+    text = { localisation_key = h23_line_minutes_0 trigger = { h22_rights = yes } }
+    text = { localisation_key = h23_line_minutes_1 trigger = { h22_crown = yes } }
+    text = { localisation_key = h23_line_minutes_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_windows_get
+    random = no
+    text = { localisation_key = h23_line_windows_0 trigger = { mission_completed = h22_prism } }
+    text = { localisation_key = h23_line_windows_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_source_get
+    random = no
+    text = { localisation_key = h23_line_source_0 trigger = { is_variable_equal = { which = h23_samples_origin value = 1 } } }
+    text = { localisation_key = h23_line_source_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_well_get
+    random = no
+    text = { localisation_key = h23_line_well_0 trigger = { 4238 = { has_province_modifier = DA_RH_lightwell } } }
+    text = { localisation_key = h23_line_well_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_hall_get
+    random = no
+    text = { localisation_key = h23_line_hall_0 trigger = { 4238 = { has_province_flag = DA_Orlghelovar_school_kept } } }
+    text = { localisation_key = h23_line_hall_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_burn_get
+    random = no
+    text = { localisation_key = h23_line_burn_0 trigger = { 4238 = { has_province_modifier = DA_RH_sun_furnace } } }
+    text = { localisation_key = h23_line_burn_1 trigger = { 4238 = { has_province_modifier = DA_RH_glass_over_gate } } }
+    text = { localisation_key = h23_line_burn_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_lens_get
+    random = no
+    text = { localisation_key = h23_line_lens_0 trigger = { has_estate_privilege = DA_RS_HOLD_Orlghelovar } }
+    text = { localisation_key = h23_line_lens_1 trigger = { h23_runes = yes } }
+    text = { localisation_key = h23_line_lens_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h23_dedication_get
+    random = no
+    text = { localisation_key = h23_line_dedication_0 trigger = { is_variable_equal = { which = h23_light_choice value = 2 } } }
+    text = { localisation_key = h23_line_dedication_1 trigger = { is_variable_equal = { which = h23_light_choice value = 3 } } }
+    text = { localisation_key = h23_line_dedication_2 trigger = { always = yes } }
+}

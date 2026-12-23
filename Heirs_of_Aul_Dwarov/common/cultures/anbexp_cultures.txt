@@ -1,0 +1,14 @@
+# Taken unchanged from ACE (zz_ace_cultures.txt)
+kobold = {
+	magmascale_kobold = {
+		primary = AC5
+		male_names = {
+			Arven Avri Azgi Agrox Arvan Vazki Vardhir Vato Çriri Dardan Dritax Dizmi Ervrin Erkaz Enkerejd Fazmix Fatoz Framux Gazi Gentiax Hekuzan Irir Jetmi Joz Kastrioz Krenar Kreznik Ririm
+			Rufti Rurzi Marigren Ndriçix Orgez Fajti Fërfari Freng Saimir Skëndex Sokoz Zkërqiz Zërzen Tomor Uriz Zef Torvizder Grijmar Auruz Zadox Xhajven Zorën
+		}
+		female_names = {
+			Afërdiza Arjora Arbaza Arkexa Anira Vrerina Vardha Veza Dafiza Doruxtixa Edriza Ejoxa Ermira Eriza Etreva Fitozë Frora Frutux Hana Jexa Jona Rurë Rumë Riza Redja 
+			Ririaza Rinxa Marixa Marza Meriva Mira Narza Nevira Orta Rina Zpreza Zega Tefta Teuza Varvona Vjoza Vera Veza Zana Veffa Verdna Açamanxë Zurinzë Tatorzë Majkë
+		}
+	}
+}

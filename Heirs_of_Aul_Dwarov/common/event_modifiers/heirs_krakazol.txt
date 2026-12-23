@@ -1,0 +1,2 @@
+h32_brigades = { local_manpower_modifier = 0.20 }
+h32_below = { recover_army_morale_speed = 0.10 war_exhaustion = -0.02 }

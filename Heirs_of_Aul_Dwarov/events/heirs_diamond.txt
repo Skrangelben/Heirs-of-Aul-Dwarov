@@ -1,0 +1,326 @@
+namespace = heirs_diamond
+
+country_event = {
+    id = heirs_diamond.1
+    title = heirs_diamond.1.t
+    desc = heirs_diamond.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.1.option_a
+        trigger = { FROM = { is_variable_equal = { which = h22_answer value = 1 } h22_ready = yes } }
+        custom_tooltip = heirs_diamond.1.option_a_tt
+        hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = h22_answer value = 1 } h22_ready = yes } set_variable = { which = h22_answer value = 2 } country_event = { id = heirs_diamond.2 } } else = { if = { limit = { is_variable_equal = { which = h22_answer value = 1 } } h22_close = yes } } } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = heirs_diamond.1.option_b
+        trigger = { FROM = { is_variable_equal = { which = h22_answer value = 1 } h22_ready = yes } }
+        custom_tooltip = heirs_diamond.1.option_b_tt
+        hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = h22_answer value = 1 } h22_ready = yes } h22_close = yes add_country_modifier = { name = h22_refusal duration = 3650 } country_event = { id = heirs_diamond.3 } } else = { if = { limit = { is_variable_equal = { which = h22_answer value = 1 } } h22_close = yes } } } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = heirs_diamond.1.option_c
+        trigger = { NOT = { FROM = { is_variable_equal = { which = h22_answer value = 1 } h22_ready = yes } } }
+        hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = h22_answer value = 1 } } h22_close = yes } } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.2
+    title = heirs_diamond.2.t
+    desc = heirs_diamond.2.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.2.option_a
+        trigger = { h22_ratify = yes }
+        custom_tooltip = heirs_diamond.2.option_a_tt
+        hidden_effect = { h22_sign = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.2.option_b
+        custom_tooltip = heirs_diamond.2.option_b_tt
+        hidden_effect = { h22_close = yes }
+        ai_chance = { factor = 0 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.3
+    title = heirs_diamond.3.t
+    desc = heirs_diamond.3.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.4
+    title = heirs_diamond.4.t
+    desc = heirs_diamond.4.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.4.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.5
+    title = heirs_diamond.5.t
+    desc = heirs_diamond.5.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.5.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.6
+    title = heirs_diamond.6.t
+    desc = heirs_diamond.6.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.6.option_a
+        trigger = { h22_guild_open = yes }
+        custom_tooltip = heirs_diamond.6.option_a_tt
+        hidden_effect = { h22_guild_grant = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.6.option_b
+        trigger = { h22_guild_open = yes }
+        custom_tooltip = heirs_diamond.6.option_b_tt
+        hidden_effect = { h22_inspect = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.6.option_c
+        trigger = { NOT = { h22_guild_open = yes } }
+        custom_tooltip = heirs_diamond.6.option_c_tt
+        hidden_effect = { if = { limit = { is_variable_equal = { which = h22_grade value = 1 } } set_variable = { which = h22_grade value = 7 } } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.7
+    title = heirs_diamond.7.t
+    desc = heirs_diamond.7.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.7.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.8
+    title = heirs_diamond.8.t
+    desc = heirs_diamond.8.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.8.option_a
+        trigger = { 4093 = { has_province_modifier = DA_RH_stormheart_quarry } }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.8.option_b
+        trigger = { 4093 = { NOT = { has_province_modifier = DA_RH_stormheart_quarry } has_province_modifier = DA_RH_quarry_cleared } }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.8.option_c
+        trigger = { 4093 = { NOT = { has_province_modifier = DA_RH_stormheart_quarry } NOT = { has_province_modifier = DA_RH_quarry_cleared } } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.9
+    title = heirs_diamond.9.t
+    desc = heirs_diamond.9.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.9.option_a
+        trigger = { 4093 = { has_province_flag = DA_Arg_Ordstun_wheels_kept } }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.9.option_b
+        trigger = { 4093 = { NOT = { has_province_flag = DA_Arg_Ordstun_wheels_kept } } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.10
+    title = heirs_diamond.10.t
+    desc = heirs_diamond.10.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.10.option_a
+        trigger = { 4093 = { has_province_flag = DA_Arg_Ordstun_aegis_cut } }
+        custom_tooltip = heirs_diamond.10.option_a_tt
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.10.option_b
+        trigger = { 4093 = { NOT = { has_province_flag = DA_Arg_Ordstun_aegis_cut } } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.11
+    title = heirs_diamond.11.t
+    desc = heirs_diamond.11.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.12
+    title = heirs_diamond.12.t
+    desc = heirs_diamond.12.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.13
+    title = heirs_diamond.13.t
+    desc = heirs_diamond.13.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.13.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.14
+    title = heirs_diamond.14.t
+    desc = heirs_diamond.14.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.15
+    title = heirs_diamond.15.t
+    desc = heirs_diamond.15.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.16
+    title = heirs_diamond.16.t
+    desc = heirs_diamond.16.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.16.option_a
+        trigger = { h22_review = yes }
+        custom_tooltip = heirs_diamond.16.option_a_tt
+        hidden_effect = { h22_grant = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.16.option_b
+        trigger = { h22_review = yes }
+        custom_tooltip = heirs_diamond.16.option_b_tt
+        hidden_effect = { h22_reserve = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.16.option_c
+        trigger = { h22_submit = yes }
+        custom_tooltip = heirs_diamond.16.option_c_tt
+        hidden_effect = { h22_put = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_diamond.16.option_d
+        trigger = { h22_review = yes h12_council = yes h12_free = no }
+        custom_tooltip = heirs_diamond.16.option_d_tt
+        hidden_effect = { if = { limit = { is_variable_equal = { which = h22_law value = 1 } } set_variable = { which = h22_law value = 8 } } }
+        ai_chance = { factor = 0 }
+    }
+    option = {
+        name = heirs_diamond.16.option_e
+        trigger = { NOT = { h22_review = yes } }
+        custom_tooltip = heirs_diamond.16.option_e_tt
+        hidden_effect = { if = { limit = { is_variable_equal = { which = h22_law value = 1 } } h22_adjourn = yes } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.17
+    title = heirs_diamond.17.t
+    desc = heirs_diamond.17.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.18
+    title = heirs_diamond.18.t
+    desc = heirs_diamond.18.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_diamond.19
+    title = heirs_diamond.19.t
+    desc = heirs_diamond.19.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_diamond.19.option_a
+        ai_chance = { factor = 1 }
+    }
+}

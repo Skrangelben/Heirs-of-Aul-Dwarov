@@ -1,0 +1,2058 @@
+namespace = amld
+
+# ANBEXP 0.6.4 (2026-12-20): events taken unchanged from Hold of Amldihr (Workshop 3393503483, events/amld_events.txt).
+# Ancestral Guidance: amld.2 record a trait of the ruler; amld.3-5 pick one blessing in each of three groups; amld.6 emulate greatness.
+
+country_event = {
+	id = amld.2
+	title = "amld.2.tl"
+	desc = "amld.2.ds"
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.2.a
+		trigger = { ruler_has_personality = just_personality not = { has_country_flag = amld_recorded_just }}
+		set_country_flag = amld_recorded_just
+	}
+	option = {
+		name = amld.2.b
+		trigger = { ruler_has_personality = righteous_personality not = { has_country_flag = amld_recorded_righteous }}
+		set_country_flag = amld_recorded_righteous
+	}
+	option = {
+		name = amld.2.c
+		trigger = { ruler_has_personality = kind_hearted_personality not = { has_country_flag = amld_recorded_kind_hearted }}
+		set_country_flag = amld_recorded_kind_hearted
+	}
+	option = {
+		name = amld.2.d
+		trigger = { ruler_has_personality = free_thinker_personality not = { has_country_flag = amld_recorded_free_thinker }}
+		set_country_flag = amld_recorded_free_thinker
+	}
+	option = {
+		name = amld.2.e
+		trigger = { ruler_has_personality = well_connected_personality not = { has_country_flag = amld_recorded_well_connected }}
+		set_country_flag = amld_recorded_well_connected
+	}
+	option = {
+		name = amld.2.f
+		trigger = { ruler_has_personality = calm_personality not = { has_country_flag = amld_recorded_calm }}
+		set_country_flag = amld_recorded_calm
+	}
+	option = {
+		name = amld.2.g
+		trigger = { ruler_has_personality = careful_personality not = { has_country_flag = amld_recorded_careful }}
+		set_country_flag = amld_recorded_careful
+	}
+	option = {
+		name = amld.2.h
+		trigger = { ruler_has_personality = secretive_personality not = { has_country_flag = amld_recorded_secretive }}
+		set_country_flag = amld_recorded_secretive
+	}
+	option = {
+		name = amld.2.i
+		trigger = { ruler_has_personality = intricate_web_weaver_personality not = { has_country_flag = amld_recorded_intricate_web_weaver }}
+		set_country_flag = amld_recorded_intricate_web_weaver
+	}
+	option = {
+		name = amld.2.j
+		trigger = { ruler_has_personality = well_advised_personality not = { has_country_flag = amld_recorded_well_advised }}
+		set_country_flag = amld_recorded_well_advised
+	}
+	option = {
+		name = amld.2.k
+		trigger = { ruler_has_personality = benevolent_personality not = { has_country_flag = amld_recorded_benevolent }}
+		set_country_flag = amld_recorded_benevolent
+	}
+	option = {
+		name = amld.2.l
+		trigger = { ruler_has_personality = zealot_personality not = { has_country_flag = amld_recorded_zealot }}
+		set_country_flag = amld_recorded_zealot
+	}
+	option = {
+		name = amld.2.m
+		trigger = { ruler_has_personality = pious_personality not = { has_country_flag = amld_recorded_pious }}
+		set_country_flag = amld_recorded_pious
+	}
+	option = {
+		name = amld.2.n
+		trigger = { ruler_has_personality = lawgiver_personality not = { has_country_flag = amld_recorded_lawgiver }}
+		set_country_flag = amld_recorded_lawgiver
+	}
+	option = {
+		name = amld.2.o
+		trigger = { ruler_has_personality = midas_touched_personality not = { has_country_flag = amld_recorded_midas_touched }}
+		set_country_flag = amld_recorded_midas_touched
+	}
+	option = {
+		name = amld.2.p
+		trigger = { ruler_has_personality = incorruptible_personality not = { has_country_flag = amld_recorded_incorruptible }}
+		set_country_flag = amld_recorded_incorruptible
+	}
+	option = {
+		name = amld.2.q
+		trigger = { ruler_has_personality = architectural_visionary_personality not = { has_country_flag = amld_recorded_architectural_visionary }}
+		set_country_flag = amld_recorded_architectural_visionary
+	}
+	option = {
+		name = amld.2.r
+		trigger = { ruler_has_personality = scholar_personality not = { has_country_flag = amld_recorded_scholar }}
+		set_country_flag = amld_recorded_scholar
+	}
+	option = {
+		name = amld.2.s
+		trigger = { ruler_has_personality = entrepreneur_personality not = { has_country_flag = amld_recorded_entrepreneur }}
+		set_country_flag = amld_recorded_entrepreneur
+	}
+	option = {
+		name = amld.2.t
+		trigger = { ruler_has_personality = industrious_personality not = { has_country_flag = amld_recorded_industrious }}
+		set_country_flag = amld_recorded_industrious
+	}
+	option = {
+		name = amld.2.u
+		trigger = { ruler_has_personality = expansionist_personality not = { has_country_flag = amld_recorded_expansionist }}
+		set_country_flag = amld_recorded_expansionist
+	}
+	option = {
+		name = amld.2.v
+		trigger = { ruler_has_personality = charismatic_negotiator_personality not = { has_country_flag = amld_recorded_charismatic_negotiator }}
+		set_country_flag = amld_recorded_charismatic_negotiator
+	}
+	option = {
+		name = amld.2.w
+		trigger = { ruler_has_personality = silver_tongue_personality not = { has_country_flag = amld_recorded_silver_tongue }}
+		set_country_flag = amld_recorded_silver_tongue
+	}
+	option = {
+		name = amld.2.x
+		trigger = { ruler_has_personality = conqueror_personality not = { has_country_flag = amld_recorded_conqueror }}
+		set_country_flag = amld_recorded_conqueror
+	}
+	option = {
+		name = amld.2.y
+		trigger = { ruler_has_personality = tactical_genius_personality not = { has_country_flag = amld_recorded_tactical_genius }}
+		set_country_flag = amld_recorded_tactical_genius
+	}
+	option = {
+		name = amld.2.z
+		trigger = { ruler_has_personality = bold_fighter_personality not = { has_country_flag = amld_recorded_bold_fighter }}
+		set_country_flag = amld_recorded_bold_fighter
+	}
+	option = {
+		name = amld.2.aa
+		trigger = { ruler_has_personality = strict_personality not = { has_country_flag = amld_recorded_strict }}
+		set_country_flag = amld_recorded_strict
+	}
+	option = {
+		name = amld.2.bb
+		trigger = { ruler_has_personality = inspiring_leader_personality not = { has_country_flag = amld_recorded_inspiring_leader }}
+		set_country_flag = amld_recorded_inspiring_leader
+	}
+	option = {
+		name = amld.2.cc
+		trigger = { ruler_has_personality = martial_educator_personality not = { has_country_flag = amld_recorded_martial_educator }}
+		set_country_flag = amld_recorded_martial_educator
+	}
+	option = {
+		name = amld.2.dd
+		trigger = { ruler_has_personality = navigator_personality not = { has_country_flag = amld_recorded_navigator }}
+		set_country_flag = amld_recorded_navigator
+	}
+	option = {
+		name = amld.2.ee
+		trigger = { ruler_has_personality = fierce_negotiator_personality not = { has_country_flag = amld_recorded_fierce_negotiator }}
+		set_country_flag = amld_recorded_fierce_negotiator
+	}
+	option = {
+		name = amld.2.ff
+		trigger = { ruler_has_personality = reformist_personality not = { has_country_flag = amld_recorded_reformist }}
+		set_country_flag = amld_recorded_reformist
+	}
+	option = {
+		name = amld.2.gg
+		trigger = { ruler_has_personality = patron_of_arts_personality not = { has_country_flag = amld_recorded_patron_of_arts }}
+		set_country_flag = amld_recorded_patron_of_arts
+	}
+	option = {
+		name = amld.2.hh
+		trigger = { ruler_has_personality = humane_personality not = { has_country_flag = amld_recorded_humane }}
+		set_country_flag = amld_recorded_humane
+	}
+	option = {
+		name = amld.2.ii
+		trigger = { ruler_has_personality = renowned_adventurer_personality not = { has_country_flag = amld_recorded_renowned_adventurer }}
+		set_country_flag = amld_recorded_renowned_adventurer
+	}
+	option = {
+		name = amld.2.jj
+	}
+	after = {country_event = { id = amld.3 }}
+}
+
+country_event = {
+	id = amld.3
+	title = "amld.3.tl"
+	desc = "amld.3.ds"
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			remove_country_modifier = amld_ancestor_just
+			remove_country_modifier = amld_ancestor_righteous
+			remove_country_modifier = amld_ancestor_kind_hearted
+			remove_country_modifier = amld_ancestor_free_thinker
+			remove_country_modifier = amld_ancestor_well_connected
+			remove_country_modifier = amld_ancestor_calm
+			remove_country_modifier = amld_ancestor_careful
+			remove_country_modifier = amld_ancestor_secretive
+			remove_country_modifier = amld_ancestor_intricate_web_weaver
+			remove_country_modifier = amld_ancestor_well_advised
+			remove_country_modifier = amld_ancestor_benevolent
+			remove_country_modifier = amld_ancestor_zealot
+			remove_country_modifier = amld_ancestor_pious
+			remove_country_modifier = amld_ancestor_lawgiver
+			remove_country_modifier = amld_ancestor_midas_touched
+			remove_country_modifier = amld_ancestor_incorruptible
+			remove_country_modifier = amld_ancestor_architectural_visionary
+			remove_country_modifier = amld_ancestor_scholar
+			remove_country_modifier = amld_ancestor_entrepreneur
+			remove_country_modifier = amld_ancestor_industrious
+			remove_country_modifier = amld_ancestor_expansionist
+			remove_country_modifier = amld_ancestor_charismatic_negotiator
+			remove_country_modifier = amld_ancestor_silver_tongue
+			remove_country_modifier = amld_ancestor_conqueror
+			remove_country_modifier = amld_ancestor_tactical_genius
+			remove_country_modifier = amld_ancestor_bold_fighter
+			remove_country_modifier = amld_ancestor_strict
+			remove_country_modifier = amld_ancestor_inspiring_leader
+			remove_country_modifier = amld_ancestor_martial_educator
+			remove_country_modifier = amld_ancestor_navigator
+			remove_country_modifier = amld_ancestor_fierce_negotiator
+			remove_country_modifier = amld_ancestor_reformist
+			remove_country_modifier = amld_ancestor_patron_of_arts
+			remove_country_modifier = amld_ancestor_humane
+		}
+	}
+	option = {
+		name = amld.3.a
+		trigger = { has_country_flag = amld_recorded_just}
+		add_country_modifier = {
+			name = amld_ancestor_just
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.b
+		trigger = { has_country_flag = amld_recorded_righteous }
+		add_country_modifier = {
+			name = amld_ancestor_righteous
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.c
+		trigger = { has_country_flag = amld_recorded_kind_hearted }
+		add_country_modifier = {
+			name = amld_ancestor_kind_hearted
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.d
+		trigger = { has_country_flag = amld_recorded_free_thinker }
+		add_country_modifier = {
+			name = amld_ancestor_free_thinker
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.e
+		trigger = { has_country_flag = amld_recorded_well_connected }
+		add_country_modifier = {
+			name = amld_ancestor_well_connected
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.f
+		trigger = {has_country_flag = amld_recorded_calm }
+		add_country_modifier = {
+			name = amld_ancestor_calm
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.g
+		trigger = {has_country_flag = amld_recorded_well_advised }
+		add_country_modifier = {
+			name = amld_ancestor_well_advised 
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.h
+		trigger = {has_country_flag = amld_recorded_zealot }
+		add_country_modifier = {
+			name = amld_ancestor_zealot
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.i
+		trigger = { has_country_flag = amld_recorded_pious }
+		add_country_modifier = {
+			name = amld_ancestor_pious
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.j
+		trigger = { has_country_flag = amld_recorded_lawgiver }
+		add_country_modifier = {
+			name = amld_ancestor_lawgiver
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.k
+		trigger = { has_country_flag = amld_recorded_midas_touched }
+		add_country_modifier = {
+			name = amld_ancestor_midas_touched
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.l
+		trigger = { has_country_flag = amld_recorded_incorruptible }
+		add_country_modifier = {
+			name = amld_ancestor_incorruptible
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.m
+		trigger = { has_country_flag = amld_recorded_architectural_visionary }
+		add_country_modifier = {
+			name = amld_ancestor_architectural_visionary
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.n
+		trigger = { has_country_flag = amld_recorded_scholar }
+		add_country_modifier = {
+			name = amld_ancestor_scholar 
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.o
+		trigger = { has_country_flag = amld_recorded_industrious }
+		add_country_modifier = {
+			name = amld_ancestor_industrious
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.p
+		trigger = {has_country_flag = amld_recorded_reformist }
+		add_country_modifier = {
+			name = amld_ancestor_reformist
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.q
+		trigger = { has_country_flag = amld_recorded_patron_of_arts }
+		add_country_modifier = {
+			name = amld_ancestor_patron_of_arts
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.3.r
+	}
+	after = {
+	   country_event = { id = amld.4 }
+	}
+}
+
+country_event = {
+	id = amld.4
+	title = "amld.4.tl"
+	desc = "amld.4.ds"
+	picture = DIPLOMAT_INTERROGATION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.4.a
+		trigger = { has_country_flag = amld_recorded_careful}
+		add_country_modifier = {
+			name = amld_ancestor_careful
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.b
+		trigger = { has_country_flag = amld_recorded_secretive }
+		add_country_modifier = {
+			name = amld_ancestor_secretive
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.c
+		trigger = { has_country_flag = amld_recorded_intricate_web_weaver }
+		add_country_modifier = {
+			name = amld_ancestor_intricate_web_weaver
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.d
+		trigger = { has_country_flag = amld_recorded_benevolent }
+		add_country_modifier = {
+			name = amld_ancestor_benevolent
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.e
+		trigger = { has_country_flag = amld_recorded_entrepreneur }
+		add_country_modifier = {
+			name = amld_ancestor_entrepreneur
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.f
+		trigger = { has_country_flag = amld_recorded_expansionist }
+		add_country_modifier = {
+			name = amld_ancestor_expansionist
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.g
+		trigger = { has_country_flag = amld_recorded_charismatic_negotiator }
+		add_country_modifier = {
+			name = amld_ancestor_charismatic_negotiator
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.h
+		trigger = {has_country_flag = amld_recorded_silver_tongue }
+		add_country_modifier = {
+			name = amld_ancestor_silver_tongue
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.i
+		trigger = {has_country_flag = amld_recorded_conqueror }
+		add_country_modifier = {
+			name = amld_ancestor_conqueror
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.j
+		trigger = {has_country_flag = amld_recorded_humane }
+		add_country_modifier = {
+			name = amld_ancestor_humane
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.4.k
+	}
+	after = {
+	   country_event = { id = amld.5 }
+	}
+}
+
+country_event = {
+	id = amld.5
+	title = "amld.5.tl"
+	desc = "amld.5.ds"
+	picture = LAND_MILITARY_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.5.a
+		trigger = { has_country_flag = amld_recorded_tactical_genius}
+		add_country_modifier = {
+			name = amld_ancestor_tactical_genius
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.b
+		trigger = { has_country_flag = amld_recorded_bold_fighter }
+		add_country_modifier = {
+			name = amld_ancestor_bold_fighter
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.c
+		trigger = { has_country_flag = amld_recorded_strict}
+		add_country_modifier = {
+			name = amld_ancestor_strict
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.d
+		trigger = { has_country_flag = amld_recorded_inspiring_leader }
+		add_country_modifier = {
+			name = amld_ancestor_inspiring_leader
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.e
+		trigger = { has_country_flag = amld_recorded_martial_educator }
+		add_country_modifier = {
+			name = amld_ancestor_martial_educator
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.f
+		trigger = { has_country_flag = amld_recorded_navigator }
+		add_country_modifier = {
+			name = amld_ancestor_navigator
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.g
+		trigger = {has_country_flag = amld_recorded_fierce_negotiator }
+		add_country_modifier = {
+			name = amld_ancestor_fierce_negotiator
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.h
+		trigger = {has_country_flag = amld_recorded_renowned_adventurer }
+		add_country_modifier = {
+			name = amld_ancestor_renowned_adventurer
+			duration = -1
+			hidden = yes
+		}
+	}
+	option = {
+		name = amld.5.i
+	}
+}
+
+country_event = {
+	id = amld.6
+	title = "amld.6.tl"
+	desc = "amld.6.ds"
+	picture = GOOD_WITH_MONARCH_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = amld.6.a
+		if = {
+			limit = {
+				not = {ruler_has_personality = babbling_buffoon_personality }
+				not = {ruler_has_personality = embezzler_personality }
+				not = {ruler_has_personality = infertile_personality }
+				not = {ruler_has_personality = drunkard_personality }
+				not = {ruler_has_personality = sinner_personality }
+				not = {ruler_has_personality = greedy_personality }
+				not = {ruler_has_personality = cruel_personality }
+				not = {ruler_has_personality = naive_personality }
+				not = {ruler_has_personality = craven_personality }
+				not = {ruler_has_personality = loose_lips_personality }
+				not = {ruler_has_personality = obsessive_perfectionist_personality }
+				not = {ruler_has_personality = malevolent_personality }
+				not = {ruler_has_personality = petty_personality }
+			}
+			add_country_modifier = {
+				name = amld_paragon
+				duration = 7300
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					or = {
+						ruler_has_personality = babbling_buffoon_personality
+						ruler_has_personality = embezzler_personality
+						ruler_has_personality = infertile_personality
+						ruler_has_personality = drunkard_personality
+						ruler_has_personality = sinner_personality
+						ruler_has_personality = greedy_personality
+						ruler_has_personality = cruel_personality
+						ruler_has_personality = naive_personality
+						ruler_has_personality = craven_personality
+						ruler_has_personality = loose_lips_personality
+						ruler_has_personality = obsessive_perfectionist_personality
+						ruler_has_personality = malevolent_personality
+						ruler_has_personality = petty_personality
+					}
+				}
+				custom_tooltip = amld_remove_negative_trait_tt
+				hidden_effect = {
+					random_list = {
+						1 = {
+							trigger = { ruler_has_personality = babbling_buffoon_personality }
+							remove_ruler_personality = babbling_buffoon_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = embezzler_personality }
+							remove_ruler_personality = embezzler_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = infertile_personality }
+							remove_ruler_personality = infertile_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = drunkard_personality }
+							remove_ruler_personality = drunkard_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = sinner_personality }
+							remove_ruler_personality = sinner_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = greedy_personality }
+							remove_ruler_personality = greedy_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = cruel_personality }
+							remove_ruler_personality = cruel_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = naive_personality }
+							remove_ruler_personality = naive_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = craven_personality }
+							remove_ruler_personality = craven_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = loose_lips_personality }
+							remove_ruler_personality = loose_lips_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = obsessive_perfectionist_personality }
+							remove_ruler_personality = obsessive_perfectionist_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = malevolent_personality}
+							remove_ruler_personality = malevolent_personality
+						}
+						1 = {
+							trigger = { ruler_has_personality = petty_personality }
+							remove_ruler_personality = petty_personality
+						}
+					}
+				}
+				random_list = {
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_righteous
+							not = { ruler_has_personality = righteous_personality }
+						}
+						add_ruler_personality = righteous_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_just 
+							not = { ruler_has_personality = just_personality }
+						}
+						add_ruler_personality = just_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_kind_hearted
+							not = { ruler_has_personality = kind_hearted_personality }
+						}
+						add_ruler_personality = kind_hearted_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_free_thinker
+							not = { ruler_has_personality = free_thinker_personality }
+						}
+						add_ruler_personality = free_thinker_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_well_connected
+							not = { ruler_has_personality = well_connected_personality }
+						}
+						add_ruler_personality = well_connected_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_calm
+							not = { ruler_has_personality = calm_personality }
+						}
+						add_ruler_personality = calm_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_careful
+							not = { ruler_has_personality = careful_personality }
+						}
+						add_ruler_personality = careful_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_secretive
+							not = { ruler_has_personality = secretive_personality }
+						}
+						add_ruler_personality = secretive_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_intricate_web_weaver
+							not = { ruler_has_personality = intricate_web_weaver_personality }
+						}
+						add_ruler_personality = intricate_web_weaver_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_well_advised
+							not = { ruler_has_personality = well_advised_personality }
+						}
+						add_ruler_personality = well_advised_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_well_advised
+							not = { ruler_has_personality = well_advised_personality }
+						}
+						add_ruler_personality = well_advised_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_benevolent
+							not = { ruler_has_personality = benevolent_personality }
+						}
+						add_ruler_personality = benevolent_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_zealot
+							not = { ruler_has_personality = zealot_personality }
+						}
+						add_ruler_personality = zealot_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_pious
+							not = { ruler_has_personality = pious_personality }
+						}
+						add_ruler_personality = pious_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_lawgiver
+							not = { ruler_has_personality = lawgiver_personality }
+						}
+						add_ruler_personality = lawgiver_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_midas_touched 
+							not = { ruler_has_personality = midas_touched_personality }
+						}
+						add_ruler_personality = midas_touched_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_incorruptible
+							not = { ruler_has_personality = incorruptible_personality }
+						}
+						add_ruler_personality = incorruptible_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_architectural_visionary
+							not = { ruler_has_personality = architectural_visionary_personality }
+						}
+						add_ruler_personality = architectural_visionary_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_scholar
+							not = { ruler_has_personality = scholar_personality }
+						}
+						add_ruler_personality = scholar_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_entrepreneur
+							not = { ruler_has_personality = just_personality }
+						}
+						add_ruler_personality = entrepreneur_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_industrious
+							not = { ruler_has_personality = industrious_personality }
+						}
+						add_ruler_personality = industrious_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_expansionist 
+							not = { ruler_has_personality = expansionist_personality }
+						}
+						add_ruler_personality = expansionist_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_charismatic_negotiator
+							not = { ruler_has_personality = charismatic_negotiator_personality }
+						}
+						add_ruler_personality = charismatic_negotiator_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_silver_tongue
+							not = { ruler_has_personality = silver_tongue_personality }
+						}
+						add_ruler_personality = silver_tongue_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_conqueror
+							not = { ruler_has_personality = conqueror_personality }
+						}
+						add_ruler_personality = conqueror_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_tactical_genius
+							not = { ruler_has_personality = tactical_genius_personality }
+						}
+						add_ruler_personality = tactical_genius_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_bold_fighter
+							not = { ruler_has_personality = bold_fighter_personality }
+						}
+						add_ruler_personality = bold_fighter_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_strict
+							not = { ruler_has_personality = strict_personality }
+						}
+						add_ruler_personality = strict_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_inspiring_leader
+							not = { ruler_has_personality = inspiring_leader_personality }
+						}
+						add_ruler_personality = inspiring_leader_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_martial_educator
+							not = { ruler_has_personality = martial_educator_personality }
+						}
+						add_ruler_personality = martial_educator_personality
+						
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_navigator
+							not = { ruler_has_personality = navigator_personality }
+						}
+						add_ruler_personality = navigator_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_fierce_negotiator
+							not = { ruler_has_personality = fierce_negotiator_personality }
+						}
+						add_ruler_personality = fierce_negotiator_personality
+					}
+					1 = {
+						trigger = { 
+							has_country_flag = amld_recorded_reformist
+							not = { ruler_has_personality = reformist_personality }
+						}
+						add_ruler_personality = reformist_personality
+					}
+					1 = {
+						trigger = {
+							has_country_flag = amld_recorded_patron_of_arts
+							not = { ruler_has_personality = patron_of_arts_personality }
+						}
+						add_ruler_personality = patron_of_arts_personality
+					}
+					1 = {
+						trigger = {
+							has_country_flag = amld_recorded_renowned_adventurer
+							not = { ruler_has_personality = renowned_adventurer_personality }
+						}
+						add_ruler_personality = renowned_adventurer_personality
+					}
+				}
+			}
+		}
+	}
+}
+
+# ANBEXP 0.6.5 (2026-12-20): Ancestor Call - choose one of nine ancestors' blessings; fired by the decision amld_ancestors.
+country_event = {
+	id = amld.13
+	title = "amld.13.tl"
+	desc = "amld.13.ds"
+	picture = ICONS_IN_CHURCH_eventPicture
+	is_triggered_only = yes
+	immediate = {
+		remove_country_modifier = amld_ancestor_dagrin
+		remove_country_modifier = amld_ancestor_gimron
+		remove_country_modifier = amld_ancestor_hehogrim
+		remove_country_modifier = amld_ancestor_mellegar
+		remove_country_modifier = amld_ancestor_urist
+		remove_country_modifier = amld_ancestor_quila
+		remove_country_modifier = amld_ancestor_balgar
+		remove_country_modifier = amld_ancestor_krummul
+		remove_country_modifier = amld_ancestor_murri
+	}
+	option = {
+		name = amld.13.a
+		add_country_modifier = {
+			name = amld_ancestor_dagrin
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.b
+		add_country_modifier = {
+			name = amld_ancestor_gimron
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.c
+		add_country_modifier = {
+			name = amld_ancestor_hehogrim
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.d
+		add_country_modifier = {
+			name = amld_ancestor_mellegar
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.e
+		add_country_modifier = {
+			name = amld_ancestor_urist
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.f
+		add_country_modifier = {
+			name = amld_ancestor_quila
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.g
+		add_country_modifier = {
+			name = amld_ancestor_balgar
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.h
+		add_country_modifier = {
+			name = amld_ancestor_krummul
+			duration = -1
+		}
+	}
+	option = {
+		name = amld.13.i
+		add_country_modifier = {
+			name = amld_ancestor_murri
+			duration = -1
+		}
+	}
+}
+
+# ANBEXP 0.6.6 (2026-12-20): The Assembly Question, HoA's event with ONE answer (user decision): the ting is called.
+# Not taken: HoA's second answer (One king, one rule) and its republic and theocracy branches.
+# Added: the capital and every restored hold outside the capital area get their seat.
+country_event = {
+	id = amld.27
+	title = "amld.27.tl"
+	desc = "amld.27.ds"
+	picture = PARLIAMENT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.27.a
+		if = {
+			limit = {
+				government = monarchy
+			}
+			hidden_effect = {
+				unlock_government_reform = {
+					government_reform = amld_t1_amalharaz_mon
+				}
+			}
+			add_government_reform = amld_t1_amalharaz_mon
+		}
+		custom_tooltip = anbexp_assembly_seats_tt
+		hidden_effect = {
+			4119 = {
+				if = {
+					limit = { owned_by = ROOT }
+					set_seat_in_parliament = yes
+				}
+			}
+			every_owned_province = {
+				limit = {
+					province_group = hold_province
+					NOT = { area = amldihr_area }
+					NOT = { has_province_modifier = ruined_hold }
+					NOT = { has_province_modifier = infested_hold }
+				}
+				set_seat_in_parliament = yes
+			}
+		}
+	}
+	after = {
+		set_country_flag = amld_assembly_question_answered
+	}
+}
+
+# ANBEXP 0.6.7 (2026-12-20): events that HoA's missions fire, HoA's text (two small changes, marked). Not taken here:
+# amld.11 (comes with the faith missions), amld.18 and amld.19 (come with their missions; amld.19 is rebuilt for a
+# directly owned hold), amld.20 (its three monuments are given elsewhere in our tree).
+
+# Capital Hold: paper as the capital's trade good
+country_event = {
+	id = amld.7
+	title = "amld.7.tl"
+	desc = "amld.7.ds"
+	picture = INCA_CITY_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.7.a
+		trigger = { ### ANBEXP: not where AKT has fixed the capital's good
+			4119 = {
+				NOT = { has_province_flag = permanent_damestear }
+				NOT = { has_province_flag = permanent_precursor_relics }
+			}
+		}
+		4119 = {change_trade_goods = paper}
+	}
+	option = {
+		name = amld.7.b
+	}
+}
+
+# Amalhaz Restoration: mithril for arms or for crafts
+country_event = {
+	id = amld.9
+	title = "amld.9.tl"
+	desc = "amld.9.ds"
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.9.a
+		add_army_tradition = 10
+		add_country_modifier = {
+			name = amld_mithril_supplies
+			duration = 7300
+		}
+	}
+	option = {
+		name = amld.9.b
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = amld_mithril_crafts
+			duration = 7300
+		}
+	}
+}
+
+# Castanor Presence: invite a people to the capital
+country_event = {
+	id = amld.16
+	title = "amld.16.tl"
+	desc = "amld.16.ds"
+	picture = REFUGEES_ESCAPING_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = amld.16.a
+		trigger = { OR = { hp86_realm = no AND = { NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } } } }
+		capital_scope = {
+			add_human_minority_size_effect = yes
+		}
+		medium_increase_of_human_tolerance_effect = yes
+		if = { limit = { hp86_realm = yes capital_scope = { hp86_site = yes hp86_lease = no has_human_minority_trigger = yes } } custom_tooltip = hp86_ward_tt capital_scope = { add_province_modifier = { name = hp86_family_human duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } } }
+	}
+	option = {
+		name = amld.16.b
+		trigger = { OR = { hp86_realm = no AND = { NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } } } }
+		capital_scope = {
+			add_elven_minority_size_effect = yes
+		}
+		medium_increase_of_elven_tolerance_effect = yes
+		if = { limit = { hp86_realm = yes capital_scope = { hp86_site = yes hp86_lease = no has_elven_minority_trigger = yes } } custom_tooltip = hp86_ward_tt capital_scope = { add_province_modifier = { name = hp86_family_elven duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } } }
+	}
+	option = {
+		name = amld.16.c
+		trigger = { OR = { hp86_realm = no AND = { NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } } } }
+		capital_scope = {
+			add_halfling_minority_size_effect = yes
+		}
+		medium_increase_of_halfling_tolerance_effect = yes
+		if = { limit = { hp86_realm = yes capital_scope = { hp86_site = yes hp86_lease = no has_halfling_minority_trigger = yes } } custom_tooltip = hp86_ward_tt capital_scope = { add_province_modifier = { name = hp86_family_halfling duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } } }
+	}
+	option = {
+		name = amld.16.d
+		trigger = { OR = { hp86_realm = no AND = { NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } } } }
+		capital_scope = {
+			add_gnomish_minority_size_effect = yes
+		}
+		medium_increase_of_gnomish_tolerance_effect = yes
+		if = { limit = { hp86_realm = yes capital_scope = { hp86_site = yes hp86_lease = no has_gnomish_minority_trigger = yes } } custom_tooltip = hp86_ward_tt capital_scope = { add_province_modifier = { name = hp86_family_gnomish duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } } }
+	}
+	option = {
+		name = amld.16.e
+		capital_scope = {
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+		}
+	}
+}
+
+# Castanor Influence: Coprosperity
+country_event = {
+	id = amld.17
+	title = "amld.17.tl"
+	desc = "amld.17.ds"
+	picture = TRADE_GOODS_PLANTATION_GOODS_IN_WAREHOUSE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.17.a
+		add_country_modifier = {
+			name = amld_adm_relations
+			duration = 9125
+		}
+		custom_tooltip = amld_same_deal_if_100_cast_tt
+		hidden_effect = {
+			every_country = { 
+				limit = {
+					capital_scope = {
+						or = {
+							region = inner_castanor_region
+							region = south_castanor_region
+							region = west_castanor_region
+						}
+					}
+					has_opinion = {
+						who = ROOT
+						value = 100
+					}
+				}
+				add_country_modifier = {
+					name = amld_adm_relations
+					duration = 9125
+				}
+			}
+		}
+	}
+	option = {
+		name = amld.17.b
+		add_country_modifier = {
+			name = amld_dip_relations
+			duration = 9125
+		}
+		custom_tooltip = amld_same_deal_if_100_cast_tt
+		hidden_effect = {
+			every_country = { 
+				limit = {
+					capital_scope = {
+						or = {
+							region = inner_castanor_region
+							region = south_castanor_region
+							region = west_castanor_region
+						}
+					}
+					has_opinion = {
+						who = ROOT
+						value = 100
+					}
+				}
+				add_country_modifier = {
+					name = amld_dip_relations
+					duration = 9125
+				}
+			}
+		}
+	}
+	option = {
+		name = amld.17.c
+		add_country_modifier = {
+			name = amld_mil_relations
+			duration = 9125
+		}
+		custom_tooltip = amld_same_deal_if_100_cast_tt
+		hidden_effect = {
+			every_country = { 
+				limit = {
+					capital_scope = {
+						or = {
+							region = inner_castanor_region
+							region = south_castanor_region
+							region = west_castanor_region
+						}
+					}
+					has_opinion = {
+						who = ROOT
+						value = 100
+					}
+				}
+				add_country_modifier = {
+					name = amld_mil_relations
+					duration = 9125
+				}
+			}
+		}
+	}
+}
+
+# The Flooded Vale: the marsh folk
+country_event = {
+	id = amld.24
+	title = "amld.24.tl"
+	desc = "amld.24.ds"
+	picture = USA_EXPLORERS_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.24.a
+		serpents_vale_region = {
+			if = {
+				limit = {NOT = { has_terrain = dwarven_road }}
+				add_province_modifier = {
+					name = amld_resettling_the_vale
+					duration = 9125
+				}
+			}
+		}
+	}
+	option = {
+		name = amld.24.b
+		medium_increase_of_ogre_tolerance_effect = yes
+		serpents_vale_region = {
+			if = {
+				limit = {NOT = { has_terrain = dwarven_road }}
+				add_ogre_minority_size_effect = yes
+			}
+		}
+	}
+	option = {
+		name = amld.24.c
+		set_global_flag = amld_ogre_vale
+		large_increase_of_ogre_tolerance_effect = yes
+		custom_tooltip = amld_ogres_swamp_tt
+		hidden_effect = {
+			serpents_vale_region = {
+				if = {
+					limit = {NOT = { has_terrain = dwarven_road }}
+					change_culture = mossmouth_ogre
+					add_dwarven_minority_size_effect = yes
+					add_dwarven_minority_size_effect = yes
+				}
+			}
+		}
+	}
+}
+
+# To Our Founders: the founding band's gift
+country_event = {
+	id = amld.25
+	title = "amld.25.tl"
+	desc = {
+		desc = amld.25.ds
+		trigger = { was_tag = B17 }
+	}
+	desc = {
+		desc = amld.25.d1
+		trigger = { was_tag = H71 }
+	}
+	desc = {
+		desc = amld.25.d2
+		trigger = { was_tag = H70 }
+	}
+	desc = {
+		desc = amld.25.d3
+		trigger = { was_tag = H69 }
+	}
+	desc = {
+		desc = amld.25.d4
+		trigger = { was_tag = H68 }
+	}
+	desc = {
+		desc = amld.25.d5
+		trigger = { was_tag = H95 }
+	}
+	desc = {
+		desc = amld.25.d6
+		trigger = { was_tag = H96 }
+	}
+	desc = {
+		desc = amld.25.d6
+		trigger = { 
+			not = {
+				was_tag = B17
+				was_tag = H71
+				was_tag = H70
+				was_tag = H69
+				was_tag = H68
+				was_tag = H95
+				was_tag = H96
+			}
+		}
+	}
+	picture = USA_EXPLORERS_eventPicture
+	
+	is_triggered_only = yes
+	option = {
+		name = "amld.25.a" 
+		trigger = {
+			was_tag = B17
+		}
+		add_country_modifier = {
+			name = amld_bank_connections
+			duration = 36500
+		}
+	}
+	# Option 2: Verkal Skomdihr
+	option = {
+		name = "amld.25.b"
+		trigger = {
+			was_tag = H71
+		}
+		add_country_modifier = {
+			name = amld_blackbeard_legacy
+			duration = 36500
+		}
+	}
+	option = {
+		name = "amld.25.c"
+		trigger = {
+			was_tag = H70
+		}
+		define_advisor = {
+			type = court_mage
+			skill = 3
+			name = "Gundal Greywind"
+			cost_multiplier = 0.25
+			culture = east_damerian
+			religion = regent_court
+		}
+		define_advisor = {
+			type = spymaster
+			skill = 3
+			name = "Borian Barrows"
+			cost_multiplier = 0.25
+			culture = redfoot_halfling
+			religion = regent_court
+		}
+		capital_scope = {
+			add_halfling_minority_size_effect = yes
+		}
+		large_increase_of_halfling_tolerance_effect = yes
+	}
+	option = {
+		name = "amld.25.d"
+		trigger = {
+			was_tag = H69
+		}
+		add_permanent_claim = 912
+		add_historical_friend = A73
+	}
+	option = {
+		name = "amld.25.e"
+		trigger = {
+			was_tag = H68
+		}
+		add_permanent_claim = 62
+		add_historical_friend = A20
+	}
+	option = {
+		name = "amld.25.ee"
+		trigger = {
+			was_tag = H68
+		}
+		add_permanent_claim = 62
+		add_historical_friend = A20
+		set_country_flag = dwarven_pantheon_start_event
+		custom_tooltip = amld_every_owned_prov_of_our_rel_convert_tt
+		every_owned_province = {
+			if = {
+				limit = {religion = root}
+				change_religion = dwarven_pantheon
+			}
+		}
+		if = {
+			limit = { has_heir = yes }
+			set_heir_religion = dwarven_pantheon
+		}
+		if = {
+			limit = { has_consort = yes }
+			set_consort_religion = dwarven_pantheon
+		}
+		change_religion = dwarven_pantheon
+		set_country_flag = dwarven_pantheon_rediscovery_completed
+		set_country_flag = dwarven_pantheon_rediscovery_disaster_done
+		set_country_flag = dwarven_pantheon_knows_dagrin
+		set_country_flag = dwarven_pantheon_knows_anvelind
+		set_country_flag = dwarven_pantheon_knows_margurz
+		set_country_flag = dwarven_pantheon_knows_azmirethazin
+	
+		set_country_flag = dwarven_pantheon_knows_derzobrazan
+		set_country_flag = dwarven_pantheon_knows_karazlov
+		set_country_flag = dwarven_pantheon_knows_verdrik
+		set_country_flag = dwarven_pantheon_knows_werdun
+		add_church_power = 50
+	}
+	option = {
+		name = "amld.25.f"
+		trigger = {
+			was_tag = H95
+		}
+		add_permanent_claim = 526
+		add_historical_friend = F23
+	}
+	option = {
+		name = "amld.25.g"
+		trigger = {
+			was_tag = H96
+		}
+		random_owned_or_subject_province = {
+			limit = {
+				has_province_modifier = dwarovar_mithrilarm_mine
+			}
+			add_building = weapons
+		}
+	}
+	option = {
+		name = "amld.25.h"
+		trigger = {
+			NOT = {
+				OR = {
+					was_tag = B17
+					was_tag = H71
+					was_tag = H70
+					was_tag = H69
+					was_tag = H68
+					was_tag = H95
+					was_tag = H96
+				}
+			}
+		}
+		add_country_modifier = {
+			name = amld_selfmade_dwarves
+			duration = 36500
+		}
+	}
+}
+
+# record a trait of the ruler in the Hall (same records as Ancestral Guidance)
+country_event = {
+	id = amld.26
+	title = "amld.26.tl"
+	desc = "amld.26.ds"
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.26.a
+		trigger = { ruler_has_personality = just_personality not = { has_country_flag = amld_recorded_just }}
+		set_country_flag = amld_recorded_just
+	}
+	option = {
+		name = amld.26.b
+		trigger = { ruler_has_personality = righteous_personality not = { has_country_flag = amld_recorded_righteous }}
+		set_country_flag = amld_recorded_righteous
+	}
+	option = {
+		name = amld.26.c
+		trigger = { ruler_has_personality = kind_hearted_personality not = { has_country_flag = amld_recorded_kind_hearted }}
+		set_country_flag = amld_recorded_kind_hearted
+	}
+	option = {
+		name = amld.26.d
+		trigger = { ruler_has_personality = free_thinker_personality not = { has_country_flag = amld_recorded_free_thinker }}
+		set_country_flag = amld_recorded_free_thinker
+	}
+	option = {
+		name = amld.26.e
+		trigger = { ruler_has_personality = well_connected_personality not = { has_country_flag = amld_recorded_well_connected }}
+		set_country_flag = amld_recorded_well_connected
+	}
+	option = {
+		name = amld.26.f
+		trigger = { ruler_has_personality = calm_personality not = { has_country_flag = amld_recorded_calm }}
+		set_country_flag = amld_recorded_calm
+	}
+	option = {
+		name = amld.26.g
+		trigger = { ruler_has_personality = careful_personality not = { has_country_flag = amld_recorded_careful }}
+		set_country_flag = amld_recorded_careful
+	}
+	option = {
+		name = amld.26.h
+		trigger = { ruler_has_personality = secretive_personality not = { has_country_flag = amld_recorded_secretive }}
+		set_country_flag = amld_recorded_secretive
+	}
+	option = {
+		name = amld.26.i
+		trigger = { ruler_has_personality = intricate_web_weaver_personality not = { has_country_flag = amld_recorded_intricate_web_weaver }}
+		set_country_flag = amld_recorded_intricate_web_weaver
+	}
+	option = {
+		name = amld.26.j
+		trigger = { ruler_has_personality = well_advised_personality not = { has_country_flag = amld_recorded_well_advised }}
+		set_country_flag = amld_recorded_well_advised
+	}
+	option = {
+		name = amld.26.k
+		trigger = { ruler_has_personality = benevolent_personality not = { has_country_flag = amld_recorded_benevolent }}
+		set_country_flag = amld_recorded_benevolent
+	}
+	option = {
+		name = amld.26.l
+		trigger = { ruler_has_personality = zealot_personality not = { has_country_flag = amld_recorded_zealot }}
+		set_country_flag = amld_recorded_zealot
+	}
+	option = {
+		name = amld.26.m
+		trigger = { ruler_has_personality = pious_personality not = { has_country_flag = amld_recorded_pious }}
+		set_country_flag = amld_recorded_pious
+	}
+	option = {
+		name = amld.26.n
+		trigger = { ruler_has_personality = lawgiver_personality not = { has_country_flag = amld_recorded_lawgiver }}
+		set_country_flag = amld_recorded_lawgiver
+	}
+	option = {
+		name = amld.26.o
+		trigger = { ruler_has_personality = midas_touched_personality not = { has_country_flag = amld_recorded_midas_touched }}
+		set_country_flag = amld_recorded_midas_touched
+	}
+	option = {
+		name = amld.26.p
+		trigger = { ruler_has_personality = incorruptible_personality not = { has_country_flag = amld_recorded_incorruptible }}
+		set_country_flag = amld_recorded_incorruptible
+	}
+	option = {
+		name = amld.26.q
+		trigger = { ruler_has_personality = architectural_visionary_personality not = { has_country_flag = amld_recorded_architectural_visionary }}
+		set_country_flag = amld_recorded_architectural_visionary
+	}
+	option = {
+		name = amld.26.r
+		trigger = { ruler_has_personality = scholar_personality not = { has_country_flag = amld_recorded_scholar }}
+		set_country_flag = amld_recorded_scholar
+	}
+	option = {
+		name = amld.26.s
+		trigger = { ruler_has_personality = entrepreneur_personality not = { has_country_flag = amld_recorded_entrepreneur }}
+		set_country_flag = amld_recorded_entrepreneur
+	}
+	option = {
+		name = amld.26.t
+		trigger = { ruler_has_personality = industrious_personality not = { has_country_flag = amld_recorded_industrious }}
+		set_country_flag = amld_recorded_industrious
+	}
+	option = {
+		name = amld.26.u
+		trigger = { ruler_has_personality = expansionist_personality not = { has_country_flag = amld_recorded_expansionist }}
+		set_country_flag = amld_recorded_expansionist
+	}
+	option = {
+		name = amld.26.v
+		trigger = { ruler_has_personality = charismatic_negotiator_personality not = { has_country_flag = amld_recorded_charismatic_negotiator }}
+		set_country_flag = amld_recorded_charismatic_negotiator
+	}
+	option = {
+		name = amld.26.w
+		trigger = { ruler_has_personality = silver_tongue_personality not = { has_country_flag = amld_recorded_silver_tongue }}
+		set_country_flag = amld_recorded_silver_tongue
+	}
+	option = {
+		name = amld.26.x
+		trigger = { ruler_has_personality = conqueror_personality not = { has_country_flag = amld_recorded_conqueror }}
+		set_country_flag = amld_recorded_conqueror
+	}
+	option = {
+		name = amld.26.y
+		trigger = { ruler_has_personality = tactical_genius_personality not = { has_country_flag = amld_recorded_tactical_genius }}
+		set_country_flag = amld_recorded_tactical_genius
+	}
+	option = {
+		name = amld.26.z
+		trigger = { ruler_has_personality = bold_fighter_personality not = { has_country_flag = amld_recorded_bold_fighter }}
+		set_country_flag = amld_recorded_bold_fighter
+	}
+	option = {
+		name = amld.26.aa
+		trigger = { ruler_has_personality = strict_personality not = { has_country_flag = amld_recorded_strict }}
+		set_country_flag = amld_recorded_strict
+	}
+	option = {
+		name = amld.26.bb
+		trigger = { ruler_has_personality = inspiring_leader_personality not = { has_country_flag = amld_recorded_inspiring_leader }}
+		set_country_flag = amld_recorded_inspiring_leader
+	}
+	option = {
+		name = amld.26.cc
+		trigger = { ruler_has_personality = martial_educator_personality not = { has_country_flag = amld_recorded_martial_educator }}
+		set_country_flag = amld_recorded_martial_educator
+	}
+	option = {
+		name = amld.26.dd
+		trigger = { ruler_has_personality = navigator_personality not = { has_country_flag = amld_recorded_navigator }}
+		set_country_flag = amld_recorded_navigator
+	}
+	option = {
+		name = amld.26.ee
+		trigger = { ruler_has_personality = fierce_negotiator_personality not = { has_country_flag = amld_recorded_fierce_negotiator }}
+		set_country_flag = amld_recorded_fierce_negotiator
+	}
+	option = {
+		name = amld.26.ff
+		trigger = { ruler_has_personality = reformist_personality not = { has_country_flag = amld_recorded_reformist }}
+		set_country_flag = amld_recorded_reformist
+	}
+	option = {
+		name = amld.26.gg
+		trigger = { ruler_has_personality = patron_of_arts_personality not = { has_country_flag = amld_recorded_patron_of_arts }}
+		set_country_flag = amld_recorded_patron_of_arts
+	}
+	option = {
+		name = amld.26.hh
+		trigger = { ruler_has_personality = humane_personality not = { has_country_flag = amld_recorded_humane }}
+		set_country_flag = amld_recorded_humane
+	}
+	option = {
+		name = amld.26.ii
+	}
+}
+
+# End of Diplomatic Isolation: dwarves return home
+country_event = {
+	id = amld.37
+	title = amld.37.tl
+	desc = amld.37.ds
+	picture = COLONIZATION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = amld.37.a
+		add_country_modifier = {
+			name = amld_dwarven_migrants_colony
+			duration = 7300
+		}
+	}
+	option = {
+		name = amld.37.b
+		add_country_modifier = {
+			name = amld_dwarven_migrants_manpower
+			duration = 7300
+		}
+	}
+}
+
+# ANBEXP 0.7.1: amld.18 (Fate of Castanor, fired by Full Castanor Influence) and amld.20 (the monument at the damestear source), HoA's text.
+
+country_event = {
+	id = amld.18
+	title = "amld.18.tl"
+	desc = "amld.18.ds"
+	picture = FEAST_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.18.a
+		trigger = {
+			any_ally = {
+				anbexp_legacy_external = yes
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+				trust = { who = root value = 100 }
+				owes_favors = { who = root value = 100 }
+			}
+		}
+		random_ally = {
+			limit = {
+				anbexp_legacy_external = yes
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+				trust = { who = root value = 100 }
+				owes_favors = { who = root value = 100 }
+			}
+			reverse_add_casus_belli = {
+				target = root
+				type = cb_restore_personal_union
+				months = 300
+			}
+		}
+	}
+	option = {
+		name = amld.18.b
+		trigger = {
+			any_ally = {
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+				trust = { who = root value = 100 }
+				owes_favors = { who = root value = 100 }
+			}
+		}
+		random_ally = {
+			limit = {
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+				trust = { who = root value = 100 }
+				owes_favors = { who = root value = 100 }
+			}
+			root = {add_historical_friend = PREV}
+			hidden_effect = {add_historical_friend = ROOT}
+		}
+	}
+	option = {
+		name = amld.18.c
+		trigger = {
+			any_subject_country = {
+				anbexp_legacy_external = yes NOT = { exists = B32 }
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+			}
+		}
+		random_subject_country = {
+			limit = {
+				anbexp_legacy_external = yes NOT = { exists = B32 }
+				num_of_owned_provinces_with = {
+					or = {
+						region = inner_castanor_region
+						region = south_castanor_region
+						region = west_castanor_region
+					}
+					value = 60
+				}
+			}
+			change_tag = B32
+			change_government = monarchy
+			root = {
+				create_subject = {
+					subject_type = personal_union
+					subject = prev
+				}
+			}
+			hidden_effect = {
+				every_owned_province = { 
+					limit = {continent = serpentspine } 
+					add_core = root cede_province = root remove_core = prev
+				} 
+				restore_country_name = yes 
+				if = {
+					limit = {
+						NOT = { government_rank = 3 }
+					}
+					set_government_rank = 3
+				}
+			}
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			override_country_name = KINGDOM_IN_MOUNTAIN_SHADOW
+		}
+		if = {
+			limit = { mission_completed = amld_the_syphon }
+			hidden_effect = {
+				833 = { 
+					remove_trade_modifier = {
+						who = ROOT
+						key = amld_siphon_tt
+					}
+				}
+				808 = {
+					remove_trade_modifier = {
+						who = ROOT
+						key = amld_siphon_tt
+					}
+				}
+				880 = {
+					remove_trade_modifier = {
+						who = ROOT
+						key = amld_siphon_tt
+					}
+				}
+				833 = {
+					add_trade_modifier = {
+						who = B32
+						duration = -1
+						power = 50
+						key = amld_siphon_tt
+					}
+				}
+				808 = {
+					add_trade_modifier = {
+						who = B32
+						duration = -1
+						power = 50
+						key = amld_siphon_tt
+					}
+				}
+				880 = {
+					add_trade_modifier = {
+						who = B32
+						duration = -1
+						power = 50
+						key = amld_siphon_tt
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_legacy_direct
+		# Direct government, also safe if the diplomatic situation changed.
+		add_adm_power = 25
+	}
+}
+
+country_event = {
+	id = amld.20
+	title = "amld.20.tl"
+	desc = "amld.20.ds"
+	picture = GREAT_BUILDING_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = amld.20.a
+		set_country_flag = amld_mage_academy_enabled
+		random_owned_province = {
+			limit = {has_province_flag = amld_damestear}
+			set_province_flag = amld_magic_academy
+			add_great_project = {
+				type = amld_magic_academy
+				instant = yes
+			}
+		}
+	}
+	option = {
+		name = amld.20.b
+		random_owned_province = {
+			limit = {has_province_flag = amld_damestear}
+			set_province_flag = amld_artifice_halls
+			add_great_project = {
+				type = amld_artifice_halls
+				instant = yes
+			}
+		}
+	}
+	option = {
+		name = amld.20.c
+		random_owned_province = {
+			limit = {has_province_flag = amld_damestear}
+			set_province_flag = amld_golem_factory
+			add_great_project = {
+				type = amld_golem_factory
+				instant = yes
+			}
+		}
+	}
+}
+
+# ANBEXP 0.7.2: amld.11 (Organised Worship: one faith or tolerance), HoA's text. The choice is read by the two church
+# privileges and the burghers' privilege in the base files we now carry.
+country_event = {
+	id = amld.11
+	title = "amld.11.tl"
+	desc = "amld.11.ds"
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = amld.11.a
+		custom_tooltip = amld_upgrade_enforced_one_faith_tt
+		set_country_flag = amld_upgrade_enforced_one_faith
+	}
+	option = {
+		name = amld.11.b
+		custom_tooltip = amld_upgrade_tolerance_tt
+		set_country_flag = amld_upgrade_tolerance
+	}
+}
+
+# 0.7.27: Rediscover a nearby vacant hold. No named choice and no early settlement.
+# All 24 arrival cases stay in the arrival file to honour journeys already dispatched by an older save.
+country_event = {
+    id = amld.19
+    title = amld.19.tl
+    desc = amld.19.ds
+    picture = COLONIZATION_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = anbexp_seek_the_lost
+        trigger = { OR = { 4147 = { is_empty = yes } 4236 = { is_empty = yes } 2868 = { is_empty = yes } 2931 = { is_empty = yes } 4020 = { is_empty = yes } 4056 = { is_empty = yes } 2863 = { is_empty = yes } 4208 = { is_empty = yes } 2963 = { is_empty = yes } } }
+        custom_tooltip = anbexp_expedition_sets_out_tt
+        hidden_effect = {
+            if = {
+                limit = { OR = { 4147 = { is_empty = yes } 4236 = { is_empty = yes } 2868 = { is_empty = yes } 2931 = { is_empty = yes } 4020 = { is_empty = yes } } }
+                random_list = {
+                        1 = {
+                            trigger = { 4147 = { is_empty = yes } }
+                            4147 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 4236 = { is_empty = yes } }
+                            4236 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 2868 = { is_empty = yes } }
+                            2868 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 2931 = { is_empty = yes } }
+                            2931 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 4020 = { is_empty = yes } }
+                            4020 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                    }
+                country_event = { id = anbexp_expedition.1 days = 182 }
+            }
+            else_if = {
+                limit = { OR = { 4056 = { is_empty = yes } 2863 = { is_empty = yes } 4208 = { is_empty = yes } 2963 = { is_empty = yes } } }
+                random_list = {
+                        1 = {
+                            trigger = { 4056 = { is_empty = yes } }
+                            4056 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 2863 = { is_empty = yes } }
+                            2863 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 4208 = { is_empty = yes } }
+                            4208 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                        1 = {
+                            trigger = { 2963 = { is_empty = yes } }
+                            2963 = { set_province_flag = anbexp_expedition_underway }
+                        }
+                    }
+                country_event = { id = anbexp_expedition.1 days = 182 }
+            }
+            else = { country_event = { id = anbexp_expedition.3 } }
+        }
+    }
+    option = {
+        name = amld.19.a
+        trigger = { any_owned_province = { can_spawn_expedition = yes } }
+        custom_tooltip = amld_spawn_expedition_random_tt
+        hidden_effect = {
+            random_owned_province = {
+                limit = { can_spawn_expedition = yes }
+                spawn_expedition = yes
+                set_province_flag = kronium_expedition
+            }
+        }
+    }
+    # Even if every route is occupied and every local site is exhausted the follow-up stays reachable.
+    option = {
+        name = anbexp_return_maps
+        trigger = {
+            NOT = { OR = { 4147 = { is_empty = yes } 4236 = { is_empty = yes } 2868 = { is_empty = yes } 2931 = { is_empty = yes } 4020 = { is_empty = yes } 4056 = { is_empty = yes } 2863 = { is_empty = yes } 4208 = { is_empty = yes } 2963 = { is_empty = yes } } }
+            NOT = { any_owned_province = { can_spawn_expedition = yes } }
+        }
+        custom_tooltip = anbexp_return_maps_tt
+        hidden_effect = { capital_scope = { set_province_flag = kronium_expedition } }
+    }
+}

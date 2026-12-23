@@ -1,0 +1,160 @@
+# ANBEXP 0.7.27: Nobles vs Holds. Twenty years from the actual formation date.
+# From Hold of Amldihr (Workshop 3393503483), common/disasters/nobles_vs_holds_disaster.txt
+nobles_vs_holds_disaster = {
+	potential = {
+		NOT = {
+			AND = {
+				OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+				has_country_flag = formed_diggy_formable
+				NOT = { had_country_flag = { flag = formed_diggy_formable days = 7300 } }
+			}
+		}
+		has_estate = estate_holds
+		is_free_or_tributary_trigger = yes
+		uses_doom = no
+		NOT = { has_country_flag = had_nobles_vs_holds  }
+		not = { has_country_flag = nobles_vs_holds_avoided }
+		or = {
+			not = { estate_loyalty = { estate = estate_nobles loyalty = 30}}
+			not = {	estate_loyalty = { estate = estate_holds	loyalty = 30}}
+			any_subject_country = {	liberty_desire = 50 }
+			crown_land_share = 70
+		}
+	}
+	can_start = {
+		has_any_disaster = no
+		is_lesser_in_union = no
+		or = {
+			not = { estate_loyalty = { estate = estate_nobles loyalty = 30}}
+			not = {	estate_loyalty = { estate = estate_holds	loyalty = 30}}
+			any_subject_country = {	liberty_desire = 50 }
+			crown_land_share = 70
+		}
+	}
+	can_stop = { 
+		OR = {
+			has_any_disaster = yes
+			and = {
+				estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 30
+				}
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 30
+				}
+				not = { any_subject_country = {	liberty_desire = 50 } }
+				not = {crown_land_share = 70}
+			}
+		}
+	}
+	progress = {
+		modifier = {
+			factor = -0.25
+			stability = 2
+		}
+		modifier = {
+			factor = -0.25
+			government = monarchy
+			legitimacy = 90
+		}
+		modifier = {
+			factor = 0.5
+			government = republic
+			NOT = { republican_tradition = 80 }
+		}
+		modifier = {
+			factor = 0.5
+			government = monarchy
+			NOT = { legitimacy = 60 }
+		}
+		modifier = {
+			factor = 0.5
+			amld_equal_privs = no
+		}
+		modifier = {
+			factor = 0.5
+			any_subject_country = {	liberty_desire = 50 }
+		}
+		modifier = {
+			factor = 0.5
+			crown_land_share = 70
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { stability = 1 }
+		}
+		modifier = {
+			factor = 0.5
+			NOT = {
+				estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 30
+				}
+			}
+		}
+		modifier = {
+			factor = 0.5
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 30
+				}
+			}
+		}
+		modifier = {
+			factor = 0.25
+			NOT = {
+				estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 40
+				}
+			}
+		}
+		modifier = {
+			factor = 0.25
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 40
+				}
+			}
+		}
+	}
+	
+	can_end = {
+		NOT = { num_of_rebel_controlled_provinces = 1 }
+		NOT = { num_of_rebel_armies = 1 }
+		custom_trigger_tooltip = {
+			tooltip = amld_disater_had_for_3_years
+			had_country_flag = {
+				flag = amld_nobles_vs_holds
+				days = 1095
+			}
+		}
+	}
+	
+
+
+
+	modifier = {
+		global_unrest = 10
+	}	
+	
+	
+	on_start = disaster_nobles_vs_holds.1
+	on_end = disaster_nobles_vs_holds.2
+	
+	on_monthly = {
+		events = {
+		}
+		random_events = { 
+			2000 = 0		
+			250 = disaster_nobles_vs_holds.3
+			250 = disaster_nobles_vs_holds.4
+			250 = disaster_nobles_vs_holds.5
+			250 = disaster_nobles_vs_holds.6
+		}
+	}
+}
+

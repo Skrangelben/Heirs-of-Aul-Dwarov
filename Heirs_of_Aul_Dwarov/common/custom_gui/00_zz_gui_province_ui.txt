@@ -1,0 +1,1 @@
+# See common/custom_gui/province_ui.txt for all 200 population controls.

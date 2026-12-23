@@ -1,0 +1,1065 @@
+namespace = heirs_work
+country_event = {
+    id = heirs_work.1
+    title = heirs_work.1.t
+    desc = heirs_work.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_work.1.a
+        trigger = { hw_train = yes DA_AT_facility_at_tier_2 = yes }
+        if = { limit = { hw_train = yes DA_AT_facility_at_tier_2 = yes } hw_drill = yes }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.1.b
+        trigger = { hw_train = yes hw_buried = yes }
+        if = { limit = { hw_train = yes hw_buried = yes } hw_drill = yes }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later }
+}
+country_event = {
+    id = heirs_work.2
+    title = heirs_work.2.t
+    desc = heirs_work.2.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_work.2.a
+        trigger = { hw_mount = yes }
+        if = {
+            limit = { hw_mount = yes }
+            add_treasury = -400
+            add_dip_power = -50
+            hidden_effect = { set_variable = { which = hw_scope value = 1 } }
+            custom_tooltip = hw_instrument_tt
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.2.b
+        trigger = { hw_scan_dark = yes }
+        if = {
+            limit = { hw_scan_dark = yes }
+            add_treasury = -100
+            add_dip_power = -25
+            hidden_effect = { set_variable = { which = hw_sight_dark value = 1 } }
+            custom_tooltip = hw_dark_read_tt
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.2.c
+        trigger = { hw_scan_moon = yes }
+        if = {
+            limit = { hw_scan_moon = yes }
+            add_treasury = -100
+            add_dip_power = -25
+            hidden_effect = { set_variable = { which = hw_sight_moon value = 1 } }
+            custom_tooltip = hw_moon_read_tt
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later }
+}
+
+country_event = {
+    id = heirs_work.101
+    title = heirs_work.101.t
+    desc = heirs_work.101.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4119
+    option = {
+        name = heirs_work.101.a
+        trigger = { hw_can_1 = yes h13_session = yes }
+        if = {
+            limit = { hw_can_1 = yes h13_session = yes }
+            custom_tooltip = hw_choice1_1_tt
+            if = { limit = { NOT = { any_owned_province = { h12_petitioner = yes } } } custom_tooltip = h13_none_tt }
+            else_if = { limit = { NOT = { num_of_owned_provinces_with = { value = 2 h12_petitioner = yes } } } custom_tooltip = h13_one_tt }
+            custom_tooltip = h13_conflict_tt
+            hidden_effect = { 4119 = { set_variable = { which = hw_commission value = 1 } } h13_hear_two = yes set_variable = { which = h13_custom value = 1 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.101.b
+        trigger = { hw_can_1 = yes }
+        if = {
+            limit = { hw_can_1 = yes }
+            custom_tooltip = hw_choice1_2_tt
+            custom_tooltip = h13_conflict_tt
+            hidden_effect = { 4119 = { set_variable = { which = hw_commission value = 2 } } change_government_reform_progress = 50 set_variable = { which = h13_custom value = 2 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.101.c
+        trigger = { hw_can_1 = yes }
+        if = {
+            limit = { hw_can_1 = yes }
+            custom_tooltip = hw_choice1_3_tt
+            hidden_effect = { 4119 = { set_variable = { which = hw_commission value = 3 } } add_adm_power = 25 add_dip_power = 25 add_mil_power = 25 set_variable = { which = h13_custom value = 3 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.105
+    title = heirs_work.105.t
+    desc = heirs_work.105.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 2931
+    option = {
+        name = heirs_work.105.a
+        trigger = { hw_can_5 = yes }
+        if = {
+            limit = { hw_can_5 = yes }
+            custom_tooltip = hw_choice5_1_tt
+            hidden_effect = {
+                2931 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 3 } } }
+                set_variable = { which = h14_service value = 1 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.105.b
+        trigger = { hw_can_5 = yes }
+        if = {
+            limit = { hw_can_5 = yes }
+            custom_tooltip = hw_choice5_2_tt
+            hidden_effect = {
+                2931 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 4 } } }
+                set_variable = { which = h14_service value = 2 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.105.c
+        trigger = { hw_can_5 = yes }
+        if = {
+            limit = { hw_can_5 = yes }
+            custom_tooltip = hw_choice5_3_tt
+            hidden_effect = {
+                2931 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 5 } } }
+                set_variable = { which = h14_service value = 3 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = h14_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.106
+    title = heirs_work.106.t
+    desc = heirs_work.106.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4056
+    
+    option = {
+        name = heirs_work.106.a
+        trigger = { hw_can_6 = yes }
+        if = {
+            limit = { hw_can_6 = yes }
+            hidden_effect = { 4056 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice6_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.106.b
+        trigger = { hw_can_6 = yes }
+        if = {
+            limit = { hw_can_6 = yes }
+            hidden_effect = { 4056 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice6_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.108
+    title = heirs_work.108.t
+    desc = heirs_work.108.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 2868
+    
+    option = {
+        name = heirs_work.108.a
+        trigger = { hw_can_8 = yes }
+        if = {
+            limit = { hw_can_8 = yes }
+            hidden_effect = { 2868 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice8_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.108.b
+        trigger = { hw_can_8 = yes }
+        if = {
+            limit = { hw_can_8 = yes }
+            hidden_effect = { 2868 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice8_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.110
+    title = heirs_work.110.t
+    desc = heirs_work.110.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4147
+    option = {
+        name = heirs_work.110.a
+        trigger = { hw_can_10 = yes }
+        if = {
+            limit = { hw_can_10 = yes }
+            custom_tooltip = hw_choice10_1_tt
+            hidden_effect = {
+                4147 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 3 } } }
+                set_variable = { which = h16_policy value = 1 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.110.b
+        trigger = { hw_can_10 = yes h16_trained = yes }
+        if = {
+            limit = { hw_can_10 = yes h16_trained = yes }
+            custom_tooltip = hw_choice10_2_tt
+            hidden_effect = {
+                4147 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 4 } } }
+                set_variable = { which = h16_policy value = 2 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.110.c
+        trigger = { hw_can_10 = yes }
+        if = {
+            limit = { hw_can_10 = yes }
+            custom_tooltip = hw_choice10_3_tt
+            hidden_effect = {
+                4147 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 5 } } }
+                set_variable = { which = h16_policy value = 3 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = h16_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.111
+    title = heirs_work.111.t
+    desc = heirs_work.111.d
+    picture = COURT_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { h17_discovery = yes }
+    immediate = {
+        if = { limit = { h17_discovery = yes } set_variable = { which = h17_spark value = 1 } }
+    }
+    option = { name = heirs_work.111.a }
+}
+
+country_event = {
+    id = heirs_work.113
+    title = heirs_work.113.t
+    desc = heirs_work.113.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4208
+    trigger = { is_variable_equal = { which = h18_doors value = 1 } }
+    immediate = {
+        if = {
+            limit = { is_variable_equal = { which = h18_doors value = 1 } }
+            set_variable = { which = h18_doors value = 2 }
+            mission_reward_artifice_points_3 = yes
+        }
+    }
+    option = {
+        name = heirs_work.113.a
+        custom_tooltip = h18_record_tt
+    }
+}
+
+country_event = {
+    id = heirs_work.114
+    title = heirs_work.114.t
+    desc = heirs_work.114.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 2963
+    option = {
+        name = heirs_work.114.a
+        trigger = { hw_can_14 = yes }
+        if = {
+            limit = { hw_can_14 = yes }
+            custom_tooltip = hw_choice14_1_tt
+            hidden_effect = {
+                2963 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 3 } } }
+                set_variable = { which = h15_policy value = 1 }
+                add_country_modifier = { name = h15_writ duration = 3650 }
+                anbexp_water_refresh = yes
+            }
+        }
+        else = { custom_tooltip = h15_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.114.b
+        trigger = { hw_can_14 = yes }
+        if = {
+            limit = { hw_can_14 = yes }
+            custom_tooltip = hw_choice14_2_tt
+            hidden_effect = {
+                2963 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 4 } } }
+                set_variable = { which = h15_policy value = 2 }
+                add_country_modifier = { name = h15_writ duration = 3650 }
+                anbexp_water_refresh = yes
+            }
+        }
+        else = { custom_tooltip = h15_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.114.c
+        trigger = { hw_can_14 = yes }
+        if = {
+            limit = { hw_can_14 = yes }
+            custom_tooltip = hw_choice14_3_tt
+            hidden_effect = {
+                2963 = { if = { limit = { NOT = { check_variable = { which = hw_commission value = 1 } } } set_variable = { which = hw_commission value = 5 } } }
+                set_variable = { which = h15_policy value = 3 }
+                add_country_modifier = { name = h15_writ duration = 3650 }
+                anbexp_water_refresh = yes
+            }
+        }
+        else = { custom_tooltip = h15_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = h15_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.115
+    title = heirs_work.115.t
+    desc = heirs_work.115.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4211
+    
+    option = {
+        name = heirs_work.115.a
+        trigger = { hw_can_15 = yes }
+        if = {
+            limit = { hw_can_15 = yes }
+            hidden_effect = { 4211 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice15_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.115.b
+        trigger = { hw_can_15 = yes }
+        if = {
+            limit = { hw_can_15 = yes }
+            hidden_effect = { 4211 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice15_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.116
+    title = heirs_work.116.t
+    desc = heirs_work.116.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4039
+    
+    option = {
+        name = heirs_work.116.a
+        trigger = { hw_can_16 = yes }
+        if = {
+            limit = { hw_can_16 = yes }
+            hidden_effect = { 4039 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice16_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.116.b
+        trigger = { hw_can_16 = yes }
+        if = {
+            limit = { hw_can_16 = yes }
+            hidden_effect = { 4039 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice16_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.117
+    title = heirs_work.117.t
+    desc = heirs_work.117.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4100
+    
+    option = {
+        name = heirs_work.117.a
+        trigger = { hw_can_17 = yes }
+        if = {
+            limit = { hw_can_17 = yes }
+            hidden_effect = { 4100 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice17_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.117.b
+        trigger = { hw_can_17 = yes }
+        if = {
+            limit = { hw_can_17 = yes }
+            hidden_effect = { 4100 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice17_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.118
+    title = heirs_work.118.t
+    desc = heirs_work.118.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 2973
+    
+    option = {
+        name = heirs_work.118.a
+        trigger = { hw_can_18 = yes }
+        if = {
+            limit = { hw_can_18 = yes }
+            hidden_effect = { 2973 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice18_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.118.b
+        trigger = { hw_can_18 = yes }
+        if = {
+            limit = { hw_can_18 = yes }
+            hidden_effect = { 2973 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice18_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.119
+    title = heirs_work.119.t
+    desc = heirs_work.119.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4093
+    
+    option = {
+        name = heirs_work.119.a
+        trigger = { hw_can_19 = yes }
+        if = {
+            limit = { hw_can_19 = yes }
+            hidden_effect = { 4093 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice19_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.119.b
+        trigger = { hw_can_19 = yes }
+        if = {
+            limit = { hw_can_19 = yes }
+            hidden_effect = { 4093 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice19_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.120
+    title = heirs_work.120.t
+    desc = heirs_work.120.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4238
+    
+    option = {
+        name = heirs_work.120.a
+        trigger = { hw_can_20 = yes }
+        if = {
+            limit = { hw_can_20 = yes }
+            hidden_effect = { 4238 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice20_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.120.b
+        trigger = { hw_can_20 = yes }
+        if = {
+            limit = { hw_can_20 = yes }
+            hidden_effect = { 4238 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice20_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.121
+    title = heirs_work.121.t
+    desc = heirs_work.121.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 2942
+    
+    option = {
+        name = heirs_work.121.a
+        trigger = { hw_can_21 = yes }
+        if = {
+            limit = { hw_can_21 = yes }
+            hidden_effect = { 2942 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice21_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.121.b
+        trigger = { hw_can_21 = yes }
+        if = {
+            limit = { hw_can_21 = yes }
+            hidden_effect = { 2942 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice21_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.122
+    title = heirs_work.122.t
+    desc = heirs_work.122.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 2914
+    
+    option = {
+        name = heirs_work.122.a
+        trigger = { hw_can_22 = yes }
+        if = {
+            limit = { hw_can_22 = yes }
+            hidden_effect = { 2914 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice22_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.122.b
+        trigger = { hw_can_22 = yes }
+        if = {
+            limit = { hw_can_22 = yes }
+            hidden_effect = { 2914 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice22_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.123
+    title = heirs_work.123.t
+    desc = heirs_work.123.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    
+    option = {
+        name = heirs_work.123.a
+        trigger = { hw_can_23 = yes }
+        if = {
+            limit = { hw_can_23 = yes }
+            hidden_effect = { 4124 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice23_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.123.b
+        trigger = { hw_can_23 = yes }
+        if = {
+            limit = { hw_can_23 = yes }
+            hidden_effect = { 4124 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice23_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.124
+    title = heirs_work.124.t
+    desc = heirs_work.124.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4078
+    
+    option = {
+        name = heirs_work.124.a
+        trigger = { hw_can_24 = yes }
+        if = {
+            limit = { hw_can_24 = yes }
+            hidden_effect = { 4078 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice24_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.124.b
+        trigger = { hw_can_24 = yes }
+        if = {
+            limit = { hw_can_24 = yes }
+            hidden_effect = { 4078 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice24_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.125
+    title = heirs_work.125.t
+    desc = heirs_work.125.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    
+    option = {
+        name = heirs_work.125.a
+        trigger = { hw_can_25 = yes }
+        if = {
+            limit = { hw_can_25 = yes }
+            hidden_effect = { 4217 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice25_1_tt
+            hidden_effect = {
+            4217 = { add_province_modifier = { name = hw_grant_25 duration = 3650 } } 
+            }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.125.b
+        trigger = { hw_can_25 = yes }
+        if = {
+            limit = { hw_can_25 = yes }
+            hidden_effect = { 4217 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice25_2_tt
+            hidden_effect = {
+            add_adm_power = 20 if = { limit = { 4217 = { anbexp_sund_seat = yes } } 4217 = { anbexp_hold_mood_up = yes } }
+            }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.126
+    title = heirs_work.126.t
+    desc = heirs_work.126.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    
+    option = {
+        name = heirs_work.126.a
+        trigger = { hw_can_26 = yes }
+        if = {
+            limit = { hw_can_26 = yes }
+            hidden_effect = { 4218 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice26_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.126.b
+        trigger = { hw_can_26 = yes }
+        if = {
+            limit = { hw_can_26 = yes }
+            hidden_effect = { 4218 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice26_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.127
+    title = heirs_work.127.t
+    desc = heirs_work.127.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4269
+    
+    option = {
+        name = heirs_work.127.a
+        trigger = { hw_can_27 = yes }
+        if = {
+            limit = { hw_can_27 = yes }
+            hidden_effect = { 4269 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice27_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.127.b
+        trigger = { hw_can_27 = yes }
+        if = {
+            limit = { hw_can_27 = yes }
+            hidden_effect = { 4269 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice27_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.128
+    title = heirs_work.128.t
+    desc = heirs_work.128.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    
+    option = {
+        name = heirs_work.128.a
+        trigger = { hw_can_28 = yes }
+        if = {
+            limit = { hw_can_28 = yes }
+            hidden_effect = { 4247 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice28_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.128.b
+        trigger = { hw_can_28 = yes }
+        if = {
+            limit = { hw_can_28 = yes }
+            hidden_effect = { 4247 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice28_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.129
+    title = heirs_work.129.t
+    desc = heirs_work.129.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    
+    option = {
+        name = heirs_work.129.a
+        trigger = { hw_can_29 = yes }
+        if = {
+            limit = { hw_can_29 = yes }
+            hidden_effect = { 4265 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice29_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.129.b
+        trigger = { hw_can_29 = yes }
+        if = {
+            limit = { hw_can_29 = yes }
+            hidden_effect = { 4265 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice29_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.130
+    title = heirs_work.130.t
+    desc = heirs_work.130.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    
+    option = {
+        name = heirs_work.130.a
+        trigger = { hw_can_30 = yes }
+        if = {
+            limit = { hw_can_30 = yes }
+            hidden_effect = { 4284 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice30_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.130.b
+        trigger = { hw_can_30 = yes }
+        if = {
+            limit = { hw_can_30 = yes }
+            hidden_effect = { 4284 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice30_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.131
+    title = heirs_work.131.t
+    desc = heirs_work.131.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    
+    option = {
+        name = heirs_work.131.a
+        trigger = { hw_can_31 = yes }
+        if = {
+            limit = { hw_can_31 = yes }
+            hidden_effect = { 4266 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice31_1_tt
+            hidden_effect = {
+            4266 = { add_province_modifier = { name = hw_grant_31 duration = 3650 } } 
+            }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.131.b
+        trigger = { hw_can_31 = yes }
+        if = {
+            limit = { hw_can_31 = yes }
+            hidden_effect = { 4266 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice31_2_tt
+            hidden_effect = {
+            add_prestige = 8 if = { limit = { 4266 = { anbexp_sund_seat = yes } } 4266 = { anbexp_hold_mood_up = yes } }
+            }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.132
+    title = heirs_work.132.t
+    desc = heirs_work.132.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4350
+    
+    option = {
+        name = heirs_work.132.a
+        trigger = { hw_can_32 = yes }
+        if = {
+            limit = { hw_can_32 = yes }
+            hidden_effect = { 4350 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice32_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.132.b
+        trigger = { hw_can_32 = yes }
+        if = {
+            limit = { hw_can_32 = yes }
+            hidden_effect = { 4350 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice32_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.133
+    title = heirs_work.133.t
+    desc = heirs_work.133.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4311
+    
+    option = {
+        name = heirs_work.133.a
+        trigger = { hw_can_33 = yes }
+        if = {
+            limit = { hw_can_33 = yes }
+            hidden_effect = { 4311 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice33_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.133.b
+        trigger = { hw_can_33 = yes }
+        if = {
+            limit = { hw_can_33 = yes }
+            hidden_effect = { 4311 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice33_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.134
+    title = heirs_work.134.t
+    desc = heirs_work.134.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4323
+    
+    option = {
+        name = heirs_work.134.a
+        trigger = { hw_can_34 = yes }
+        if = {
+            limit = { hw_can_34 = yes }
+            hidden_effect = { 4323 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice34_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.134.b
+        trigger = { hw_can_34 = yes }
+        if = {
+            limit = { hw_can_34 = yes }
+            hidden_effect = { 4323 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice34_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.135
+    title = heirs_work.135.t
+    desc = heirs_work.135.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4313
+    
+    option = {
+        name = heirs_work.135.a
+        trigger = { hw_can_35 = yes }
+        if = {
+            limit = { hw_can_35 = yes }
+            hidden_effect = { 4313 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice35_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.135.b
+        trigger = { hw_can_35 = yes }
+        if = {
+            limit = { hw_can_35 = yes }
+            hidden_effect = { 4313 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice35_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}
+
+country_event = {
+    id = heirs_work.136
+    title = heirs_work.136.t
+    desc = heirs_work.136.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4338
+    
+    option = {
+        name = heirs_work.136.a
+        trigger = { hw_can_36 = yes }
+        if = {
+            limit = { hw_can_36 = yes }
+            hidden_effect = { 4338 = { set_variable = { which = hw_commission value = 1 } } }
+            custom_tooltip = hw_choice36_1_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.136.b
+        trigger = { hw_can_36 = yes }
+        if = {
+            limit = { hw_can_36 = yes }
+            hidden_effect = { 4338 = { set_variable = { which = hw_commission value = 2 } } }
+            custom_tooltip = hw_choice36_2_tt
+        }
+        else = { custom_tooltip = h19_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = hw_defer_tt }
+}

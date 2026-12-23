@@ -1,0 +1,239 @@
+namespace = anbexp_rail
+
+country_event = {
+	id = anbexp_rail.1
+	title = anbexp_rail_1.t
+	desc = anbexp_rail_1.d
+	picture = DA_train_image_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_1.a
+		if = { limit = { is_variable_equal = { which = anbexp_rail_phase value = 11 } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 }
+				if = { limit = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_switchyard_found } } }
+					2931 = { set_province_flag = DA_Er_Natvir_switchyard_found }
+				}
+				else = { custom_tooltip = anbexp_rail_late_tt }
+				if = { limit = { OR = { AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_switchyard_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Railway_HQ_found } } } } }
+					hidden_effect = {
+						set_variable = { which = anbexp_rail_phase value = 1 }
+						country_event = { id = anbexp_rail.4 days = 30 }
+					}
+				}
+				else = { set_variable = { which = anbexp_rail_phase value = 99 } }
+			}
+			else = { custom_tooltip = anbexp_rail_return_tt set_variable = { which = anbexp_rail_phase value = 2 } }
+		}
+		else = { custom_tooltip = anbexp_rail_stale_tt }
+	}
+}
+
+country_event = {
+	id = anbexp_rail.2
+	title = anbexp_rail_2.t
+	desc = anbexp_rail_2.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_2.a
+		if = { limit = { is_variable_equal = { which = anbexp_rail_phase value = 12 } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 }
+				if = { limit = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } }
+					2931 = { set_province_flag = DA_Er_Natvir_timetable_found }
+				}
+				else = { custom_tooltip = anbexp_rail_late_tt }
+				if = { limit = { OR = { AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_switchyard_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Railway_HQ_found } } } } }
+					hidden_effect = {
+						set_variable = { which = anbexp_rail_phase value = 1 }
+						country_event = { id = anbexp_rail.4 days = 30 }
+					}
+				}
+				else = { set_variable = { which = anbexp_rail_phase value = 99 } }
+			}
+			else = { custom_tooltip = anbexp_rail_return_tt set_variable = { which = anbexp_rail_phase value = 2 } }
+		}
+		else = { custom_tooltip = anbexp_rail_stale_tt }
+	}
+}
+
+country_event = {
+	id = anbexp_rail.3
+	title = anbexp_rail_3.t
+	desc = anbexp_rail_3.d
+	picture = GREAT_BUILDING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_3.a
+		if = { limit = { is_variable_equal = { which = anbexp_rail_phase value = 13 } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 }
+				if = { limit = { NOT = { 2931 = { has_province_flag = DA_Railway_HQ_found } } }
+					2931 = { set_province_flag = DA_Railway_HQ_found }
+					DA_gain_adk_effect = { add = 5 }
+				}
+				else = { custom_tooltip = anbexp_rail_late_tt }
+				if = { limit = { OR = { AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_switchyard_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } } AND = { NOT = { 2931 = { has_province_flag = DA_Railway_HQ_found } } } } }
+					hidden_effect = {
+						set_variable = { which = anbexp_rail_phase value = 1 }
+						country_event = { id = anbexp_rail.4 days = 30 }
+					}
+				}
+				else = { set_variable = { which = anbexp_rail_phase value = 99 } }
+			}
+			else = { custom_tooltip = anbexp_rail_return_tt set_variable = { which = anbexp_rail_phase value = 2 } }
+		}
+		else = { custom_tooltip = anbexp_rail_stale_tt }
+	}
+}
+
+country_event = {
+	id = anbexp_rail.4
+	title = anbexp_rail_last_expedition_title
+	desc = anbexp_rail_last_expedition_desc
+	picture = BIG_BOOK_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_rail_phase value = 1 } }
+			set_variable = { which = anbexp_rail_phase value = 2 }
+			anbexp_rail_dispatch = yes
+		}
+	}
+	option = { name = anbexp_rail_last_expedition_title }
+}
+
+country_event = {
+	id = anbexp_rail.10
+	title = anbexp_rail_10.t
+	desc = anbexp_rail_10.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_10.a
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 is_variable_equal = { which = anbexp_rail_law value = 5 } }
+			set_variable = { which = anbexp_rail_law value = 1 }
+			add_country_modifier = { name = anbexp_rail_tax duration = 3650 }
+			2931 = { anbexp_hold_mood_down = yes }
+		}
+		else = { custom_tooltip = anbexp_rail_wait_tt }
+	}
+	option = {
+		name = anbexp_rail_10.b
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 is_variable_equal = { which = anbexp_rail_law value = 5 } }
+			set_variable = { which = anbexp_rail_law value = 2 }
+			add_country_modifier = { name = anbexp_rail_local duration = 3650 }
+			2931 = { anbexp_hold_mood_up = yes }
+		}
+		else = { custom_tooltip = anbexp_rail_wait_tt }
+	}
+	option = {
+		name = anbexp_rail_10.c
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 is_variable_equal = { which = anbexp_rail_law value = 5 } }
+			set_variable = { which = anbexp_rail_law value = 3 }
+			add_treasury = 200
+			add_country_modifier = { name = anbexp_rail_guild duration = 3650 }
+			2931 = { anbexp_hold_mood_down = yes }
+		}
+		else = { custom_tooltip = anbexp_rail_wait_tt }
+	}
+	option = {
+		name = anbexp_rail_10.d
+		trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } }
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 is_variable_equal = { which = anbexp_rail_law value = 5 } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } }
+			custom_tooltip = anbexp_rail_vote_tt
+			set_variable = { which = anbexp_rail_law value = 7 }
+			anbexp_rail_start = yes
+			if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 7 } }
+				custom_tooltip = anbexp_rail_wait_tt
+			}
+		}
+		else = { custom_tooltip = anbexp_rail_wait_tt }
+	}
+}
+
+country_event = {
+	id = anbexp_rail.11
+	title = anbexp_rail_11.t
+	desc = { trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 1 } } desc = anbexp_rail_11.1 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 2 } } desc = anbexp_rail_11.2 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 3 } } desc = anbexp_rail_11.3 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 4 } } desc = anbexp_rail_11.4 }
+	desc = { trigger = { NOT = { check_variable = { which = anbexp_rail_arrival value = 1 } } } desc = anbexp_rail_11.5 }
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_11.a
+	}
+}
+
+country_event = {
+	id = anbexp_rail.20
+	title = anbexp_rail_20.t
+	desc = anbexp_rail_20.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_20.a
+		goto = 4119
+	}
+}
+
+country_event = {
+	id = anbexp_rail.21
+	title = anbexp_rail_21.t
+	desc = anbexp_rail_21.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_21.a
+		goto = 4236
+	}
+}
+
+country_event = {
+	id = anbexp_rail.22
+	title = anbexp_rail_22.t
+	desc = anbexp_rail_22.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_22.a
+		goto = 4020
+	}
+}
+
+country_event = {
+	id = anbexp_rail.23
+	title = anbexp_rail_23.t
+	desc = anbexp_rail_23.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_23.a
+		goto = 2868
+	}
+}
+
+country_event = {
+	id = anbexp_rail.24
+	title = anbexp_rail_24.t
+	desc = anbexp_rail_24.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_24.a
+		goto = 2963
+	}
+}
+
+country_event = {
+	id = anbexp_rail.25
+	title = anbexp_rail_25.t
+	desc = anbexp_rail_25.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_rail_25.a
+		goto = 4147
+	}
+}
+

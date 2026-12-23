@@ -1,0 +1,15 @@
+# Province scope. One registration per workplace, even if several peoples work there.
+hw87_register = {
+    if = {
+        limit = { NOT = { has_province_flag = hw87_enrolled } hw87_site = yes hw87_trade = yes }
+        set_province_flag = hw87_enrolled
+        add_province_triggered_modifier = hw87_joint_shift
+    }
+}
+hw87_deposit = {
+    if = { limit = { trade_goods = lead NOT = { has_province_flag = DA_Mine_Lead } } set_province_flag = DA_Mine_Lead }
+    if = { limit = { trade_goods = tin NOT = { has_province_flag = DA_Mine_Tin } } set_province_flag = DA_Mine_Tin }
+    if = { limit = { trade_goods = zinc NOT = { has_province_flag = DA_Mine_Zinc } } set_province_flag = DA_Mine_Zinc }
+    if = { limit = { trade_goods = silver NOT = { has_province_flag = DA_Mine_Silver } } set_province_flag = DA_Mine_Silver }
+    if = { limit = { trade_goods = mercury NOT = { has_province_flag = DA_Mine_Quicksilver } } set_province_flag = DA_Mine_Quicksilver }
+}

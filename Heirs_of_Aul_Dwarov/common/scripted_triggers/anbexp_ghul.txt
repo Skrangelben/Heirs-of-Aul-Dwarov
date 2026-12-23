@@ -1,0 +1,91 @@
+anbexp_ghul_friendly = {
+	NOT = { war_with = ROOT }
+	OR = { alliance_with = ROOT has_opinion = { who = ROOT value = 100 } }
+}
+
+anbexp_ghul_partner = {
+	NOT = { war_with = ROOT }
+	OR = { is_subject_of = ROOT AND = { anbexp_ghul_friendly = yes OR = { is_subject = no overlord = { anbexp_ghul_friendly = yes } } } }
+}
+
+anbexp_ghul_access = {
+	OR = {
+		AND = { owns = 3046 3046 = { controlled_by = ROOT } }
+		AND = { NOT = { owns = 3046 } 3046 = { owner = { 3046 = { controlled_by = PREV } anbexp_ghul_partner = yes } } }
+	}
+}
+
+anbexp_ghul_ready = {
+	ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+	anbexp_water_sound = yes
+	is_at_war = no
+	anbexp_ghul_access = yes
+}
+
+anbexp_ghul_restore = {
+	NOT = { exists = I34 }
+	is_subject = no
+	is_at_war = no
+	owns = 3046 3046 = { controlled_by = ROOT }
+	NOT = { any_country = { was_tag = I34 } }
+	3046 = { province_group = deepwoods_shadow_grove is_city = yes is_capital = no controlled_by = ROOT NOT = { continent = serpentspine } NOT = { province_group = hold_province } NOT = { has_terrain = dwarven_hold } NOT = { has_terrain = dwarven_hold_surface } NOT = { province_id = 676 } }
+	NOT = { any_owned_province = { is_core = I34 NOT = { AND = { province_group = deepwoods_shadow_grove is_city = yes is_capital = no controlled_by = ROOT NOT = { continent = serpentspine } NOT = { province_group = hold_province } NOT = { has_terrain = dwarven_hold } NOT = { has_terrain = dwarven_hold_surface } NOT = { province_id = 676 } } } } }
+}
+
+anbexp_ghul_shield = {
+	anbexp_ghul_restore = yes treasury = 300
+}
+
+anbexp_ghul_charter = {
+	OR = { anbexp_ghul_restore = yes NOT = { owns = 3046 } AND = { exists = I34 I34 = { anbexp_ghul_partner = yes } } }
+}
+
+anbexp_ghul_crown = {
+	owns = 3046 3046 = { controlled_by = ROOT }
+}
+
+anbexp_ghul_table = {
+	has_parliament = yes has_active_debate = no NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering }
+	2963 = { owned_by = ROOT anbexp_sund_can_petition = yes }
+}
+
+anbexp_ghul_resume = {
+	anbexp_ghul_ready = yes is_variable_equal = { which = anbexp_ghul_stage value = 10 }
+}
+
+anbexp_ghul_claim = {
+	is_at_war = no NOT = { exists = I34 } 3046 = { owned_by = I43 } I43 = { is_subject = no NOT = { alliance_with = ROOT } }
+}
+
+anbexp_ghul_clan_vassal = {
+	exists = I34 I34 = { is_subject_of = ROOT is_subject_of_type = vassal anbexp_legacy_external = yes owns = 3046 3046 = { controlled_by = I34 } }
+}
+
+anbexp_ghul_live_shield = {
+	OR = { is_variable_equal = { which = anbexp_ghul_law value = 1 } is_variable_equal = { which = anbexp_ghul_law value = 2 } is_variable_equal = { which = anbexp_ghul_law value = 4 } } anbexp_ghul_clan_vassal = yes
+}
+
+anbexp_ghul_live_charter = {
+	NOT = { anbexp_ghul_live_shield = yes } OR = {
+		AND = { is_variable_equal = { which = anbexp_ghul_law value = 2 } exists = I34 I34 = { owns = 3046 3046 = { controlled_by = I34 } has_opinion_modifier = { who = ROOT modifier = anbexp_ghul_compact } anbexp_ghul_partner = yes } }
+		AND = { is_variable_equal = { which = anbexp_ghul_law value = 4 } NOT = { owns = 3046 } anbexp_ghul_access = yes 3046 = { owner = { has_opinion_modifier = { who = ROOT modifier = anbexp_ghul_compact } } } }
+		AND = { is_variable_equal = { which = anbexp_ghul_law value = 5 } owns = 3046 3046 = { controlled_by = ROOT } exists = I34 I34 = { has_opinion_modifier = { who = ROOT modifier = anbexp_ghul_compact } anbexp_ghul_partner = yes } }
+	}
+}
+
+anbexp_ghul_live_crown = {
+	is_variable_equal = { which = anbexp_ghul_law value = 3 } owns = 3046 3046 = { controlled_by = ROOT } anbexp_water_sound = yes check_variable = { which = anbexp_water_works value = 1 }
+}
+
+anbexp_ghul_hostile = {
+	check_variable = { which = anbexp_ghul_law value = 1 } NOT = { owns = 3046 } 3046 = { owner = { OR = { war_with = ROOT AND = { NOT = { is_subject_of = ROOT } NOT = { alliance_with = ROOT } NOT = { has_opinion = { who = ROOT value = 0 } } } } } }
+}
+
+anbexp_ghul_shortage = {
+	check_variable = { which = anbexp_ghul_silt value = 1 } anbexp_ghul_hostile = yes
+}
+
+anbexp_ghul_renew = {
+	check_variable = { which = anbexp_ghul_law value = 1 } anbexp_ghul_ready = yes NOT = { owns = 3046 } NOT = { anbexp_ghul_live_shield = yes } NOT = { anbexp_ghul_live_charter = yes }
+}
+

@@ -1,0 +1,3567 @@
+custom_window = {
+	name = anbexp_arc_room
+	potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_arc_page value = 1 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_title
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = anbexp_arc_close
+	potential = { always = yes }
+	tooltip = anbexp_arc_close_tt
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 0 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_tab0
+	potential = { always = yes }
+	tooltip = anbexp_arc_tab0_tt
+	frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 1 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_tab0_label
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = anbexp_arc_tab1
+	potential = { always = yes }
+	tooltip = anbexp_arc_tab1_tt
+	frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 39 } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 10 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_tab1_label
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = anbexp_arc_tab2
+	potential = { always = yes }
+	tooltip = anbexp_arc_tab2_tt
+	frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 20 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_tab2_label
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = anbexp_arc_tab3
+	potential = { OR = { AND = { mission_completed = anbexp_mith_search } AND = { mission_completed = anbexp_vaz_dark_between } AND = { mission_completed = anbexp_orl_search } AND = { mission_completed = anbexp_jor_hall } AND = { heirs_vault_sealed = yes } } }
+	tooltip = anbexp_arc_tab3_tt
+	frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { mission_completed = anbexp_mith_search } set_variable = { which = anbexp_arc_page value = 30 } }
+			else_if = { limit = { mission_completed = anbexp_vaz_dark_between } set_variable = { which = anbexp_arc_page value = 31 } }
+			else_if = { limit = { mission_completed = anbexp_orl_search } set_variable = { which = anbexp_arc_page value = 32 } }
+			else_if = { limit = { mission_completed = anbexp_jor_hall } set_variable = { which = anbexp_arc_page value = 33 } }
+			else_if = { limit = { heirs_vault_sealed = yes } set_variable = { which = anbexp_arc_page value = 38 } }
+		} }
+}
+
+custom_button = {
+	name = anbexp_arc_sealed_tab
+	potential = { NOT = { OR = { AND = { mission_completed = anbexp_mith_search } AND = { mission_completed = anbexp_vaz_dark_between } AND = { mission_completed = anbexp_orl_search } AND = { mission_completed = anbexp_jor_hall } AND = { heirs_vault_sealed = yes } } } }
+	tooltip = anbexp_arc_sealed_tab_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_tab3_label
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_foot_count
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_foot_reward
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_foot_court
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_section0
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav1
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } always = yes }
+	tooltip = anbexp_arc_nav1_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 1 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav1_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav2
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+	tooltip = anbexp_arc_nav2_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 2 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 2 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav2_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } } }
+	tooltip = anbexp_arc_nav2_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav2_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav3
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+	tooltip = anbexp_arc_nav3_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 3 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 3 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav3_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } } }
+	tooltip = anbexp_arc_nav3_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav3_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav4
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+	tooltip = anbexp_arc_nav4_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 4 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 4 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav4_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } } }
+	tooltip = anbexp_arc_nav4_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav4_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav5
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+	tooltip = anbexp_arc_nav5_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 5 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 5 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav5_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } } }
+	tooltip = anbexp_arc_nav5_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav5_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav9
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+	tooltip = anbexp_arc_nav9_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 9 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 9 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav9_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } } }
+	tooltip = anbexp_arc_nav9_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav9_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav17
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+	tooltip = anbexp_arc_nav17_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 17 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 17 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav17_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } NOT = { OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } } }
+	tooltip = anbexp_arc_nav17_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav17_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav6
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } always = yes }
+	tooltip = anbexp_arc_nav6_tt
+	frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 6 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav6_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 18 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 36 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 37 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 34 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 35 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_section1
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav10
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } always = yes }
+	tooltip = anbexp_arc_nav10_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 10 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 10 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav10_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav11
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	tooltip = anbexp_arc_nav11_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 11 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 11 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav11_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	tooltip = anbexp_arc_nav11_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav11_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav12
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	tooltip = anbexp_arc_nav12_tt
+	frame = { number = 2 trigger = { heirs_vault_open = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = heirs_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 12 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav12_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	tooltip = anbexp_arc_nav12_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav12_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav15
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	tooltip = anbexp_arc_nav15_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 15 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 15 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav15_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	tooltip = anbexp_arc_nav15_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav15_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav16
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	tooltip = anbexp_arc_nav16_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 16 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 16 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav16_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	tooltip = anbexp_arc_nav16_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav16_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_section2
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav20
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav20_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 20 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 20 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav20_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav21
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav21_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 21 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 21 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav21_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav22
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav22_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 22 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 22 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav22_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav23
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav23_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 23 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 23 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav23_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav24
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav24_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 24 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 24 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav24_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav25
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav25_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 25 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 25 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav25_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav26
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav26_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 26 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 26 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav26_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav27
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } always = yes }
+	tooltip = anbexp_arc_nav27_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 27 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 27 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav27_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_section3
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav30
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } mission_completed = anbexp_mith_search }
+	tooltip = anbexp_arc_nav30_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 30 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 30 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav30_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } NOT = { mission_completed = anbexp_mith_search } }
+	tooltip = anbexp_arc_nav30_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav30_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav31
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } mission_completed = anbexp_vaz_dark_between }
+	tooltip = anbexp_arc_nav31_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 31 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 31 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav31_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } NOT = { mission_completed = anbexp_vaz_dark_between } }
+	tooltip = anbexp_arc_nav31_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav31_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav32
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } mission_completed = anbexp_orl_search }
+	tooltip = anbexp_arc_nav32_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 32 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 32 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav32_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } NOT = { mission_completed = anbexp_orl_search } }
+	tooltip = anbexp_arc_nav32_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav32_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav33
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } mission_completed = anbexp_jor_hall }
+	tooltip = anbexp_arc_nav33_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 33 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 33 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav33_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } NOT = { mission_completed = anbexp_jor_hall } }
+	tooltip = anbexp_arc_nav33_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav33_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_hint
+	potential = { always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f1_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f1_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 1 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f2_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f2_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f3_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f3_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f4_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f4_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f5_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f5_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_rule
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } NOT = { mission_completed = anbexp_frost_home } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } NOT = { mission_completed = anbexp_koz_home } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } NOT = { mission_completed = anbexp_khu_home } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_place8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_state8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey6_344
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+	tooltip = anbexp_arc_survey6_344_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 8 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_344_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey6_707
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+	tooltip = anbexp_arc_survey6_707_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 7 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey6_707_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_rule
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_place8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_state8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey7_344
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+	tooltip = anbexp_arc_survey7_344_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 6 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_344_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey7_707
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+	tooltip = anbexp_arc_survey7_707_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 8 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey7_707_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 7 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_rule
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state0
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state1
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state2
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state3
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state4
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state5
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state6
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state7
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_place8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_state8
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey8_344
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+	tooltip = anbexp_arc_survey8_344_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 7 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_344_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_button = {
+	name = anbexp_arc_survey8_707
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+	tooltip = anbexp_arc_survey8_707_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 6 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_survey8_707_txt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 8 } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f10_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f10_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f11_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f11_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = heirs_case_heading
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_book
+	potential = { heirs_vault_open = yes }
+}
+
+custom_button = {
+	name = heirs_case_pick0
+	potential = { heirs_vault_open = yes }
+	tooltip = heirs_case_pick0_tt
+	frame = { number = 2 trigger = { NOT = { check_variable = { which = heirs_case value = 1 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes } set_variable = { which = heirs_case value = 0 } set_variable = { which = heirs_leaf value = 0 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_vacant
+	potential = { heirs_vault_open = yes has_country_modifier = dwarovkron_full }
+}
+
+custom_icon = {
+	name = heirs_case_art_vacant
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } has_country_modifier = dwarovkron_full }
+}
+
+custom_icon = {
+	name = heirs_case_mini_agate
+	potential = { heirs_vault_open = yes heirs_vault_agate = yes NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_agate
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } heirs_vault_agate = yes NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_shade0
+	potential = { heirs_vault_open = yes NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_shade0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_name0
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_state0
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_title0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } }
+}
+
+custom_text_box = {
+	name = heirs_case_where0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } }
+}
+
+custom_text_box = {
+	name = heirs_case_words0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } }
+}
+
+custom_button = {
+	name = heirs_case_order0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } heirs_vault_bond = yes }
+	tooltip = heirs_case_order0_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } heirs_vault_bond = yes } set_variable = { which = heirs_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_vault.1 } } } }
+}
+
+custom_button = {
+	name = heirs_case_entry0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } NOT = { heirs_vault_bond = yes } }
+	tooltip = heirs_case_entry0_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } NOT = { heirs_vault_bond = yes } } if = { limit = { is_variable_equal = { which = heirs_leaf value = 1 } } set_variable = { which = heirs_leaf value = 0 } } else = { set_variable = { which = heirs_leaf value = 1 } } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_act0
+	potential = { heirs_vault_open = yes NOT = { check_variable = { which = heirs_case value = 1 } } OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } }
+}
+
+custom_button = {
+	name = heirs_case_pick1
+	potential = { heirs_vault_open = yes }
+	tooltip = heirs_case_pick1_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_case value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes } set_variable = { which = heirs_case value = 1 } set_variable = { which = heirs_leaf value = 0 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_bound
+	potential = { heirs_vault_open = yes OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_bound
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_blade
+	potential = { heirs_vault_open = yes check_variable = { which = heirs_blade value = 1 } NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_blade
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } check_variable = { which = heirs_blade value = 1 } NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_shade1
+	potential = { heirs_vault_open = yes NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_shade1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_name1
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_state1
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_title1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } }
+}
+
+custom_text_box = {
+	name = heirs_case_where1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } }
+}
+
+custom_text_box = {
+	name = heirs_case_words1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } }
+}
+
+custom_button = {
+	name = heirs_case_order1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } heirs_vault_ask = yes }
+	tooltip = heirs_case_order1_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } heirs_vault_ask = yes } set_variable = { which = heirs_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_vault.3 } } } }
+}
+
+custom_button = {
+	name = heirs_case_entry1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } NOT = { heirs_vault_ask = yes } NOT = { heirs_vault_sealed = yes } }
+	tooltip = heirs_case_entry1_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } NOT = { heirs_vault_ask = yes } NOT = { heirs_vault_sealed = yes } } if = { limit = { is_variable_equal = { which = heirs_leaf value = 1 } } set_variable = { which = heirs_leaf value = 0 } } else = { set_variable = { which = heirs_leaf value = 1 } } } } }
+}
+
+custom_button = {
+	name = heirs_case_read_writ
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } heirs_vault_sealed = yes }
+	tooltip = heirs_case_read_writ_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } heirs_vault_sealed = yes } set_variable = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_act1
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 1 } OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } }
+}
+
+custom_button = {
+	name = heirs_case_pick2
+	potential = { heirs_vault_open = yes }
+	tooltip = heirs_case_pick2_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_case value = 2 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes } set_variable = { which = heirs_case value = 2 } set_variable = { which = heirs_leaf value = 0 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_staff
+	potential = { heirs_vault_open = yes heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 }
+}
+
+custom_icon = {
+	name = heirs_case_art_staff
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 }
+}
+
+custom_icon = {
+	name = heirs_case_mini_copy
+	potential = { heirs_vault_open = yes heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_copy
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_shade2
+	potential = { heirs_vault_open = yes NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_shade2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_name2
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_state2
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_title2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } }
+}
+
+custom_text_box = {
+	name = heirs_case_where2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } }
+}
+
+custom_text_box = {
+	name = heirs_case_words2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } }
+}
+
+custom_button = {
+	name = heirs_case_entry2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } }
+	tooltip = heirs_case_entry2_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } if = { limit = { is_variable_equal = { which = heirs_leaf value = 1 } } set_variable = { which = heirs_leaf value = 0 } } else = { set_variable = { which = heirs_leaf value = 1 } } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_act2
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 2 } OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } }
+}
+
+custom_button = {
+	name = heirs_case_pick3
+	potential = { heirs_vault_open = yes }
+	tooltip = heirs_case_pick3_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_case value = 3 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes } set_variable = { which = heirs_case value = 3 } set_variable = { which = heirs_leaf value = 0 } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_rind
+	potential = { heirs_vault_open = yes has_country_flag = rune_cheese_activation }
+}
+
+custom_icon = {
+	name = heirs_case_art_rind
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } has_country_flag = rune_cheese_activation }
+}
+
+custom_icon = {
+	name = heirs_case_mini_wheel
+	potential = { heirs_vault_open = yes has_country_modifier = artifact_owned_rune_cheese NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_wheel
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } has_country_modifier = artifact_owned_rune_cheese NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } } } }
+}
+
+custom_icon = {
+	name = heirs_case_mini_shade3
+	potential = { heirs_vault_open = yes NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } }
+}
+
+custom_icon = {
+	name = heirs_case_art_shade3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_name3
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_state3
+	potential = { heirs_vault_open = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_title3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } }
+}
+
+custom_text_box = {
+	name = heirs_case_where3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } }
+}
+
+custom_text_box = {
+	name = heirs_case_words3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } }
+}
+
+custom_button = {
+	name = heirs_case_order3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } heirs_vault_cut = yes }
+	tooltip = heirs_case_order3_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } heirs_vault_cut = yes } set_variable = { which = heirs_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_vault.4 } } } }
+}
+
+custom_button = {
+	name = heirs_case_entry3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } NOT = { heirs_vault_cut = yes } }
+	tooltip = heirs_case_entry3_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } NOT = { heirs_vault_cut = yes } } if = { limit = { is_variable_equal = { which = heirs_leaf value = 1 } } set_variable = { which = heirs_leaf value = 0 } } else = { set_variable = { which = heirs_leaf value = 1 } } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_act3
+	potential = { heirs_vault_open = yes is_variable_equal = { which = heirs_case value = 3 } OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } }
+}
+
+custom_button = {
+	name = heirs_case_sealed_nav
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } heirs_vault_sealed = yes }
+	tooltip = heirs_case_sealed_nav_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 38 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_sealed = yes } set_variable = { which = anbexp_arc_page value = 38 } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_sealed_label
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } heirs_vault_sealed = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_sealed_head
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+}
+
+custom_icon = {
+	name = heirs_case_sealed_art
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_sealed_writ
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+}
+
+custom_text_box = {
+	name = heirs_case_sealed_story
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+}
+
+custom_button = {
+	name = heirs_case_sealed_back
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+	tooltip = heirs_case_sealed_back_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes } set_variable = { which = heirs_leaf value = 0 } set_variable = { which = heirs_case value = 1 } set_variable = { which = anbexp_arc_page value = 12 } } } }
+}
+
+custom_text_box = {
+	name = heirs_case_sealed_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 38 } heirs_vault_sealed = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f20_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f20_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 20 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f21_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f21_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 21 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f22_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f22_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 22 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f23_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f23_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 23 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f24_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f24_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 24 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f25_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f25_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 25 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f30_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f30_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } mission_completed = anbexp_mith_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f31_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f31_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } mission_completed = anbexp_vaz_dark_between }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f32_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f32_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } mission_completed = anbexp_orl_search }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_f33_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f33_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } mission_completed = anbexp_jor_hall }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred2_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } NOT = { OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred2_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 2 } NOT = { OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred3_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } NOT = { OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred3_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 3 } NOT = { OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred4_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } NOT = { OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred4_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 4 } NOT = { OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred5_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } NOT = { OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred5_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 5 } NOT = { OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred10_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred10_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 10 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred11_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred11_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 11 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred12_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 12 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred12_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 12 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred13_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 13 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred13_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 13 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred14_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 14 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred14_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 14 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred30_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } NOT = { mission_completed = anbexp_mith_search } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred30_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 30 } NOT = { mission_completed = anbexp_mith_search } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred31_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } NOT = { mission_completed = anbexp_vaz_dark_between } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred31_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 31 } NOT = { mission_completed = anbexp_vaz_dark_between } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred32_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } NOT = { mission_completed = anbexp_orl_search } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred32_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 32 } NOT = { mission_completed = anbexp_orl_search } }
+}
+
+custom_icon = {
+	name = anbexp_arc_barred33_image
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } NOT = { mission_completed = anbexp_jor_hall } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred33_label
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 33 } NOT = { mission_completed = anbexp_jor_hall } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f9_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f9_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f26_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f26_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 26 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred9
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 9 } NOT = { OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred15
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_scene
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_charter }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_sealed
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_ram_charter } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_origin
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_story
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_force_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_force_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_force_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_cost_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_horn_cost_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_cost_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_horn_use
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_charter owns = 4147 NOT = { has_country_modifier = anbexp_ram_echo } NOT = { has_country_modifier = anbexp_ram_call } }
+	tooltip = anbexp_arc_horn_use_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_charter owns = 4147 NOT = { has_country_modifier = anbexp_ram_echo } NOT = { has_country_modifier = anbexp_ram_call } }
+				if = { limit = { h16_riders = yes } add_country_modifier = { name = anbexp_ram_call duration = 2920 } }
+				else = { add_country_modifier = { name = anbexp_ram_call duration = 1825 } }
+				add_country_modifier = { name = anbexp_ram_echo duration = 7300 }
+			}
+		} }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_use_text
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_charter owns = 4147 NOT = { has_country_modifier = anbexp_ram_echo } NOT = { has_country_modifier = anbexp_ram_call } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_horn_lock
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 15 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } NOT = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_charter owns = 4147 NOT = { has_country_modifier = anbexp_ram_echo } NOT = { has_country_modifier = anbexp_ram_call } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f17_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f17_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_icon = {
+	name = anbexp_arc_f27_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f27_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 27 } always = yes }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred17
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 17 } NOT = { OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred16
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_item
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_whistle }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_empty
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_rail_whistle } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_origin
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_story
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_force_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_force_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_force_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_cost_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_wh_cost_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_cost_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_wh_use
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_whistle DA_RW_working_2 = yes NOT = { has_country_modifier = anbexp_rail_signal } NOT = { has_country_modifier = anbexp_rail_rest } }
+	tooltip = anbexp_arc_wh_use_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_whistle DA_RW_working_2 = yes NOT = { has_country_modifier = anbexp_rail_signal } NOT = { has_country_modifier = anbexp_rail_rest } }
+				add_country_modifier = { name = anbexp_rail_signal duration = 1825 }
+				add_country_modifier = { name = anbexp_rail_rest duration = 7300 }
+			}
+		} }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_use_text
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_whistle DA_RW_working_2 = yes NOT = { has_country_modifier = anbexp_rail_signal } NOT = { has_country_modifier = anbexp_rail_rest } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_wh_lock
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 16 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } NOT = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_whistle DA_RW_working_2 = yes NOT = { has_country_modifier = anbexp_rail_signal } NOT = { has_country_modifier = anbexp_rail_rest } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f18_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_icon = {
+	name = anbexp_arc_f18_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_text_box = {
+	name = anbexp_arc_f18_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 18 } }
+}
+custom_button = {
+	name = anbexp_koz_book
+	tooltip = anbexp_koz_book_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } mission_completed = anbexp_koz_home }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 18 } } }
+}
+
+
+custom_button = {
+	name = anbexp_arc_nav19
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	tooltip = anbexp_arc_nav19_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = anbexp_arc_page value = 19 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 19 } } }
+}
+
+custom_button = {
+	name = anbexp_arc_nav19_locked
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	tooltip = anbexp_arc_nav19_locked_tt
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { custom_tooltip = anbexp_arc_locked_tt } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_nav19_text
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_barred19
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } NOT = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f19_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f19_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 19 } OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+
+custom_icon = {
+	name = anbexp_arc_f34_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f34_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f34_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f35_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f35_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } mission_completed = anbexp_khu_home mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_button = {
+	name = anbexp_khu_book
+	tooltip = anbexp_khu_book_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } mission_completed = anbexp_khu_home }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 6 } mission_completed = anbexp_khu_home }
+set_variable = { which = anbexp_arc_page value = 34 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_khu_case
+	tooltip = anbexp_khu_case_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 34 } mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+set_variable = { which = anbexp_arc_page value = 35 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_khu_return
+	tooltip = anbexp_khu_return_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 35 } }
+set_variable = { which = anbexp_arc_page value = 34 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_khu_wake
+	tooltip = anbexp_khu_wake_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 35 } anbexp_khu_consult = yes }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 35 } anbexp_khu_consult = yes }
+country_event = { id = anbexp_khu.50 }
+}
+ } }
+}
+
+
+custom_icon = {
+	name = anbexp_arc_f36_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f36_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f36_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_home }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_pic
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_title
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_status
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_prose
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_0_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_0_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_0_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_1_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_1_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_1_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_2_line
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_icon = {
+	name = anbexp_arc_f37_2_medal
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_text_box = {
+	name = anbexp_arc_f37_2_words
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } mission_completed = anbexp_frost_home mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+}
+
+custom_button = {
+	name = anbexp_frost_book
+	tooltip = anbexp_frost_book_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 6 } mission_completed = anbexp_frost_home }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 6 } mission_completed = anbexp_frost_home }
+set_variable = { which = anbexp_arc_page value = 36 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_frost_case
+	tooltip = anbexp_frost_case_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 36 } mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+set_variable = { which = anbexp_arc_page value = 37 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_frost_return
+	tooltip = anbexp_frost_return_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 37 } }
+set_variable = { which = anbexp_arc_page value = 36 }
+}
+ } }
+}
+
+custom_button = {
+	name = anbexp_frost_wake
+	tooltip = anbexp_frost_wake_tt
+	potential = { is_variable_equal = { which = anbexp_arc_page value = 37 } anbexp_frost_consult = yes }
+	trigger = { }
+	effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 37 } anbexp_frost_consult = yes }
+country_event = { id = anbexp_frost.50 }
+}
+ } }
+}

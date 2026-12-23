@@ -1,0 +1,18 @@
+anbexp_metal_searching = {  }
+
+anbexp_metal_seams = { trade_goods_size = 1 }
+
+anbexp_metal_turrets = { local_defensiveness = 0.15 local_hostile_attrition = 1 }
+
+anbexp_metal_armouries = { global_regiment_cost = -0.05 }
+
+anbexp_metal_jewellers = { production_efficiency = 0.05 }
+
+anbexp_metal_peace = {  }
+
+anbexp_metal_free = { nobles_influence_modifier = -0.05 }
+
+anbexp_metal_writs = { nobles_influence_modifier = 0.05 }
+
+anbexp_metal_accord = { diplomatic_reputation = 1 }
+

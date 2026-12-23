@@ -1,0 +1,485 @@
+hl_access = {
+    heirs_vault_realm = yes OR = { mission_completed = anbexp_khu_bank OR = { check_variable = { which = anbexp_khu_royal_term value = 1 } check_variable = { which = h34_debt value = 1 } check_variable = { which = hl_balance value = 1 } } }
+}
+
+hl_window = {
+    hl_access = yes is_variable_equal = { which = h12_view value = -39 } NOT = { AND = { check_variable = { which = anbexp_arc_page value = 1 } } }
+}
+
+hl_clear = {
+    h49_lending = yes
+    NOT = { AND = { check_variable = { which = anbexp_khu_royal_term value = 1 } } } NOT = { AND = { check_variable = { which = hl_balance value = 1 } } } NOT = { AND = { check_variable = { which = h34_debt value = 1 } } } NOT = { AND = { check_variable = { which = h34_purses value = 1 } } }
+}
+
+hl_credit = {
+    heirs_vault_realm = yes anbexp_khu_open = yes hl_clear = yes check_variable = { which = anbexp_khu_trust value = 31 } NOT = { AND = { is_variable_equal = { which = anbexp_khu_case_royal value = 1 } } }
+}
+
+hl_pay = {
+    heirs_vault_realm = yes OR = { AND = { is_variable_equal = { which = hl_balance value = 525 } treasury = 525 } AND = { is_variable_equal = { which = hl_balance value = 550 } treasury = 550 } AND = { is_variable_equal = { which = hl_balance value = 600 } treasury = 600 } }
+}
+
+hl_alert = {
+    hl_access = yes NOT = { AND = { hl_window = yes } } OR = { hl_nunread = yes hl_enew = yes AND = { check_variable = { which = hl_balance value = 1 } NOT = { AND = { check_variable = { which = hl_remaining value = 7 } } } } AND = { check_variable = { which = h34_debt value = 1 } NOT = { AND = { check_variable = { which = h34_term value = 7 } } } } AND = { check_variable = { which = anbexp_khu_royal_term value = 1 } NOT = { AND = { check_variable = { which = anbexp_khu_royal_term value = 7 } } } } AND = { mission_completed = anbexp_khu_bank NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 31 } } } } check_variable = { which = anbexp_khu_dueZ36 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } }
+}
+
+hl_live1 = {
+    anbexp_khu_open = yes anbexp_khu_firm4236 = yes check_variable = { which = anbexp_khu_work4236 value = 37 }
+}
+
+hl_idle1 = {
+    check_variable = { which = anbexp_khu_work4236 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm4236 = yes } } }
+}
+
+hl_live2 = {
+    anbexp_khu_open = yes anbexp_khu_firm2868 = yes check_variable = { which = anbexp_khu_work2868 value = 37 }
+}
+
+hl_idle2 = {
+    check_variable = { which = anbexp_khu_work2868 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm2868 = yes } } }
+}
+
+hl_live3 = {
+    anbexp_khu_open = yes anbexp_khu_firm4020 = yes check_variable = { which = anbexp_khu_work4020 value = 37 }
+}
+
+hl_idle3 = {
+    check_variable = { which = anbexp_khu_work4020 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm4020 = yes } } }
+}
+
+hl_live4 = {
+    anbexp_khu_open = yes anbexp_khu_firm2963 = yes check_variable = { which = anbexp_khu_work2963 value = 37 }
+}
+
+hl_idle4 = {
+    check_variable = { which = anbexp_khu_work2963 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm2963 = yes } } }
+}
+
+hl_live5 = {
+    anbexp_khu_open = yes anbexp_khu_firm4147 = yes check_variable = { which = anbexp_khu_work4147 value = 37 }
+}
+
+hl_idle5 = {
+    check_variable = { which = anbexp_khu_work4147 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm4147 = yes } } }
+}
+
+hl_live6 = {
+    anbexp_khu_open = yes anbexp_khu_firm2931 = yes check_variable = { which = anbexp_khu_work2931 value = 37 }
+}
+
+hl_idle6 = {
+    check_variable = { which = anbexp_khu_work2931 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm2931 = yes } } }
+}
+
+hl_live7 = {
+    anbexp_khu_open = yes anbexp_khu_firm4056 = yes check_variable = { which = anbexp_khu_work4056 value = 37 }
+}
+
+hl_idle7 = {
+    check_variable = { which = anbexp_khu_work4056 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm4056 = yes } } }
+}
+
+hl_live8 = {
+    anbexp_khu_open = yes anbexp_khu_firm2863 = yes check_variable = { which = anbexp_khu_work2863 value = 37 }
+}
+
+hl_idle8 = {
+    check_variable = { which = anbexp_khu_work2863 value = 1 } NOT = { AND = { AND = { anbexp_khu_open = yes anbexp_khu_firm2863 = yes } } }
+}
+
+hl_can_deposit = {
+    heirs_vault_realm = yes anbexp_khu_open = yes treasury = 100
+}
+
+hl_can_endow = {
+    heirs_vault_realm = yes anbexp_khu_open = yes treasury = 300
+}
+
+hl_can_withdraw = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 }
+}
+
+hl_can_audit = {
+    heirs_vault_realm = yes anbexp_khu_open = yes adm_power = 50 NOT = { has_country_modifier = anbexp_khu_review }
+}
+
+hl_can_advance = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } NOT = { check_variable = { which = anbexp_khu_advance value = 1 } } NOT = { mission_completed = amld_kronium_expedition }
+}
+
+hl_can_survey = {
+    heirs_vault_realm = yes anbexp_khu_open = yes NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 }
+}
+
+hl_can_sponsor = {
+    heirs_vault_realm = yes anbexp_khu_open = yes NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 } OR = { AND = { exists = B17 B17 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H68 H68 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H69 H69 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H70 H70 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } }
+}
+
+hl_can_fund1 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4236 = yes NOT = { check_variable = { which = anbexp_khu_work4236 value = 1 } }
+}
+
+hl_can_fund2 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2868 = yes NOT = { check_variable = { which = anbexp_khu_work2868 value = 1 } }
+}
+
+hl_can_fund3 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4020 = yes NOT = { check_variable = { which = anbexp_khu_work4020 value = 1 } }
+}
+
+hl_can_fund4 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2963 = yes NOT = { check_variable = { which = anbexp_khu_work2963 value = 1 } }
+}
+
+hl_can_fund5 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4147 = yes NOT = { check_variable = { which = anbexp_khu_work4147 value = 1 } }
+}
+
+hl_can_fund6 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2931 = yes NOT = { check_variable = { which = anbexp_khu_work2931 value = 1 } }
+}
+
+hl_can_fund7 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4056 = yes NOT = { check_variable = { which = anbexp_khu_work4056 value = 1 } }
+}
+
+hl_can_fund8 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2863 = yes NOT = { check_variable = { which = anbexp_khu_work2863 value = 1 } }
+}
+
+hl_can_policy1 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+}
+
+hl_can_policy2 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+}
+
+hl_can_policy3 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+}
+
+hl_can_offer1_2 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendZ36 = yes
+}
+
+hl_can_offer1_4 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendZ36 = yes
+}
+
+hl_can_offer1_6 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendZ36 = yes
+}
+
+hl_can_offer2_2 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA73 = yes
+}
+
+hl_can_offer2_4 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA73 = yes
+}
+
+hl_can_offer2_6 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA73 = yes
+}
+
+hl_can_offer3_2 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA20 = yes
+}
+
+hl_can_offer3_4 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA20 = yes
+}
+
+hl_can_offer3_6 = {
+    heirs_vault_realm = yes anbexp_khu_open = yes anbexp_khu_lendA20 = yes
+}
+
+hl_npayroll = {
+    OR = { is_variable_equal = { which = hl_nplan value = 1 } is_variable_equal = { which = hl_nplan value = 2 } } hl_live6 = yes
+}
+
+hl_nterms = {
+    mission_completed = anbexp_khu_bank check_variable = { which = hl_nfile value = 1 } NOT = { AND = { check_variable = { which = hl_nplan value = 1 } } } hl_live6 = yes
+}
+
+hl_nreplyable = {
+    hl_etime = yes
+    mission_completed = anbexp_khu_bank check_variable = { which = hl_nletter value = 1 } NOT = { AND = { check_variable = { which = hl_nreply value = 1 } } }
+}
+
+hl_nunread = {
+    mission_completed = anbexp_khu_bank OR = { AND = { hl_etime = yes check_variable = { which = hl_nletter value = 1 } NOT = { AND = { check_variable = { which = hl_nread value = 1 } } } NOT = { AND = { check_variable = { which = hl_nreply value = 1 } } } } AND = { hl_nterms = yes NOT = { AND = { check_variable = { which = hl_nseen value = 1 } } } } }
+}
+
+hl_nrail = {
+    hf_access = yes owns = 2931 culture_group = dwarven NOT = { AND = { has_country_flag = DA_GB_boom 2931 = { OR = { has_province_flag = DA_GB_rigged_1 has_province_flag = DA_GB_rigged_2 } } } }
+}
+
+hl_nassigned = {
+    OR = { AND = { check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 1 } is_variable_equal = { which = hl_ntarget which = h16_slot1 } } AND = { check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 2 } is_variable_equal = { which = hl_ntarget which = h16_slot2 } } AND = { check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 3 } is_variable_equal = { which = hl_ntarget which = h16_slot3 } } AND = { check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 4 } is_variable_equal = { which = hl_ntarget which = h16_slot4 } } AND = { check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 5 } is_variable_equal = { which = hl_ntarget which = h16_slot5 } } }
+}
+
+hl_nsiege = {
+    OR = { AND = { is_variable_equal = { which = hl_ntarget value = 4119 } 4119 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4236 } 4236 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4020 } 4020 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2868 } 2868 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2963 } 2963 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2931 } 2931 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4056 } 4056 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4208 } 4208 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4149 } 4149 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4128 } 4128 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4122 } 4122 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4039 } 4039 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2973 } 2973 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4093 } 4093 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4217 } 4217 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4218 } 4218 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4078 } 4078 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4247 } 4247 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4284 } 4284 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4350 } 4350 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4311 } 4311 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4313 } 4313 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4265 } 4265 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4266 } 4266 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4323 } 4323 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2863 } 2863 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4100 } 4100 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2942 } 2942 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4238 } 4238 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 4124 } 4124 = { has_siege = yes } } AND = { is_variable_equal = { which = hl_ntarget value = 2914 } 2914 = { has_siege = yes } } }
+}
+
+hl_npass = {
+    h16_exports = yes OR = { AND = { is_variable_equal = { which = hl_ntarget value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = hl_ntarget value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_ncover1 = {
+    check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 1 } is_variable_equal = { which = hl_ntarget which = h16_slot1 } hl_npayroll = yes
+}
+
+hl_ndraw1 = {
+    OR = { NOT = { AND = { hl_ncover1 = yes } } check_variable = { which = hf_cut1 value = 6 } AND = { check_variable = { which = hf_cut1 value = 5 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut1 value = 4 } NOT = { AND = { hf_traps1 = yes } } } }
+}
+
+hl_nchoose1 = {
+    hl_npayroll = yes check_variable = { which = h16_count value = 1 } NOT = { AND = { is_variable_equal = { which = hl_ntarget which = h16_slot1 } } } is_variable_equal = { which = h16_state1 value = 1 } NOT = { AND = { check_variable = { which = hf_cut1 value = 1 } } } h16_exports = yes OR = { AND = { is_variable_equal = { which = h16_slot1 value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot1 value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_ncover2 = {
+    check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 2 } is_variable_equal = { which = hl_ntarget which = h16_slot2 } hl_npayroll = yes
+}
+
+hl_ndraw2 = {
+    OR = { NOT = { AND = { hl_ncover2 = yes } } check_variable = { which = hf_cut2 value = 6 } AND = { check_variable = { which = hf_cut2 value = 5 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut2 value = 4 } NOT = { AND = { hf_traps1 = yes } } } }
+}
+
+hl_nchoose2 = {
+    hl_npayroll = yes check_variable = { which = h16_count value = 2 } NOT = { AND = { is_variable_equal = { which = hl_ntarget which = h16_slot2 } } } is_variable_equal = { which = h16_state2 value = 1 } NOT = { AND = { check_variable = { which = hf_cut2 value = 1 } } } h16_exports = yes OR = { AND = { is_variable_equal = { which = h16_slot2 value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot2 value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_ncover3 = {
+    check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 3 } is_variable_equal = { which = hl_ntarget which = h16_slot3 } hl_npayroll = yes
+}
+
+hl_ndraw3 = {
+    OR = { NOT = { AND = { hl_ncover3 = yes } } check_variable = { which = hf_cut3 value = 6 } AND = { check_variable = { which = hf_cut3 value = 5 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut3 value = 4 } NOT = { AND = { hf_traps1 = yes } } } }
+}
+
+hl_nchoose3 = {
+    hl_npayroll = yes check_variable = { which = h16_count value = 3 } NOT = { AND = { is_variable_equal = { which = hl_ntarget which = h16_slot3 } } } is_variable_equal = { which = h16_state3 value = 1 } NOT = { AND = { check_variable = { which = hf_cut3 value = 1 } } } h16_exports = yes OR = { AND = { is_variable_equal = { which = h16_slot3 value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot3 value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_ncover4 = {
+    check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 4 } is_variable_equal = { which = hl_ntarget which = h16_slot4 } hl_npayroll = yes
+}
+
+hl_ndraw4 = {
+    OR = { NOT = { AND = { hl_ncover4 = yes } } check_variable = { which = hf_cut4 value = 6 } AND = { check_variable = { which = hf_cut4 value = 5 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut4 value = 4 } NOT = { AND = { hf_traps1 = yes } } } }
+}
+
+hl_nchoose4 = {
+    hl_npayroll = yes check_variable = { which = h16_count value = 4 } NOT = { AND = { is_variable_equal = { which = hl_ntarget which = h16_slot4 } } } is_variable_equal = { which = h16_state4 value = 1 } NOT = { AND = { check_variable = { which = hf_cut4 value = 1 } } } h16_exports = yes OR = { AND = { is_variable_equal = { which = h16_slot4 value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot4 value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_ncover5 = {
+    check_variable = { which = hl_ntarget value = 1 } check_variable = { which = h16_count value = 5 } is_variable_equal = { which = hl_ntarget which = h16_slot5 } hl_npayroll = yes
+}
+
+hl_ndraw5 = {
+    OR = { NOT = { AND = { hl_ncover5 = yes } } check_variable = { which = hf_cut5 value = 6 } AND = { check_variable = { which = hf_cut5 value = 5 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut5 value = 4 } NOT = { AND = { hf_traps1 = yes } } } }
+}
+
+hl_nchoose5 = {
+    hl_npayroll = yes check_variable = { which = h16_count value = 5 } NOT = { AND = { is_variable_equal = { which = hl_ntarget which = h16_slot5 } } } is_variable_equal = { which = h16_state5 value = 1 } NOT = { AND = { check_variable = { which = hf_cut5 value = 1 } } } h16_exports = yes OR = { AND = { is_variable_equal = { which = h16_slot5 value = 4119 } h14_gate_4119 = yes hf_grain_4119 = yes 4119 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4236 } h14_gate_4236 = yes hf_grain_4236 = yes 4236 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4020 } h14_gate_4020 = yes hf_grain_4020 = yes 4020 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2868 } h14_gate_2868 = yes hf_grain_2868 = yes 2868 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2963 } h14_gate_2963 = yes hf_grain_2963 = yes 2963 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2931 } h14_gate_2931 = yes hf_grain_2931 = yes 2931 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4056 } h14_gate_4056 = yes hf_grain_4056 = yes 4056 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4208 } h14_gate_4208 = yes hf_grain_4208 = yes 4208 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4149 } h14_gate_4149 = yes hf_grain_4149 = yes 4149 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4128 } h14_gate_4128 = yes hf_grain_4128 = yes 4128 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4122 } h14_gate_4122 = yes hf_grain_4122 = yes 4122 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4039 } h14_gate_4039 = yes hf_grain_4039 = yes 4039 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2973 } h14_gate_2973 = yes hf_grain_2973 = yes 2973 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4093 } h14_gate_4093 = yes hf_grain_4093 = yes 4093 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4217 } h14_gate_4217 = yes hf_grain_4217 = yes 4217 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4218 } h14_gate_4218 = yes hf_grain_4218 = yes 4218 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4078 } h14_gate_4078 = yes hf_grain_4078 = yes 4078 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4247 } h14_gate_4247 = yes hf_grain_4247 = yes 4247 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4284 } h14_gate_4284 = yes hf_grain_4284 = yes 4284 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4350 } h14_gate_4350 = yes hf_grain_4350 = yes 4350 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4311 } h14_gate_4311 = yes hf_grain_4311 = yes 4311 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4313 } h14_gate_4313 = yes hf_grain_4313 = yes 4313 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4265 } h14_gate_4265 = yes hf_grain_4265 = yes 4265 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4266 } h14_gate_4266 = yes hf_grain_4266 = yes 4266 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4323 } h14_gate_4323 = yes hf_grain_4323 = yes 4323 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2863 } h14_gate_2863 = yes hf_grain_2863 = yes 2863 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4100 } h14_gate_4100 = yes hf_grain_4100 = yes 4100 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2942 } h14_gate_2942 = yes hf_grain_2942 = yes 2942 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4238 } h14_gate_4238 = yes hf_grain_4238 = yes 4238 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 4124 } h14_gate_4124 = yes hf_grain_4124 = yes 4124 = { has_siege = no } } AND = { is_variable_equal = { which = h16_slot5 value = 2914 } h14_gate_2914 = yes hf_grain_2914 = yes 2914 = { has_siege = no } } }
+}
+
+hl_nsign1 = {
+    hl_nterms = yes is_variable_equal = { which = hl_npencil value = 1 }
+}
+
+hl_nsign2 = {
+    hl_nterms = yes is_variable_equal = { which = hl_npencil value = 2 } dip_power = 20
+}
+
+hl_nsign3 = {
+    hl_nterms = yes is_variable_equal = { which = hl_npencil value = 3 }
+}
+
+hl_nanswer1 = {
+    hl_nreplyable = yes is_variable_equal = { which = hl_nquill value = 1 } dip_power = 10
+}
+
+hl_nanswer2 = {
+    hl_nreplyable = yes is_variable_equal = { which = hl_nquill value = 2 }
+}
+
+hl_nanswer3 = {
+    hl_nreplyable = yes is_variable_equal = { which = hl_nquill value = 3 }
+}
+
+hl_evalid = {
+    OR = { AND = { check_variable = { which = hl_erift value = 1 } check_variable = { which = hl_equote value = 1 } } AND = { NOT = { AND = { check_variable = { which = hl_erift value = 1 } } } NOT = { AND = { check_variable = { which = hl_equote value = 1 } } } } }
+}
+
+hl_eread = {
+    hl_etime = yes
+    heirs_vault_realm = yes mission_completed = anbexp_khu_bank check_variable = { which = hl_nreply value = 1 }
+}
+
+hl_eoffice = {
+    hl_eread = yes anbexp_khu_open = yes
+}
+
+hl_ecourt = {
+    hl_etime = yes
+    NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } government = monarchy has_government_attribute = heir has_government_attribute = queen has_regency = no is_subject = no NOT = { AND = { has_government_attribute = is_elective } } NOT = { AND = { has_reform = dwarovar_adventurer_reform } } NOT = { AND = { has_ruler_flag = DA_Halanna_ruler } } NOT = { AND = { has_country_flag = DA_Halanna_rules } } NOT = { AND = { OR = { has_ruler_flag = khug_daughter I07 = { OR = { has_ruler_flag = khug_daughter has_heir_flag = khug_daughter } } } } }
+}
+
+hl_ewilling = {
+    hl_eoffice = yes hl_ecourt = yes 2863 = { has_province_modifier = anbexp_hold_content } check_variable = { which = hl_nregard value = 60 } check_variable = { which = anbexp_khu_trust value = 40 } NOT = { AND = { OR = { AND = { check_variable = { which = hl_balance value = 1 } is_variable_equal = { which = hl_remaining value = 0 } } AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } } } } NOT = { AND = { check_variable = { which = h34_gr23 value = 1 } } } NOT = { AND = { check_variable = { which = hl_erift value = 1 } } }
+}
+
+hl_eask = {
+    NOT = { AND = { hl_eolin = yes } }
+    hl_ewilling = yes is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } has_heir = yes has_female_heir = no heir_age = 18 NOT = { AND = { is_year = 1700 } }
+}
+
+hl_eadopt = {
+    NOT = { AND = { hl_eolin = yes } }
+    hl_eoffice = yes hl_ecourt = yes is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } has_heir = no NOT = { AND = { check_variable = { which = hl_eson value = 1 } } } NOT = { AND = { is_year = 1700 } }
+}
+
+hl_ewedding = {
+    hl_ewilling = yes is_variable_equal = { which = hl_evow value = 1 } has_ruler_flag = hl_erin_match is_female = no has_consort = no NOT = { AND = { is_year = 1700 } }
+}
+
+hl_erepair = {
+    hl_eoffice = yes NOT = { AND = { check_variable = { which = hl_einterval value = 1 } } } NOT = { AND = { OR = { AND = { check_variable = { which = hl_balance value = 1 } is_variable_equal = { which = hl_remaining value = 0 } } AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } } } } treasury = 100 dip_power = 20 OR = { NOT = { AND = { OR = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } check_variable = { which = hl_nhouse value = 60 } } AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } check_variable = { which = hl_nregard value = 60 } } } } } NOT = { AND = { 2863 = { has_province_modifier = anbexp_hold_content } } } }
+}
+
+hl_eunion = {
+    is_variable_equal = { which = hl_evow value = 2 } has_ruler_flag = hl_erin_match has_consort = yes has_consort_flag = hl_erin heirs_vault_realm = yes
+}
+
+hl_efinish = {
+    hl_eoffice = yes check_variable = { which = hl_eclaim value = 1 } NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } is_variable_equal = { which = hl_evow value = 0 }
+}
+
+hl_epost_key = {
+    hl_eread = yes NOT = { AND = { check_variable = { which = hl_ekey value = 1 } } }
+}
+
+hl_eanswer_key1 = {
+    hl_epost_key = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes treasury = 100
+}
+
+hl_eanswer_key2 = {
+    hl_epost_key = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_eanswer_key3 = {
+    hl_epost_key = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_epost_chair = {
+    hl_eread = yes AND = { check_variable = { which = hl_ekey value = 1 } NOT = { AND = { check_variable = { which = hl_echair value = 1 } } } }
+}
+
+hl_eanswer_chair1 = {
+    hl_epost_chair = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_eanswer_chair2 = {
+    hl_epost_chair = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_eanswer_chair3 = {
+    hl_epost_chair = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_epost_claim = {
+    hl_eread = yes AND = { check_variable = { which = hl_echair value = 1 } NOT = { AND = { check_variable = { which = hl_eclaim value = 1 } } } }
+}
+
+hl_eanswer_claim1 = {
+    hl_epost_claim = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes dip_power = 20
+}
+
+hl_eanswer_claim2 = {
+    hl_epost_claim = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_eanswer_claim3 = {
+    hl_epost_claim = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_epost_fever = {
+    hl_eread = yes AND = { check_variable = { which = hl_eclaim value = 1 } OR = { has_disaster = hoardcurse has_country_flag = hoardcurse_happened check_variable = { which = hl_nletter value = 2 } check_variable = { which = hl_eever value = 1 } } NOT = { AND = { check_variable = { which = hl_efever value = 1 } } } }
+}
+
+hl_eanswer_fever1 = {
+    hl_epost_fever = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes treasury = 150
+}
+
+hl_eanswer_fever2 = {
+    hl_epost_fever = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes dip_power = 10
+}
+
+hl_eanswer_fever3 = {
+    hl_epost_fever = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_epost_dissent = {
+    hl_eread = yes AND = { is_variable_equal = { which = hl_evow value = 2 } NOT = { AND = { check_variable = { which = hl_edissent value = 1 } } } NOT = { AND = { OR = { has_disaster = hoardcurse has_country_flag = hoardcurse_happened check_variable = { which = hl_nletter value = 2 } check_variable = { which = hl_eever value = 1 } } NOT = { AND = { check_variable = { which = hl_efever value = 1 } } } } } OR = { check_variable = { which = hl_edemand value = 1 } is_variable_equal = { which = anbexp_khu_charter value = 1 } check_variable = { which = hl_erift value = 1 } check_variable = { which = anbexp_khu_power value = 75 } } }
+}
+
+hl_eanswer_dissent1 = {
+    hl_epost_dissent = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes dip_power = 15
+}
+
+hl_eanswer_dissent2 = {
+    hl_epost_dissent = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_eanswer_dissent3 = {
+    hl_epost_dissent = yes is_variable_equal = { which = hl_page value = 13 } hl_window = yes hl_eoffice = yes always = yes
+}
+
+hl_estack = {
+    hl_eread = yes OR = { hl_epost_key = yes hl_epost_chair = yes hl_epost_claim = yes hl_epost_fever = yes hl_epost_dissent = yes }
+}
+
+hl_enew = {
+    hl_eoffice = yes OR = { AND = { hl_epost_key = yes NOT = { AND = { check_variable = { which = hl_eseen_key value = 1 } } } } AND = { hl_epost_chair = yes NOT = { AND = { check_variable = { which = hl_eseen_chair value = 1 } } } } AND = { hl_epost_claim = yes NOT = { AND = { check_variable = { which = hl_eseen_claim value = 1 } } } } AND = { hl_epost_fever = yes NOT = { AND = { check_variable = { which = hl_eseen_fever value = 1 } } } } AND = { hl_epost_dissent = yes NOT = { AND = { check_variable = { which = hl_eseen_dissent value = 1 } } } } }
+}
+
+hl_etime = {
+    OR = { is_year = 1488 AND = { is_year = 1487 is_month = 6 } }
+}
+
+hl_eolin = {
+    has_ruler_flag = h43_olin is_female = no has_consort = no
+}
+
+hl_ering = {
+    hl_etime = yes hl_eolin = yes hl_ewilling = yes is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } NOT = { AND = { is_year = 1700 } }
+}
+
+# Eligibility follows the completed charter, even when Khugdihr is occupied.
+h49_transfer = {
+    heirs_vault_realm = yes
+    mission_completed = anbexp_khu_bank
+}
+
+h49_prior = {
+    has_estate_privilege = estate_burghers_indebted_to_burghers
+    has_estate_loan = yes
+}
+
+h49_reform = {
+    OR = {
+        NOT = { has_disaster = hoardcurse }
+        has_country_flag = hoard_bank_reform
+        has_country_modifier = hoard_bank_reform
+    }
+}
+
+h49_lending = {
+    NOT = { h49_prior = yes }
+    h49_reform = yes
+}

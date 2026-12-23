@@ -1,0 +1,64 @@
+### Anbennar Expanded - Compat: the dwarven idea group, remade as a DIP "dwarven empire" group (user decision 2026-12-19).
+### Replaces dwarf_ras_ideas of Anbennar - Racial Idea Groups, which is no longer enabled. The internal name is kept for saves and policies.
+### The military side is left to BEUA's beua_serpentspine_ideas.
+dwarf_ras_ideas = {
+	category = DIP
+
+	trigger = {
+		OR = {
+			has_country_modifier = dwarven_administration
+			racial_mil_can_switch_to_selected_race_military_conditions = { race = dwarven }
+		}
+	}
+
+	bonus = {
+		colonists = 1
+		colonist_placement_chance = 0.25
+	}
+
+	anbexp_dw_rekindle_the_halls = {
+		global_unrest = -1
+		build_time = -0.1
+	}
+
+	anbexp_dw_revive_dwarovrod = {
+		caravan_power = 0.15
+		trade_efficiency = 0.05
+		effect = {
+			custom_tooltip = dwroad_plus_tt
+			set_country_flag = dwroad_plus
+		}
+		removed_effect = {
+			clr_country_flag = dwroad_plus
+		}
+	}
+
+	anbexp_dw_seats_of_amlharaz = {
+		num_accepted_cultures = 2
+		stability_cost_modifier = -0.1
+	}
+
+	anbexp_dw_high_kings_writ = {
+		administrative_efficiency = 0.025
+		governing_capacity_modifier = 0.1
+	}
+
+	anbexp_dw_guild_charters = {
+		merchants = 1
+		global_trade_goods_size_modifier = 0.1
+	}
+
+	anbexp_dw_lore_of_the_lost_holds = {
+		DA_fake_research_speed_gain_percentage = 0.05
+		global_colonial_growth = 20
+	}
+
+	anbexp_dw_one_crown_many_halls = {
+		overextension_impact_modifier = -0.15
+		core_creation = -0.1
+	}
+
+	ai_will_do = {
+		factor = 1.3
+	}
+}

@@ -1,0 +1,15 @@
+# ANBEXP 0.7.17 (2026-12-20): the mood of a hold that has a seat in the ting (claude/TINGET_FORSLAG.md, section 6). One of the three
+# stands on the hold's province. A restless hold will also ask more for its vote once the prices are built.
+anbexp_hold_content = {
+	picture = "anbexp_icon_content"
+	local_unrest = -1
+}
+
+anbexp_hold_watchful = {
+	picture = "anbexp_icon_watchful"
+}
+
+anbexp_hold_restless = {
+	picture = "anbexp_icon_restless"
+	local_unrest = 2
+}

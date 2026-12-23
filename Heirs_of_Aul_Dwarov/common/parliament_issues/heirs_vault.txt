@@ -1,0 +1,23 @@
+heirs_measure_blade = {
+    category = 2
+    allow = {
+        heirs_vault_pending = yes
+        heirs_vault_council = yes
+    }
+    on_issue_taken = { hidden_effect = { heirs_vault_backers = yes } }
+    effect = {
+        custom_tooltip = heirs_vault_bill_tt
+        hidden_effect = {
+            if = {
+                limit = { heirs_vault_pending = yes heirs_vault_council = yes }
+                set_variable = { which = heirs_blade value = 7 }
+                heirs_vault_study = yes
+                country_event = { id = heirs_vault.7 }
+            }
+            else = { heirs_vault_set_aside = yes }
+        }
+    }
+    modifier = { prestige = 0.25 }
+    chance = { factor = 100 }
+    ai_will_do = { factor = 0 }
+}

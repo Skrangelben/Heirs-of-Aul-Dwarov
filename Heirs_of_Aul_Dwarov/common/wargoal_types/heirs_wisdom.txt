@@ -1,0 +1,20 @@
+ha88_gate_war = {
+    type = superiority
+    attacker = {
+        badboy_factor = 0.85
+        prestige_factor = 1
+        peace_cost_factor = 0.90
+        allowed_provinces = { owned_by = FROM ha88_frontier = yes }
+        peace_options = { po_demand_provinces }
+        country_desc = ha88_gate_enemy
+        prov_desc = ha88_gate_provs
+    }
+    defender = {
+        badboy_factor = 1
+        prestige_factor = 1
+        peace_cost_factor = 1
+        allowed_provinces = { is_core = FROM }
+        peace_options = { po_demand_provinces }
+    }
+    war_name = HA88_GATE_WAR_NAME
+}

@@ -1,0 +1,97 @@
+h26_settle = {
+    change_culture = titanium_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h26_late = {
+    vazumbrog_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h26_settle = yes
+    }
+}
+h26_return = {
+    vazumbrog_area = { limit = { owned_by = ROOT is_city = yes } h26_settle = yes }
+    if = { limit = { has_parliament = yes } 4217 = { set_seat_in_parliament = yes } }
+}
+h26_shop_up = {
+    4217 = { if = { limit = { NOT = { has_province_modifier = h26_shop } } add_province_modifier = { name = h26_shop duration = -1 } } }
+}
+h26_hands_up = {
+    4217 = { if = { limit = { NOT = { has_province_modifier = h26_hands } } add_province_modifier = { name = h26_hands duration = -1 } } }
+}
+h26_clear_local = {
+    if = { limit = { has_province_modifier = h26_shop } remove_province_modifier = h26_shop }
+    if = { limit = { has_province_modifier = h26_hands } remove_province_modifier = h26_hands }
+}
+h26_bogig_up = {
+    if = { limit = { h26_fort = yes } 2884 = { if = { limit = { NOT = { has_province_modifier = h26_little } } add_province_modifier = { name = h26_little duration = -1 } } } } else = { 2884 = { if = { limit = { has_province_modifier = h26_little } remove_province_modifier = h26_little } } }
+}
+h26_guard_road = {
+    2885 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    4028 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2886 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2887 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2888 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2889 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2890 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    2891 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    4027 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+    4082 = { if = { limit = { h26_town = yes } if = { limit = { NOT = { has_province_modifier = h26_road } } add_province_modifier = { name = h26_road duration = -1 } } } else = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } } }
+}
+h26_drop_road = {
+    2885 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    4028 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2886 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2887 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2888 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2889 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2890 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    2891 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    4027 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+    4082 = { if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road } }
+}
+h26_close = {
+    4217 = { h26_clear_local = yes }
+    2884 = { if = { limit = { has_province_modifier = h26_little } remove_province_modifier = h26_little } }
+    if = { limit = { mission_completed = h26_patrol } h26_drop_road = yes }
+}
+h26_sync = {
+    if = { limit = { h26_safe = yes } 
+    h26_late = yes
+    if = { limit = { mission_completed = h26_forge } h26_shop_up = yes }
+    if = { limit = { mission_completed = h26_palms } h26_hands_up = yes }
+    if = { limit = { mission_completed = h26_bogig } h26_bogig_up = yes }
+    if = { limit = { mission_completed = h26_patrol } h26_guard_road = yes }
+ } else = { h26_close = yes }
+}
+h26_read_chapter_1 = {
+    if = { limit = { mission_completed = h26_draft NOT = { h26_read_1 = yes } } set_variable = { which = h26_chapter value = 1 } }
+}
+h26_read_chapter_2 = {
+    if = { limit = { mission_completed = h26_lesson NOT = { h26_read_2 = yes } h26_read_1 = yes } set_variable = { which = h26_chapter value = 2 } }
+}
+h26_read_chapter_3 = {
+    if = { limit = { mission_completed = h26_orderstone NOT = { h26_read_3 = yes } h26_read_2 = yes } set_variable = { which = h26_chapter value = 3 } }
+}
+h26_read_chapter_4 = {
+    if = { limit = { mission_completed = h26_burden NOT = { h26_read_4 = yes } h26_read_3 = yes } set_variable = { which = h26_chapter value = 4 } }
+}
+h26_summon = {
+    set_variable = { which = h26_verdict value = 1 } country_event = { id = heirs_vaulthold.5 }
+}
+h26_weigh = {
+    if = { limit = { NOT = { check_variable = { which = h26_verdict value = 1 } } } h26_summon = yes }
+}
+h26_wait = {
+    if = { limit = { is_variable_equal = { which = h26_verdict value = 1 } } set_variable = { which = h26_verdict value = 5 } }
+}
+h26_remember = {
+    if = { limit = { h26_open = yes } set_variable = { which = h26_verdict value = 2 } if = { limit = { has_estate = estate_holds } add_estate_loyalty = { estate = estate_holds loyalty = 10 } } add_country_modifier = { name = h26_people duration = 5475 } country_event = { id = heirs_vaulthold.6 } } else = { h26_wait = yes }
+}
+h26_study = {
+    if = { limit = { h26_open = yes } set_variable = { which = h26_verdict value = 3 } DA_gain_adk_effect = { add = 5 } add_country_modifier = { name = h26_knowledge duration = 5475 } country_event = { id = heirs_vaulthold.6 } } else = { h26_wait = yes }
+}
+h26_seal_way = {
+    if = { limit = { h26_open = yes } set_variable = { which = h26_verdict value = 4 }  add_country_modifier = { name = h26_stone duration = 7300 } country_event = { id = heirs_vaulthold.6 } } else = { h26_wait = yes }
+}

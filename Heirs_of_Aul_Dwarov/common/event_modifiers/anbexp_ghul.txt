@@ -1,0 +1,16 @@
+anbexp_ghul_surveyors = {
+	local_production_efficiency = 0.10
+}
+
+anbexp_ghul_wood = {
+	local_tax_modifier = -0.05 local_unrest = -2
+}
+
+anbexp_ghul_runes = {
+	local_development_cost = -0.05
+}
+
+anbexp_ghul_bitter = {
+	local_unrest = 3 local_production_efficiency = -0.10
+}
+

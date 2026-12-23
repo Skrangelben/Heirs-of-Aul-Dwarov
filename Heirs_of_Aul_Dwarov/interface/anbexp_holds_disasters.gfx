@@ -1,0 +1,14 @@
+spriteTypes = {
+	 spriteType = {
+	  name = "GFX_disaster_estate_holds_disaster"
+	  texturefile = "gfx//interface//disasters//estates_holds.dds"
+	  noOfFrames = 3
+	  loadType = "INGAME"
+	 }
+	 spriteType = {
+	  name = "GFX_disaster_nobles_vs_holds_disaster"
+	  texturefile = "gfx//interface//disasters//nobles_vs_holds.dds"
+	  noOfFrames = 3
+	  loadType = "INGAME"
+	 }
+}

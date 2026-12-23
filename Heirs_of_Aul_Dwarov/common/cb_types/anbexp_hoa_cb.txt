@@ -1,0 +1,33 @@
+# ANBEXP 0.7.2 (2026-12-20): casus belli taken unchanged from Hold of Amldihr (common/cb_types/amld_cb.txt). Given by the mission Faith Dominance.
+cb_amld_war_against_heresy = {
+	is_triggered_only = yes
+	valid_for_subject = no
+	prerequisites = {
+		FROM = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { religion = root }
+			religion_group = ROOT
+		}
+	}
+	war_goal = superiority_heretic
+}
+
+# ANBEXP 0.7.10: taken unchanged from Hold of Amldihr. Opened by the mission Land Of Slaves.
+cb_amld_jade_war = {
+	valid_for_subject = no
+	prerequisites = {
+		mission_completed = amld_land_of_slaves
+		or = {
+			is_neighbor_of = FROM
+			any_subject_country = {
+				is_neighbor_of = FROM 
+			}
+		}
+		FROM = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { culture_group = dwarven }
+			any_owned_province = { region = jade_mines_region }
+		}
+	}
+	war_goal = superiority_jade_war
+}

@@ -1,0 +1,11 @@
+on_new_monarch = {
+    if = { limit = { h48_in_use = yes } h48_succession = yes }
+}
+on_monthly_pulse = {
+    if = {
+        limit = { OR = { h47_reading = yes h48_in_use = yes } }
+        if = { limit = { heirs_vault_access = yes } h47_index = yes }
+        else = { set_variable = { which = h47_place1 value = 0 } set_variable = { which = h47_bound1 value = 0 } set_variable = { which = h47_place2 value = 0 } set_variable = { which = h47_bound2 value = 0 } set_variable = { which = h47_place3 value = 0 } set_variable = { which = h47_bound3 value = 0 } set_variable = { which = h47_offer value = 0 } set_variable = { which = h47_slot value = 1 } set_variable = { which = h47_witness value = 0 } h48_sync = yes }
+    }
+    else_if = { limit = { h47_recorder = yes } h47_memorials = yes }
+}

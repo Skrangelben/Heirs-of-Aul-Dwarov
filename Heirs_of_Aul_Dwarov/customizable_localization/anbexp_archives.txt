@@ -1,0 +1,1634 @@
+defined_text = {
+	name = anbexp_arc_title_get
+	random = no
+	text = { localisation_key = anbexp_arc_title_0 trigger = { tag = I24 was_tag = I01 } }
+	text = { localisation_key = anbexp_arc_title_1 trigger = { mission_completed = I01_archivists_guild } }
+	text = { localisation_key = anbexp_arc_title_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_tab3_label_get
+	random = no
+	text = { localisation_key = anbexp_arc_tab3_label_0 trigger = { OR = { AND = { mission_completed = anbexp_mith_search } AND = { mission_completed = anbexp_vaz_dark_between } AND = { mission_completed = anbexp_orl_search } AND = { mission_completed = anbexp_jor_hall } AND = { heirs_vault_sealed = yes } } } }
+	text = { localisation_key = anbexp_arc_tab3_label_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_foot_reward_get
+	random = no
+	text = { localisation_key = anbexp_arc_foot_reward_0 trigger = { has_country_modifier = anbexp_arc_collection } }
+	text = { localisation_key = anbexp_arc_foot_reward_1 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_arc_foot_reward_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_foot_court_get
+	random = no
+	text = { localisation_key = anbexp_arc_foot_court_0 trigger = { tag = I24 was_tag = I01 } }
+	text = { localisation_key = anbexp_arc_foot_court_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav2_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav2_text_0 trigger = { OR = { AND = { owns = 4236 } AND = { mission_completed = anbexp_mith_home } } } }
+	text = { localisation_key = anbexp_arc_nav2_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav3_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav3_text_0 trigger = { OR = { AND = { owns = 4020 } AND = { mission_completed = I01_reach_for_the_stars } } } }
+	text = { localisation_key = anbexp_arc_nav3_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav4_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav4_text_0 trigger = { OR = { AND = { owns = 2868 } AND = { mission_completed = I01_noble_hold } } } }
+	text = { localisation_key = anbexp_arc_nav4_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav5_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav5_text_0 trigger = { OR = { AND = { owns = 2963 } AND = { mission_completed = I01_day_of_infamy } } } }
+	text = { localisation_key = anbexp_arc_nav5_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav9_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav9_text_0 trigger = { OR = { AND = { owns = 4147 } AND = { mission_completed = anbexp_ram_home } AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } } } }
+	text = { localisation_key = anbexp_arc_nav9_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav17_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav17_text_0 trigger = { OR = { AND = { owns = 2931 } AND = { mission_completed = anbexp_rail_home } AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } } } }
+	text = { localisation_key = anbexp_arc_nav17_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav11_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav11_text_0 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_arc_nav11_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav12_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav12_text_0 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_arc_nav12_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav15_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav15_text_0 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_arc_nav15_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav16_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav16_text_0 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_arc_nav16_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav30_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav30_text_0 trigger = { mission_completed = anbexp_mith_search } }
+	text = { localisation_key = anbexp_arc_nav30_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav31_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav31_text_0 trigger = { mission_completed = anbexp_vaz_dark_between } }
+	text = { localisation_key = anbexp_arc_nav31_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav32_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav32_text_0 trigger = { mission_completed = anbexp_orl_search } }
+	text = { localisation_key = anbexp_arc_nav32_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_nav33_text_get
+	random = no
+	text = { localisation_key = anbexp_arc_nav33_text_0 trigger = { mission_completed = anbexp_jor_hall } }
+	text = { localisation_key = anbexp_arc_nav33_text_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_hint_get
+	random = no
+	text = { localisation_key = anbexp_arc_hint_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 4 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 5 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 9 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 17 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 6 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 7 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 8 } } } } }
+	text = { localisation_key = anbexp_arc_hint_1 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } } } }
+	text = { localisation_key = anbexp_arc_hint_2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 20 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 21 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 22 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 23 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 24 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 25 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 26 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 27 } } } } }
+	text = { localisation_key = anbexp_arc_hint_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f1_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f1_status_0 trigger = { NOT = { owns = 4119 } mission_completed = amld_capital_control } }
+	text = { localisation_key = anbexp_arc_f1_status_1 trigger = { NOT = { owns = 4119 } } }
+	text = { localisation_key = anbexp_arc_f1_status_2 trigger = { 4119 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f1_status_3 trigger = { 4119 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f1_status_4 trigger = { 4119 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f1_status_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f1_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f1_0_words_0 trigger = { mission_completed = amld_capital_control } }
+	text = { localisation_key = anbexp_arc_f1_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f1_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f1_1_words_0 trigger = { mission_completed = I01_archivists_guild } }
+	text = { localisation_key = anbexp_arc_f1_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f1_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f1_2_words_0 trigger = { tag = I24 was_tag = I01 } }
+	text = { localisation_key = anbexp_arc_f1_2_words_1 trigger = { mission_completed = amld_the_assembly } }
+	text = { localisation_key = anbexp_arc_f1_2_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f2_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f2_status_0 trigger = { NOT = { owns = 4236 } mission_completed = anbexp_mith_home } }
+	text = { localisation_key = anbexp_arc_f2_status_1 trigger = { NOT = { owns = 4236 } } }
+	text = { localisation_key = anbexp_arc_f2_status_2 trigger = { 4236 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f2_status_3 trigger = { 4236 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f2_status_4 trigger = { 4236 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f2_status_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f2_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f2_0_words_0 trigger = { mission_completed = anbexp_mith_home } }
+	text = { localisation_key = anbexp_arc_f2_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f2_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f2_1_words_0 trigger = { mission_completed = anbexp_mith_foundry } }
+	text = { localisation_key = anbexp_arc_f2_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f2_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f2_2_words_0 trigger = { mission_completed = anbexp_mith_search } }
+	text = { localisation_key = anbexp_arc_f2_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f3_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f3_status_0 trigger = { NOT = { owns = 4020 } mission_completed = I01_reach_for_the_stars } }
+	text = { localisation_key = anbexp_arc_f3_status_1 trigger = { NOT = { owns = 4020 } } }
+	text = { localisation_key = anbexp_arc_f3_status_2 trigger = { 4020 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f3_status_3 trigger = { 4020 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f3_status_4 trigger = { 4020 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f3_status_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f3_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f3_0_words_0 trigger = { mission_completed = I01_reach_for_the_stars } }
+	text = { localisation_key = anbexp_arc_f3_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f3_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f3_1_words_0 trigger = { mission_completed = anbexp_vaz_centre } }
+	text = { localisation_key = anbexp_arc_f3_1_words_1 trigger = { mission_completed = anbexp_vaz_archive } }
+	text = { localisation_key = anbexp_arc_f3_1_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f3_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f3_2_words_0 trigger = { is_variable_equal = { which = anbexp_vaz_chair_record value = 1 } } }
+	text = { localisation_key = anbexp_arc_f3_2_words_1 trigger = { is_variable_equal = { which = anbexp_vaz_chair_record value = 2 } } }
+	text = { localisation_key = anbexp_arc_f3_2_words_2 trigger = { is_variable_equal = { which = anbexp_vaz_chair_record value = 3 } } }
+	text = { localisation_key = anbexp_arc_f3_2_words_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f4_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f4_status_0 trigger = { NOT = { owns = 2868 } mission_completed = I01_noble_hold } }
+	text = { localisation_key = anbexp_arc_f4_status_1 trigger = { NOT = { owns = 2868 } } }
+	text = { localisation_key = anbexp_arc_f4_status_2 trigger = { 2868 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f4_status_3 trigger = { 2868 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f4_status_4 trigger = { 2868 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f4_status_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f4_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f4_0_words_0 trigger = { mission_completed = I01_noble_hold } }
+	text = { localisation_key = anbexp_arc_f4_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f4_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f4_1_words_0 trigger = { mission_completed = anbexp_orl_age } }
+	text = { localisation_key = anbexp_arc_f4_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f4_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f4_2_words_0 trigger = { mission_completed = anbexp_orl_search } }
+	text = { localisation_key = anbexp_arc_f4_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f5_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f5_status_0 trigger = { NOT = { owns = 2963 } mission_completed = I01_day_of_infamy } }
+	text = { localisation_key = anbexp_arc_f5_status_1 trigger = { NOT = { owns = 2963 } } }
+	text = { localisation_key = anbexp_arc_f5_status_2 trigger = { 2963 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f5_status_3 trigger = { 2963 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f5_status_4 trigger = { 2963 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f5_status_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f5_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f5_0_words_0 trigger = { mission_completed = I01_day_of_infamy } }
+	text = { localisation_key = anbexp_arc_f5_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f5_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f5_1_words_0 trigger = { is_variable_equal = { which = anbexp_jor_stone value = 1 } } }
+	text = { localisation_key = anbexp_arc_f5_1_words_1 trigger = { is_variable_equal = { which = anbexp_jor_stone value = 2 } } }
+	text = { localisation_key = anbexp_arc_f5_1_words_2 trigger = { is_variable_equal = { which = anbexp_jor_stone value = 3 } } }
+	text = { localisation_key = anbexp_arc_f5_1_words_3 trigger = { is_variable_equal = { which = anbexp_jor_stone value = 4 } } }
+	text = { localisation_key = anbexp_arc_f5_1_words_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f5_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f5_2_words_0 trigger = { is_variable_equal = { which = anbexp_jor_stone value = 1 } is_variable_equal = { which = anbexp_jor_gold value = 1 } } }
+	text = { localisation_key = anbexp_arc_f5_2_words_1 trigger = { is_variable_equal = { which = anbexp_jor_gold value = 1 } } }
+	text = { localisation_key = anbexp_arc_f5_2_words_2 trigger = { is_variable_equal = { which = anbexp_jor_gold value = 2 } } }
+	text = { localisation_key = anbexp_arc_f5_2_words_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place0_0 trigger = { OR = { AND = { 4149 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4149 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state0_0 trigger = { 4149 = { has_province_flag = anbexp_arc_surveyed } owns = 4149 } }
+	text = { localisation_key = anbexp_arc_survey6_state0_1 trigger = { 4149 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state0_2 trigger = { owns = 4149 } }
+	text = { localisation_key = anbexp_arc_survey6_state0_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place1_0 trigger = { OR = { AND = { 4128 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4128 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state1_0 trigger = { 4128 = { has_province_flag = anbexp_arc_surveyed } owns = 4128 } }
+	text = { localisation_key = anbexp_arc_survey6_state1_1 trigger = { 4128 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state1_2 trigger = { owns = 4128 } }
+	text = { localisation_key = anbexp_arc_survey6_state1_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place2_0 trigger = { OR = { AND = { 4122 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4122 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state2_0 trigger = { 4122 = { has_province_flag = anbexp_arc_surveyed } owns = 4122 } }
+	text = { localisation_key = anbexp_arc_survey6_state2_1 trigger = { 4122 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state2_2 trigger = { owns = 4122 } }
+	text = { localisation_key = anbexp_arc_survey6_state2_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place3_0 trigger = { OR = { AND = { 4208 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4208 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state3_0 trigger = { 4208 = { has_province_flag = anbexp_arc_surveyed } owns = 4208 } }
+	text = { localisation_key = anbexp_arc_survey6_state3_1 trigger = { 4208 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state3_2 trigger = { owns = 4208 } }
+	text = { localisation_key = anbexp_arc_survey6_state3_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place4_0 trigger = { OR = { AND = { 2931 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 2931 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place4_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state4_0 trigger = { 2931 = { has_province_flag = anbexp_arc_surveyed } owns = 2931 } }
+	text = { localisation_key = anbexp_arc_survey6_state4_1 trigger = { 2931 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state4_2 trigger = { owns = 2931 } }
+	text = { localisation_key = anbexp_arc_survey6_state4_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place5_0 trigger = { OR = { AND = { 4056 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4056 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state5_0 trigger = { 4056 = { has_province_flag = anbexp_arc_surveyed } owns = 4056 } }
+	text = { localisation_key = anbexp_arc_survey6_state5_1 trigger = { 4056 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state5_2 trigger = { owns = 4056 } }
+	text = { localisation_key = anbexp_arc_survey6_state5_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place6_0 trigger = { OR = { AND = { 4147 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4147 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place6_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state6_0 trigger = { 4147 = { has_province_flag = anbexp_arc_surveyed } owns = 4147 } }
+	text = { localisation_key = anbexp_arc_survey6_state6_1 trigger = { 4147 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state6_2 trigger = { owns = 4147 } }
+	text = { localisation_key = anbexp_arc_survey6_state6_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place7_0 trigger = { OR = { AND = { 2863 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 2863 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place7_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state7_0 trigger = { 2863 = { has_province_flag = anbexp_arc_surveyed } owns = 2863 } }
+	text = { localisation_key = anbexp_arc_survey6_state7_1 trigger = { 2863 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state7_2 trigger = { owns = 2863 } }
+	text = { localisation_key = anbexp_arc_survey6_state7_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_place8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_place8_0 trigger = { OR = { AND = { 4100 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4100 } } } }
+	text = { localisation_key = anbexp_arc_survey6_place8_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey6_state8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey6_state8_0 trigger = { 4100 = { has_province_flag = anbexp_arc_surveyed } owns = 4100 } }
+	text = { localisation_key = anbexp_arc_survey6_state8_1 trigger = { 4100 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey6_state8_2 trigger = { owns = 4100 } }
+	text = { localisation_key = anbexp_arc_survey6_state8_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place0_0 trigger = { OR = { AND = { 4039 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4039 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state0_0 trigger = { 4039 = { has_province_flag = anbexp_arc_surveyed } owns = 4039 } }
+	text = { localisation_key = anbexp_arc_survey7_state0_1 trigger = { 4039 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state0_2 trigger = { owns = 4039 } }
+	text = { localisation_key = anbexp_arc_survey7_state0_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place1_0 trigger = { OR = { AND = { 2973 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 2973 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state1_0 trigger = { 2973 = { has_province_flag = anbexp_arc_surveyed } owns = 2973 } }
+	text = { localisation_key = anbexp_arc_survey7_state1_1 trigger = { 2973 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state1_2 trigger = { owns = 2973 } }
+	text = { localisation_key = anbexp_arc_survey7_state1_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place2_0 trigger = { OR = { AND = { 4093 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4093 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state2_0 trigger = { 4093 = { has_province_flag = anbexp_arc_surveyed } owns = 4093 } }
+	text = { localisation_key = anbexp_arc_survey7_state2_1 trigger = { 4093 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state2_2 trigger = { owns = 4093 } }
+	text = { localisation_key = anbexp_arc_survey7_state2_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place3_0 trigger = { OR = { AND = { 2942 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 2942 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state3_0 trigger = { 2942 = { has_province_flag = anbexp_arc_surveyed } owns = 2942 } }
+	text = { localisation_key = anbexp_arc_survey7_state3_1 trigger = { 2942 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state3_2 trigger = { owns = 2942 } }
+	text = { localisation_key = anbexp_arc_survey7_state3_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place4_0 trigger = { OR = { AND = { 4238 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4238 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place4_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state4_0 trigger = { 4238 = { has_province_flag = anbexp_arc_surveyed } owns = 4238 } }
+	text = { localisation_key = anbexp_arc_survey7_state4_1 trigger = { 4238 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state4_2 trigger = { owns = 4238 } }
+	text = { localisation_key = anbexp_arc_survey7_state4_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place5_0 trigger = { OR = { AND = { 4217 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4217 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state5_0 trigger = { 4217 = { has_province_flag = anbexp_arc_surveyed } owns = 4217 } }
+	text = { localisation_key = anbexp_arc_survey7_state5_1 trigger = { 4217 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state5_2 trigger = { owns = 4217 } }
+	text = { localisation_key = anbexp_arc_survey7_state5_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place6_0 trigger = { OR = { AND = { 4218 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4218 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place6_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state6_0 trigger = { 4218 = { has_province_flag = anbexp_arc_surveyed } owns = 4218 } }
+	text = { localisation_key = anbexp_arc_survey7_state6_1 trigger = { 4218 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state6_2 trigger = { owns = 4218 } }
+	text = { localisation_key = anbexp_arc_survey7_state6_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place7_0 trigger = { OR = { AND = { 4078 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4078 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place7_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state7_0 trigger = { 4078 = { has_province_flag = anbexp_arc_surveyed } owns = 4078 } }
+	text = { localisation_key = anbexp_arc_survey7_state7_1 trigger = { 4078 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state7_2 trigger = { owns = 4078 } }
+	text = { localisation_key = anbexp_arc_survey7_state7_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_place8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_place8_0 trigger = { OR = { AND = { 4124 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4124 } } } }
+	text = { localisation_key = anbexp_arc_survey7_place8_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey7_state8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey7_state8_0 trigger = { 4124 = { has_province_flag = anbexp_arc_surveyed } owns = 4124 } }
+	text = { localisation_key = anbexp_arc_survey7_state8_1 trigger = { 4124 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey7_state8_2 trigger = { owns = 4124 } }
+	text = { localisation_key = anbexp_arc_survey7_state8_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place0_0 trigger = { OR = { AND = { 2914 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 2914 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state0_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state0_0 trigger = { 2914 = { has_province_flag = anbexp_arc_surveyed } owns = 2914 } }
+	text = { localisation_key = anbexp_arc_survey8_state0_1 trigger = { 2914 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state0_2 trigger = { owns = 2914 } }
+	text = { localisation_key = anbexp_arc_survey8_state0_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place1_0 trigger = { OR = { AND = { 4247 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4247 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state1_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state1_0 trigger = { 4247 = { has_province_flag = anbexp_arc_surveyed } owns = 4247 } }
+	text = { localisation_key = anbexp_arc_survey8_state1_1 trigger = { 4247 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state1_2 trigger = { owns = 4247 } }
+	text = { localisation_key = anbexp_arc_survey8_state1_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place2_0 trigger = { OR = { AND = { 4284 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4284 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state2_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state2_0 trigger = { 4284 = { has_province_flag = anbexp_arc_surveyed } owns = 4284 } }
+	text = { localisation_key = anbexp_arc_survey8_state2_1 trigger = { 4284 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state2_2 trigger = { owns = 4284 } }
+	text = { localisation_key = anbexp_arc_survey8_state2_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place3_0 trigger = { OR = { AND = { 4350 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4350 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state3_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state3_0 trigger = { 4350 = { has_province_flag = anbexp_arc_surveyed } owns = 4350 } }
+	text = { localisation_key = anbexp_arc_survey8_state3_1 trigger = { 4350 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state3_2 trigger = { owns = 4350 } }
+	text = { localisation_key = anbexp_arc_survey8_state3_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place4_0 trigger = { OR = { AND = { 4311 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4311 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place4_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state4_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state4_0 trigger = { 4311 = { has_province_flag = anbexp_arc_surveyed } owns = 4311 } }
+	text = { localisation_key = anbexp_arc_survey8_state4_1 trigger = { 4311 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state4_2 trigger = { owns = 4311 } }
+	text = { localisation_key = anbexp_arc_survey8_state4_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place5_0 trigger = { OR = { AND = { 4313 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4313 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state5_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state5_0 trigger = { 4313 = { has_province_flag = anbexp_arc_surveyed } owns = 4313 } }
+	text = { localisation_key = anbexp_arc_survey8_state5_1 trigger = { 4313 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state5_2 trigger = { owns = 4313 } }
+	text = { localisation_key = anbexp_arc_survey8_state5_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place6_0 trigger = { OR = { AND = { 4265 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4265 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place6_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state6_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state6_0 trigger = { 4265 = { has_province_flag = anbexp_arc_surveyed } owns = 4265 } }
+	text = { localisation_key = anbexp_arc_survey8_state6_1 trigger = { 4265 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state6_2 trigger = { owns = 4265 } }
+	text = { localisation_key = anbexp_arc_survey8_state6_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place7_0 trigger = { OR = { AND = { 4266 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4266 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place7_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state7_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state7_0 trigger = { 4266 = { has_province_flag = anbexp_arc_surveyed } owns = 4266 } }
+	text = { localisation_key = anbexp_arc_survey8_state7_1 trigger = { 4266 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state7_2 trigger = { owns = 4266 } }
+	text = { localisation_key = anbexp_arc_survey8_state7_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_place8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_place8_0 trigger = { OR = { AND = { 4323 = { has_province_flag = anbexp_arc_surveyed } } AND = { owns = 4323 } } } }
+	text = { localisation_key = anbexp_arc_survey8_place8_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_survey8_state8_get
+	random = no
+	text = { localisation_key = anbexp_arc_survey8_state8_0 trigger = { 4323 = { has_province_flag = anbexp_arc_surveyed } owns = 4323 } }
+	text = { localisation_key = anbexp_arc_survey8_state8_1 trigger = { 4323 = { has_province_flag = anbexp_arc_surveyed } } }
+	text = { localisation_key = anbexp_arc_survey8_state8_2 trigger = { owns = 4323 } }
+	text = { localisation_key = anbexp_arc_survey8_state8_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f10_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f10_0_words_0 trigger = { has_country_modifier = dwarovkron_full } }
+	text = { localisation_key = anbexp_arc_f10_0_words_1 trigger = { has_country_modifier = dwarovkron_crown } }
+	text = { localisation_key = anbexp_arc_f10_0_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f10_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f10_1_words_0 trigger = { 4119 = { has_province_flag = DA_Amldihr_maps } owns = 4119 } }
+	text = { localisation_key = anbexp_arc_f10_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f10_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f10_2_words_0 trigger = { mission_completed = anbexp_orl_age } }
+	text = { localisation_key = anbexp_arc_f10_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f11_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f11_0_words_0 trigger = { mission_completed = anbexp_mith_foundry } }
+	text = { localisation_key = anbexp_arc_f11_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f11_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f11_1_words_0 trigger = { mission_completed = anbexp_two_metals } }
+	text = { localisation_key = anbexp_arc_f11_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f11_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f11_2_words_0 trigger = { mission_completed = anbexp_vaz_centre } }
+	text = { localisation_key = anbexp_arc_f11_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_pick0_tt_get
+	random = no
+	text = { localisation_key = heirs_case_pick0_tt_0 trigger = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } }
+	text = { localisation_key = heirs_case_pick0_tt_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_name0_get
+	random = no
+	text = { localisation_key = heirs_case_name0_0 trigger = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } }
+	text = { localisation_key = heirs_case_name0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_state0_get
+	random = no
+	text = { localisation_key = heirs_case_state0_0 trigger = { NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } } }
+	text = { localisation_key = heirs_case_state0_1 trigger = { has_country_modifier = dwarovkron_full } }
+	text = { localisation_key = heirs_case_state0_2 trigger = { heirs_vault_agate = yes has_country_modifier = planar_relics_asra_cooldown } }
+	text = { localisation_key = heirs_case_state0_3 trigger = { heirs_vault_bond = yes } }
+	text = { localisation_key = heirs_case_state0_4 trigger = { heirs_vault_agate = yes anbexp_khu_open = yes } }
+	text = { localisation_key = heirs_case_state0_5 trigger = { heirs_vault_agate = yes } }
+	text = { localisation_key = heirs_case_state0_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_title0_get
+	random = no
+	text = { localisation_key = heirs_case_title0_0 trigger = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } }
+	text = { localisation_key = heirs_case_title0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_where0_get
+	random = no
+	text = { localisation_key = heirs_case_where0_0 trigger = { NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } } }
+	text = { localisation_key = heirs_case_where0_1 trigger = { has_country_modifier = dwarovkron_full } }
+	text = { localisation_key = heirs_case_where0_2 trigger = { heirs_vault_agate = yes has_country_modifier = planar_relics_asra_cooldown } }
+	text = { localisation_key = heirs_case_where0_3 trigger = { heirs_vault_bond = yes } }
+	text = { localisation_key = heirs_case_where0_4 trigger = { heirs_vault_agate = yes anbexp_khu_open = yes } }
+	text = { localisation_key = heirs_case_where0_5 trigger = { heirs_vault_agate = yes } }
+	text = { localisation_key = heirs_case_where0_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_words0_get
+	random = no
+	text = { localisation_key = heirs_case_words0_0 trigger = { NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } } }
+	text = { localisation_key = heirs_case_words0_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_words0_2 trigger = { has_country_modifier = dwarovkron_full } }
+	text = { localisation_key = heirs_case_words0_3 trigger = { heirs_vault_agate = yes has_country_modifier = planar_relics_asra_cooldown } }
+	text = { localisation_key = heirs_case_words0_4 trigger = { heirs_vault_bond = yes } }
+	text = { localisation_key = heirs_case_words0_5 trigger = { heirs_vault_agate = yes anbexp_khu_open = yes } }
+	text = { localisation_key = heirs_case_words0_6 trigger = { heirs_vault_agate = yes } }
+	text = { localisation_key = heirs_case_words0_7 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_entry0_tt_get
+	random = no
+	text = { localisation_key = heirs_case_entry0_tt_0 trigger = { NOT = { OR = { AND = { has_country_modifier = dwarovkron_full } AND = { heirs_vault_agate = yes } } } } }
+	text = { localisation_key = heirs_case_entry0_tt_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_entry0_tt_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_act0_get
+	random = no
+	text = { localisation_key = heirs_case_act0_0 trigger = { heirs_vault_bond = yes } }
+	text = { localisation_key = heirs_case_act0_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_act0_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_pick1_tt_get
+	random = no
+	text = { localisation_key = heirs_case_pick1_tt_0 trigger = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } }
+	text = { localisation_key = heirs_case_pick1_tt_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_name1_get
+	random = no
+	text = { localisation_key = heirs_case_name1_0 trigger = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } }
+	text = { localisation_key = heirs_case_name1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_state1_get
+	random = no
+	text = { localisation_key = heirs_case_state1_0 trigger = { NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } } }
+	text = { localisation_key = heirs_case_state1_1 trigger = { is_variable_equal = { which = heirs_blade value = 10 } } }
+	text = { localisation_key = heirs_case_state1_2 trigger = { is_variable_equal = { which = heirs_blade value = 9 } } }
+	text = { localisation_key = heirs_case_state1_3 trigger = { is_variable_equal = { which = heirs_blade value = 8 } } }
+	text = { localisation_key = heirs_case_state1_4 trigger = { is_variable_equal = { which = heirs_blade value = 7 } } }
+	text = { localisation_key = heirs_case_state1_5 trigger = { is_variable_equal = { which = heirs_blade value = 6 } } }
+	text = { localisation_key = heirs_case_state1_6 trigger = { is_variable_equal = { which = heirs_blade value = 5 } } }
+	text = { localisation_key = heirs_case_state1_7 trigger = { is_variable_equal = { which = heirs_blade value = 4 } } }
+	text = { localisation_key = heirs_case_state1_8 trigger = { is_variable_equal = { which = heirs_blade value = 3 } } }
+	text = { localisation_key = heirs_case_state1_9 trigger = { is_variable_equal = { which = heirs_blade value = 2 } } }
+	text = { localisation_key = heirs_case_state1_10 trigger = { heirs_vault_ask = yes } }
+	text = { localisation_key = heirs_case_state1_11 trigger = { check_variable = { which = heirs_blade value = 1 } } }
+	text = { localisation_key = heirs_case_state1_12 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_title1_get
+	random = no
+	text = { localisation_key = heirs_case_title1_0 trigger = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } }
+	text = { localisation_key = heirs_case_title1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_where1_get
+	random = no
+	text = { localisation_key = heirs_case_where1_0 trigger = { NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } } }
+	text = { localisation_key = heirs_case_where1_1 trigger = { is_variable_equal = { which = heirs_blade value = 10 } } }
+	text = { localisation_key = heirs_case_where1_2 trigger = { is_variable_equal = { which = heirs_blade value = 9 } } }
+	text = { localisation_key = heirs_case_where1_3 trigger = { is_variable_equal = { which = heirs_blade value = 8 } } }
+	text = { localisation_key = heirs_case_where1_4 trigger = { is_variable_equal = { which = heirs_blade value = 7 } } }
+	text = { localisation_key = heirs_case_where1_5 trigger = { is_variable_equal = { which = heirs_blade value = 6 } } }
+	text = { localisation_key = heirs_case_where1_6 trigger = { is_variable_equal = { which = heirs_blade value = 5 } } }
+	text = { localisation_key = heirs_case_where1_7 trigger = { is_variable_equal = { which = heirs_blade value = 4 } } }
+	text = { localisation_key = heirs_case_where1_8 trigger = { is_variable_equal = { which = heirs_blade value = 3 } } }
+	text = { localisation_key = heirs_case_where1_9 trigger = { is_variable_equal = { which = heirs_blade value = 2 } } }
+	text = { localisation_key = heirs_case_where1_10 trigger = { heirs_vault_ask = yes } }
+	text = { localisation_key = heirs_case_where1_11 trigger = { check_variable = { which = heirs_blade value = 1 } } }
+	text = { localisation_key = heirs_case_where1_12 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_words1_get
+	random = no
+	text = { localisation_key = heirs_case_words1_0 trigger = { NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } } }
+	text = { localisation_key = heirs_case_words1_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_words1_2 trigger = { is_variable_equal = { which = heirs_blade value = 10 } } }
+	text = { localisation_key = heirs_case_words1_3 trigger = { is_variable_equal = { which = heirs_blade value = 9 } } }
+	text = { localisation_key = heirs_case_words1_4 trigger = { is_variable_equal = { which = heirs_blade value = 8 } } }
+	text = { localisation_key = heirs_case_words1_5 trigger = { is_variable_equal = { which = heirs_blade value = 7 } } }
+	text = { localisation_key = heirs_case_words1_6 trigger = { is_variable_equal = { which = heirs_blade value = 6 } } }
+	text = { localisation_key = heirs_case_words1_7 trigger = { is_variable_equal = { which = heirs_blade value = 5 } } }
+	text = { localisation_key = heirs_case_words1_8 trigger = { is_variable_equal = { which = heirs_blade value = 4 } } }
+	text = { localisation_key = heirs_case_words1_9 trigger = { is_variable_equal = { which = heirs_blade value = 3 } } }
+	text = { localisation_key = heirs_case_words1_10 trigger = { is_variable_equal = { which = heirs_blade value = 2 } } }
+	text = { localisation_key = heirs_case_words1_11 trigger = { heirs_vault_ask = yes } }
+	text = { localisation_key = heirs_case_words1_12 trigger = { check_variable = { which = heirs_blade value = 1 } } }
+	text = { localisation_key = heirs_case_words1_13 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_entry1_tt_get
+	random = no
+	text = { localisation_key = heirs_case_entry1_tt_0 trigger = { NOT = { OR = { AND = { OR = { AND = { is_variable_equal = { which = heirs_blade value = 2 } } AND = { is_variable_equal = { which = heirs_blade value = 5 } } AND = { is_variable_equal = { which = heirs_blade value = 6 } } AND = { is_variable_equal = { which = heirs_blade value = 8 } } AND = { is_variable_equal = { which = heirs_blade value = 9 } } } } AND = { check_variable = { which = heirs_blade value = 1 } } } } } }
+	text = { localisation_key = heirs_case_entry1_tt_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_entry1_tt_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_act1_get
+	random = no
+	text = { localisation_key = heirs_case_act1_0 trigger = { heirs_vault_sealed = yes } }
+	text = { localisation_key = heirs_case_act1_1 trigger = { heirs_vault_ask = yes } }
+	text = { localisation_key = heirs_case_act1_2 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_act1_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_pick2_tt_get
+	random = no
+	text = { localisation_key = heirs_case_pick2_tt_0 trigger = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } }
+	text = { localisation_key = heirs_case_pick2_tt_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_name2_get
+	random = no
+	text = { localisation_key = heirs_case_name2_0 trigger = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } }
+	text = { localisation_key = heirs_case_name2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_state2_get
+	random = no
+	text = { localisation_key = heirs_case_state2_0 trigger = { NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } } }
+	text = { localisation_key = heirs_case_state2_1 trigger = { has_country_modifier = DA_AC_vurodrmonir_bounty } }
+	text = { localisation_key = heirs_case_state2_2 trigger = { has_country_modifier = DA_AC_vurodrmonir_shield } }
+	text = { localisation_key = heirs_case_state2_3 trigger = { has_country_modifier = DA_AC_vurodrmonir_voice } }
+	text = { localisation_key = heirs_case_state2_4 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { owns = 4284 } } }
+	text = { localisation_key = heirs_case_state2_5 trigger = { heirs_vault_rite = yes } }
+	text = { localisation_key = heirs_case_state2_6 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { 4284 = { has_great_project = { type = DA_Argrastun_Cathedral tier = 3 } } } } }
+	text = { localisation_key = heirs_case_state2_7 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } has_country_flag = DA_Wonder_Argrastun_Cathedral_in_use } }
+	text = { localisation_key = heirs_case_state2_8 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } }
+	text = { localisation_key = heirs_case_state2_9 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_title2_get
+	random = no
+	text = { localisation_key = heirs_case_title2_0 trigger = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } }
+	text = { localisation_key = heirs_case_title2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_where2_get
+	random = no
+	text = { localisation_key = heirs_case_where2_0 trigger = { NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } } }
+	text = { localisation_key = heirs_case_where2_1 trigger = { has_country_modifier = DA_AC_vurodrmonir_bounty } }
+	text = { localisation_key = heirs_case_where2_2 trigger = { has_country_modifier = DA_AC_vurodrmonir_shield } }
+	text = { localisation_key = heirs_case_where2_3 trigger = { has_country_modifier = DA_AC_vurodrmonir_voice } }
+	text = { localisation_key = heirs_case_where2_4 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { owns = 4284 } } }
+	text = { localisation_key = heirs_case_where2_5 trigger = { heirs_vault_rite = yes } }
+	text = { localisation_key = heirs_case_where2_6 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { 4284 = { has_great_project = { type = DA_Argrastun_Cathedral tier = 3 } } } } }
+	text = { localisation_key = heirs_case_where2_7 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } has_country_flag = DA_Wonder_Argrastun_Cathedral_in_use } }
+	text = { localisation_key = heirs_case_where2_8 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } }
+	text = { localisation_key = heirs_case_where2_9 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_words2_get
+	random = no
+	text = { localisation_key = heirs_case_words2_0 trigger = { NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } } }
+	text = { localisation_key = heirs_case_words2_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_words2_2 trigger = { has_country_modifier = DA_AC_vurodrmonir_bounty } }
+	text = { localisation_key = heirs_case_words2_3 trigger = { has_country_modifier = DA_AC_vurodrmonir_shield } }
+	text = { localisation_key = heirs_case_words2_4 trigger = { has_country_modifier = DA_AC_vurodrmonir_voice } }
+	text = { localisation_key = heirs_case_words2_5 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { owns = 4284 } } }
+	text = { localisation_key = heirs_case_words2_6 trigger = { heirs_vault_rite = yes } }
+	text = { localisation_key = heirs_case_words2_7 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } NOT = { 4284 = { has_great_project = { type = DA_Argrastun_Cathedral tier = 3 } } } } }
+	text = { localisation_key = heirs_case_words2_8 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } has_country_flag = DA_Wonder_Argrastun_Cathedral_in_use } }
+	text = { localisation_key = heirs_case_words2_9 trigger = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } }
+	text = { localisation_key = heirs_case_words2_10 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_entry2_tt_get
+	random = no
+	text = { localisation_key = heirs_case_entry2_tt_0 trigger = { NOT = { OR = { AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } owns = 4284 } AND = { heirs_vault_found_staff = yes OR = { owns = 4284 heirs_vault_charged = yes check_variable = { which = heirs_staff_recorded value = 1 } } } } } } }
+	text = { localisation_key = heirs_case_entry2_tt_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_entry2_tt_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_act2_get
+	random = no
+	text = { localisation_key = heirs_case_act2_0 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_act2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_pick3_tt_get
+	random = no
+	text = { localisation_key = heirs_case_pick3_tt_0 trigger = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } }
+	text = { localisation_key = heirs_case_pick3_tt_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_name3_get
+	random = no
+	text = { localisation_key = heirs_case_name3_0 trigger = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } }
+	text = { localisation_key = heirs_case_name3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_state3_get
+	random = no
+	text = { localisation_key = heirs_case_state3_0 trigger = { NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } } }
+	text = { localisation_key = heirs_case_state3_1 trigger = { has_country_flag = rune_cheese_activation has_country_modifier = heirs_fathers_rations } }
+	text = { localisation_key = heirs_case_state3_2 trigger = { has_country_flag = rune_cheese_activation } }
+	text = { localisation_key = heirs_case_state3_3 trigger = { has_country_modifier = artifact_owned_rune_cheese } }
+	text = { localisation_key = heirs_case_state3_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_title3_get
+	random = no
+	text = { localisation_key = heirs_case_title3_0 trigger = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } }
+	text = { localisation_key = heirs_case_title3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_where3_get
+	random = no
+	text = { localisation_key = heirs_case_where3_0 trigger = { NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } } }
+	text = { localisation_key = heirs_case_where3_1 trigger = { has_country_flag = rune_cheese_activation has_country_modifier = heirs_fathers_rations } }
+	text = { localisation_key = heirs_case_where3_2 trigger = { has_country_flag = rune_cheese_activation } }
+	text = { localisation_key = heirs_case_where3_3 trigger = { has_country_modifier = artifact_owned_rune_cheese } }
+	text = { localisation_key = heirs_case_where3_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_words3_get
+	random = no
+	text = { localisation_key = heirs_case_words3_0 trigger = { NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } } }
+	text = { localisation_key = heirs_case_words3_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_words3_2 trigger = { has_country_flag = rune_cheese_activation has_country_modifier = heirs_fathers_rations } }
+	text = { localisation_key = heirs_case_words3_3 trigger = { has_country_flag = rune_cheese_activation } }
+	text = { localisation_key = heirs_case_words3_4 trigger = { has_country_modifier = artifact_owned_rune_cheese } }
+	text = { localisation_key = heirs_case_words3_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_entry3_tt_get
+	random = no
+	text = { localisation_key = heirs_case_entry3_tt_0 trigger = { NOT = { OR = { AND = { has_country_flag = rune_cheese_activation } AND = { has_country_modifier = artifact_owned_rune_cheese } } } } }
+	text = { localisation_key = heirs_case_entry3_tt_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_entry3_tt_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_act3_get
+	random = no
+	text = { localisation_key = heirs_case_act3_0 trigger = { heirs_vault_cut = yes } }
+	text = { localisation_key = heirs_case_act3_1 trigger = { is_variable_equal = { which = heirs_leaf value = 1 } } }
+	text = { localisation_key = heirs_case_act3_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = heirs_case_sealed_writ_get
+	random = no
+	text = { localisation_key = heirs_case_sealed_writ_0 trigger = { is_variable_equal = { which = heirs_blade value = 8 } } }
+	text = { localisation_key = heirs_case_sealed_writ_1 trigger = { is_variable_equal = { which = heirs_blade value = 9 } } }
+	text = { localisation_key = heirs_case_sealed_writ_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f20_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f20_prose_0 trigger = { check_variable = { which = anbexp_orl_chains value = 1 } } }
+	text = { localisation_key = anbexp_arc_f20_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f20_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f20_0_words_0 trigger = { check_variable = { which = anbexp_orl_chains value = 1 } } }
+	text = { localisation_key = anbexp_arc_f20_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f20_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f20_1_words_0 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_1 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_2 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_3 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 5 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_4 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 7 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_5 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 8 } } }
+	text = { localisation_key = anbexp_arc_f20_1_words_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f20_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f20_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } AND = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } AND = { is_variable_equal = { which = anbexp_orl_chains value = 3 } } } } }
+	text = { localisation_key = anbexp_arc_f20_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f21_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f21_prose_0 trigger = { check_variable = { which = anbexp_vote_judgement value = 1 } } }
+	text = { localisation_key = anbexp_arc_f21_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f21_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f21_0_words_0 trigger = { check_variable = { which = anbexp_vote_judgement value = 1 } } }
+	text = { localisation_key = anbexp_arc_f21_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f21_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f21_1_words_0 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 1 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_1 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_2 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 3 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_3 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 4 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_4 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 9 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_5 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_6 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 7 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_7 trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } }
+	text = { localisation_key = anbexp_arc_f21_1_words_8 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f21_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f21_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_vote_judgement value = 1 } } AND = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } } AND = { is_variable_equal = { which = anbexp_vote_judgement value = 3 } } AND = { is_variable_equal = { which = anbexp_vote_judgement value = 4 } } AND = { is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f21_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f22_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f22_prose_0 trigger = { check_variable = { which = anbexp_metal_keys value = 1 } } }
+	text = { localisation_key = anbexp_arc_f22_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f22_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f22_0_words_0 trigger = { check_variable = { which = anbexp_metal_keys value = 1 } } }
+	text = { localisation_key = anbexp_arc_f22_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f22_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f22_1_words_0 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 1 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_1 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 2 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_2 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 3 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_3 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 4 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_4 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 6 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_5 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 9 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_6 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_7 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 7 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_8 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } }
+	text = { localisation_key = anbexp_arc_f22_1_words_9 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f22_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f22_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_metal_keys value = 1 } } AND = { is_variable_equal = { which = anbexp_metal_keys value = 2 } } AND = { is_variable_equal = { which = anbexp_metal_keys value = 3 } } AND = { is_variable_equal = { which = anbexp_metal_keys value = 4 } } AND = { is_variable_equal = { which = anbexp_metal_keys value = 6 } } AND = { is_variable_equal = { which = anbexp_metal_keys value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f22_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f23_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f23_prose_0 trigger = { OR = { AND = { check_variable = { which = anbexp_arc_settlement value = 1 } } AND = { has_country_flag = anbexp_sund_king } AND = { has_country_modifier = anbexp_sund_compact } AND = { has_country_modifier = anbexp_sund_peace } } } }
+	text = { localisation_key = anbexp_arc_f23_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f23_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f23_0_words_0 trigger = { OR = { AND = { check_variable = { which = anbexp_arc_settlement value = 1 } } AND = { has_country_flag = anbexp_sund_king } AND = { has_country_modifier = anbexp_sund_compact } AND = { has_country_modifier = anbexp_sund_peace } } } }
+	text = { localisation_key = anbexp_arc_f23_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f23_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f23_1_words_0 trigger = { has_country_flag = anbexp_sund_king } }
+	text = { localisation_key = anbexp_arc_f23_1_words_1 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 1 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_2 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 2 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_3 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 3 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_4 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 4 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_5 trigger = { has_country_modifier = anbexp_sund_compact } }
+	text = { localisation_key = anbexp_arc_f23_1_words_6 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 5 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_7 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 7 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_8 trigger = { is_variable_equal = { which = anbexp_arc_settlement value = 8 } } }
+	text = { localisation_key = anbexp_arc_f23_1_words_9 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f23_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f23_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_arc_settlement value = 1 } } AND = { is_variable_equal = { which = anbexp_arc_settlement value = 2 } } AND = { is_variable_equal = { which = anbexp_arc_settlement value = 3 } } AND = { is_variable_equal = { which = anbexp_arc_settlement value = 4 } } } } }
+	text = { localisation_key = anbexp_arc_f23_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f24_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f24_prose_0 trigger = { check_variable = { which = anbexp_metal_alloy value = 1 } } }
+	text = { localisation_key = anbexp_arc_f24_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f24_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f24_0_words_0 trigger = { check_variable = { which = anbexp_metal_alloy value = 1 } } }
+	text = { localisation_key = anbexp_arc_f24_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f24_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f24_1_words_0 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 1 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_1 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 2 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_2 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 3 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_3 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 5 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_4 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 7 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_5 trigger = { is_variable_equal = { which = anbexp_metal_alloy value = 8 } } }
+	text = { localisation_key = anbexp_arc_f24_1_words_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f24_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f24_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_metal_alloy value = 1 } } AND = { is_variable_equal = { which = anbexp_metal_alloy value = 2 } } AND = { is_variable_equal = { which = anbexp_metal_alloy value = 3 } } } } }
+	text = { localisation_key = anbexp_arc_f24_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f25_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f25_prose_0 trigger = { check_variable = { which = anbexp_jor_records value = 1 } } }
+	text = { localisation_key = anbexp_arc_f25_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f25_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f25_0_words_0 trigger = { check_variable = { which = anbexp_jor_records value = 1 } } }
+	text = { localisation_key = anbexp_arc_f25_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f25_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f25_1_words_0 trigger = { is_variable_equal = { which = anbexp_jor_records value = 1 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_1 trigger = { is_variable_equal = { which = anbexp_jor_records value = 2 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_2 trigger = { is_variable_equal = { which = anbexp_jor_records value = 3 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_3 trigger = { is_variable_equal = { which = anbexp_jor_records value = 4 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_4 trigger = { is_variable_equal = { which = anbexp_jor_records value = 9 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_5 trigger = { is_variable_equal = { which = anbexp_jor_records value = 5 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_6 trigger = { is_variable_equal = { which = anbexp_jor_records value = 7 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_7 trigger = { is_variable_equal = { which = anbexp_jor_records value = 8 } } }
+	text = { localisation_key = anbexp_arc_f25_1_words_8 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f25_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f25_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 1 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 2 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 3 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 4 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f25_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f30_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f30_status_0 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 3 } } }
+	text = { localisation_key = anbexp_arc_f30_status_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f30_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f30_prose_0 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 3 } } }
+	text = { localisation_key = anbexp_arc_f30_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f30_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f30_1_words_0 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 3 } } }
+	text = { localisation_key = anbexp_arc_f30_1_words_1 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 1 } } }
+	text = { localisation_key = anbexp_arc_f30_1_words_2 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 2 } } }
+	text = { localisation_key = anbexp_arc_f30_1_words_3 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 4 } } }
+	text = { localisation_key = anbexp_arc_f30_1_words_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f30_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f30_2_words_0 trigger = { is_variable_equal = { which = anbexp_metal_roll value = 3 } } }
+	text = { localisation_key = anbexp_arc_f30_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f31_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f31_status_0 trigger = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+	text = { localisation_key = anbexp_arc_f31_status_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f31_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f31_prose_0 trigger = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+	text = { localisation_key = anbexp_arc_f31_prose_1 trigger = { mission_completed = anbexp_vaz_message } }
+	text = { localisation_key = anbexp_arc_f31_prose_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f31_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f31_1_words_0 trigger = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+	text = { localisation_key = anbexp_arc_f31_1_words_1 trigger = { is_variable_equal = { which = anbexp_vaz_reply value = 1 } } }
+	text = { localisation_key = anbexp_arc_f31_1_words_2 trigger = { is_variable_equal = { which = anbexp_vaz_reply value = 2 } } }
+	text = { localisation_key = anbexp_arc_f31_1_words_3 trigger = { is_variable_equal = { which = anbexp_vaz_reply value = 3 } } }
+	text = { localisation_key = anbexp_arc_f31_1_words_4 trigger = { is_variable_equal = { which = anbexp_vaz_reply value = 4 } } }
+	text = { localisation_key = anbexp_arc_f31_1_words_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f31_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f31_2_words_0 trigger = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+	text = { localisation_key = anbexp_arc_f31_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f32_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f32_status_0 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } } }
+	text = { localisation_key = anbexp_arc_f32_status_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f32_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f32_prose_0 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } } }
+	text = { localisation_key = anbexp_arc_f32_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f32_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f32_1_words_0 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_1 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 1 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_2 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 2 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_3 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 3 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_4 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 4 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_5 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 6 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_6 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 9 } } }
+	text = { localisation_key = anbexp_arc_f32_1_words_7 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f32_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f32_2_words_0 trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } } }
+	text = { localisation_key = anbexp_arc_f32_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f33_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f33_status_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 1 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f33_status_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f33_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f33_prose_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 1 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f33_prose_1 trigger = { 2963 = { has_province_flag = anbexp_ended_without_find } } }
+	text = { localisation_key = anbexp_arc_f33_prose_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f33_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f33_1_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 1 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f33_1_words_1 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 3 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 4 } } } is_variable_equal = { which = anbexp_jor_stone value = 4 } } }
+	text = { localisation_key = anbexp_arc_f33_1_words_2 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 3 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 4 } } } is_variable_equal = { which = anbexp_jor_stone value = 3 } } }
+	text = { localisation_key = anbexp_arc_f33_1_words_3 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 3 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 4 } } } } }
+	text = { localisation_key = anbexp_arc_f33_1_words_4 trigger = { is_variable_equal = { which = anbexp_jor_records value = 2 } } }
+	text = { localisation_key = anbexp_arc_f33_1_words_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f33_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f33_2_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_jor_records value = 1 } } AND = { is_variable_equal = { which = anbexp_jor_records value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f33_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f9_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f9_status_0 trigger = { NOT = { owns = 4147 } } }
+	text = { localisation_key = anbexp_arc_f9_status_1 trigger = { 4147 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f9_status_2 trigger = { 4147 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f9_status_3 trigger = { 4147 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f9_status_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f9_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f9_prose_0 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 1 } } }
+	text = { localisation_key = anbexp_arc_f9_prose_1 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 2 } } }
+	text = { localisation_key = anbexp_arc_f9_prose_2 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 4 } } }
+	text = { localisation_key = anbexp_arc_f9_prose_3 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 3 } } }
+	text = { localisation_key = anbexp_arc_f9_prose_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f9_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f9_0_words_0 trigger = { OR = { AND = { has_country_flag = DA_can_build_ramsteel_forges } AND = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } } } } }
+	text = { localisation_key = anbexp_arc_f9_0_words_1 trigger = { mission_completed = anbexp_ram_plans } }
+	text = { localisation_key = anbexp_arc_f9_0_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f9_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f9_1_words_0 trigger = { mission_completed = anbexp_ram_heat OR = { AND = { has_country_flag = DA_Ramsteel_forges_built } AND = { owns = 4130 4130 = { has_great_project = { type = DA_Ramsteel_Forges tier = 1 } } } } } }
+	text = { localisation_key = anbexp_arc_f9_1_words_1 trigger = { mission_completed = anbexp_ram_heat } }
+	text = { localisation_key = anbexp_arc_f9_1_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f9_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f9_2_words_0 trigger = { mission_completed = anbexp_ram_charter } }
+	text = { localisation_key = anbexp_arc_f9_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f26_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f26_prose_0 trigger = { OR = { AND = { mission_completed = I01_disagreement } AND = { mission_completed = anbexp_ram_watch } } } }
+	text = { localisation_key = anbexp_arc_f26_prose_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f26_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f26_0_words_0 trigger = { mission_completed = anbexp_ram_watch } }
+	text = { localisation_key = anbexp_arc_f26_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f26_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f26_1_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_ram_ruling value = 1 } } AND = { mission_completed = I01_disagreement 4208 = { has_province_modifier = amldihr_side_with_krak } NOT = { 4147 = { has_province_modifier = amldihr_side_with_orlazam } } } } } }
+	text = { localisation_key = anbexp_arc_f26_1_words_1 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_ram_ruling value = 2 } } AND = { mission_completed = I01_disagreement 4147 = { has_province_modifier = amldihr_side_with_orlazam } NOT = { 4208 = { has_province_modifier = amldihr_side_with_krak } } } } } }
+	text = { localisation_key = anbexp_arc_f26_1_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f26_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f26_2_words_0 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 1 } } }
+	text = { localisation_key = anbexp_arc_f26_2_words_1 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 2 } } }
+	text = { localisation_key = anbexp_arc_f26_2_words_2 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 3 } } }
+	text = { localisation_key = anbexp_arc_f26_2_words_3 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 4 } } }
+	text = { localisation_key = anbexp_arc_f26_2_words_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_horn_story_get
+	random = no
+	text = { localisation_key = anbexp_arc_horn_story_0 trigger = { mission_completed = anbexp_ram_charter } }
+	text = { localisation_key = anbexp_arc_horn_story_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_horn_lock_get
+	random = no
+	text = { localisation_key = anbexp_arc_horn_lock_0 trigger = { NOT = { mission_completed = anbexp_ram_charter } } }
+	text = { localisation_key = anbexp_arc_horn_lock_1 trigger = { has_country_modifier = anbexp_ram_call } }
+	text = { localisation_key = anbexp_arc_horn_lock_2 trigger = { NOT = { owns = 4147 } } }
+	text = { localisation_key = anbexp_arc_horn_lock_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f17_status_get
+	random = no
+	text = { localisation_key = anbexp_arc_f17_status_0 trigger = { NOT = { owns = 2931 } } }
+	text = { localisation_key = anbexp_arc_f17_status_1 trigger = { 2931 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_arc_f17_status_2 trigger = { 2931 = { has_province_modifier = anbexp_hold_watchful } } }
+	text = { localisation_key = anbexp_arc_f17_status_3 trigger = { 2931 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_arc_f17_status_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f17_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f17_prose_0 trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 1 } } }
+	text = { localisation_key = anbexp_arc_f17_prose_1 trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 2 } } }
+	text = { localisation_key = anbexp_arc_f17_prose_2 trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 3 } } }
+	text = { localisation_key = anbexp_arc_f17_prose_3 trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 4 } } }
+	text = { localisation_key = anbexp_arc_f17_prose_4 trigger = { has_country_flag = DA_EN_service_called } }
+	text = { localisation_key = anbexp_arc_f17_prose_5 trigger = { has_country_flag = DA_EN_service_runs } }
+	text = { localisation_key = anbexp_arc_f17_prose_6 trigger = { mission_completed = anbexp_rail_whistle } }
+	text = { localisation_key = anbexp_arc_f17_prose_7 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f17_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f17_0_words_0 trigger = { NOT = { owns = 2931 } } }
+	text = { localisation_key = anbexp_arc_f17_0_words_1 trigger = { DA_RW_tier_1 = yes } }
+	text = { localisation_key = anbexp_arc_f17_0_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f17_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f17_1_words_0 trigger = { is_variable_equal = { which = anbexp_rail_arrival value = 1 } } }
+	text = { localisation_key = anbexp_arc_f17_1_words_1 trigger = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } }
+	text = { localisation_key = anbexp_arc_f17_1_words_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f17_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f17_2_words_0 trigger = { mission_completed = anbexp_rail_whistle } }
+	text = { localisation_key = anbexp_arc_f17_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f27_prose_get
+	random = no
+	text = { localisation_key = anbexp_arc_f27_prose_0 trigger = { is_variable_equal = { which = anbexp_rail_law value = 1 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_1 trigger = { is_variable_equal = { which = anbexp_rail_law value = 2 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_2 trigger = { is_variable_equal = { which = anbexp_rail_law value = 3 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_3 trigger = { is_variable_equal = { which = anbexp_rail_law value = 4 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_4 trigger = { is_variable_equal = { which = anbexp_rail_law value = 5 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_5 trigger = { is_variable_equal = { which = anbexp_rail_law value = 7 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_6 trigger = { is_variable_equal = { which = anbexp_rail_law value = 8 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_7 trigger = { is_variable_equal = { which = anbexp_rail_law value = 9 } } }
+	text = { localisation_key = anbexp_arc_f27_prose_8 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f27_0_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f27_0_words_0 trigger = { mission_completed = anbexp_rail_toll } }
+	text = { localisation_key = anbexp_arc_f27_0_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f27_1_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f27_1_words_0 trigger = { OR = { AND = { is_variable_equal = { which = anbexp_rail_law value = 1 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 2 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 3 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 4 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 9 } } } } }
+	text = { localisation_key = anbexp_arc_f27_1_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_f27_2_words_get
+	random = no
+	text = { localisation_key = anbexp_arc_f27_2_words_0 trigger = { mission_completed = anbexp_rail_ticket } }
+	text = { localisation_key = anbexp_arc_f27_2_words_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_wh_story_get
+	random = no
+	text = { localisation_key = anbexp_arc_wh_story_0 trigger = { mission_completed = anbexp_rail_whistle } }
+	text = { localisation_key = anbexp_arc_wh_story_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_arc_wh_lock_get
+	random = no
+	text = { localisation_key = anbexp_arc_wh_lock_0 trigger = { NOT = { mission_completed = anbexp_rail_whistle } } }
+	text = { localisation_key = anbexp_arc_wh_lock_1 trigger = { has_country_modifier = anbexp_rail_signal } }
+	text = { localisation_key = anbexp_arc_wh_lock_2 trigger = { NOT = { owns = 2931 } } }
+	text = { localisation_key = anbexp_arc_wh_lock_3 trigger = { NOT = { DA_RW_working_2 = yes } } }
+	text = { localisation_key = anbexp_arc_wh_lock_4 trigger = { always = yes } }
+}
+

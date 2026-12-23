@@ -1,0 +1,33 @@
+on_monthly_pulse = {
+    if = {
+        limit = { heirs_vault_realm = yes }
+        heirs_vault_record = yes
+        if = {
+            limit = { is_variable_equal = { which = heirs_blade value = 6 } NOT = { current_debate = heirs_measure_blade } }
+            heirs_vault_set_aside = yes
+        }
+        if = {
+            limit = { is_variable_equal = { which = heirs_blade value = 5 } }
+            if = { limit = { heirs_vault_council = yes } heirs_vault_table = yes }
+            else = { heirs_vault_set_aside = yes }
+        }
+    }
+}
+on_parliament_debate_failed = {
+    if = {
+        limit = {
+            is_variable_equal = { which = heirs_blade value = 6 }
+            OR = { current_debate = heirs_measure_blade has_active_debate = no }
+        }
+        if = {
+            limit = { heirs_vault_council = yes }
+            set_variable = { which = heirs_blade value = 8 }
+            heirs_vault_seal = yes
+            country_event = { id = heirs_vault.8 }
+        }
+        else = { heirs_vault_set_aside = yes }
+    }
+}
+on_parliament_debate_reset = {
+    if = { limit = { is_variable_equal = { which = heirs_blade value = 6 } } heirs_vault_set_aside = yes }
+}

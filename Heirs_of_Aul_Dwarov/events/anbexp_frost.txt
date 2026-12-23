@@ -1,0 +1,1956 @@
+namespace = anbexp_frost
+
+country_event = {
+	id = anbexp_frost.1
+	title = anbexp_frost.1.t
+	desc = anbexp_frost.1.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_law value = 10 } }
+	option = {
+		name = anbexp_frost.1.a
+		custom_tooltip = anbexp_frost_law1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_law value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_law1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_law value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.1.b
+		custom_tooltip = anbexp_frost_law2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_law value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_law2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_law value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.1.c
+		custom_tooltip = anbexp_frost_law3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_law value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_law3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_law value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.1.d
+		trigger = { anbexp_frost_table = yes }
+		custom_tooltip = anbexp_frost_ballot_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_law value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes anbexp_frost_table = yes }
+					anbexp_frost_vote_law = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_law value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.21
+	title = anbexp_frost.21.t
+	desc = anbexp_frost.21.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_frost_law value = 1 } NOT = { check_variable = { which = anbexp_frost_law value = 4 } } }
+	option = {
+		name = anbexp_frost.21.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.2
+	title = anbexp_frost.2.t
+	desc = anbexp_frost.2.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_future value = 10 } }
+	option = {
+		name = anbexp_frost.2.a
+		custom_tooltip = anbexp_frost_future1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_future value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_future1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_future value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.2.b
+		custom_tooltip = anbexp_frost_future2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_future value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_future2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_future value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.2.c
+		custom_tooltip = anbexp_frost_future3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_future value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					anbexp_frost_rule_future3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_future value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.2.d
+		trigger = { anbexp_frost_table = yes }
+		custom_tooltip = anbexp_frost_ballot_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_future value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes anbexp_frost_table = yes }
+					anbexp_frost_vote_future = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_future value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.22
+	title = anbexp_frost.22.t
+	desc = anbexp_frost.22.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_frost_future value = 1 } NOT = { check_variable = { which = anbexp_frost_future value = 4 } } }
+	option = {
+		name = anbexp_frost.22.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.3
+	title = anbexp_frost.3.t
+	desc = anbexp_frost.3.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_vale value = 10 } }
+	option = {
+		name = anbexp_frost.3.a
+		custom_tooltip = anbexp_frost_vale1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_vale value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 }
+					anbexp_frost_rule_vale1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_vale value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.3.b
+		custom_tooltip = anbexp_frost_vale2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_vale value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 }
+					anbexp_frost_rule_vale2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_vale value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.3.c
+		custom_tooltip = anbexp_frost_vale3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_vale value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 }
+					anbexp_frost_rule_vale3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_vale value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.3.d
+		trigger = { anbexp_frost_table = yes }
+		custom_tooltip = anbexp_frost_ballot_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_vale value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 anbexp_frost_table = yes }
+					anbexp_frost_vote_vale = yes
+				}
+				else = {
+					set_variable = { which = anbexp_frost_vale value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.23
+	title = anbexp_frost.23.t
+	desc = anbexp_frost.23.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_frost_vale value = 1 } NOT = { check_variable = { which = anbexp_frost_vale value = 4 } } }
+	option = {
+		name = anbexp_frost.23.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.4
+	title = anbexp_frost.4.t
+	desc = anbexp_frost.4.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_council value = 10 } }
+	option = {
+		name = anbexp_frost.4.a
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_council value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					set_variable = { which = anbexp_frost_council value = 1 }
+					4208 = { add_local_autonomy = 10 anbexp_hold_mood_up = yes }
+				}
+				else = {
+					set_variable = { which = anbexp_frost_council value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.4.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_council value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					set_variable = { which = anbexp_frost_council value = 2 }
+					if = { limit = { NOT = { AND = { mission_completed = anbexp_koz_chair anbexp_koz_safe = yes } } }
+						add_corruption = 1
+					}
+					add_adm_power = 50
+				}
+				else = {
+					set_variable = { which = anbexp_frost_council value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.4.c
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_council value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes }
+					set_variable = { which = anbexp_frost_council value = 3 }
+					add_mil_power = 50
+					4208 = { anbexp_hold_mood_down = yes }
+				}
+				else = {
+					set_variable = { which = anbexp_frost_council value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.11
+	title = anbexp_frost.11.t
+	desc = anbexp_frost.11.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+	option = {
+		name = anbexp_frost.11.a
+		trigger = { treasury = 100  }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 100  }
+					set_variable = { which = anbexp_frost_outfit1 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 1 }
+					set_variable = { which = anbexp_frost_months value = 6 }
+					add_treasury = -100
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit1 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.11.b
+		trigger = { treasury = 100 mission_completed = anbexp_frost_smiths }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 100 mission_completed = anbexp_frost_smiths }
+					set_variable = { which = anbexp_frost_outfit1 value = 2 }
+					set_variable = { which = anbexp_frost_trip value = 1 }
+					set_variable = { which = anbexp_frost_months value = 6 }
+					add_treasury = -100
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit1 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.11.c
+		trigger = { treasury = 100 DA_has_RF_3_or_higher = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 100 DA_has_RF_3_or_higher = yes }
+					set_variable = { which = anbexp_frost_outfit1 value = 3 }
+					set_variable = { which = anbexp_frost_trip value = 1 }
+					set_variable = { which = anbexp_frost_months value = 6 }
+					add_treasury = -100
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit1 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.11.d
+		trigger = { treasury = 100 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 100 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+					set_variable = { which = anbexp_frost_outfit1 value = 4 }
+					set_variable = { which = anbexp_frost_trip value = 1 }
+					set_variable = { which = anbexp_frost_months value = 6 }
+					add_treasury = -100
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit1 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.11.e
+		trigger = { anbexp_frost_credit = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } anbexp_frost_credit = yes }
+					set_variable = { which = anbexp_frost_outfit1 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 1 }
+					set_variable = { which = anbexp_frost_months value = 6 }
+					change_variable = { which = anbexp_khu_capital value = -100 }
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit1 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.11.f
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit1 value = 10 } }
+				set_variable = { which = anbexp_frost_outfit1 value = 11 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.16
+	title = anbexp_frost.16.t
+	desc = anbexp_frost.16.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_back value = 1 } }
+	option = {
+		name = anbexp_frost.16.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.12
+	title = anbexp_frost.12.t
+	desc = anbexp_frost.12.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+	option = {
+		name = anbexp_frost.12.a
+		trigger = { treasury = 200  }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 200  }
+					set_variable = { which = anbexp_frost_outfit2 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 2 }
+					set_variable = { which = anbexp_frost_months value = 9 }
+					add_treasury = -200
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit2 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.12.b
+		trigger = { treasury = 200 mission_completed = anbexp_frost_smiths }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 200 mission_completed = anbexp_frost_smiths }
+					set_variable = { which = anbexp_frost_outfit2 value = 2 }
+					set_variable = { which = anbexp_frost_trip value = 2 }
+					set_variable = { which = anbexp_frost_months value = 9 }
+					add_treasury = -200
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit2 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.12.c
+		trigger = { treasury = 200 DA_has_RF_3_or_higher = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 200 DA_has_RF_3_or_higher = yes }
+					set_variable = { which = anbexp_frost_outfit2 value = 3 }
+					set_variable = { which = anbexp_frost_trip value = 2 }
+					set_variable = { which = anbexp_frost_months value = 9 }
+					add_treasury = -200
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit2 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.12.d
+		trigger = { treasury = 200 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 200 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+					set_variable = { which = anbexp_frost_outfit2 value = 4 }
+					set_variable = { which = anbexp_frost_trip value = 2 }
+					set_variable = { which = anbexp_frost_months value = 9 }
+					add_treasury = -200
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit2 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.12.e
+		trigger = { anbexp_frost_credit = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } anbexp_frost_credit = yes }
+					set_variable = { which = anbexp_frost_outfit2 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 2 }
+					set_variable = { which = anbexp_frost_months value = 9 }
+					change_variable = { which = anbexp_khu_capital value = -100 }
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit2 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.12.f
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit2 value = 10 } }
+				set_variable = { which = anbexp_frost_outfit2 value = 11 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.17
+	title = anbexp_frost.17.t
+	desc = anbexp_frost.17.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_back value = 2 } }
+	option = {
+		name = anbexp_frost.17.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.13
+	title = anbexp_frost.13.t
+	desc = anbexp_frost.13.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+	option = {
+		name = anbexp_frost.13.a
+		trigger = { treasury = 300  }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 300  }
+					set_variable = { which = anbexp_frost_outfit3 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 3 }
+					set_variable = { which = anbexp_frost_months value = 12 }
+					add_treasury = -300
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit3 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.13.b
+		trigger = { treasury = 300 mission_completed = anbexp_frost_smiths }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 300 mission_completed = anbexp_frost_smiths }
+					set_variable = { which = anbexp_frost_outfit3 value = 2 }
+					set_variable = { which = anbexp_frost_trip value = 3 }
+					set_variable = { which = anbexp_frost_months value = 12 }
+					add_treasury = -300
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit3 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.13.c
+		trigger = { treasury = 300 DA_has_RF_3_or_higher = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 300 DA_has_RF_3_or_higher = yes }
+					set_variable = { which = anbexp_frost_outfit3 value = 3 }
+					set_variable = { which = anbexp_frost_trip value = 3 }
+					set_variable = { which = anbexp_frost_months value = 12 }
+					add_treasury = -300
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit3 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.13.d
+		trigger = { treasury = 300 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } treasury = 300 has_country_flag = merc_grim_legion_amldihr_submod_unlocked }
+					set_variable = { which = anbexp_frost_outfit3 value = 4 }
+					set_variable = { which = anbexp_frost_trip value = 3 }
+					set_variable = { which = anbexp_frost_months value = 12 }
+					add_treasury = -300
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit3 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.13.e
+		trigger = { anbexp_frost_credit = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				if = { limit = { anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } anbexp_frost_credit = yes }
+					set_variable = { which = anbexp_frost_outfit3 value = 1 }
+					set_variable = { which = anbexp_frost_trip value = 3 }
+					set_variable = { which = anbexp_frost_months value = 12 }
+					change_variable = { which = anbexp_khu_capital value = -100 }
+				}
+				else = {
+					set_variable = { which = anbexp_frost_outfit3 value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.13.f
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_frost_outfit3 value = 10 } }
+				set_variable = { which = anbexp_frost_outfit3 value = 11 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.18
+	title = anbexp_frost.18.t
+	desc = anbexp_frost.18.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_frost_back value = 3 } }
+	option = {
+		name = anbexp_frost.18.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.15
+	title = anbexp_frost.15.t
+	desc = anbexp_frost.15.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_frost_trip value = 1 } }
+	option = {
+		name = anbexp_frost.15.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.50
+	title = anbexp_frost.50.t
+	desc = anbexp_frost.50.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_frost_consult = yes }
+	option = {
+		name = anbexp_frost.50.a
+		hidden_effect = {
+			if = { limit = { anbexp_frost_consult = yes }
+				set_variable = { which = anbexp_frost_reading value = 1 }
+				add_country_modifier = { name = anbexp_frost_rest duration = 1825 }
+				DA_gain_adk_effect = { add = 2 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.50.b
+		hidden_effect = {
+			if = { limit = { anbexp_frost_consult = yes }
+				set_variable = { which = anbexp_frost_reading value = 2 }
+				add_country_modifier = { name = anbexp_frost_rest duration = 1825 }
+				add_country_modifier = { name = anbexp_frost_ward duration = 1825 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.50.c
+		hidden_effect = {
+			if = { limit = { anbexp_frost_consult = yes }
+				set_variable = { which = anbexp_frost_reading value = 3 }
+				add_country_modifier = { name = anbexp_frost_rest duration = 1825 }
+				change_variable = { which = krak_discount_spell value = 1 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_frost.50.d
+	}
+}
+
+country_event = {
+	id = anbexp_frost.19
+	title = anbexp_frost.19.t
+	desc = anbexp_frost.19.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } 4208 = { has_province_flag = DA_Krakdhumvror_exp3 } }
+	option = {
+		name = anbexp_frost.19.a
+	}
+}
+
+country_event = {
+	id = anbexp_frost.30
+	title = anbexp_frost.30.t
+	desc = anbexp_frost.30.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.30.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.61 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.30.b
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.62 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.30.c
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.63 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.30.d
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.64 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.30.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.65 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.30.f
+	}
+}
+
+country_event = {
+	id = anbexp_frost.61
+	title = anbexp_frost.61.t
+	desc = anbexp_frost.61.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.61.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.30 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.61.b
+		trigger = { ha_ice_cast_1 = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_1 = yes }
+				krak_apply_discount_charge = { school = evocation }
+				magical_tradition_cast_spell = { school = evocation level = 2 id = krak_default_1 war = yes }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.61.c
+	}
+}
+
+country_event = {
+	id = anbexp_frost.62
+	title = anbexp_frost.62.t
+	desc = anbexp_frost.62.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.62.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.30 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.62.b
+		trigger = { ha_ice_cast_2 = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_2 = yes }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 1 id = krak_default_2 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.62.c
+	}
+}
+
+country_event = {
+	id = anbexp_frost.63
+	title = anbexp_frost.63.t
+	desc = anbexp_frost.63.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.63.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.30 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.63.b
+		trigger = { ha_ice_cast_3 = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_3 = yes }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 1 id = krak_default_3 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.63.c
+	}
+}
+
+country_event = {
+	id = anbexp_frost.64
+	title = anbexp_frost.64.t
+	desc = anbexp_frost.64.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.64.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.30 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.64.b
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.31 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.64.c
+	}
+}
+
+country_event = {
+	id = anbexp_frost.65
+	title = anbexp_frost.65.t
+	desc = anbexp_frost.65.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.65.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.30 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.65.b
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.65.c
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.67 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.65.d
+	}
+}
+
+country_event = {
+	id = anbexp_frost.31
+	title = anbexp_frost.31.t
+	desc = anbexp_frost.31.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.31.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.64 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.31.b
+		trigger = { ha_ice_cast_4 = yes krak_icefield_northern_pass_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_northern_pass_available = yes }
+				set_variable = { which = anbexp_frost_target value = 1 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.31.c
+		trigger = { ha_ice_cast_4 = yes krak_icefield_west_dwarovar_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_west_dwarovar_available = yes }
+				set_variable = { which = anbexp_frost_target value = 2 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.31.d
+		trigger = { ha_ice_cast_4 = yes krak_icefield_serpentreach_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_serpentreach_available = yes }
+				set_variable = { which = anbexp_frost_target value = 3 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.31.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.32 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.31.f
+	}
+}
+
+country_event = {
+	id = anbexp_frost.32
+	title = anbexp_frost.32.t
+	desc = anbexp_frost.32.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.32.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.64 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.32.b
+		trigger = { ha_ice_cast_4 = yes krak_icefield_middle_dwarovar_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_middle_dwarovar_available = yes }
+				set_variable = { which = anbexp_frost_target value = 4 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.32.c
+		trigger = { ha_ice_cast_4 = yes krak_icefield_tree_of_stone_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_tree_of_stone_available = yes }
+				set_variable = { which = anbexp_frost_target value = 5 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.32.d
+		trigger = { ha_ice_cast_4 = yes krak_icefield_jade_mines_available = yes }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_4 = yes krak_icefield_jade_mines_available = yes }
+				set_variable = { which = anbexp_frost_target value = 6 }
+				krak_apply_discount_charge = { school = abjuration }
+				magical_tradition_cast_spell = { school = abjuration level = 2 id = krak_default_4 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.32.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.31 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.32.f
+	}
+}
+
+country_event = {
+	id = anbexp_frost.34
+	title = anbexp_frost.34.t
+	desc = anbexp_frost.34.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.34.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.34.b
+		trigger = { ha_ice_cast_5 = yes 4119 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4119 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 3 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.34.c
+		trigger = { ha_ice_cast_5 = yes 4147 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4147 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 32 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.34.d
+		trigger = { ha_ice_cast_5 = yes 4020 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4020 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 31 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.34.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.35 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.35
+	title = anbexp_frost.35.t
+	desc = anbexp_frost.35.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.35.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.35.b
+		trigger = { ha_ice_cast_5 = yes 4236 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4236 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 6 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.35.c
+		trigger = { ha_ice_cast_5 = yes 2868 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2868 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 4 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.35.d
+		trigger = { ha_ice_cast_5 = yes 4056 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4056 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 7 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.35.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.36 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.36
+	title = anbexp_frost.36.t
+	desc = anbexp_frost.36.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.36.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.36.b
+		trigger = { ha_ice_cast_5 = yes 2863 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2863 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 22 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.36.c
+		trigger = { ha_ice_cast_5 = yes 2931 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2931 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 5 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.36.d
+		trigger = { ha_ice_cast_5 = yes 2963 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2963 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 24 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.36.e
+	}
+}
+
+country_event = {
+	id = anbexp_frost.37
+	title = anbexp_frost.37.t
+	desc = anbexp_frost.37.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.37.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.37.b
+		trigger = { ha_ice_cast_5 = yes 4093 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4093 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 10 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.37.c
+		trigger = { ha_ice_cast_5 = yes 4238 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4238 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 27 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.37.d
+		trigger = { ha_ice_cast_5 = yes 4100 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4100 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 25 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.37.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.38 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.38
+	title = anbexp_frost.38.t
+	desc = anbexp_frost.38.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.38.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.38.b
+		trigger = { ha_ice_cast_5 = yes 2942 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2942 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 26 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.38.c
+		trigger = { ha_ice_cast_5 = yes 2973 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2973 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 9 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.38.d
+		trigger = { ha_ice_cast_5 = yes 4039 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4039 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 8 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.38.e
+	}
+}
+
+country_event = {
+	id = anbexp_frost.39
+	title = anbexp_frost.39.t
+	desc = anbexp_frost.39.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.39.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.39.b
+		trigger = { ha_ice_cast_5 = yes 4124 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4124 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 28 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.39.c
+		trigger = { ha_ice_cast_5 = yes 2914 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 2914 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 29 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.39.d
+		trigger = { ha_ice_cast_5 = yes 4078 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4078 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 13 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.39.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.40 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.40
+	title = anbexp_frost.40.t
+	desc = anbexp_frost.40.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.40.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.40.b
+		trigger = { ha_ice_cast_5 = yes 4217 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4217 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 11 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.40.c
+		trigger = { ha_ice_cast_5 = yes 4218 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4218 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 12 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.40.d
+	}
+}
+
+country_event = {
+	id = anbexp_frost.41
+	title = anbexp_frost.41.t
+	desc = anbexp_frost.41.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.41.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.41.b
+		trigger = { ha_ice_cast_5 = yes 4247 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4247 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 14 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.41.c
+		trigger = { ha_ice_cast_5 = yes 4284 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4284 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 15 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.41.d
+		trigger = { ha_ice_cast_5 = yes 4265 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4265 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 19 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.41.e
+		trigger = { ha_ice_cast_5 = yes 4266 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4266 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 20 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.41.f
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.42 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.42
+	title = anbexp_frost.42.t
+	desc = anbexp_frost.42.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.42.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.42.b
+		trigger = { ha_ice_cast_5 = yes 4350 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4350 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 16 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.42.c
+		trigger = { ha_ice_cast_5 = yes 4311 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4311 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 17 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.42.d
+		trigger = { ha_ice_cast_5 = yes 4313 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4313 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 18 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.42.e
+		trigger = { ha_ice_cast_5 = yes 4323 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4323 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 21 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.42.f
+	}
+}
+
+country_event = {
+	id = anbexp_frost.43
+	title = anbexp_frost.43.t
+	desc = anbexp_frost.43.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.43.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.43.b
+		trigger = { ha_ice_cast_5 = yes 62 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 62 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 1 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.43.c
+		trigger = { ha_ice_cast_5 = yes 526 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 526 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 2 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.43.d
+		trigger = { ha_ice_cast_5 = yes 4097 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 4097 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 23 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.43.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.44 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.44
+	title = anbexp_frost.44.t
+	desc = anbexp_frost.44.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.44.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.66 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.44.b
+		trigger = { ha_ice_cast_5 = yes 912 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 912 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 30 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.44.c
+		trigger = { ha_ice_cast_5 = yes 5424 = { ha_ice_valid_hold = yes } }
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_cast_5 = yes 5424 = { ha_ice_valid_hold = yes } }
+				set_variable = { which = anbexp_frost_target value = 33 }
+				krak_apply_discount_charge = { school = transmutation }
+				magical_tradition_cast_spell = { school = transmutation level = 3 id = krak_default_5 }
+				magical_tradition_on_spell_cast_effect = { group = krak }
+				set_variable = { which = anbexp_frost_target value = 0 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.44.d
+	}
+}
+
+country_event = {
+	id = anbexp_frost.66
+	title = anbexp_frost.66.t
+	desc = anbexp_frost.66.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.66.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.65 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.66.b
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.34 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.66.c
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.37 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.66.d
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.39 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.66.e
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.41 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.66.f
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.43 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_frost.67
+	title = anbexp_frost.67.t
+	desc = anbexp_frost.67.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no ha_ice_access = yes }
+	option = {
+		name = anbexp_frost.67.a
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_access = yes }
+				country_event = { id = anbexp_frost.65 }
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_frost.67.b
+	}
+}

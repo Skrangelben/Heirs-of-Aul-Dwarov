@@ -1,0 +1,34 @@
+h29_settle = {
+    change_culture = amber_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h29_late = {
+    kanzad_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h29_settle = yes
+    }
+}
+h29_return = {
+    kanzad_area = { limit = { owned_by = ROOT is_city = yes } h29_settle = yes }
+    if = { limit = { has_parliament = yes } 4247 = { set_seat_in_parliament = yes } }
+}
+h29_sync = {
+    if = { limit = { h29_safe = yes } h29_late = yes }
+}
+h29_offer = {
+    if = { limit = { h29_safe = yes h29_chosen = no NOT = { is_variable_equal = { which = h29_authority value = 1 } } } set_variable = { which = h29_authority value = 1 } country_event = { id = heirs_battery.10 } }
+}
+h29_postpone = {
+    if = { limit = { is_variable_equal = { which = h29_authority value = 1 } } set_variable = { which = h29_authority value = 4 } }
+}
+h29_choose_gate = {
+    if = { limit = { h29_can_choose = yes } set_variable = { which = h29_authority value = 2 } } else = { h29_postpone = yes }
+}
+h29_choose_escort = {
+    if = { limit = { h29_can_choose = yes } set_variable = { which = h29_authority value = 3 } } else = { h29_postpone = yes }
+}
+h29_award = {
+    if = { limit = { h29_proof_ready = yes } set_variable = { which = h29_passed value = 1 } if = { limit = { h29_gate = yes } add_country_modifier = { name = h29_watch_order duration = 5475 } country_event = { id = heirs_battery.11 } } else = { if = { limit = { h29_company = no } add_treasury = -100 } add_country_modifier = { name = h29_escort_order duration = 5475 } country_event = { id = heirs_battery.12 } } }
+}

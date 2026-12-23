@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_amld_record_personality_button"
+		texturefile = "gfx/interface/government_mechanics/ancestor_guidance/amld_record_personality_button.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_amld_pick_blessings_button"
+		texturefile = "gfx/interface/government_mechanics/ancestor_guidance/amld_pick_blessings_button.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_amld_emulate_greatness_button"
+		texturefile = "gfx/interface/government_mechanics/ancestor_guidance/amld_emulate_greatness_button.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+}

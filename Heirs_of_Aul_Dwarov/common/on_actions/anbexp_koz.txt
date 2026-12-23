@@ -1,0 +1,12 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { NOT = { owns = 4056 } anbexp_page_9_shown = yes }
+			anbexp_clear_pages = yes
+			swap_non_generic_missions = yes
+		}
+		if = { limit = { mission_completed = anbexp_koz_home }
+			anbexp_koz_sync = yes
+		}
+	}
+}
+

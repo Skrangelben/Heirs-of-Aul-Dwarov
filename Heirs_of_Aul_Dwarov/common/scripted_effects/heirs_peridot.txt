@@ -1,0 +1,37 @@
+h31_settle = {
+    change_culture = peridot_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h31_late = {
+    grozumdihr_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h31_settle = yes
+    }
+}
+h31_return = {
+    grozumdihr_area = { limit = { owned_by = ROOT is_city = yes } h31_settle = yes }
+    if = { limit = { has_parliament = yes } 4265 = { set_seat_in_parliament = yes } }
+}
+h31_visit = {
+    if = { limit = { h31_old_case = yes } set_variable = { which = h31_by_deputy value = 1 } } else = { set_variable = { which = h31_by_deputy value = 0 } } country_event = { id = heirs_peridot.20 }
+}
+h31_offer = {
+    if = { limit = { h31_safe = yes h31_paid = no h31_chosen = no NOT = { is_variable_equal = { which = h31_authority value = 1 } } } set_variable = { which = h31_authority value = 1 } country_event = { id = heirs_peridot.15 } }
+}
+h31_postpone = {
+    if = { limit = { is_variable_equal = { which = h31_authority value = 1 } } set_variable = { which = h31_authority value = 4 } }
+}
+h31_choose_gate = {
+    if = { limit = { h31_sign = yes } set_variable = { which = h31_authority value = 2 } } else = { h31_postpone = yes }
+}
+h31_choose_court = {
+    if = { limit = { h31_sign = yes } set_variable = { which = h31_authority value = 3 } } else = { h31_postpone = yes }
+}
+h31_sync = {
+    if = { limit = { h31_safe = yes } h31_late = yes if = { limit = { h31_paid = yes } 4265 = { if = { limit = { h31_town = yes } if = { limit = { NOT = { has_province_modifier = h31_welcome } } add_province_modifier = { name = h31_welcome duration = -1 } } } else = { if = { limit = { has_province_modifier = h31_welcome } remove_province_modifier = h31_welcome } } } } } else = { 4265 = { if = { limit = { has_province_modifier = h31_welcome } remove_province_modifier = h31_welcome } } }
+}
+h31_award = {
+    if = { limit = { h31_ready = yes } set_variable = { which = h31_awarded value = 1 } if = { limit = { h31_gate = yes } add_country_modifier = { name = h31_office duration = 5475 } } else = { add_country_modifier = { name = h31_travellers duration = 5475 } } h31_sync = yes country_event = { id = heirs_peridot.16 } }
+}

@@ -1,0 +1,35 @@
+# ANBEXP 0.6.6 (2026-12-20): hooks taken from Hold of Amldihr. HoA keeps these two blocks inside its copy of the base file
+# common/scripted_effects/01_scripted_effects_for_on_actions.txt (on_province_owner_change_government_effect, which the base
+# calls from on_province_owner_change). Scope: the province; FROM = the previous owner.
+# A food province gained by a country with the reform Advanced Use of Water gets the reform's bonus; one lost loses it.
+on_province_owner_change = {
+	if = {
+		limit = {
+			has_province_modifier = amld_food_bonus_prod
+			FROM = { has_government_attribute = extra_food_production }
+			NOT = { owner = { has_government_attribute = extra_food_production } }
+		}
+		remove_province_modifier = amld_food_bonus_prod
+	}
+	if = {
+		limit = {
+			NOT = { has_province_modifier = amld_food_bonus_prod }
+			owner = { has_government_attribute = extra_food_production }
+			NOT = { FROM = { has_government_attribute = extra_food_production } }
+			or = {
+				trade_goods = grain
+				trade_goods = wine
+				trade_goods = livestock
+				trade_goods = fungi
+				trade_goods = serpentbloom
+			}
+		}
+		hidden_effect = {
+			add_province_modifier = { 
+				name = amld_food_bonus_prod
+				duration = -1
+				hidden = yes
+			}
+		}
+	}
+}

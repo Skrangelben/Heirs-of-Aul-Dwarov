@@ -1,0 +1,164 @@
+krak_apply_discount_charge = {
+	if = {
+		limit = { check_variable = { which = krak_discount_spell value = 1 } NOT = { has_magical_tradition_mana_discount = { school = $school$ discount = free } } }
+		custom_tooltip = krak_discount_charge_used_tt
+		hidden_effect = {
+			change_variable = { which = krak_discount_spell value = -1 }
+			set_country_flag = $school$_spell_free_next_cast
+		}
+	}
+}
+
+magical_tradition_on_krak_spell_cast_effect = {}
+clr_krak_spell_lists = {
+	if = {
+		limit = { has_any_custom_spell_list_in_group = { group = krak } }
+		clr_custom_spell_list = { group = krak subgroup = default }
+	}
+}
+
+evocation_2_krak_default_1_effect = {
+	if = {
+		limit = { has_country_flag = icecraft_equipment_upgrade estate_influence = { estate = estate_mages influence = 66 } }
+		add_country_modifier = { name = krak_icecraft_equipment_6 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { has_country_flag = icecraft_equipment_upgrade estate_influence = { estate = estate_mages influence = 33 } }
+		add_country_modifier = { name = krak_icecraft_equipment_5 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { has_country_flag = icecraft_equipment_upgrade }
+		add_country_modifier = { name = krak_icecraft_equipment_4 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { estate_influence = { estate = estate_mages influence = 66 } }
+		add_country_modifier = { name = krak_icecraft_equipment_3 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { estate_influence = { estate = estate_mages influence = 33 } }
+		add_country_modifier = { name = krak_icecraft_equipment_2 duration = 3650 }
+	}
+
+	else = {
+		add_country_modifier = { name = krak_icecraft_equipment_1 duration = 3650 }
+	}
+}
+
+transmutation_1_krak_default_2_effect = {
+	if = {
+		limit = { estate_influence = { estate = estate_mages influence = 66 } }
+		every_owned_province = {
+			limit = { is_core = ROOT province_with_mineable_goods = yes }
+			remove_province_modifier = krak_icecraft_drills_1
+			remove_province_modifier = krak_icecraft_drills_2
+			remove_province_modifier = krak_icecraft_drills_3
+			add_province_modifier = { name = krak_icecraft_drills_3 duration = 3650 }
+		}
+	}
+
+	else_if = {
+		limit = { estate_influence = { estate = estate_mages influence = 33 } }
+		every_owned_province = {
+			limit = { is_core = ROOT province_with_mineable_goods = yes }
+			remove_province_modifier = krak_icecraft_drills_1
+			remove_province_modifier = krak_icecraft_drills_2
+			remove_province_modifier = krak_icecraft_drills_3
+			add_province_modifier = { name = krak_icecraft_drills_2 duration = 3650 }
+		}
+	}
+
+	else = {
+		every_owned_province = {
+			limit = { is_core = ROOT province_with_mineable_goods = yes }
+			remove_province_modifier = krak_icecraft_drills_1
+			remove_province_modifier = krak_icecraft_drills_2
+			remove_province_modifier = krak_icecraft_drills_3
+			add_province_modifier = { name = krak_icecraft_drills_1 duration = 3650 }
+		}
+	}
+}
+
+transmutation_1_krak_default_3_effect = {
+	remove_country_modifier = krak_frozengems_4
+	remove_country_modifier = krak_frozengems_5
+	remove_country_modifier = krak_frozengems_6
+	if = {
+		limit = { has_country_flag = icecraft_gems_upgrade estate_influence = { estate = estate_mages influence = 66 } }
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_3 duration = 3650 }
+		}
+		add_country_modifier = { name = krak_frozengems_6 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { has_country_flag = icecraft_gems_upgrade estate_influence = { estate = estate_mages influence = 33 } }
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_2 duration = 3650 }
+		}
+		add_country_modifier = { name = krak_frozengems_5 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { has_country_flag = icecraft_gems_upgrade }
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_1 duration = 3650 }
+		}
+		add_country_modifier = { name = krak_frozengems_4 duration = 3650 }
+	}
+
+	else_if = {
+		limit = { estate_influence = { estate = estate_mages influence = 66 } }
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_3 duration = 3650 }
+		}
+	}
+
+	else_if = {
+		limit = { estate_influence = { estate = estate_mages influence = 33 } }
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_2 duration = 3650 }
+		}
+	}
+
+	else = {
+		every_owned_province = {
+			limit = { is_core = ROOT trade_goods = gems }
+			remove_province_modifier = krak_frozengems_1
+			remove_province_modifier = krak_frozengems_2
+			remove_province_modifier = krak_frozengems_3
+			add_province_modifier = { name = krak_frozengems_1 duration = 3650 }
+		}
+	}
+}
+
+abjuration_2_krak_default_4_effect = {
+	abjuration_2_anbexp_frost_fields_effect = yes
+}
+
+transmutation_3_krak_default_5_effect = {
+	transmutation_3_anbexp_frost_steel_effect = yes
+}

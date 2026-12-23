@@ -1,0 +1,2 @@
+h29_watch_order = { defensiveness = 0.10 fort_maintenance_modifier = -0.10 }
+h29_escort_order = { reinforce_speed = 0.10 reinforce_cost_modifier = -0.10 }

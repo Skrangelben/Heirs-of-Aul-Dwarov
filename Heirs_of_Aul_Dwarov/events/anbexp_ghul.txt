@@ -1,0 +1,375 @@
+namespace = anbexp_ghul
+
+country_event = {
+	id = anbexp_ghul.1
+	title = anbexp_ghul.1.t
+	desc = anbexp_ghul.1.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 1 } }
+	hidden = yes
+	immediate = {
+		set_variable = { which = anbexp_ghul_stage value = 2 }
+		anbexp_ghul_land = yes
+	}
+	option = {
+		name = anbexp_ghul.1.a
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.2
+	title = anbexp_ghul.2.t
+	desc = anbexp_ghul.2.d
+	picture = USA_EXPLORERS_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 3 } }
+	option = {
+		name = anbexp_ghul.2.a
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 3 } anbexp_water_sound = yes  }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_stage value = 4 }
+			}
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 3 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_stage value = 2 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.3
+	title = anbexp_ghul.3.t
+	desc = anbexp_ghul.3.d
+	picture = ARTWORK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 6 } }
+	option = {
+		name = anbexp_ghul.3.a
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } anbexp_water_sound = yes  }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_stage value = 7 }
+			}
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_stage value = 12 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.3.b
+		trigger = { NOT = { owns = 3046 } treasury = 50 3046 = { owner = { NOT = { war_with = ROOT } } } }
+		custom_tooltip = anbexp_ghul_gift_tt
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } anbexp_water_sound = yes NOT = { owns = 3046 } treasury = 50 3046 = { owner = { NOT = { war_with = ROOT } } } }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_stage value = 7 }
+				add_treasury = -50
+				3046 = { owner = { add_opinion = { who = ROOT modifier = anbexp_ghul_tools } } }
+			}
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_stage value = 12 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.3.c
+		trigger = { anbexp_ghul_claim = yes }
+		custom_tooltip = anbexp_ghul_writ_tt
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } anbexp_water_sound = yes anbexp_ghul_claim = yes }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_stage value = 7 }
+				3046 = { add_claim = ROOT }
+			}
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 6 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_stage value = 12 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.4
+	title = anbexp_ghul.4.t
+	desc = anbexp_ghul.4.d
+	picture = ARTWORK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+	option = {
+		name = anbexp_ghul.4.a
+		trigger = { anbexp_ghul_shield = yes }
+		custom_tooltip = anbexp_ghul_shield_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				if = { limit = { anbexp_ghul_ready = yes anbexp_ghul_shield = yes }
+					anbexp_ghul_do_shield = yes
+				}
+				else = {
+					anbexp_ghul_retry = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.4.b
+		trigger = { anbexp_ghul_restore = yes }
+		custom_tooltip = anbexp_ghul_free_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				if = { limit = { anbexp_ghul_ready = yes anbexp_ghul_restore = yes }
+					anbexp_ghul_do_charter = yes
+				}
+				else = {
+					anbexp_ghul_retry = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.4.e
+		trigger = { NOT = { anbexp_ghul_restore = yes } anbexp_ghul_charter = yes }
+		custom_tooltip = anbexp_ghul_treaty_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				if = { limit = { anbexp_ghul_ready = yes NOT = { anbexp_ghul_restore = yes } anbexp_ghul_charter = yes }
+					anbexp_ghul_do_charter = yes
+				}
+				else = {
+					anbexp_ghul_retry = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.4.c
+		trigger = { anbexp_ghul_crown = yes }
+		custom_tooltip = anbexp_ghul_crown_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				if = { limit = { anbexp_ghul_ready = yes anbexp_ghul_crown = yes }
+					anbexp_ghul_do_crown = yes
+				}
+				else = {
+					anbexp_ghul_retry = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.4.g
+		trigger = { anbexp_ghul_table = yes }
+		custom_tooltip = anbexp_ghul_table_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				if = { limit = { anbexp_ghul_ready = yes anbexp_ghul_table = yes }
+					anbexp_ghul_divide = yes
+				}
+				else = {
+					anbexp_ghul_retry = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.4.f
+		custom_tooltip = anbexp_ghul_later_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
+				set_variable = { which = anbexp_ghul_stage value = 10 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.5
+	title = anbexp_ghul.5.t
+	desc = anbexp_ghul.5.d
+	picture = ARTWORK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_law value = 1 } is_variable_equal = { which = anbexp_ghul_referred value = 1 } }
+	option = {
+		name = anbexp_ghul.5.a
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.6
+	title = anbexp_ghul.6.t
+	desc = anbexp_ghul.6.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_roots value = 1 } check_variable = { which = anbexp_ghul_law value = 1 } }
+	hidden = yes
+	immediate = {
+		set_variable = { which = anbexp_ghul_roots value = 2 }
+		if = { limit = { anbexp_water_sound = yes }
+			set_variable = { which = anbexp_ghul_roots value = 3 }
+			country_event = { id = anbexp_ghul.7 }
+		}
+	}
+	option = {
+		name = anbexp_ghul.6.a
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.7
+	title = anbexp_ghul.7.t
+	desc = anbexp_ghul.7.d
+	picture = ARTWORK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
+	option = {
+		name = anbexp_ghul.7.a
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } anbexp_water_sound = yes  }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_roots value = 4 }
+			}
+			2963 = { add_province_modifier = { name = anbexp_ghul_wood duration = 3650 } }
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_roots value = 2 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.7.b
+		trigger = { OR = { anbexp_ghul_live_shield = yes AND = { anbexp_ghul_live_charter = yes OR = { is_variable_equal = { which = anbexp_ghul_law value = 5 } 3046 = { owned_by = I34 } } } } }
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } anbexp_water_sound = yes OR = { anbexp_ghul_live_shield = yes AND = { anbexp_ghul_live_charter = yes OR = { is_variable_equal = { which = anbexp_ghul_law value = 5 } 3046 = { owned_by = I34 } } } } }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_roots value = 5 }
+			}
+			I34 = { add_opinion = { who = ROOT modifier = anbexp_ghul_voices } }
+			add_prestige = 5
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_roots value = 2 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.7.c
+		trigger = { adm_power = 25 }
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } anbexp_water_sound = yes adm_power = 25 }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_roots value = 6 }
+			}
+			add_adm_power = -25
+			2963 = { add_province_modifier = { name = anbexp_ghul_runes duration = 3650 } }
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_roots value = 2 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.7.g
+		if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } anbexp_water_sound = yes  }
+			hidden_effect = {
+				set_variable = { which = anbexp_ghul_roots value = 7 }
+			}
+			random_list = {
+				50 = { add_prestige = 5 }
+				50 = { 2963 = { add_province_modifier = { name = anbexp_ghul_bitter duration = 1095 } } }
+			}
+		}
+		else = {
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
+				hidden_effect = {
+					set_variable = { which = anbexp_ghul_roots value = 2 }
+				}
+				custom_tooltip = anbexp_ghul_wait_tt
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.8
+	title = anbexp_ghul.8.t
+	desc = anbexp_ghul.8.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_stage value = 1 } }
+	option = {
+		name = anbexp_ghul.8.a
+		trigger = { anbexp_ghul_resume = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_ghul_resume = yes }
+				set_variable = { which = anbexp_ghul_stage value = 9 }
+				country_event = { id = anbexp_ghul.4 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.8.b
+		trigger = { anbexp_ghul_renew = yes }
+		custom_tooltip = anbexp_ghul_renew_tt
+		hidden_effect = {
+			if = { limit = { anbexp_ghul_renew = yes }
+				3046 = { owner = { add_opinion = { who = ROOT modifier = anbexp_ghul_compact } } }
+				set_variable = { which = anbexp_ghul_law value = 4 }
+				anbexp_water_refresh = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_ghul.8.c
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.9
+	title = anbexp_ghul.9.t
+	desc = anbexp_ghul.9.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 10 } }
+	option = {
+		name = anbexp_ghul.9.a
+	}
+}
+
+country_event = {
+	id = anbexp_ghul.10
+	title = anbexp_ghul.10.t
+	desc = anbexp_ghul.10.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_law value = 1 } }
+	option = {
+		name = anbexp_ghul.10.a
+	}
+}
+

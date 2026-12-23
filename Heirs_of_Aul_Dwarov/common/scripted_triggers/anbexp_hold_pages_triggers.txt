@@ -1,0 +1,18 @@
+# ANBEXP 0.7.26 (2026-12-20): country scope. The Astral Terror has broken out and has not ended (steps 11 to 19).
+anbexp_vaz_crisis_running = {
+	check_variable = { which = anbexp_vaz_step value = 11 }
+	NOT = { check_variable = { which = anbexp_vaz_step value = 20 } }
+}
+
+# ANBEXP 0.7.26: country scope. Something of the hold pages is waiting for the monthly check.
+anbexp_hold_pages_pending = {
+	OR = {
+		AND = {
+			check_variable = { which = anbexp_vaz_step value = 1 }
+			NOT = { check_variable = { which = anbexp_vaz_step value = 22 } }
+		}
+		is_variable_equal = { which = anbexp_jor_gold value = 6 }
+		is_variable_equal = { which = anbexp_jor_stone value = 6 }
+		is_variable_equal = { which = anbexp_orl_chains value = 6 }
+	}
+}

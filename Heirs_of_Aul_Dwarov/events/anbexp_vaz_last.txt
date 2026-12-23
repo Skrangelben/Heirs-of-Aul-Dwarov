@@ -1,0 +1,162 @@
+# 0.7.28: only the paid mission opens this country ledger. No AKT exploration callbacks.
+# 2 ready (may be abroad), 11..14 report out, 30/365 timer outstanding, 99 finished.
+namespace = anbexp_vaz_last
+
+province_event = {
+    id = anbexp_vaz_last.10
+    title = anbexp_vaz_last_expedition_title
+    desc = anbexp_vaz_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { province_id = 4020 owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_vaz_last_expedition NOT = { check_variable = { which = anbexp_vaz_last_phase value = 1 } } } }
+            owner = { set_variable = { which = anbexp_vaz_last_phase value = 2 } country_event = { id = anbexp_vaz_last.20 } }
+        }
+    }
+    option = { name = anbexp_vaz_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_vaz_last.30
+    title = anbexp_vaz_last_expedition_title
+    desc = anbexp_vaz_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { is_variable_equal = { which = anbexp_vaz_last_phase value = 30 } }
+            set_variable = { which = anbexp_vaz_last_phase value = 2 }
+            country_event = { id = anbexp_vaz_last.20 }
+        }
+    }
+    option = { name = anbexp_vaz_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_vaz_last.365
+    title = anbexp_vaz_last_expedition_title
+    desc = anbexp_vaz_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { is_variable_equal = { which = anbexp_vaz_last_phase value = 365 } }
+            set_variable = { which = anbexp_vaz_last_phase value = 2 }
+            country_event = { id = anbexp_vaz_last.20 }
+        }
+    }
+    option = { name = anbexp_vaz_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_vaz_last.20
+    title = anbexp_vaz_last_expedition_title
+    desc = anbexp_vaz_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 4020 is_variable_equal = { which = anbexp_vaz_last_phase value = 2 } }
+            if = {
+                limit = { 4020 = { NOT = { has_province_flag = DA_dur_vaz_blueprints_found } } }
+                set_variable = { which = anbexp_vaz_last_phase value = 11 }
+                country_event = { id = anbexp_vaz_last.1 }
+            }
+            else_if = {
+                limit = { 4020 = { NOT = { has_province_flag = DA_Setzunkhupa_guest_found } } }
+                if = {
+                    limit = { ai = no culture_group = dwarven 4020 = { has_great_project = { type = The_Sky_Hold tier = 3 } } }
+                    set_variable = { which = anbexp_vaz_last_phase value = 12 }
+                    country_event = { id = anbexp_vaz_last.2 }
+                }
+                else = {
+                    set_variable = { which = anbexp_vaz_last_phase value = 365 }
+                    country_event = { id = anbexp_vaz_last.365 days = 365 }
+                }
+            }
+            else = { set_variable = { which = anbexp_vaz_last_phase value = 99 } }
+        }
+    }
+    option = { name = anbexp_vaz_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_vaz_last.1
+	title = "DA_ADK_explore.105.t"
+	desc = "DA_ADK_explore.105.d"
+	picture = DA_research_dwarven_eventPicture
+    is_triggered_only = yes
+    goto = 4020
+    option = {
+		name = "DA_ADK_explore.105.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_vaz_last_phase value = 11 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 4020 }
+                if = {
+                    limit = { 4020 = { NOT = { has_province_flag = DA_dur_vaz_blueprints_found } } }
+                    hidden_effect = { set_variable = { which = anbexp_vaz_last_phase value = 99 } 4020 = { set_province_flag = DA_dur_vaz_blueprints_found } }
+                    4020 = {
+                        custom_tooltip = DA_Dwarovar_Wonder_found_tt
+                        custom_tooltip = DA_ADK_explore.105.tooltip
+                        owner = {
+                        	add_adk_effect = { add = 6 }
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_vaz_last_phase value = 30 }
+                    country_event = { id = anbexp_vaz_last.30 days = 30 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_vaz_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}
+
+country_event = {
+    id = anbexp_vaz_last.2
+	title = "DA_ADK_explore.107.t"
+	desc = "DA_ADK_explore.107.d"
+	picture = MAGE_MOON_eventPicture
+    is_triggered_only = yes
+    goto = 4020
+    option = {
+		name = "DA_ADK_explore.107.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_vaz_last_phase value = 12 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 4020 ai = no culture_group = dwarven 4020 = { has_great_project = { type = The_Sky_Hold tier = 3 } } }
+                if = {
+                    limit = { 4020 = { NOT = { has_province_flag = DA_Setzunkhupa_guest_found } } }
+                    hidden_effect = { set_variable = { which = anbexp_vaz_last_phase value = 99 } 4020 = { set_province_flag = DA_Setzunkhupa_guest_found } }
+                    4020 = {
+                        custom_tooltip = DA_ADK_explore.107.tooltip
+                        hidden_effect = {
+                        	owner = { country_event = { id = DA_Dur_Vazhatun_event.40 days = 5 } }		# the first audience
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_vaz_last_phase value = 99 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_guest_return_tt
+                hidden_effect = { set_variable = { which = anbexp_vaz_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}

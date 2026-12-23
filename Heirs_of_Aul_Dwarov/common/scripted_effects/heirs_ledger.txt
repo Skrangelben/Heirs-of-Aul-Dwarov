@@ -1,0 +1,645 @@
+hl_refresh = {
+    export_to_variable = { which = hl_cash value = treasury }
+    set_variable = { which = hl_after which = hl_cash }
+    if = { limit = { check_variable = { which = hl_erift value = 1 } } change_variable = { which = hl_after value = 475 } } else = { change_variable = { which = hl_after value = 500 } }
+    set_variable = { which = hl_nextpower which = anbexp_khu_power }
+    change_variable = { which = hl_nextpower value = 5 }
+    if = { limit = { check_variable = { which = hl_nextpower value = 101 } } set_variable = { which = hl_nextpower value = 100 } }
+    set_variable = { which = hl_total value = 0 }
+    set_variable = { which = hl_count value = 0 }
+    set_variable = { which = hl_working value = 0 }
+    set_variable = { which = hl_idle value = 0 }
+    set_variable = { which = hl_debt which = hl_balance }
+    change_variable = { which = hl_debt which = h34_debt }
+    if = { limit = { check_variable = { which = anbexp_khu_royal_term value = 1 } } change_variable = { which = hl_debt value = 220 } }
+    set_variable = { which = hl_rate value = 12 }
+    if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } } set_variable = { which = hl_rate value = 6 } }
+    if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } } set_variable = { which = hl_rate value = 18 } }
+    if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } } change_variable = { which = hl_rate value = 3 } }
+    set_variable = { which = hl_slot1 value = 0 }
+    set_variable = { which = hl_when1 value = 13 }
+    set_variable = { which = hl_slot2 value = 0 }
+    set_variable = { which = hl_when2 value = 13 }
+    set_variable = { which = hl_slot3 value = 0 }
+    set_variable = { which = hl_when3 value = 13 }
+    if = { limit = { check_variable = { which = anbexp_khu_work4236 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle1 = yes } set_variable = { which = hl_idle value = 1 } }
+    if = { limit = { hl_live1 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work4236 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 1 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 1 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 1 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work2868 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle2 = yes } set_variable = { which = hl_idle value = 2 } }
+    if = { limit = { hl_live2 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work2868 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 2 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 2 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 2 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work4020 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle3 = yes } set_variable = { which = hl_idle value = 3 } }
+    if = { limit = { hl_live3 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work4020 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 3 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 3 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 3 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work2963 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle4 = yes } set_variable = { which = hl_idle value = 4 } }
+    if = { limit = { hl_live4 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work2963 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 4 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 4 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 4 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work4147 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle5 = yes } set_variable = { which = hl_idle value = 5 } }
+    if = { limit = { hl_live5 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work4147 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 5 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 5 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 5 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work2931 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle6 = yes } set_variable = { which = hl_idle value = 6 } }
+    if = { limit = { hl_live6 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work2931 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 6 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 6 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 6 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work4056 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle7 = yes } set_variable = { which = hl_idle value = 7 } }
+    if = { limit = { hl_live7 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work4056 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 7 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 7 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 7 } set_variable = { which = hl_when3 which = hl_wait } } }
+    if = { limit = { check_variable = { which = anbexp_khu_work2863 value = 1 } } change_variable = { which = hl_count value = 1 } }
+    if = { limit = { is_variable_equal = { which = hl_idle value = 0 } hl_idle8 = yes } set_variable = { which = hl_idle value = 8 } }
+    if = { limit = { hl_live8 = yes } change_variable = { which = hl_working value = 1 } change_variable = { which = hl_total which = hl_rate } set_variable = { which = hl_wait value = 49 } subtract_variable = { which = hl_wait which = anbexp_khu_work2863 } if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when1 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 which = hl_slot1 } set_variable = { which = hl_when2 which = hl_when1 } set_variable = { which = hl_slot1 value = 8 } set_variable = { which = hl_when1 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when2 } } } } set_variable = { which = hl_slot3 which = hl_slot2 } set_variable = { which = hl_when3 which = hl_when2 } set_variable = { which = hl_slot2 value = 8 } set_variable = { which = hl_when2 which = hl_wait } }
+    else_if = { limit = { NOT = { AND = { check_variable = { which = hl_wait which = hl_when3 } } } } set_variable = { which = hl_slot3 value = 8 } set_variable = { which = hl_when3 which = hl_wait } } }
+    hl_nnet = yes
+}
+
+hl_enter = {
+    set_variable = { which = hl_npencil value = 0 } set_variable = { which = hl_nquill value = 0 }
+    hl_nmail = yes hl_ewrite = yes if = { limit = { check_variable = { which = hl_nreply value = 1 } } hl_ehouse = yes }
+    set_variable = { which = anbexp_arc_page value = 0 }
+    set_variable = { which = h12_view value = -39 }
+    set_variable = { which = hl_work value = 1 }
+    if = { limit = { check_variable = { which = hl_nfile value = 1 } } set_variable = { which = hl_branch value = 6 } } else = { set_variable = { which = hl_branch value = 8 } }
+    set_variable = { which = hl_foreign value = 1 }
+    set_variable = { which = hl_interest value = 4 }
+    set_variable = { which = hl_policy which = anbexp_khu_policy }
+    set_variable = { which = hl_page value = 1 } set_variable = { which = hl_review value = 0 } hl_refresh = yes
+}
+
+hl_dismiss = {
+    set_variable = { which = h12_view value = 0 }
+    set_variable = { which = hl_page value = 0 }
+    set_variable = { which = hl_review value = 0 }
+}
+
+hl_review = {
+    if = { limit = { check_variable = { which = hl_erift value = 1 } } set_variable = { which = hl_equote value = 1 } } else = { set_variable = { which = hl_equote value = 0 } }
+    if = { limit = { hl_credit = yes } if = { limit = { AND = { check_variable = { which = anbexp_khu_trust value = 75 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 101 } } } } } set_variable = { which = hl_review value = 525 } }
+    else_if = { limit = { AND = { check_variable = { which = anbexp_khu_trust value = 50 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 75 } } } } } set_variable = { which = hl_review value = 550 } }
+    else_if = { limit = { AND = { check_variable = { which = anbexp_khu_trust value = 31 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 50 } } } } } set_variable = { which = hl_review value = 600 } } }
+}
+
+hl_sign = {
+    if = { limit = { hl_credit = yes hl_evalid = yes } if = { limit = { is_variable_equal = { which = hl_review value = 525 } AND = { check_variable = { which = anbexp_khu_trust value = 75 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 101 } } } } } set_variable = { which = hl_balance value = 525 } set_variable = { which = hl_remaining value = 60 } if = { limit = { check_variable = { which = hl_erift value = 1 } } add_treasury = 475 } else = { add_treasury = 500 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes }
+    else_if = { limit = { is_variable_equal = { which = hl_review value = 550 } AND = { check_variable = { which = anbexp_khu_trust value = 50 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 75 } } } } } set_variable = { which = hl_balance value = 550 } set_variable = { which = hl_remaining value = 60 } if = { limit = { check_variable = { which = hl_erift value = 1 } } add_treasury = 475 } else = { add_treasury = 500 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes }
+    else_if = { limit = { is_variable_equal = { which = hl_review value = 600 } AND = { check_variable = { which = anbexp_khu_trust value = 31 } NOT = { AND = { check_variable = { which = anbexp_khu_trust value = 50 } } } } } set_variable = { which = hl_balance value = 600 } set_variable = { which = hl_remaining value = 60 } if = { limit = { check_variable = { which = hl_erift value = 1 } } add_treasury = 475 } else = { add_treasury = 500 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes } }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_repay = {
+    if = { limit = { hl_pay = yes } if = { limit = { is_variable_equal = { which = hl_balance value = 525 } } add_treasury = -525 }
+    else_if = { limit = { is_variable_equal = { which = hl_balance value = 550 } } add_treasury = -550 }
+    else_if = { limit = { is_variable_equal = { which = hl_balance value = 600 } } add_treasury = -600 } set_variable = { which = hl_balance value = 0 } set_variable = { which = hl_remaining value = 0 } change_variable = { which = hl_repaid value = 1 } hl_earrears = yes }
+    set_variable = { which = hl_review value = 0 }
+}
+
+hl_tick = {
+    hl_nmail = yes
+    if = { limit = { check_variable = { which = hl_balance value = 1 } check_variable = { which = hl_remaining value = 1 } } change_variable = { which = hl_remaining value = -1 } if = { limit = { is_variable_equal = { which = hl_remaining value = 0 } } hl_repay = yes } }
+    hl_ewatch = yes
+    if = { limit = { hl_window = yes } hl_refresh = yes }
+}
+
+hl_do_deposit = {
+    if = { limit = { hl_can_deposit = yes } add_treasury = -100 change_variable = { which = anbexp_khu_capital value = 100 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_endow = {
+    if = { limit = { hl_can_endow = yes } add_treasury = -300 change_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_withdraw = {
+    if = { limit = { hl_can_withdraw = yes } change_variable = { which = anbexp_khu_capital value = -100 } add_treasury = 100 anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_audit = {
+    if = { limit = { hl_can_audit = yes } add_adm_power = -50 add_country_modifier = { name = anbexp_khu_review duration = 365 } change_variable = { which = anbexp_khu_trust value = 8 } anbexp_khu_bounds = yes change_variable = { which = anbexp_khu_power value = -8 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_advance = {
+    if = { limit = { hl_can_advance = yes } change_variable = { which = anbexp_khu_capital value = -300 } add_treasury = 300 set_variable = { which = anbexp_khu_advance value = 1 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_survey = {
+    if = { limit = { hl_can_survey = yes } change_variable = { which = anbexp_khu_capital value = -100 } set_variable = { which = anbexp_khu_trip value = 1 } set_variable = { which = anbexp_khu_wait value = 6 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_sponsor = {
+    if = { limit = { hl_can_sponsor = yes } change_variable = { which = anbexp_khu_capital value = -100 } if = { limit = { exists = B17 B17 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } B17 = { add_treasury = 100 } B17 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } } else_if = { limit = { exists = H68 H68 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H68 = { add_treasury = 100 } H68 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } } else_if = { limit = { exists = H69 H69 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H69 = { add_treasury = 100 } H69 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } } else_if = { limit = { exists = H70 H70 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H70 = { add_treasury = 100 } H70 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } } set_variable = { which = anbexp_khu_trip value = 2 } set_variable = { which = anbexp_khu_wait value = 12 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund1 = {
+    if = { limit = { hl_can_fund1 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work4236 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund2 = {
+    if = { limit = { hl_can_fund2 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work2868 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund3 = {
+    if = { limit = { hl_can_fund3 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work4020 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund4 = {
+    if = { limit = { hl_can_fund4 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work2963 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund5 = {
+    if = { limit = { hl_can_fund5 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work4147 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund6 = {
+    if = { limit = { hl_can_fund6 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work2931 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund7 = {
+    if = { limit = { hl_can_fund7 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work4056 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_fund8 = {
+    if = { limit = { hl_can_fund8 = yes } change_variable = { which = anbexp_khu_capital value = -300 } set_variable = { which = anbexp_khu_work2863 value = 1 } change_variable = { which = anbexp_khu_power value = 4 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_policy1 = {
+    if = { limit = { hl_can_policy1 = yes } set_variable = { which = anbexp_khu_policy value = 1 } add_country_modifier = { name = anbexp_khu_lock duration = 365 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_policy2 = {
+    if = { limit = { hl_can_policy2 = yes } set_variable = { which = anbexp_khu_policy value = 2 } add_country_modifier = { name = anbexp_khu_lock duration = 365 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_policy3 = {
+    if = { limit = { hl_can_policy3 = yes } set_variable = { which = anbexp_khu_policy value = 3 } add_country_modifier = { name = anbexp_khu_lock duration = 365 } anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer1_2 = {
+    if = { limit = { hl_can_offer1_2 = yes } change_variable = { which = anbexp_khu_capital value = -100 } Z36 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateZ36 value = 2 } set_variable = { which = anbexp_khu_leftZ36 value = 60 } set_variable = { which = anbexp_khu_dueZ36 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer1_4 = {
+    if = { limit = { hl_can_offer1_4 = yes } change_variable = { which = anbexp_khu_capital value = -100 } Z36 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateZ36 value = 4 } set_variable = { which = anbexp_khu_leftZ36 value = 60 } set_variable = { which = anbexp_khu_dueZ36 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer1_6 = {
+    if = { limit = { hl_can_offer1_6 = yes } change_variable = { which = anbexp_khu_capital value = -100 } Z36 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateZ36 value = 6 } set_variable = { which = anbexp_khu_leftZ36 value = 60 } set_variable = { which = anbexp_khu_dueZ36 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer2_2 = {
+    if = { limit = { hl_can_offer2_2 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A73 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA73 value = 2 } set_variable = { which = anbexp_khu_leftA73 value = 60 } set_variable = { which = anbexp_khu_dueA73 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer2_4 = {
+    if = { limit = { hl_can_offer2_4 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A73 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA73 value = 4 } set_variable = { which = anbexp_khu_leftA73 value = 60 } set_variable = { which = anbexp_khu_dueA73 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer2_6 = {
+    if = { limit = { hl_can_offer2_6 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A73 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA73 value = 6 } set_variable = { which = anbexp_khu_leftA73 value = 60 } set_variable = { which = anbexp_khu_dueA73 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer3_2 = {
+    if = { limit = { hl_can_offer3_2 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A20 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA20 value = 2 } set_variable = { which = anbexp_khu_leftA20 value = 60 } set_variable = { which = anbexp_khu_dueA20 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer3_4 = {
+    if = { limit = { hl_can_offer3_4 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A20 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA20 value = 4 } set_variable = { which = anbexp_khu_leftA20 value = 60 } set_variable = { which = anbexp_khu_dueA20 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_do_offer3_6 = {
+    if = { limit = { hl_can_offer3_6 = yes } change_variable = { which = anbexp_khu_capital value = -100 } A20 = { add_treasury = 100 } set_variable = { which = anbexp_khu_rateA20 value = 6 } set_variable = { which = anbexp_khu_leftA20 value = 60 } set_variable = { which = anbexp_khu_dueA20 value = 0 } change_variable = { which = anbexp_khu_terms value = 1 } A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } } change_variable = { which = anbexp_khu_power value = 2 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    set_variable = { which = hl_review value = 0 }
+    hl_refresh = yes
+}
+
+hl_settle_bank = {
+    		if = { limit = { mission_completed = anbexp_khu_bank }
+			if = { limit = { anbexp_khu_open = yes }
+				anbexp_khu_months = yes
+				if = { limit = { check_variable = { which = anbexp_khu_trip value = 1 } }
+					change_variable = { which = anbexp_khu_wait value = -1 }
+					if = { limit = { NOT = { check_variable = { which = anbexp_khu_wait value = 1 } } }
+						if = { limit = { is_variable_equal = { which = anbexp_khu_trip value = 1 } }
+							set_variable = { which = anbexp_khu_surveyed value = 1 }
+							DA_gain_adk_effect = { add = 2 }
+							country_event = { id = anbexp_khu.67 }
+						}
+						else = {
+							random_list = { 75 = { change_variable = { which = anbexp_khu_capital value = 140 } country_event = { id = anbexp_khu.68 } } 25 = { country_event = { id = anbexp_khu.69 } } }
+						}
+						set_variable = { which = anbexp_khu_trip value = 0 }
+					}
+				}
+				if = { limit = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } NOT = { check_variable = { which = anbexp_khu_dueZ36 value = 1 } } }
+					change_variable = { which = anbexp_khu_leftZ36 value = -1 }
+					if = { limit = { OR = { NOT = { check_variable = { which = anbexp_khu_leftZ36 value = 1 } } NOT = { exists = Z36 } Z36 = { is_bankrupt = yes } } }
+						if = { limit = { is_variable_equal = { which = anbexp_khu_rateZ36 value = 2 } exists = Z36 Z36 = { is_bankrupt = no treasury = 110 } }
+							Z36 = { add_treasury = -110 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 10
+							set_variable = { which = anbexp_khu_rateZ36 value = 0 }
+							set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+							set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateZ36 value = 4 } exists = Z36 Z36 = { is_bankrupt = no treasury = 120 } }
+							Z36 = { add_treasury = -120 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 20
+							set_variable = { which = anbexp_khu_rateZ36 value = 0 }
+							set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+							set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateZ36 value = 6 } exists = Z36 Z36 = { is_bankrupt = no treasury = 130 } }
+							Z36 = { add_treasury = -130 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 30
+							set_variable = { which = anbexp_khu_rateZ36 value = 0 }
+							set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+							set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else = {
+							set_variable = { which = anbexp_khu_dueZ36 value = 1 }
+							set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+							country_event = { id = anbexp_khu.80 }
+						}
+					}
+				}
+				if = { limit = { check_variable = { which = anbexp_khu_rateA73 value = 1 } NOT = { check_variable = { which = anbexp_khu_dueA73 value = 1 } } }
+					change_variable = { which = anbexp_khu_leftA73 value = -1 }
+					if = { limit = { OR = { NOT = { check_variable = { which = anbexp_khu_leftA73 value = 1 } } NOT = { exists = A73 } A73 = { is_bankrupt = yes } } }
+						if = { limit = { is_variable_equal = { which = anbexp_khu_rateA73 value = 2 } exists = A73 A73 = { is_bankrupt = no treasury = 110 } }
+							A73 = { add_treasury = -110 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 10
+							set_variable = { which = anbexp_khu_rateA73 value = 0 }
+							set_variable = { which = anbexp_khu_leftA73 value = 0 }
+							set_variable = { which = anbexp_khu_dueA73 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateA73 value = 4 } exists = A73 A73 = { is_bankrupt = no treasury = 120 } }
+							A73 = { add_treasury = -120 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 20
+							set_variable = { which = anbexp_khu_rateA73 value = 0 }
+							set_variable = { which = anbexp_khu_leftA73 value = 0 }
+							set_variable = { which = anbexp_khu_dueA73 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateA73 value = 6 } exists = A73 A73 = { is_bankrupt = no treasury = 130 } }
+							A73 = { add_treasury = -130 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 30
+							set_variable = { which = anbexp_khu_rateA73 value = 0 }
+							set_variable = { which = anbexp_khu_leftA73 value = 0 }
+							set_variable = { which = anbexp_khu_dueA73 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else = {
+							set_variable = { which = anbexp_khu_dueA73 value = 1 }
+							set_variable = { which = anbexp_khu_leftA73 value = 0 }
+							country_event = { id = anbexp_khu.81 }
+						}
+					}
+				}
+				if = { limit = { check_variable = { which = anbexp_khu_rateA20 value = 1 } NOT = { check_variable = { which = anbexp_khu_dueA20 value = 1 } } }
+					change_variable = { which = anbexp_khu_leftA20 value = -1 }
+					if = { limit = { OR = { NOT = { check_variable = { which = anbexp_khu_leftA20 value = 1 } } NOT = { exists = A20 } A20 = { is_bankrupt = yes } } }
+						if = { limit = { is_variable_equal = { which = anbexp_khu_rateA20 value = 2 } exists = A20 A20 = { is_bankrupt = no treasury = 110 } }
+							A20 = { add_treasury = -110 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 10
+							set_variable = { which = anbexp_khu_rateA20 value = 0 }
+							set_variable = { which = anbexp_khu_leftA20 value = 0 }
+							set_variable = { which = anbexp_khu_dueA20 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateA20 value = 4 } exists = A20 A20 = { is_bankrupt = no treasury = 120 } }
+							A20 = { add_treasury = -120 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 20
+							set_variable = { which = anbexp_khu_rateA20 value = 0 }
+							set_variable = { which = anbexp_khu_leftA20 value = 0 }
+							set_variable = { which = anbexp_khu_dueA20 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else_if = { limit = { is_variable_equal = { which = anbexp_khu_rateA20 value = 6 } exists = A20 A20 = { is_bankrupt = no treasury = 130 } }
+							A20 = { add_treasury = -130 }
+							change_variable = { which = anbexp_khu_capital value = 100 }
+							add_treasury = 30
+							set_variable = { which = anbexp_khu_rateA20 value = 0 }
+							set_variable = { which = anbexp_khu_leftA20 value = 0 }
+							set_variable = { which = anbexp_khu_dueA20 value = 0 }
+							change_variable = { which = anbexp_khu_trust value = 2 }
+							anbexp_khu_bounds = yes
+						}
+						else = {
+							set_variable = { which = anbexp_khu_dueA20 value = 1 }
+							set_variable = { which = anbexp_khu_leftA20 value = 0 }
+							country_event = { id = anbexp_khu.82 }
+						}
+					}
+				}
+				if = { limit = { check_variable = { which = anbexp_khu_royal_term value = 1 } }
+					change_variable = { which = anbexp_khu_royal_term value = -1 }
+					if = { limit = { NOT = { check_variable = { which = anbexp_khu_royal_term value = 1 } } }
+						if = { limit = { treasury = 220 }
+							add_treasury = -220
+							change_variable = { which = anbexp_khu_capital value = 220 }
+							country_event = { id = anbexp_khu.95 }
+						}
+						else = {
+							change_variable = { which = anbexp_khu_trust value = -30 }
+							anbexp_khu_bounds = yes
+							change_variable = { which = anbexp_khu_power value = 15 }
+							anbexp_khu_bounds = yes
+							add_prestige = -10
+							country_event = { id = anbexp_khu.96 }
+						}
+					}
+				}
+				if = { limit = { NOT = { check_variable = { which = anbexp_khu_case_seat value = 1 } } check_variable = { which = anbexp_khu_power value = 40 } NOT = { check_variable = { which = anbexp_khu_hearing value = 1 } } }
+					set_variable = { which = anbexp_khu_hearing value = 1 }
+					set_variable = { which = anbexp_khu_case_seat value = 1 }
+					country_event = { id = anbexp_khu.90 }
+				}
+				if = { limit = { NOT = { check_variable = { which = anbexp_khu_case_bribe value = 1 } } check_variable = { which = anbexp_khu_power value = 55 } NOT = { check_variable = { which = anbexp_khu_hearing value = 1 } } }
+					set_variable = { which = anbexp_khu_hearing value = 1 }
+					set_variable = { which = anbexp_khu_case_bribe value = 1 }
+					country_event = { id = anbexp_khu.92 }
+				}
+				if = { limit = { NOT = { check_variable = { which = anbexp_khu_case_giant value = 1 } } check_variable = { which = anbexp_khu_power value = 75 } NOT = { check_variable = { which = anbexp_khu_hearing value = 1 } } }
+					set_variable = { which = anbexp_khu_hearing value = 1 }
+					set_variable = { which = anbexp_khu_case_giant value = 1 }
+					country_event = { id = anbexp_khu.93 }
+				}
+				if = { limit = { NOT = { check_variable = { which = anbexp_khu_case_panic value = 1 } } NOT = { check_variable = { which = anbexp_khu_trust value = 31 } } NOT = { check_variable = { which = anbexp_khu_hearing value = 1 } } }
+					set_variable = { which = anbexp_khu_hearing value = 1 }
+					set_variable = { which = anbexp_khu_case_panic value = 1 }
+					country_event = { id = anbexp_khu.94 }
+				}
+			}
+			anbexp_khu_sync = yes
+		}
+}
+
+hl_nfirst = {
+    if = { limit = { hl_etime = yes NOT = { AND = { check_variable = { which = hl_nletter value = 1 } } } } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_nletter value = 2 } } else = { if = { limit = { has_country_flag = hoardcurse_happened } set_variable = { which = hl_nletter value = 3 } } else = { set_variable = { which = hl_nletter value = 1 } } } if = { limit = { is_year = 1700 } set_variable = { which = hl_nkin value = 1 } } if = { limit = { mission_completed = anbexp_khu_will } set_variable = { which = hl_nwill value = 1 } } }
+}
+
+hl_nmail = {
+    if = { limit = { NOT = { AND = { hl_etime = yes } } OR = { is_variable_equal = { which = hl_page value = 11 } check_variable = { which = hl_page value = 13 } } } set_variable = { which = hl_page value = 6 } set_variable = { which = hl_review value = 0 } }
+    if = { limit = { mission_completed = anbexp_khu_bank } if = { limit = { NOT = { AND = { check_variable = { which = hl_nletter value = 1 } } } } hl_nfirst = yes } if = { limit = { NOT = { AND = { check_variable = { which = hl_nfile value = 1 } } } hl_live6 = yes } set_variable = { which = hl_nfile value = 1 } } }
+}
+
+hl_nnet = {
+    set_variable = { which = hl_ncost which = hl_rate }
+    change_variable = { which = hl_ncost which = hl_rate }
+    change_variable = { which = hl_ncost which = hl_rate }
+    set_variable = { which = hl_nnext value = 0 }
+    if = { limit = { check_variable = { which = anbexp_khu_work2931 value = 37 } } set_variable = { which = hl_nnext value = 49 } subtract_variable = { which = hl_nnext which = anbexp_khu_work2931 } }
+    if = { limit = { check_variable = { which = hl_nleft value = 1 } hl_live6 = yes } subtract_variable = { which = hl_total which = hl_rate } }
+}
+
+hl_nseal1 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 9 } hl_nsign1 = yes } set_variable = { which = hl_nplan value = 1 } set_variable = { which = hl_nleft value = 3 } set_variable = { which = hl_nseen value = 1 } set_variable = { which = hl_npencil value = 0 } change_variable = { which = anbexp_khu_power value = 8 } anbexp_khu_bounds = yes anbexp_khu_sync = yes set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nseal2 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 9 } hl_nsign2 = yes } set_variable = { which = hl_nplan value = 2 } set_variable = { which = hl_nleft value = 1 } set_variable = { which = hl_nseen value = 1 } set_variable = { which = hl_npencil value = 0 } add_dip_power = -20 change_variable = { which = anbexp_khu_power value = 3 } anbexp_khu_bounds = yes anbexp_khu_sync = yes set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nseal3 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 9 } hl_nsign3 = yes } set_variable = { which = hl_nplan value = 3 } set_variable = { which = hl_nleft value = 0 } set_variable = { which = hl_nseen value = 1 } set_variable = { which = hl_npencil value = 0 } change_variable = { which = anbexp_khu_trust value = -3 } anbexp_khu_bounds = yes anbexp_khu_sync = yes set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nsend1 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 11 } hl_nanswer1 = yes } set_variable = { which = hl_nreply value = 1 } set_variable = { which = hl_nquill value = 0 } set_variable = { which = hl_nread value = 1 } if = { limit = { check_variable = { which = hl_nkin value = 1 } } change_variable = { which = hl_nhouse value = 10 } } else = { change_variable = { which = hl_nregard value = 10 } } add_dip_power = -10 hl_ewrite = yes hl_ehouse = yes hl_refresh = yes }
+}
+
+hl_nsend2 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 11 } hl_nanswer2 = yes } set_variable = { which = hl_nreply value = 2 } set_variable = { which = hl_nquill value = 0 } set_variable = { which = hl_nread value = 1 } if = { limit = { check_variable = { which = hl_nkin value = 1 } } change_variable = { which = hl_nhouse value = 3 } } else = { change_variable = { which = hl_nregard value = 3 } } hl_ewrite = yes hl_ehouse = yes hl_refresh = yes }
+}
+
+hl_nsend3 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 11 } hl_nanswer3 = yes } set_variable = { which = hl_nreply value = 3 } set_variable = { which = hl_nquill value = 0 } set_variable = { which = hl_nread value = 1 } if = { limit = { check_variable = { which = hl_nkin value = 1 } } change_variable = { which = hl_nhouse value = -5 } } else = { change_variable = { which = hl_nregard value = -5 } } change_variable = { which = anbexp_khu_trust value = 3 } anbexp_khu_bounds = yes hl_ewrite = yes hl_ehouse = yes hl_refresh = yes }
+}
+
+hl_nprotect1 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 10 } hl_nchoose1 = yes } set_variable = { which = hl_ntarget which = h16_slot1 } set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nprotect2 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 10 } hl_nchoose2 = yes } set_variable = { which = hl_ntarget which = h16_slot2 } set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nprotect3 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 10 } hl_nchoose3 = yes } set_variable = { which = hl_ntarget which = h16_slot3 } set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nprotect4 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 10 } hl_nchoose4 = yes } set_variable = { which = hl_ntarget which = h16_slot4 } set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_nprotect5 = {
+    if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 10 } hl_nchoose5 = yes } set_variable = { which = hl_ntarget which = h16_slot5 } set_variable = { which = hl_page value = 4 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_eweigh = {
+    if = { limit = { check_variable = { which = hl_nregard value = 101 } } set_variable = { which = hl_nregard value = 100 } }
+    if = { limit = { NOT = { AND = { check_variable = { which = hl_nregard value = -100 } } } } set_variable = { which = hl_nregard value = -100 } }
+    if = { limit = { check_variable = { which = hl_nhouse value = 101 } } set_variable = { which = hl_nhouse value = 100 } }
+    if = { limit = { NOT = { AND = { check_variable = { which = hl_nhouse value = -100 } } } } set_variable = { which = hl_nhouse value = -100 } }
+    set_variable = { which = hl_erift value = 0 }
+    if = { limit = { NOT = { AND = { OR = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } check_variable = { which = hl_nhouse value = -19 } } AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } check_variable = { which = hl_nregard value = -19 } } } } } } set_variable = { which = hl_erift value = 2 } } else = { if = { limit = { NOT = { AND = { OR = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } check_variable = { which = hl_nhouse value = 0 } } AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } check_variable = { which = hl_nregard value = 0 } } } } } } set_variable = { which = hl_erift value = 1 } } }
+}
+
+hl_ehouse = {
+    if = { limit = { mission_completed = anbexp_khu_bank check_variable = { which = hl_nreply value = 1 } } if = { limit = { is_variable_equal = { which = hl_evow value = 2 } NOT = { AND = { has_ruler_flag = hl_erin_match has_consort = yes has_consort_flag = hl_erin } } } set_variable = { which = hl_evow value = 3 } } if = { limit = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } NOT = { AND = { is_variable_equal = { which = hl_evow value = 2 } } } OR = { is_year = 1700 is_variable_equal = { which = hl_evow value = 3 } } } if = { limit = { is_variable_equal = { which = hl_evow value = 1 } } if = { limit = { has_heir_flag = hl_erin_match } clr_heir_flag = hl_erin_match } set_variable = { which = hl_evow value = 6 } } set_variable = { which = hl_eretired value = 1 } set_variable = { which = hl_nhouse which = hl_nregard } } if = { limit = { is_variable_equal = { which = hl_evow value = 1 } } if = { limit = { has_ruler_flag = hl_erin_match } if = { limit = { hl_ewedding = yes } define_consort = { name = "Erin" dynasty = "Asra" culture = agate_dwarf religion = regent_court birth_date = 1469.6.12 female = yes adm = 5 dip = 6 mil = 3 } if = { limit = { has_consort = yes } set_consort_flag = hl_erin set_variable = { which = hl_evow value = 2 } change_variable = { which = anbexp_khu_trust value = 15 } change_variable = { which = anbexp_khu_power value = 15 } anbexp_khu_bounds = yes } else = { set_variable = { which = hl_evow value = 6 } } } else = { set_variable = { which = hl_evow value = 6 } } } else = { if = { limit = { NOT = { AND = { has_heir = yes has_heir_flag = hl_erin_match } } } set_variable = { which = hl_evow value = 6 } } } } if = { limit = { hl_eunion = yes NOT = { AND = { has_country_modifier = hl_hammer_agate } } } add_country_modifier = { name = hl_hammer_agate duration = -1 } } if = { limit = { has_country_modifier = hl_hammer_agate NOT = { AND = { hl_eunion = yes } } } remove_country_modifier = hl_hammer_agate } }
+}
+
+hl_earrears = {
+    if = { limit = { check_variable = { which = hl_nreply value = 1 } } if = { limit = { OR = { AND = { check_variable = { which = hl_balance value = 1 } is_variable_equal = { which = hl_remaining value = 0 } } AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } } } if = { limit = { NOT = { AND = { check_variable = { which = hl_earrears value = 1 } } } } set_variable = { which = hl_earrears value = 1 } change_variable = { which = hl_edefaults value = 1 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -15 } } else = { change_variable = { which = hl_nregard value = -15 } } hl_eweigh = yes } } else = { set_variable = { which = hl_earrears value = 0 } } }
+}
+
+hl_ewatch = {
+    if = { limit = { check_variable = { which = hl_nreply value = 1 } } if = { limit = { check_variable = { which = hl_einterval value = 1 } } change_variable = { which = hl_einterval value = -1 } } if = { limit = { owns = 2863 2863 = { has_province_modifier = anbexp_hold_restless } } if = { limit = { NOT = { AND = { check_variable = { which = hl_equarrel value = 12 } } } } change_variable = { which = hl_equarrel value = 1 } if = { limit = { is_variable_equal = { which = hl_equarrel value = 12 } } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -10 } } else = { change_variable = { which = hl_nregard value = -10 } } change_variable = { which = hl_eyears value = 1 } } } } else = { set_variable = { which = hl_equarrel value = 0 } } hl_ewrite = yes hl_ehouse = yes }
+}
+
+hl_ewrite = {
+    if = { limit = { check_variable = { which = hl_nreply value = 1 } } if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 1 } NOT = { AND = { check_variable = { which = hl_etaken value = 1 } } } } set_variable = { which = hl_etaken value = 1 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -15 } } else = { change_variable = { which = hl_nregard value = -15 } } } if = { limit = { OR = { has_disaster = hoardcurse has_country_flag = hoardcurse_happened check_variable = { which = hl_nletter value = 2 } check_variable = { which = hl_eever value = 1 } } NOT = { AND = { check_variable = { which = hl_eever value = 1 } } } } set_variable = { which = hl_eever value = 1 } } if = { limit = { is_variable_equal = { which = hl_evow value = 2 } NOT = { AND = { check_variable = { which = hl_edissent value = 1 } } } OR = { is_variable_equal = { which = anbexp_khu_charter value = 1 } check_variable = { which = hl_erift value = 1 } check_variable = { which = anbexp_khu_power value = 75 } } } set_variable = { which = hl_edemand value = 1 } } hl_earrears = yes hl_eweigh = yes }
+}
+
+hl_ereadnext = {
+    if = { limit = { hl_eread = yes } hl_ewrite = yes if = { limit = { hl_epost_key = yes } set_variable = { which = hl_eseen_key value = 1 } set_variable = { which = hl_page value = 13 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+    else_if = { limit = { hl_epost_chair = yes } set_variable = { which = hl_eseen_chair value = 1 } set_variable = { which = hl_page value = 13 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+    else_if = { limit = { hl_epost_claim = yes } set_variable = { which = hl_eseen_claim value = 1 } set_variable = { which = hl_page value = 13 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+    else_if = { limit = { hl_epost_fever = yes } set_variable = { which = hl_eseen_fever value = 1 } set_variable = { which = hl_page value = 13 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+    else_if = { limit = { hl_epost_dissent = yes } set_variable = { which = hl_eseen_dissent value = 1 } set_variable = { which = hl_page value = 13 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+    else_if = { limit = { always = yes } set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } }
+}
+
+hl_emakegood = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 15 } hl_window = yes hl_erepair = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 10 } } else = { change_variable = { which = hl_nregard value = 10 } } add_treasury = -100 add_dip_power = -20 2863 = { anbexp_hold_mood_up = yes } set_variable = { which = hl_einterval value = 12 } change_variable = { which = hl_egifts value = 1 } hl_eweigh = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_epledge = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 18 } NOT = { AND = { is_variable_equal = { which = hl_ecall value = 1 } } } hl_window = yes hl_eask = yes } set_heir_flag = hl_erin_match set_variable = { which = hl_evow value = 1 } set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_ehonour = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 16 } hl_window = yes hl_efinish = yes } set_variable = { which = hl_evow value = 4 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 5 } } else = { change_variable = { which = hl_nregard value = 5 } } change_variable = { which = anbexp_khu_trust value = 5 } anbexp_khu_bounds = yes hl_eweigh = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_ereject = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 16 } hl_window = yes hl_efinish = yes } set_variable = { which = hl_evow value = 5 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -25 } } else = { change_variable = { which = hl_nregard value = -25 } } change_variable = { which = anbexp_khu_power value = -10 } anbexp_khu_bounds = yes hl_eweigh = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_eson1 = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 17 } hl_window = yes hl_eadopt = yes } define_heir = { name = "Balgar" age = 25 female = no dynasty = ROOT claim = 80 adm = 5 dip = 4 mil = 2 } if = { limit = { has_heir = yes } set_variable = { which = hl_eson value = 1 } } set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_eson2 = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 17 } hl_window = yes hl_eadopt = yes } define_heir = { name = "Dromar" age = 25 female = no dynasty = ROOT claim = 80 adm = 3 dip = 5 mil = 3 } if = { limit = { has_heir = yes } set_variable = { which = hl_eson value = 2 } } set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_eson3 = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 17 } hl_window = yes hl_eadopt = yes } define_heir = { name = "Torin" age = 25 female = no dynasty = ROOT claim = 80 adm = 3 dip = 3 mil = 5 } if = { limit = { has_heir = yes } set_variable = { which = hl_eson value = 3 } } set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_key1 = {
+    if = { limit = { hl_eanswer_key1 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandkey value = 1 } } set_variable = { which = hl_ekey value = 1 } set_variable = { which = hl_elast value = 1 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 10 } } else = { change_variable = { which = hl_nregard value = 10 } } change_variable = { which = anbexp_khu_trust value = 5 } add_treasury = -100 anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_key2 = {
+    if = { limit = { hl_eanswer_key2 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandkey value = 1 } } set_variable = { which = hl_ekey value = 2 } set_variable = { which = hl_elast value = 1 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 5 } } else = { change_variable = { which = hl_nregard value = 5 } } change_variable = { which = anbexp_khu_trust value = -10 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_key3 = {
+    if = { limit = { hl_eanswer_key3 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandkey value = 1 } } set_variable = { which = hl_ekey value = 3 } set_variable = { which = hl_elast value = 1 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -15 } } else = { change_variable = { which = hl_nregard value = -15 } } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_chair1 = {
+    if = { limit = { hl_eanswer_chair1 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandchair value = 1 } } if = { limit = { AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } OR = { mission_completed = anbexp_khu_will check_variable = { which = hl_nwill value = 1 } } } } set_variable = { which = hl_evariantchair value = 1 } } set_variable = { which = hl_echair value = 1 } set_variable = { which = hl_elast value = 2 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 15 } } else = { change_variable = { which = hl_nregard value = 15 } } change_variable = { which = anbexp_khu_trust value = -5 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_chair2 = {
+    if = { limit = { hl_eanswer_chair2 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandchair value = 1 } } if = { limit = { AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } OR = { mission_completed = anbexp_khu_will check_variable = { which = hl_nwill value = 1 } } } } set_variable = { which = hl_evariantchair value = 1 } } set_variable = { which = hl_echair value = 2 } set_variable = { which = hl_elast value = 2 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -10 } } else = { change_variable = { which = hl_nregard value = -10 } } change_variable = { which = anbexp_khu_trust value = 10 } change_variable = { which = anbexp_khu_power value = -5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_chair3 = {
+    if = { limit = { hl_eanswer_chair3 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandchair value = 1 } } if = { limit = { AND = { NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } OR = { mission_completed = anbexp_khu_will check_variable = { which = hl_nwill value = 1 } } } } set_variable = { which = hl_evariantchair value = 1 } } set_variable = { which = hl_echair value = 3 } set_variable = { which = hl_elast value = 2 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 5 } } else = { change_variable = { which = hl_nregard value = 5 } } change_variable = { which = anbexp_khu_trust value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_claim1 = {
+    if = { limit = { hl_eanswer_claim1 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandclaim value = 1 } } set_variable = { which = hl_eclaim value = 1 } set_variable = { which = hl_elast value = 3 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 15 } } else = { change_variable = { which = hl_nregard value = 15 } } add_dip_power = -20 2863 = { anbexp_hold_mood_up = yes } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_claim2 = {
+    if = { limit = { hl_eanswer_claim2 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandclaim value = 1 } } set_variable = { which = hl_eclaim value = 2 } set_variable = { which = hl_elast value = 3 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 5 } } else = { change_variable = { which = hl_nregard value = 5 } } change_variable = { which = anbexp_khu_trust value = 10 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_claim3 = {
+    if = { limit = { hl_eanswer_claim3 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandclaim value = 1 } } set_variable = { which = hl_eclaim value = 3 } set_variable = { which = hl_elast value = 3 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -20 } } else = { change_variable = { which = hl_nregard value = -20 } } change_variable = { which = anbexp_khu_trust value = -5 } add_prestige = 5 anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_fever1 = {
+    if = { limit = { hl_eanswer_fever1 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandfever value = 1 } } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_evariantfever value = 1 } } set_variable = { which = hl_efever value = 1 } set_variable = { which = hl_elast value = 4 } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_ehour value = 1 } } else = { set_variable = { which = hl_ehour value = 2 } } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 15 } } else = { change_variable = { which = hl_nregard value = 15 } } change_variable = { which = anbexp_khu_trust value = 5 } add_treasury = -150 anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_fever2 = {
+    if = { limit = { hl_eanswer_fever2 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandfever value = 1 } } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_evariantfever value = 1 } } set_variable = { which = hl_efever value = 2 } set_variable = { which = hl_elast value = 4 } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_ehour value = 1 } } else = { set_variable = { which = hl_ehour value = 2 } } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 10 } } else = { change_variable = { which = hl_nregard value = 10 } } change_variable = { which = anbexp_khu_trust value = -5 } add_dip_power = -10 anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_fever3 = {
+    if = { limit = { hl_eanswer_fever3 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehandfever value = 1 } } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_evariantfever value = 1 } } set_variable = { which = hl_efever value = 3 } set_variable = { which = hl_elast value = 4 } if = { limit = { has_disaster = hoardcurse } set_variable = { which = hl_ehour value = 1 } } else = { set_variable = { which = hl_ehour value = 2 } } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -15 } } else = { change_variable = { which = hl_nregard value = -15 } } change_variable = { which = anbexp_khu_trust value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_dissent1 = {
+    if = { limit = { hl_eanswer_dissent1 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehanddissent value = 1 } } set_variable = { which = hl_edissent value = 1 } set_variable = { which = hl_elast value = 5 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = 10 } } else = { change_variable = { which = hl_nregard value = 10 } } change_variable = { which = anbexp_khu_power value = -5 } add_dip_power = -15 anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_dissent2 = {
+    if = { limit = { hl_eanswer_dissent2 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehanddissent value = 1 } } set_variable = { which = hl_edissent value = 2 } set_variable = { which = hl_elast value = 5 } change_variable = { which = anbexp_khu_trust value = 5 } change_variable = { which = anbexp_khu_power value = 5 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_efile_dissent3 = {
+    if = { limit = { hl_eanswer_dissent3 = yes } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } set_variable = { which = hl_ehanddissent value = 1 } } set_variable = { which = hl_edissent value = 3 } set_variable = { which = hl_elast value = 5 } if = { limit = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } change_variable = { which = hl_nhouse value = -25 } } else = { change_variable = { which = hl_nregard value = -25 } } change_variable = { which = anbexp_khu_trust value = -5 } change_variable = { which = anbexp_khu_power value = -10 } anbexp_khu_bounds = yes anbexp_khu_sync = yes hl_eweigh = yes set_variable = { which = hl_page value = 19 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}
+
+hl_enow = {
+    if = { limit = { is_variable_equal = { which = hl_page value = 18 } is_variable_equal = { which = hl_ecall value = 1 } hl_window = yes hl_ering = yes } set_ruler_flag = hl_erin_match set_variable = { which = hl_evow value = 1 } hl_ehouse = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes }
+}

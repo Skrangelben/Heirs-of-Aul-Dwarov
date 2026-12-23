@@ -1,0 +1,41 @@
+# ANBEXP 0.7.10 (2026-12-20): war goal taken unchanged from Hold of Amldihr (its copy of common/wargoal_types/00_wargoal_types.txt).
+# Used by cb_amld_jade_war (common/cb_types/anbexp_hoa_cb.txt).
+superiority_jade_war = {
+	type = superiority
+	attacker = {
+		badboy_factor = 0.75
+		prestige_factor = 1
+		peace_cost_factor = 0.75
+		allowed_provinces = {
+			OR = { 
+				region = jade_mines_region
+				region = tree_of_stone_region
+			} 
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_return_cores
+		}
+		prov_desc = ALL_PROVS
+	}
+	
+	defender = {
+		badboy_factor = 0.5
+		prestige_factor = 1
+		peace_cost_factor = 0.75
+		allowed_provinces = {
+			OR = { 
+				region = jade_mines_region
+				region = tree_of_stone_region
+			} 
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_return_cores
+		}
+		prov_desc = ALL_PROVS
+	}	
+	war_name = JADE_WAR_NAME	
+}

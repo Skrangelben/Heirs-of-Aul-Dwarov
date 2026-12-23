@@ -1,0 +1,369 @@
+# Olin is forty-three at first eligibility. No regency, abdication or royal marriage is forced.
+h43_appoint = {
+    if = {
+        limit = { h43_appointment = yes }
+        if = { limit = { has_heir = yes } remove_heir = {} }
+        define_heir = {
+            name = "Olin"
+            birth_date = 1432.1.1
+            female = no
+            dynasty = ROOT
+            culture = ROOT
+            adm = 3 dip = 3 mil = 5 claim = 80
+        }
+        if = {
+            limit = { has_heir = yes }
+            set_heir_flag = h43_olin
+            set_variable = { which = h43_choice value = 2 }
+        }
+        else = { set_variable = { which = h43_choice value = 1 } }
+        clr_ruler_flag = h43_pen
+    }
+}
+h43_keep = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h43_choice value = 1 } } }
+        set_variable = { which = h43_choice value = 1 }
+        if = {
+            limit = { has_heir = yes has_ruler_flag = h43_pen }
+            set_heir_flag = h43_deputy
+        }
+        clr_ruler_flag = h43_pen
+    }
+}
+# Applied only at the actual founding event. Pre-existing kings never get invented biographies.
+h43_found = {
+    if = {
+        limit = {
+            tag = I01 h43_company = yes
+            NOT = { check_variable = { which = h43_book value = 1 } }
+            government = monarchy has_regency = no
+            NOT = { has_country_flag = DA_Halanna_rules }
+            NOT = { has_ruler_flag = DA_Halanna_ruler }
+        }
+        set_variable = { which = h43_book value = 1 }
+        set_ruler_flag = h43_founder
+        if = {
+            limit = { h43_duran = yes }
+            set_variable = { which = h43_first value = 1 }
+        }
+        else_if = {
+            limit = { has_ruler_flag = h43_olin }
+            set_variable = { which = h43_first value = 2 }
+        }
+        else = { set_variable = { which = h43_first value = 3 } }
+        h43_memories = yes
+    }
+    h44_finish = yes
+}
+# A regency is not a succession. A replacement of the monarchy ends the account.
+h43_transfer = {
+    if = {
+        limit = { h43_take_book = yes }
+        if = {
+            limit = {
+                government = monarchy
+                NOT = { has_country_flag = DA_Halanna_rules }
+                NOT = { has_ruler_flag = DA_Halanna_ruler }
+                NOT = { has_government_attribute = is_elective }
+            }
+            set_variable = { which = h43_book value = 2 }
+            if = {
+                limit = { has_ruler_flag = h43_olin }
+                set_variable = { which = h43_second value = 1 }
+            }
+            else_if = {
+                limit = { has_ruler_flag = h43_deputy }
+                set_variable = { which = h43_second value = 2 }
+            }
+            else = { set_variable = { which = h43_second value = 3 } }
+        }
+        else = { set_variable = { which = h43_book value = 3 } }
+    }
+}
+
+# Remember the hand that witnessed each occasion. Never guess a dead king's name.
+h43_memories = {
+    if = {
+        limit = { owns = 4119 NOT = { check_variable = { which = h43_gate value = 1 } } }
+        if = {
+            limit = { h43_duran = yes has_regency = no }
+            set_variable = { which = h43_gate value = 1 }
+        }
+        else = { set_variable = { which = h43_gate value = 2 } }
+    }
+    if = {
+        limit = {
+            mission_completed = I01_archivists_guild
+            NOT = { check_variable = { which = h43_shelf value = 1 } }
+        }
+        if = {
+            limit = { h43_duran = yes }
+            set_variable = { which = h43_shelf value = 1 }
+        }
+        else = { set_variable = { which = h43_shelf value = 2 } }
+    }
+}
+h44_add_boy = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_boy value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_boy which = h44_count }
+        set_variable = { which = h44_new_boy which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_boy value = 1 } } else = { set_variable = { which = h44_hand_boy value = 2 } }
+    }
+}
+
+h44_add_apprentice = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_apprentice value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_apprentice which = h44_count }
+        set_variable = { which = h44_new_apprentice which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_apprentice value = 1 } } else = { set_variable = { which = h44_hand_apprentice value = 2 } }
+    }
+}
+
+h44_add_captain = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_captain value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_captain which = h44_count }
+        set_variable = { which = h44_new_captain which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_captain value = 1 } } else = { set_variable = { which = h44_hand_captain value = 2 } }
+    }
+}
+
+h44_add_ogres = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_ogres value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_ogres which = h44_count }
+        set_variable = { which = h44_new_ogres which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_ogres value = 1 } } else = { set_variable = { which = h44_hand_ogres value = 2 } }
+    }
+}
+
+h44_add_loss = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_loss value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_loss which = h44_count }
+        set_variable = { which = h44_new_loss which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_loss value = 1 } } else = { set_variable = { which = h44_hand_loss value = 2 } }
+    }
+}
+
+h44_add_ram = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_ram value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_ram which = h44_count }
+        set_variable = { which = h44_new_ram which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_ram value = 1 } } else = { set_variable = { which = h44_hand_ram value = 2 } }
+    }
+}
+
+h44_add_stair = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_stair value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_stair which = h44_count }
+        set_variable = { which = h44_new_stair which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_stair value = 1 } } else = { set_variable = { which = h44_hand_stair value = 2 } }
+    }
+}
+
+h44_add_gate = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_gate value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_gate which = h44_count }
+        set_variable = { which = h44_new_gate which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { check_variable = { which = h43_gate value = 1 } } set_variable = { which = h44_hand_gate which = h43_gate } } else = { if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_gate value = 1 } } else = { set_variable = { which = h44_hand_gate value = 2 } } }
+    }
+}
+
+h44_add_away = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_away value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_away which = h44_count }
+        set_variable = { which = h44_new_away which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_away value = 1 } } else = { set_variable = { which = h44_hand_away value = 2 } }
+    }
+}
+
+h44_add_back = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_back value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_back which = h44_count }
+        set_variable = { which = h44_new_back which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_back value = 1 } } else = { set_variable = { which = h44_hand_back value = 2 } }
+    }
+}
+
+h44_add_repairs = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_repairs value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_repairs which = h44_count }
+        set_variable = { which = h44_new_repairs which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_repairs value = 1 } } else = { set_variable = { which = h44_hand_repairs value = 2 } }
+    }
+}
+
+h44_add_rock = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_rock value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_rock which = h44_count }
+        set_variable = { which = h44_new_rock which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_rock value = 1 } } else = { set_variable = { which = h44_hand_rock value = 2 } }
+    }
+}
+
+h44_add_hammer = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_hammer value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_hammer which = h44_count }
+        set_variable = { which = h44_new_hammer which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { is_variable_equal = { which = h43_first value = 2 } } set_variable = { which = h44_hand_hammer value = 3 } } else = { if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_hammer value = 1 } } else = { set_variable = { which = h44_hand_hammer value = 2 } } }
+    }
+}
+
+h44_add_home = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } NOT = { check_variable = { which = h44_pos_home value = 1 } } }
+        change_variable = { which = h44_count value = 1 }
+        set_variable = { which = h44_pos_home which = h44_count }
+        set_variable = { which = h44_new_home which = h44_count }
+        if = { limit = { NOT = { check_variable = { which = h44_pending value = 1 } } } set_variable = { which = h44_pending which = h44_count } }
+        if = { limit = { h43_duran = yes has_regency = no } set_variable = { which = h44_hand_home value = 1 } } else = { set_variable = { which = h44_hand_home value = 2 } }
+    }
+}
+
+h44_init = {
+    if = {
+        limit = { NOT = { check_variable = { which = h44_count value = 12 } } }
+        set_variable = { which = h44_count value = 12 }
+        set_variable = { which = h44_mark value = 1 }
+        if = { limit = { is_variable_equal = { which = h12_view value = -43 } } set_variable = { which = h43_leaf value = 1 } }
+    }
+}
+h44_prepare = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_count value = 12 } } }
+        h44_init = yes
+        if = {
+            limit = { NOT = { tag = H70 } }
+            if = { limit = { check_variable = { which = h43_gate value = 1 } } h44_add_gate = yes }
+            set_variable = { which = h44_sealed value = 1 }
+        }
+    }
+}
+h44_update = {
+    if = {
+        limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } }
+        h44_prepare = yes
+        if = {
+            limit = { NOT = { check_variable = { which = h44_sealed value = 1 } } }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_boy value = 1 } } is_year = 1447 NOT = { is_year = 1448 } } h44_add_boy = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_apprentice value = 1 } } is_year = 1450 NOT = { is_year = 1451 } } h44_add_apprentice = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_captain value = 1 } } is_year = 1457 NOT = { is_year = 1458 } } h44_add_captain = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_ram value = 1 } } check_variable = { which = h44_pos_loss value = 1 } owns = 4147 } h44_add_ram = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_gate value = 1 } } owns = 4119 } h44_add_gate = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_away value = 1 } } check_variable = { which = h44_pos_gate value = 1 } NOT = { owns = 4119 } } h44_add_away = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_back value = 1 } } check_variable = { which = h44_pos_away value = 1 } owns = 4119 } h44_add_back = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_repairs value = 1 } } owns_core_province = 4119 4119 = { controlled_by = ROOT is_city = yes NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = damaged_hold } NOT = { has_province_modifier = partially_ruined_hold } NOT = { has_province_modifier = ruined_hold } } } h44_add_repairs = yes }
+            if = { limit = { NOT = { check_variable = { which = h44_pos_rock value = 1 } } owns = 4119 owns = 4149 owns = 4128 owns = 4122 } h44_add_rock = yes }
+        }
+    }
+}
+# This is called by the actual founding option, even during a regency.
+h44_finish = {
+    if = {
+        limit = { h43_company = yes tag = I01 government = monarchy NOT = { check_variable = { which = h44_sealed value = 1 } } }
+        h44_init = yes
+        h44_update = yes
+        h44_add_hammer = yes
+        h44_add_home = yes
+        set_variable = { which = h44_sealed value = 1 }
+    }
+}
+
+# Rebuild the minimum unread position, even after jumping to the last entry first.
+h44_seen = {
+    if = {
+        limit = { h43_company = yes check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } }
+        set_variable = { which = h44_mark which = h43_leaf }
+        set_variable = { which = h44_pending value = 0 }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_boy } } set_variable = { which = h44_new_boy value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_boy value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_boy } } } set_variable = { which = h44_pending which = h44_new_boy } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_apprentice } } set_variable = { which = h44_new_apprentice value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_apprentice value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_apprentice } } } set_variable = { which = h44_pending which = h44_new_apprentice } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_captain } } set_variable = { which = h44_new_captain value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_captain value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_captain } } } set_variable = { which = h44_pending which = h44_new_captain } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_ogres } } set_variable = { which = h44_new_ogres value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_ogres value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_ogres } } } set_variable = { which = h44_pending which = h44_new_ogres } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_loss } } set_variable = { which = h44_new_loss value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_loss value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_loss } } } set_variable = { which = h44_pending which = h44_new_loss } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_ram } } set_variable = { which = h44_new_ram value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_ram value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_ram } } } set_variable = { which = h44_pending which = h44_new_ram } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_stair } } set_variable = { which = h44_new_stair value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_stair value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_stair } } } set_variable = { which = h44_pending which = h44_new_stair } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_gate } } set_variable = { which = h44_new_gate value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_gate value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_gate } } } set_variable = { which = h44_pending which = h44_new_gate } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_away } } set_variable = { which = h44_new_away value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_away value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_away } } } set_variable = { which = h44_pending which = h44_new_away } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_back } } set_variable = { which = h44_new_back value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_back value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_back } } } set_variable = { which = h44_pending which = h44_new_back } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_repairs } } set_variable = { which = h44_new_repairs value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_repairs value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_repairs } } } set_variable = { which = h44_pending which = h44_new_repairs } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_rock } } set_variable = { which = h44_new_rock value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_rock value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_rock } } } set_variable = { which = h44_pending which = h44_new_rock } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_hammer } } set_variable = { which = h44_new_hammer value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_hammer value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_hammer } } } set_variable = { which = h44_pending which = h44_new_hammer } }
+        if = { limit = { is_variable_equal = { which = h43_leaf which = h44_new_home } } set_variable = { which = h44_new_home value = 0 } }
+        if = { limit = { check_variable = { which = h44_new_home value = 1 } OR = { NOT = { check_variable = { which = h44_pending value = 1 } } check_variable = { which = h44_pending which = h44_new_home } } } set_variable = { which = h44_pending which = h44_new_home } }
+    }
+}
+h44_open = {
+    set_variable = { which = anbexp_arc_page value = 0 }
+    set_variable = { which = h12_view value = -43 }
+    set_variable = { which = h43_back value = 0 }
+}
+h43_read = {
+    if = {
+        limit = { h43_company = yes }
+        h44_prepare = yes
+        h43_memories = yes
+        h44_open = yes
+        set_variable = { which = h43_leaf which = h44_mark }
+        h44_seen = yes
+    }
+}
+h44_begin = {
+    if = {
+        limit = { tag = H70 h43_company = yes NOT = { check_variable = { which = h44_started value = 1 } } }
+        set_variable = { which = h44_started value = 1 }
+        h44_prepare = yes
+        set_variable = { which = h44_mark value = 1 }
+        h43_read = yes
+    }
+}

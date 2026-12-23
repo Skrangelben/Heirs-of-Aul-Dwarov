@@ -1,0 +1,210 @@
+# ANBEXP 0.7.26 (2026-12-20): own effects of the hold pages (fixes after ChatGPT's review of v0.7.25, A1 and B1).
+
+# Province scope. Takes the Astral Terror's two modifiers off the province. Nothing else is touched.
+anbexp_vaz_clear_crisis = {
+	remove_province_modifier = anbexp_vaz_astral_terror
+	remove_province_modifier = anbexp_vaz_astral_terror_hushed
+}
+
+# Country scope. Opens the box of the step that is next in the Astral Terror. Only called while we own 4020.
+anbexp_vaz_open_step = {
+	set_variable = { which = anbexp_vaz_open value = 1 }
+	set_variable = { which = anbexp_vaz_idle value = 0 }
+	if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 1 } }
+		country_event = { id = anbexp_vaz.1 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 10 } }
+		country_event = { id = anbexp_vaz.10 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 11 } }
+		country_event = { id = anbexp_vaz.11 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 12 } }
+		country_event = { id = anbexp_vaz.12 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 13 } }
+		country_event = { id = anbexp_vaz.13 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 14 } }
+		country_event = { id = anbexp_vaz.14 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 15 } }
+		country_event = { id = anbexp_vaz.15 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 19 } }
+		country_event = { id = anbexp_vaz.19 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 21 } }
+		country_event = { id = anbexp_vaz.20 }
+	}
+}
+
+# Country scope. The day of the next step has come: its box opens if the hold is ours, otherwise the step waits for the hold (open = 2).
+anbexp_vaz_step_due = {
+	if = {
+		limit = { owns = 4020 }
+		anbexp_vaz_open_step = yes
+	}
+	else = {
+		set_variable = { which = anbexp_vaz_open value = 2 }
+	}
+}
+
+# Country scope. A valid answer was given: the step is used up and the next one is queued. The only place where a step is queued.
+# Hushed: 10, 11, 12, 13, 14, 15, 19. Studied openly: 10, 11, 13, 15, 19. The days are those of 0.7.24.
+anbexp_vaz_advance = {
+	set_variable = { which = anbexp_vaz_open value = 0 }
+	set_variable = { which = anbexp_vaz_idle value = 0 }
+	if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 1 } }
+		set_variable = { which = anbexp_vaz_step value = 10 }
+		country_event = { id = anbexp_vaz.110 days = 730 random = 730 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 10 } }
+		set_variable = { which = anbexp_vaz_step value = 11 }
+		country_event = { id = anbexp_vaz.111 days = 150 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 11 } }
+		if = {
+			limit = { 4020 = { has_province_flag = anbexp_vaz_hushed } }
+			set_variable = { which = anbexp_vaz_step value = 12 }
+			country_event = { id = anbexp_vaz.112 days = 150 }
+		}
+		else = {
+			set_variable = { which = anbexp_vaz_step value = 13 }
+			country_event = { id = anbexp_vaz.113 days = 150 }
+		}
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 12 } }
+		set_variable = { which = anbexp_vaz_step value = 13 }
+		country_event = { id = anbexp_vaz.113 days = 150 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 13 } }
+		if = {
+			limit = { 4020 = { has_province_flag = anbexp_vaz_hushed } }
+			set_variable = { which = anbexp_vaz_step value = 14 }
+			country_event = { id = anbexp_vaz.114 days = 150 }
+		}
+		else = {
+			set_variable = { which = anbexp_vaz_step value = 15 }
+			country_event = { id = anbexp_vaz.115 days = 150 }
+		}
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 14 } }
+		set_variable = { which = anbexp_vaz_step value = 15 }
+		country_event = { id = anbexp_vaz.115 days = 150 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 15 } }
+		set_variable = { which = anbexp_vaz_step value = 19 }
+		country_event = { id = anbexp_vaz.119 days = 150 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 19 } }
+		set_variable = { which = anbexp_vaz_step value = 20 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = anbexp_vaz_step value = 21 } }
+		set_variable = { which = anbexp_vaz_step value = 22 }
+	}
+}
+
+# Country scope, once a month for the player while something of the hold pages is pending (common/on_actions/anbexp_hold_pages_on_actions.txt).
+anbexp_hold_pages_monthly = {
+	# Dur-Vazhatun, the Astral Terror
+	if = {
+		limit = {
+			check_variable = { which = anbexp_vaz_step value = 1 }
+			NOT = { check_variable = { which = anbexp_vaz_step value = 22 } }
+		}
+		if = {
+			limit = { owns = 4020 }
+			if = { # while the crisis runs, its modifier stands on our provinces of the area (also on one that came back to us)
+				limit = { anbexp_vaz_crisis_running = yes }
+				vazhatun_area = {
+					limit = {
+						owned_by = ROOT
+						NOT = { has_province_modifier = anbexp_vaz_astral_terror }
+						NOT = { has_province_modifier = anbexp_vaz_astral_terror_hushed }
+					}
+					if = {
+						limit = { 4020 = { has_province_flag = anbexp_vaz_hushed } }
+						add_province_modifier = {
+							name = anbexp_vaz_astral_terror_hushed
+							duration = -1
+						}
+					}
+					else = {
+						add_province_modifier = {
+							name = anbexp_vaz_astral_terror
+							duration = -1
+						}
+					}
+				}
+			}
+			if = { # a step whose day came, or whose box was answered, while the hold was not ours
+				limit = { is_variable_equal = { which = anbexp_vaz_open value = 2 } }
+				anbexp_vaz_open_step = yes
+			}
+		}
+		if = { # a queued step that never came (longer than its longest wait: 50 months before the outbreak, 7 months after it)
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+				check_variable = { which = anbexp_vaz_step value = 10 }
+				NOT = { check_variable = { which = anbexp_vaz_step value = 20 } }
+			}
+			change_variable = { which = anbexp_vaz_idle value = 1 }
+			if = {
+				limit = {
+					OR = {
+						check_variable = { which = anbexp_vaz_idle value = 50 }
+						AND = {
+							check_variable = { which = anbexp_vaz_step value = 11 }
+							check_variable = { which = anbexp_vaz_idle value = 7 }
+						}
+					}
+				}
+				anbexp_vaz_step_due = yes
+			}
+		}
+	}
+	# a question answered while its hold was not ours is asked again when the hold is ours
+	if = {
+		limit = {
+			owns = 2963
+			is_variable_equal = { which = anbexp_jor_gold value = 6 }
+		}
+		set_variable = { which = anbexp_jor_gold value = 5 }
+		country_event = { id = anbexp_jor.1 }
+	}
+	if = {
+		limit = {
+			owns = 2963
+			is_variable_equal = { which = anbexp_jor_stone value = 6 }
+		}
+		set_variable = { which = anbexp_jor_stone value = 5 }
+		country_event = { id = anbexp_jor.10 }
+	}
+	if = {
+		limit = {
+			owns = 2868
+			is_variable_equal = { which = anbexp_orl_chains value = 6 }
+		}
+		set_variable = { which = anbexp_orl_chains value = 5 }
+		country_event = { id = anbexp_orl.1 }
+	}
+}

@@ -1,0 +1,173 @@
+defined_text = {
+    name = GetHoldLevel
+    random = no
+    text = { localisation_key = dig_level_11 trigger = { has_province_modifier = dig_11 } }
+    text = { localisation_key = dig_level_10 trigger = { has_province_modifier = dig_10 } }
+    text = { localisation_key = dig_level_9 trigger = { has_province_modifier = dig_9 } }
+    text = { localisation_key = dig_level_8 trigger = { has_province_modifier = dig_8 } }
+    text = { localisation_key = dig_level_7 trigger = { has_province_modifier = dig_7 } }
+    text = { localisation_key = dig_level_6 trigger = { has_province_modifier = dig_6 } }
+    text = { localisation_key = dig_level_5 trigger = { has_province_modifier = dig_5 } }
+    text = { localisation_key = dig_level_4 trigger = { has_province_modifier = dig_4 } }
+    text = { localisation_key = dig_level_3 trigger = { has_province_modifier = dig_3 } }
+    text = { localisation_key = dig_level_2 trigger = { has_province_modifier = dig_2 } }
+    text = { localisation_key = dig_level_1 trigger = { has_province_modifier = dig_1 } }
+    text = { localisation_key = dig_level_0 trigger = { always = yes } }
+}
+defined_text = {
+    name = GetHoldCondition
+    random = no
+    text = { localisation_key = ruined_hold_label trigger = { has_province_modifier = ruined_hold } }
+    text = { localisation_key = partially_ruined_hold_label trigger = { has_province_modifier = partially_ruined_hold } }
+    text = { localisation_key = damaged_hold_label trigger = { has_province_modifier = damaged_hold } }
+    text = { localisation_key = infested_hold_label trigger = { has_province_modifier = infested_hold } }
+    text = { localisation_key = perfect_condition_hold trigger = { always = yes } }
+}
+defined_text = {
+    name = GetHoldProgress
+    random = no
+    text = { localisation_key = diggy_capital_progress trigger = { is_capital = yes } }
+    text = { localisation_key = diggy_non_capital_progress trigger = { always = yes } }
+}
+defined_text = {
+    name = GetHoldBuildingProgress
+    random = no
+    text = { localisation_key = hh_percent_100 trigger = { construction_progress = 1.00 } }
+    text = { localisation_key = hh_percent_99 trigger = { construction_progress = 0.99 } }
+    text = { localisation_key = hh_percent_98 trigger = { construction_progress = 0.98 } }
+    text = { localisation_key = hh_percent_97 trigger = { construction_progress = 0.97 } }
+    text = { localisation_key = hh_percent_96 trigger = { construction_progress = 0.96 } }
+    text = { localisation_key = hh_percent_95 trigger = { construction_progress = 0.95 } }
+    text = { localisation_key = hh_percent_94 trigger = { construction_progress = 0.94 } }
+    text = { localisation_key = hh_percent_93 trigger = { construction_progress = 0.93 } }
+    text = { localisation_key = hh_percent_92 trigger = { construction_progress = 0.92 } }
+    text = { localisation_key = hh_percent_91 trigger = { construction_progress = 0.91 } }
+    text = { localisation_key = hh_percent_90 trigger = { construction_progress = 0.90 } }
+    text = { localisation_key = hh_percent_89 trigger = { construction_progress = 0.89 } }
+    text = { localisation_key = hh_percent_88 trigger = { construction_progress = 0.88 } }
+    text = { localisation_key = hh_percent_87 trigger = { construction_progress = 0.87 } }
+    text = { localisation_key = hh_percent_86 trigger = { construction_progress = 0.86 } }
+    text = { localisation_key = hh_percent_85 trigger = { construction_progress = 0.85 } }
+    text = { localisation_key = hh_percent_84 trigger = { construction_progress = 0.84 } }
+    text = { localisation_key = hh_percent_83 trigger = { construction_progress = 0.83 } }
+    text = { localisation_key = hh_percent_82 trigger = { construction_progress = 0.82 } }
+    text = { localisation_key = hh_percent_81 trigger = { construction_progress = 0.81 } }
+    text = { localisation_key = hh_percent_80 trigger = { construction_progress = 0.80 } }
+    text = { localisation_key = hh_percent_79 trigger = { construction_progress = 0.79 } }
+    text = { localisation_key = hh_percent_78 trigger = { construction_progress = 0.78 } }
+    text = { localisation_key = hh_percent_77 trigger = { construction_progress = 0.77 } }
+    text = { localisation_key = hh_percent_76 trigger = { construction_progress = 0.76 } }
+    text = { localisation_key = hh_percent_75 trigger = { construction_progress = 0.75 } }
+    text = { localisation_key = hh_percent_74 trigger = { construction_progress = 0.74 } }
+    text = { localisation_key = hh_percent_73 trigger = { construction_progress = 0.73 } }
+    text = { localisation_key = hh_percent_72 trigger = { construction_progress = 0.72 } }
+    text = { localisation_key = hh_percent_71 trigger = { construction_progress = 0.71 } }
+    text = { localisation_key = hh_percent_70 trigger = { construction_progress = 0.70 } }
+    text = { localisation_key = hh_percent_69 trigger = { construction_progress = 0.69 } }
+    text = { localisation_key = hh_percent_68 trigger = { construction_progress = 0.68 } }
+    text = { localisation_key = hh_percent_67 trigger = { construction_progress = 0.67 } }
+    text = { localisation_key = hh_percent_66 trigger = { construction_progress = 0.66 } }
+    text = { localisation_key = hh_percent_65 trigger = { construction_progress = 0.65 } }
+    text = { localisation_key = hh_percent_64 trigger = { construction_progress = 0.64 } }
+    text = { localisation_key = hh_percent_63 trigger = { construction_progress = 0.63 } }
+    text = { localisation_key = hh_percent_62 trigger = { construction_progress = 0.62 } }
+    text = { localisation_key = hh_percent_61 trigger = { construction_progress = 0.61 } }
+    text = { localisation_key = hh_percent_60 trigger = { construction_progress = 0.60 } }
+    text = { localisation_key = hh_percent_59 trigger = { construction_progress = 0.59 } }
+    text = { localisation_key = hh_percent_58 trigger = { construction_progress = 0.58 } }
+    text = { localisation_key = hh_percent_57 trigger = { construction_progress = 0.57 } }
+    text = { localisation_key = hh_percent_56 trigger = { construction_progress = 0.56 } }
+    text = { localisation_key = hh_percent_55 trigger = { construction_progress = 0.55 } }
+    text = { localisation_key = hh_percent_54 trigger = { construction_progress = 0.54 } }
+    text = { localisation_key = hh_percent_53 trigger = { construction_progress = 0.53 } }
+    text = { localisation_key = hh_percent_52 trigger = { construction_progress = 0.52 } }
+    text = { localisation_key = hh_percent_51 trigger = { construction_progress = 0.51 } }
+    text = { localisation_key = hh_percent_50 trigger = { construction_progress = 0.50 } }
+    text = { localisation_key = hh_percent_49 trigger = { construction_progress = 0.49 } }
+    text = { localisation_key = hh_percent_48 trigger = { construction_progress = 0.48 } }
+    text = { localisation_key = hh_percent_47 trigger = { construction_progress = 0.47 } }
+    text = { localisation_key = hh_percent_46 trigger = { construction_progress = 0.46 } }
+    text = { localisation_key = hh_percent_45 trigger = { construction_progress = 0.45 } }
+    text = { localisation_key = hh_percent_44 trigger = { construction_progress = 0.44 } }
+    text = { localisation_key = hh_percent_43 trigger = { construction_progress = 0.43 } }
+    text = { localisation_key = hh_percent_42 trigger = { construction_progress = 0.42 } }
+    text = { localisation_key = hh_percent_41 trigger = { construction_progress = 0.41 } }
+    text = { localisation_key = hh_percent_40 trigger = { construction_progress = 0.40 } }
+    text = { localisation_key = hh_percent_39 trigger = { construction_progress = 0.39 } }
+    text = { localisation_key = hh_percent_38 trigger = { construction_progress = 0.38 } }
+    text = { localisation_key = hh_percent_37 trigger = { construction_progress = 0.37 } }
+    text = { localisation_key = hh_percent_36 trigger = { construction_progress = 0.36 } }
+    text = { localisation_key = hh_percent_35 trigger = { construction_progress = 0.35 } }
+    text = { localisation_key = hh_percent_34 trigger = { construction_progress = 0.34 } }
+    text = { localisation_key = hh_percent_33 trigger = { construction_progress = 0.33 } }
+    text = { localisation_key = hh_percent_32 trigger = { construction_progress = 0.32 } }
+    text = { localisation_key = hh_percent_31 trigger = { construction_progress = 0.31 } }
+    text = { localisation_key = hh_percent_30 trigger = { construction_progress = 0.30 } }
+    text = { localisation_key = hh_percent_29 trigger = { construction_progress = 0.29 } }
+    text = { localisation_key = hh_percent_28 trigger = { construction_progress = 0.28 } }
+    text = { localisation_key = hh_percent_27 trigger = { construction_progress = 0.27 } }
+    text = { localisation_key = hh_percent_26 trigger = { construction_progress = 0.26 } }
+    text = { localisation_key = hh_percent_25 trigger = { construction_progress = 0.25 } }
+    text = { localisation_key = hh_percent_24 trigger = { construction_progress = 0.24 } }
+    text = { localisation_key = hh_percent_23 trigger = { construction_progress = 0.23 } }
+    text = { localisation_key = hh_percent_22 trigger = { construction_progress = 0.22 } }
+    text = { localisation_key = hh_percent_21 trigger = { construction_progress = 0.21 } }
+    text = { localisation_key = hh_percent_20 trigger = { construction_progress = 0.20 } }
+    text = { localisation_key = hh_percent_19 trigger = { construction_progress = 0.19 } }
+    text = { localisation_key = hh_percent_18 trigger = { construction_progress = 0.18 } }
+    text = { localisation_key = hh_percent_17 trigger = { construction_progress = 0.17 } }
+    text = { localisation_key = hh_percent_16 trigger = { construction_progress = 0.16 } }
+    text = { localisation_key = hh_percent_15 trigger = { construction_progress = 0.15 } }
+    text = { localisation_key = hh_percent_14 trigger = { construction_progress = 0.14 } }
+    text = { localisation_key = hh_percent_13 trigger = { construction_progress = 0.13 } }
+    text = { localisation_key = hh_percent_12 trigger = { construction_progress = 0.12 } }
+    text = { localisation_key = hh_percent_11 trigger = { construction_progress = 0.11 } }
+    text = { localisation_key = hh_percent_10 trigger = { construction_progress = 0.10 } }
+    text = { localisation_key = hh_percent_9 trigger = { construction_progress = 0.09 } }
+    text = { localisation_key = hh_percent_8 trigger = { construction_progress = 0.08 } }
+    text = { localisation_key = hh_percent_7 trigger = { construction_progress = 0.07 } }
+    text = { localisation_key = hh_percent_6 trigger = { construction_progress = 0.06 } }
+    text = { localisation_key = hh_percent_5 trigger = { construction_progress = 0.05 } }
+    text = { localisation_key = hh_percent_4 trigger = { construction_progress = 0.04 } }
+    text = { localisation_key = hh_percent_3 trigger = { construction_progress = 0.03 } }
+    text = { localisation_key = hh_percent_2 trigger = { construction_progress = 0.02 } }
+    text = { localisation_key = hh_percent_1 trigger = { construction_progress = 0.01 } }
+    text = { localisation_key = hh_percent_0 trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGuibAlertRed
+    random = no
+    text = { localisation_key = guib_alert_text_red trigger = { OR = { AND = { has_global_flag = delete_north_aelantir_region capital_scope = { continent = north_america } } AND = { has_global_flag = delete_south_aelantir_region capital_scope = { continent = south_america } } AND = { has_global_flag = delete_cannor_region capital_scope = { OR = { superregion = western_cannor_superregion superregion = escann_superregion superregion = gerudia_superregion } } } AND = { has_global_flag = delete_deepwoods_region capital_scope = { superregion = deepwoods_superregion } } AND = { has_global_flag = delete_bulwar_region capital_scope = { superregion = bulwar_superregion } } AND = { has_global_flag = delete_north_sarhal_region capital_scope = { OR = { superregion = north_salahad_superregion region = gol_region } } } AND = { has_global_flag = delete_south_sarhal_region capital_scope = { OR = { superregion = fangaula_superregion superregion = tanib_dajek_superregion superregion = taneyas_superregion } } } AND = { has_global_flag = delete_east_sarhal_region capital_scope = { OR = { superregion = east_sarhal_superregion superregion = djinnakah_superregion region = gazraak_region } } } AND = { has_global_flag = delete_rahen_region capital_scope = { superregion = rahen_superregion } } AND = { has_global_flag = delete_haless_region capital_scope = { OR = { superregion = yanshen_superregion superregion = vimdatrong_superregion } } } AND = { has_global_flag = delete_gozenguun_region capital_scope = { superregion = gozengun_superregion } } AND = { has_global_flag = delete_forbidden_plains_region capital_scope = { superregion = forbidden_lands_superregion } } AND = { has_global_flag = delete_west_serpentspine_region capital_scope = { superregion = west_serpentspine_superregion } } AND = { has_global_flag = delete_east_serpentspine_region capital_scope = { superregion = east_serpentspine_superregion } } AND = { has_global_flag = delete_insyaa_region capital_scope = { OR = { superregion = kanolowele_superregion superregion = insyaan_lowlands_superregion superregion = charkuchar_superregion superregion = hinuilands_superregion } } } } } }
+    text = { localisation_key = guib_alert_text_none trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGuibAlertOrange
+    random = no
+    text = { localisation_key = guib_alert_text_orange trigger = { OR = { AND = { has_global_flag = delete_north_aelantir_region tag_needs_north_aelantir = yes } AND = { has_global_flag = delete_south_aelantir_region tag_needs_south_aelantir = yes } AND = { has_global_flag = delete_cannor_region tag_needs_cannor = yes } AND = { has_global_flag = delete_deepwoods_region tag_needs_deepwoods = yes } AND = { has_global_flag = delete_bulwar_region tag_needs_bulwar = yes } AND = { has_global_flag = delete_north_sarhal_region tag_needs_north_sarhal = yes } AND = { has_global_flag = delete_south_sarhal_region tag_needs_south_sarhal = yes } AND = { has_global_flag = delete_east_sarhal_region tag_needs_east_sarhal = yes } AND = { has_global_flag = delete_rahen_region tag_needs_rahen = yes } AND = { has_global_flag = delete_haless_region tag_needs_haless = yes } AND = { has_global_flag = delete_gozenguun_region tag_needs_gozenguun = yes } AND = { has_global_flag = delete_forbidden_plains_region tag_needs_forbidden_plains = yes } AND = { has_global_flag = delete_west_serpentspine_region tag_needs_west_serpentspine = yes } AND = { has_global_flag = delete_east_serpentspine_region tag_needs_east_serpentspine = yes } AND = { has_global_flag = delete_insyaa_region tag_needs_insyaa = yes } } } }
+    text = { localisation_key = guib_alert_text_none trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGCMode
+    random = no
+    text = { localisation_key = guib_gcmode_conqueror trigger = { has_global_flag = great_conqueror } }
+    text = { localisation_key = guib_gcmode_mythical trigger = { has_global_flag = mythical_conqueror } }
+    text = { localisation_key = guib_gcmode_none trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGCVariance
+    random = no
+    text = { localisation_key = guib_gcvariance_some trigger = { has_global_flag = variant_conqueror } }
+    text = { localisation_key = guib_gcvariance_none trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGCDelay
+    random = no
+    text = { localisation_key = guib_gcdelay_some trigger = { has_global_flag = delayed_conquerors } }
+    text = { localisation_key = guib_gcdelay_none trigger = { always = yes } }
+}
+defined_text = {
+    name = GetGCModeColor
+    random = no
+    text = { localisation_key = guib_gcmode_w trigger = { OR = { has_global_flag = great_conqueror has_global_flag = mythical_conqueror } } }
+    text = { localisation_key = guib_gcmode_g trigger = { always = yes } }
+}

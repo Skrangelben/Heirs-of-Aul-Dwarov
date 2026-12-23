@@ -1,0 +1,173 @@
+namespace = heirs_throne
+country_event = {
+    id = heirs_throne.1
+    title = heirs_throne.1.t
+    desc = heirs_throne.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_throne.1.a
+        trigger = { h13_bench_live = yes dip_power = 50 }
+        if = {
+            limit = { h13_bench_live = yes dip_power = 50 }
+            custom_tooltip = heirs_throne.1.a.tt
+            hidden_effect = { set_variable = { which = h13_empty value = 3 } add_dip_power = -50 event_target:h13_delegate = { anbexp_hold_mood_up = yes } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_empty value = 2 } } set_variable = { which = h13_empty value = 1 } } } }
+    }
+    option = {
+        name = heirs_throne.1.b
+        trigger = { h13_bench_live = yes }
+        if = {
+            limit = { h13_bench_live = yes }
+            custom_tooltip = heirs_throne.1.b.tt if = { limit = { event_target:h13_delegate = { has_province_modifier = anbexp_hold_restless } } custom_tooltip = h13_floor_tt } else = { custom_tooltip = h13_down_tt }
+            hidden_effect = { set_variable = { which = h13_empty value = 3 } event_target:h13_delegate = { anbexp_hold_mood_down = yes } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_empty value = 2 } } set_variable = { which = h13_empty value = 1 } } } }
+    }
+    option = { name = h13_skip trigger = { NOT = { h13_bench_live = yes } } custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_empty value = 2 } } set_variable = { which = h13_empty value = 1 } } } }
+}
+country_event = {
+    id = heirs_throne.2
+    title = heirs_throne.2.t
+    desc = heirs_throne.2.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_throne.2.a
+        trigger = { h13_writ_live = yes treasury = 150 }
+        if = {
+            limit = { h13_writ_live = yes treasury = 150 }
+            custom_tooltip = heirs_throne.2.a.tt if = { limit = { event_target:h13_delegate = { has_province_modifier = anbexp_hold_content } } custom_tooltip = h13_full_tt } else = { custom_tooltip = h13_better_tt }
+            hidden_effect = { set_variable = { which = h13_writ value = 3 } add_treasury = -150 event_target:h13_delegate = { set_variable = { which = h13_letter_here value = 0 } anbexp_hold_mood_up = yes } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_writ value = 2 } } if = { limit = { any_owned_province = { check_variable = { which = h13_letter_here value = 1 } } } set_variable = { which = h13_writ value = 1 } } else = { set_variable = { which = h13_writ value = 0 } } } } }
+    }
+    option = {
+        name = heirs_throne.2.b
+        trigger = { h13_writ_live = yes }
+        if = {
+            limit = { h13_writ_live = yes }
+            event_target:h13_delegate = { if = { limit = { local_autonomy = 10 } custom_tooltip = heirs_throne.2.cut10.tt }
+                else_if = { limit = { local_autonomy = 9 } custom_tooltip = heirs_throne.2.cut9.tt }
+                else_if = { limit = { local_autonomy = 8 } custom_tooltip = heirs_throne.2.cut8.tt }
+                else_if = { limit = { local_autonomy = 7 } custom_tooltip = heirs_throne.2.cut7.tt }
+                else_if = { limit = { local_autonomy = 6 } custom_tooltip = heirs_throne.2.cut6.tt }
+                else_if = { limit = { local_autonomy = 5 } custom_tooltip = heirs_throne.2.cut5.tt }
+                else_if = { limit = { local_autonomy = 4 } custom_tooltip = heirs_throne.2.cut4.tt }
+                else_if = { limit = { local_autonomy = 3 } custom_tooltip = heirs_throne.2.cut3.tt }
+                else_if = { limit = { local_autonomy = 2 } custom_tooltip = heirs_throne.2.cut2.tt }
+                else_if = { limit = { local_autonomy = 1 } custom_tooltip = heirs_throne.2.cut1.tt }
+                else = { custom_tooltip = heirs_throne.2.cut0.tt } }
+            if = { limit = { event_target:h13_delegate = { has_province_modifier = anbexp_hold_restless } } custom_tooltip = h13_floor_tt } else = { custom_tooltip = h13_down_tt }
+            hidden_effect = { set_variable = { which = h13_writ value = 3 } event_target:h13_delegate = { set_variable = { which = h13_letter_here value = 0 } if = { limit = { local_autonomy = 10 } add_local_autonomy = -10 }
+                else_if = { limit = { local_autonomy = 9 } add_local_autonomy = -9 }
+                else_if = { limit = { local_autonomy = 8 } add_local_autonomy = -8 }
+                else_if = { limit = { local_autonomy = 7 } add_local_autonomy = -7 }
+                else_if = { limit = { local_autonomy = 6 } add_local_autonomy = -6 }
+                else_if = { limit = { local_autonomy = 5 } add_local_autonomy = -5 }
+                else_if = { limit = { local_autonomy = 4 } add_local_autonomy = -4 }
+                else_if = { limit = { local_autonomy = 3 } add_local_autonomy = -3 }
+                else_if = { limit = { local_autonomy = 2 } add_local_autonomy = -2 }
+                else_if = { limit = { local_autonomy = 1 } add_local_autonomy = -1 }
+                anbexp_hold_mood_down = yes } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_writ value = 2 } } if = { limit = { any_owned_province = { check_variable = { which = h13_letter_here value = 1 } } } set_variable = { which = h13_writ value = 1 } } else = { set_variable = { which = h13_writ value = 0 } } } } }
+    }
+    option = { name = h13_skip trigger = { NOT = { h13_writ_live = yes } } custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_writ value = 2 } } if = { limit = { any_owned_province = { check_variable = { which = h13_letter_here value = 1 } } } set_variable = { which = h13_writ value = 1 } } else = { set_variable = { which = h13_writ value = 0 } } } } }
+}
+country_event = {
+    id = heirs_throne.3
+    title = heirs_throne.3.t
+    desc = heirs_throne.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = { name = heirs_throne.3.a custom_tooltip = heirs_throne.3.a.tt }
+}
+country_event = {
+    id = heirs_throne.4
+    title = heirs_throne.4.t
+    desc = heirs_throne.4.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_throne.4.a
+        trigger = { h13_founders_live = yes dip_power = 50 }
+        if = {
+            limit = { h13_founders_live = yes dip_power = 50 }
+            custom_tooltip = heirs_throne.4.a.tt
+            hidden_effect = { set_variable = { which = h13_founders value = 3 } add_dip_power = -50 }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_founders value = 2 } } set_variable = { which = h13_founders value = 1 } } } }
+    }
+    option = {
+        name = heirs_throne.4.b
+        trigger = { h13_founders_live = yes adm_power = 100 }
+        if = {
+            limit = { h13_founders_live = yes adm_power = 100 }
+            custom_tooltip = heirs_throne.4.b.tt
+            hidden_effect = { set_variable = { which = h13_founders value = 3 } add_adm_power = -100 set_variable = { which = h13_custom value = 3 } every_owned_province = { limit = { check_variable = { which = h13_letter_here value = 1 } } set_variable = { which = h13_letter_here value = 0 } } set_variable = { which = h13_writ value = 3 } set_variable = { which = h13_empty value = 3 } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_founders value = 2 } } set_variable = { which = h13_founders value = 1 } } } }
+    }
+    option = {
+        name = heirs_throne.4.c
+        trigger = { h13_founders_live = yes }
+        if = {
+            limit = { h13_founders_live = yes }
+            custom_tooltip = heirs_throne.4.c.tt
+            hidden_effect = { set_variable = { which = h13_founders value = 3 } add_prestige = -10 set_variable = { which = h13_custom value = 4 } every_owned_province = { limit = { check_variable = { which = h13_letter_here value = 1 } } set_variable = { which = h13_letter_here value = 0 } } set_variable = { which = h13_writ value = 3 } set_variable = { which = h13_empty value = 3 } }
+        }
+        else = { custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_founders value = 2 } } set_variable = { which = h13_founders value = 1 } } } }
+    }
+    option = { name = h13_skip trigger = { NOT = { h13_founders_live = yes } } custom_tooltip = h13_wait_tt hidden_effect = { if = { limit = { is_variable_equal = { which = h13_founders value = 2 } } set_variable = { which = h13_founders value = 1 } } } }
+}
+country_event = {
+    id = heirs_throne.5
+    title = heirs_throne.5.t
+    desc = heirs_throne.5.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = { name = heirs_throne.5.a custom_tooltip = heirs_throne.5.a.tt }
+}
+country_event = {
+    id = heirs_throne.6
+    title = heirs_throne.6.t
+    desc = heirs_throne.6.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4119
+    option = {
+        name = heirs_work.101.a
+        trigger = { h13_confirm = yes h13_session = yes }
+        if = {
+            limit = { h13_confirm = yes h13_session = yes }
+            custom_tooltip = h13_legacy1_tt
+            custom_tooltip = h13_conflict_tt
+            hidden_effect = { set_variable = { which = h13_prior_grant value = 1 } set_variable = { which = h13_custom value = 1 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.101.b
+        trigger = { h13_confirm = yes }
+        if = {
+            limit = { h13_confirm = yes }
+            custom_tooltip = h13_legacy2_tt
+            custom_tooltip = h13_conflict_tt
+            hidden_effect = { set_variable = { which = h13_prior_grant value = 1 } set_variable = { which = h13_custom value = 2 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = {
+        name = heirs_work.101.c
+        trigger = { h13_confirm = yes }
+        if = {
+            limit = { h13_confirm = yes }
+            custom_tooltip = h13_legacy3_tt
+            hidden_effect = { set_variable = { which = h13_prior_grant value = 1 } set_variable = { which = h13_custom value = 3 } h13_record = yes }
+        }
+        else = { custom_tooltip = hw_lapse_tt }
+    }
+    option = { name = hw_later custom_tooltip = h13_delay_tt }
+}

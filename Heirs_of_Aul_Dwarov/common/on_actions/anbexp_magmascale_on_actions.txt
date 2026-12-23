@@ -1,0 +1,45 @@
+# Taken unchanged from ACE (ace_on_actions.txt): the parts that belong to Magmascale
+on_siege_lost_province = {
+	if = {
+		limit = {
+			province_id = 510
+			owner = {
+				OR = {
+					was_tag = AC5
+					tag = AC5
+				}
+				has_country_flag = AC5_cannorian_war_flag
+			}
+			FROM = { has_country_flag = AC5_cannorian_war_flag }
+		}
+		owner = {
+			country_event = {
+				id = flavor_magmascale.18
+			}
+		}
+	}
+}
+
+on_colony_established = {
+	if = {
+		limit = {
+			owner = {
+				tag = AC5
+				mission_completed = AC5_triggered_eruption
+			}
+			region = serpentreach_region
+			has_terrain = dwarven_road
+		}
+		remove_province_modifier = dwarovar_rail
+		remove_province_modifier = restored_rail
+		remove_province_modifier = advanced_rail
+		add_permanent_province_modifier = {
+			name = AC5_lava_river
+			duration = -1
+		}
+		add_province_modifier = {
+			name = AC5_lava_surf
+			duration = 7300
+		}
+	}
+}

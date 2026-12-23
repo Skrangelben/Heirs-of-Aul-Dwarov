@@ -1,0 +1,1 @@
+h21_trade_pass = { opinion = 25 yearly_decay = 2 }

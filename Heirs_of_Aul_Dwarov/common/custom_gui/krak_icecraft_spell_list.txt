@@ -1,0 +1,94 @@
+custom_window = {
+	name = magic_list_krak_default
+	potential = { ha_ice_native = yes }
+}
+
+custom_text_box = {
+	name = magic_list_krak_1_button_default
+}
+
+custom_button = {
+	name = magic_list_krak_1_button_default
+	tooltip = magic_list_krak_spell_1_default_desc
+	trigger = { ha_ice_native = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_native = yes }
+				country_event = { id = anbexp_frost.61 }
+			}
+		}
+	}
+}
+
+custom_text_box = {
+	name = magic_list_krak_2_button_default
+}
+
+custom_button = {
+	name = magic_list_krak_2_button_default
+	tooltip = magic_list_krak_spell_2_default_desc
+	trigger = { ha_ice_native = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_native = yes }
+				country_event = { id = anbexp_frost.62 }
+			}
+		}
+	}
+}
+
+custom_text_box = {
+	name = magic_list_krak_3_button_default
+}
+
+custom_button = {
+	name = magic_list_krak_3_button_default
+	tooltip = magic_list_krak_spell_3_default_desc
+	trigger = { ha_ice_native = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_native = yes }
+				country_event = { id = anbexp_frost.63 }
+			}
+		}
+	}
+}
+
+custom_text_box = {
+	name = magic_list_krak_4_button_default
+}
+
+custom_button = {
+	name = magic_list_krak_4_button_default
+	tooltip = magic_list_krak_spell_4_default_desc
+	trigger = { ha_ice_native = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_native = yes }
+				country_event = { id = anbexp_frost.64 }
+			}
+		}
+	}
+}
+
+custom_text_box = {
+	name = magic_list_krak_5_button_default
+}
+
+custom_button = {
+	name = magic_list_krak_5_button_default
+	tooltip = magic_list_krak_spell_5_default_desc
+	trigger = { ha_ice_native = yes }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { ha_ice_native = yes }
+				country_event = { id = anbexp_frost.65 }
+			}
+		}
+	}
+}

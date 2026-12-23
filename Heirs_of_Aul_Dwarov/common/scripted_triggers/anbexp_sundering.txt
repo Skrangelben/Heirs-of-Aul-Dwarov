@@ -1,0 +1,17 @@
+anbexp_sund_seat = { province_group = hold_province NOT = { area = amldihr_area } has_seat_in_parliament = yes }
+
+anbexp_sund_at_risk = {
+	num_of_owned_provinces_with = { value = 3 anbexp_sund_seat = yes }
+	num_of_owned_provinces_with = { value = 2 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+}
+
+anbexp_sund_live = {
+	has_country_flag = anbexp_sund_king
+	is_variable_equal = { which = anbexp_sund_result value = 0 }
+}
+
+anbexp_sund_can_petition = {
+	anbexp_sund_seat = yes
+	NOT = { has_province_modifier = anbexp_sund_silenced }
+}
+

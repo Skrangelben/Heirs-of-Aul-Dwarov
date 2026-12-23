@@ -1,0 +1,14 @@
+country_decisions = {
+	anbexp_sund_relief = {
+		major = no
+		potential = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } any_owned_province = { anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+		allow = { treasury = 200 NOT = { has_country_modifier = anbexp_sund_aid } }
+		effect = {
+			add_treasury = -200
+			add_country_modifier = { name = anbexp_sund_aid duration = 1825 }
+			random_owned_province = { limit = { anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } anbexp_hold_mood_up = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

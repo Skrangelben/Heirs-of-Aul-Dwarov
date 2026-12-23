@@ -1,0 +1,25 @@
+h48_map = {
+    # Hold Digging Time is applied in the two construction effects.
+}
+h48_seal = {
+    governing_capacity_modifier = 0.05
+}
+h48_ingot = {
+    production_efficiency = 0.05
+}
+h48_chart = {
+    global_institution_spread = 0.05
+    technology_cost = -0.025
+}
+h48_drawings = {
+    cavalry_power = 0.05
+}
+h48_fang = {
+    land_morale = 0.05
+}
+h48_guardian = {
+    defensiveness = 0.10
+}
+h48_helm = {
+    global_unrest = -0.5
+}

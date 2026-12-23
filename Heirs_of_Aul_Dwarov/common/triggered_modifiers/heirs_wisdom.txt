@@ -1,0 +1,10 @@
+ha88_consignments = {
+    potential = { hp86_realm = yes }
+    trigger = { has_idea = ha88_industry_4 ha88_delivery = yes }
+    trade_efficiency = 0.05
+}
+ha88_cadets = {
+    potential = { hp86_realm = yes }
+    trigger = { has_idea = ha88_army_4 ha88_drill = yes }
+    drill_gain_modifier = 0.10
+}

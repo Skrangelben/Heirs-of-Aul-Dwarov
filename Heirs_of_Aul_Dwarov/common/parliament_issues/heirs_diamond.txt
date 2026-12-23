@@ -1,0 +1,8 @@
+h22_dissent_bill = {
+    category = 2
+    allow = { h22_session = yes }
+    effect = { custom_tooltip = h22_vote_tt hidden_effect = { h22_pass = yes } }
+    modifier = { }
+    chance = { factor = 100 }
+    ai_will_do = { factor = 0 }
+}

@@ -1,0 +1,44 @@
+h28_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h28_safe = { heirs_vault_realm = yes 4218 = { h28_town = yes is_core = ROOT } }
+h28_contact = {
+    OR = {
+        4247 = { h28_town = yes }
+        AND = { alliance_with = H79 H79 = { owns = 4247 is_subject = no } }
+    }
+}
+h28_chosen = {
+    OR = { is_variable_equal = { which = h28_hall value = 2 } is_variable_equal = { which = h28_hall value = 3 } }
+}
+h28_can_choose = { h28_safe = yes is_variable_equal = { which = h28_hall value = 1 } }
+h28_idle = { h28_chosen = yes NOT = { check_variable = { which = h28_stage value = 1 } } }
+h28_retry = { heirs_vault_realm = yes mission_completed = h28_drill is_variable_equal = { which = h28_stage value = 2 } }
+h28_finished = { is_variable_equal = { which = h28_stage value = 4 } }
+h28_resolved = { h28_found_3 = yes 4218 = { has_province_flag = DA_Ombrindal_done } }
+h28_peace = { h28_resolved = yes 4218 = { has_province_modifier = DA_RH_gate_relieved } }
+h28_answered = { h27_signed = yes check_variable = { which = h27_delivered value = 1 } }
+h28_linked = {
+    4113 = { h28_town = yes }
+    4114 = { h28_town = yes }
+    4090 = { h28_town = yes }
+}
+h28_heard = {
+    check_variable = { which = h28_read_heard value = 1 }
+}
+h28_pact = {
+    check_variable = { which = h28_read_pact value = 1 }
+}
+h28_testimony = {
+    check_variable = { which = h28_read_testimony value = 1 }
+}
+h28_counted = {
+    check_variable = { which = h28_read_counted value = 1 }
+}
+h28_found_1 = {
+    4218 = { has_province_flag = DA_Ozumbrog_exp1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h28_found_2 = {
+    4218 = { has_province_flag = DA_Ozumbrog_exp2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h28_found_3 = {
+    4218 = { has_province_flag = DA_Ozumbrog_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+}

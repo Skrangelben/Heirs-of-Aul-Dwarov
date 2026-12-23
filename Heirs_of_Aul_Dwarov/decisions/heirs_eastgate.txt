@@ -1,0 +1,11 @@
+country_decisions = {
+    h28_restart = {
+        potential = { h28_retry = yes }
+        allow = { h28_safe = yes h28_chosen = yes h28_counted = yes }
+        effect = {
+            custom_tooltip = h28_restart_tt
+            hidden_effect = { if = { limit = { h28_retry = yes h28_safe = yes } h28_sync = yes h28_begin = yes } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

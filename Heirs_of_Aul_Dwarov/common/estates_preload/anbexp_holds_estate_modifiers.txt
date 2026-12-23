@@ -1,0 +1,28 @@
+# ANBEXP 0.6.8 (2026-12-20): loyalty, influence and privilege-slot modifiers of the estate Holds.
+# From Hold of Amldihr (Workshop 3393503483), common/estates_preload/amld_estate_modifiers.txt
+
+#Define estate loyalty and influence modifiers here
+
+estate_holds = {
+	modifier_definition = {
+		type = loyalty
+		key = holds_loyalty_modifier
+		trigger = {
+			has_estate = estate_holds
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = holds_influence_modifier
+		trigger = {
+			has_estate = estate_holds
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = holds_privilege_slots
+		trigger = {
+			has_estate = estate_holds
+		}
+	}
+}

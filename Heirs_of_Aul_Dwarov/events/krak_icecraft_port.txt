@@ -1,0 +1,25 @@
+namespace = krak_icecraft_port
+
+# The independent republic has its own tradition. The crown never changes its list.
+country_event = {
+    id = krak_icecraft_port.1
+    title = krak_icecraft_port.1.t
+    desc = krak_icecraft_port.1.d
+    picture = BIG_BOOK_eventPicture
+    hidden = yes
+    trigger = {
+        tag = I02
+        mission_completed = krak_relighting_forges
+        NOT = { has_custom_spell_list_of_group_with_subgroup = { group = krak subgroup = default } }
+    }
+    mean_time_to_happen = { days = 1 }
+    immediate = {
+        if = {
+            limit = { has_estate_privilege = estate_mages_perform_icecraft }
+            remove_estate_privilege = estate_mages_perform_icecraft
+        }
+        clr_country_flag = revoke_mage_estate_spells
+        set_custom_spell_list = { group = krak subgroup = default }
+    }
+    option = { name = krak_icecraft_port.1.a }
+}

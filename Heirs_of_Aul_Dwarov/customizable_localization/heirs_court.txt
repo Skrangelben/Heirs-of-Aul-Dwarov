@@ -1,0 +1,830 @@
+defined_text = {
+    name = h12_reason_get
+    random = no
+    text = { localisation_key = h12_reason_0 trigger = { h12_unread = yes } }
+    text = { localisation_key = h12_reason_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_title_get
+    random = no
+    text = { localisation_key = h12_grain_title trigger = { is_variable_equal = { which = h12_view value = 6 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_water_title trigger = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_rail_title trigger = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_title_0 trigger = { is_variable_equal = { which = h12_view value = 3 } } }
+    text = { localisation_key = h12_title_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_left_title_get
+    random = no
+    text = { localisation_key = h12_grain_left_title trigger = { is_variable_equal = { which = h12_view value = 6 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_water_left_title trigger = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_rail_left_title trigger = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_left_title_0 trigger = { is_variable_equal = { which = h12_view value = 1 } } }
+    text = { localisation_key = h12_left_title_1 trigger = { is_variable_equal = { which = h12_view value = 2 } } }
+    text = { localisation_key = h12_left_title_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bottom_get
+    random = no
+    text = { localisation_key = h12_grain_bottom trigger = { is_variable_equal = { which = h12_view value = 6 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_water_bottom trigger = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_rail_bottom trigger = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_custom_benches_live trigger = { is_variable_equal = { which = h12_view value = 3 } h13_benches_active = yes } }
+    text = { localisation_key = h12_custom_benches_asleep trigger = { is_variable_equal = { which = h12_view value = 3 } h13_benches_signed = yes } }
+    text = { localisation_key = h12_custom_herald_live trigger = { is_variable_equal = { which = h12_view value = 3 } h13_herald_active = yes } }
+    text = { localisation_key = h12_custom_herald_asleep trigger = { is_variable_equal = { which = h12_view value = 3 } h13_herald_signed = yes } }
+    text = { localisation_key = h12_custom_archive_live trigger = { is_variable_equal = { which = h12_view value = 3 } h13_archive_active = yes } }
+    text = { localisation_key = h12_custom_archive_asleep trigger = { is_variable_equal = { which = h12_view value = 3 } h13_archive_signed = yes } }
+    text = { localisation_key = h12_custom_broken trigger = { is_variable_equal = { which = h12_view value = 3 } is_variable_equal = { which = h13_custom value = 4 } } }
+    text = { localisation_key = h12_old_1 trigger = { is_variable_equal = { which = h12_view value = 3 } h13_legacy = yes 4119 = { is_variable_equal = { which = hw_commission value = 1 } } } }
+    text = { localisation_key = h12_old_2 trigger = { is_variable_equal = { which = h12_view value = 3 } h13_legacy = yes 4119 = { is_variable_equal = { which = hw_commission value = 2 } } } }
+    text = { localisation_key = h12_bottom_0 trigger = { is_variable_equal = { which = h12_view value = 3 } } }
+    text = { localisation_key = h12_bottom_1 trigger = { has_active_debate = yes } }
+    text = { localisation_key = h12_bottom_2 trigger = { h12_notice = yes } }
+    text = { localisation_key = h12_bottom_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_debate_get
+    random = no
+    text = { localisation_key = h12_grain_debate trigger = { is_variable_equal = { which = h12_view value = 6 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_water_debate trigger = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_rail_debate trigger = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes } }
+    text = { localisation_key = h12_debate_0 trigger = { is_variable_equal = { which = h12_view value = 3 } } }
+    text = { localisation_key = h12_debate_1 trigger = { current_debate = anbexp_rail_bill } }
+    text = { localisation_key = h12_debate_2 trigger = { current_debate = anbexp_vote_tenth } }
+    text = { localisation_key = h12_debate_3 trigger = { current_debate = anbexp_inheritance } }
+    text = { localisation_key = h12_debate_4 trigger = { current_debate = anbexp_open_records } }
+    text = { localisation_key = h12_debate_5 trigger = { current_debate = anbexp_vote_survey } }
+    text = { localisation_key = h12_debate_6 trigger = { current_debate = anbexp_vote_schools } }
+    text = { localisation_key = h12_debate_7 trigger = { current_debate = anbexp_vote_return } }
+    text = { localisation_key = h12_debate_8 trigger = { current_debate = anbexp_vote_mithril } }
+    text = { localisation_key = h12_debate_9 trigger = { current_debate = anbexp_vote_sky } }
+    text = { localisation_key = h12_debate_10 trigger = { current_debate = anbexp_sund_petition_lords } }
+    text = { localisation_key = h12_debate_11 trigger = { current_debate = anbexp_sund_petition_water } }
+    text = { localisation_key = h12_debate_12 trigger = { current_debate = heirs_measure_blade } }
+    text = { localisation_key = h12_debate_13 trigger = { current_debate = ha88_bill_charters } }
+    text = { localisation_key = h12_debate_14 trigger = { current_debate = ha88_bill_crown } }
+    text = { localisation_key = h20_debate_title trigger = { current_debate = h20_barons_bill } }
+    text = { localisation_key = h22_debate_title trigger = { current_debate = h22_dissent_bill } }
+    text = { localisation_key = h12_debate_15 trigger = { has_active_debate = yes } }
+    text = { localisation_key = h12_debate_16 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_yeas_get
+    random = no
+    text = { localisation_key = h12_yeas_0 trigger = { num_of_owned_provinces_with = { value = 37 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_1 trigger = { num_of_owned_provinces_with = { value = 36 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_2 trigger = { num_of_owned_provinces_with = { value = 35 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_3 trigger = { num_of_owned_provinces_with = { value = 34 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_4 trigger = { num_of_owned_provinces_with = { value = 33 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_5 trigger = { num_of_owned_provinces_with = { value = 32 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_6 trigger = { num_of_owned_provinces_with = { value = 31 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_7 trigger = { num_of_owned_provinces_with = { value = 30 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_8 trigger = { num_of_owned_provinces_with = { value = 29 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_9 trigger = { num_of_owned_provinces_with = { value = 28 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_10 trigger = { num_of_owned_provinces_with = { value = 27 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_11 trigger = { num_of_owned_provinces_with = { value = 26 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_12 trigger = { num_of_owned_provinces_with = { value = 25 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_13 trigger = { num_of_owned_provinces_with = { value = 24 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_14 trigger = { num_of_owned_provinces_with = { value = 23 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_15 trigger = { num_of_owned_provinces_with = { value = 22 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_16 trigger = { num_of_owned_provinces_with = { value = 21 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_17 trigger = { num_of_owned_provinces_with = { value = 20 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_18 trigger = { num_of_owned_provinces_with = { value = 19 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_19 trigger = { num_of_owned_provinces_with = { value = 18 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_20 trigger = { num_of_owned_provinces_with = { value = 17 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_21 trigger = { num_of_owned_provinces_with = { value = 16 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_22 trigger = { num_of_owned_provinces_with = { value = 15 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_23 trigger = { num_of_owned_provinces_with = { value = 14 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_24 trigger = { num_of_owned_provinces_with = { value = 13 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_25 trigger = { num_of_owned_provinces_with = { value = 12 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_26 trigger = { num_of_owned_provinces_with = { value = 11 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_27 trigger = { num_of_owned_provinces_with = { value = 10 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_28 trigger = { num_of_owned_provinces_with = { value = 9 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_29 trigger = { num_of_owned_provinces_with = { value = 8 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_30 trigger = { num_of_owned_provinces_with = { value = 7 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_31 trigger = { num_of_owned_provinces_with = { value = 6 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_32 trigger = { num_of_owned_provinces_with = { value = 5 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_33 trigger = { num_of_owned_provinces_with = { value = 4 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_34 trigger = { num_of_owned_provinces_with = { value = 3 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_35 trigger = { num_of_owned_provinces_with = { value = 2 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_36 trigger = { num_of_owned_provinces_with = { value = 1 has_seat_in_parliament = yes is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_yeas_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench1_hover_get
+    random = no
+    text = { localisation_key = h12_bench1_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench1_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench1_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench1_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench1_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench1_name_get
+    random = no
+    text = { localisation_key = h12_bench1_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } } } }
+    text = { localisation_key = h12_bench1_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench1_mood_get
+    random = no
+    text = { localisation_key = h12_bench1_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench1_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench1_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench1_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench1_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench1_vote_get
+    random = no
+    text = { localisation_key = h12_bench1_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench1_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 1 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench1_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench2_hover_get
+    random = no
+    text = { localisation_key = h12_bench2_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench2_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench2_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench2_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench2_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench2_name_get
+    random = no
+    text = { localisation_key = h12_bench2_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } } } }
+    text = { localisation_key = h12_bench2_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench2_mood_get
+    random = no
+    text = { localisation_key = h12_bench2_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench2_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench2_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench2_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench2_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench2_vote_get
+    random = no
+    text = { localisation_key = h12_bench2_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench2_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 2 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench2_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench3_hover_get
+    random = no
+    text = { localisation_key = h12_bench3_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench3_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench3_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench3_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench3_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench3_name_get
+    random = no
+    text = { localisation_key = h12_bench3_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } } } }
+    text = { localisation_key = h12_bench3_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench3_mood_get
+    random = no
+    text = { localisation_key = h12_bench3_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench3_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench3_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench3_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench3_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench3_vote_get
+    random = no
+    text = { localisation_key = h12_bench3_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench3_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 3 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench3_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench4_hover_get
+    random = no
+    text = { localisation_key = h12_bench4_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench4_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench4_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench4_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench4_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench4_name_get
+    random = no
+    text = { localisation_key = h12_bench4_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } } } }
+    text = { localisation_key = h12_bench4_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench4_mood_get
+    random = no
+    text = { localisation_key = h12_bench4_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench4_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench4_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench4_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench4_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench4_vote_get
+    random = no
+    text = { localisation_key = h12_bench4_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench4_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 4 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench4_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench5_hover_get
+    random = no
+    text = { localisation_key = h12_bench5_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench5_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench5_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench5_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench5_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench5_name_get
+    random = no
+    text = { localisation_key = h12_bench5_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } } } }
+    text = { localisation_key = h12_bench5_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench5_mood_get
+    random = no
+    text = { localisation_key = h12_bench5_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench5_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench5_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench5_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench5_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench5_vote_get
+    random = no
+    text = { localisation_key = h12_bench5_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench5_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 5 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench5_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench6_hover_get
+    random = no
+    text = { localisation_key = h12_bench6_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench6_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench6_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench6_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench6_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench6_name_get
+    random = no
+    text = { localisation_key = h12_bench6_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } } } }
+    text = { localisation_key = h12_bench6_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench6_mood_get
+    random = no
+    text = { localisation_key = h12_bench6_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench6_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench6_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench6_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench6_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench6_vote_get
+    random = no
+    text = { localisation_key = h12_bench6_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench6_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 6 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench6_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench7_hover_get
+    random = no
+    text = { localisation_key = h12_bench7_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench7_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench7_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench7_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench7_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench7_name_get
+    random = no
+    text = { localisation_key = h12_bench7_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } } } }
+    text = { localisation_key = h12_bench7_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench7_mood_get
+    random = no
+    text = { localisation_key = h12_bench7_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench7_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench7_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench7_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench7_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench7_vote_get
+    random = no
+    text = { localisation_key = h12_bench7_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench7_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 7 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench7_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench8_hover_get
+    random = no
+    text = { localisation_key = h12_bench8_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench8_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench8_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench8_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench8_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench8_name_get
+    random = no
+    text = { localisation_key = h12_bench8_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } } } }
+    text = { localisation_key = h12_bench8_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench8_mood_get
+    random = no
+    text = { localisation_key = h12_bench8_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench8_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench8_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench8_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench8_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench8_vote_get
+    random = no
+    text = { localisation_key = h12_bench8_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench8_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 8 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench8_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench9_hover_get
+    random = no
+    text = { localisation_key = h12_bench9_hover_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench9_hover_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } has_province_modifier = anbexp_sund_silenced } } }
+    text = { localisation_key = h12_bench9_hover_2 trigger = { NOT = { AND = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_bench9_hover_3 trigger = { h12_audience_ready = yes } }
+    text = { localisation_key = h12_bench9_hover_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench9_name_get
+    random = no
+    text = { localisation_key = h12_bench9_name_0 trigger = { 4119 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_1 trigger = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_2 trigger = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_3 trigger = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_4 trigger = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_5 trigger = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_6 trigger = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_7 trigger = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_8 trigger = { 62 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_9 trigger = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_10 trigger = { 526 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_11 trigger = { 4149 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_12 trigger = { 4128 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_13 trigger = { 4122 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_14 trigger = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_15 trigger = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_16 trigger = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_17 trigger = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_18 trigger = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_19 trigger = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_20 trigger = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_21 trigger = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_22 trigger = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_23 trigger = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_24 trigger = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_25 trigger = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_26 trigger = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_27 trigger = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_28 trigger = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_29 trigger = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_30 trigger = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_31 trigger = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_32 trigger = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_33 trigger = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_34 trigger = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_35 trigger = { 912 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_36 trigger = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } } } }
+    text = { localisation_key = h12_bench9_name_37 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench9_mood_get
+    random = no
+    text = { localisation_key = h12_bench9_mood_0 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } area = amldihr_area } } }
+    text = { localisation_key = h12_bench9_mood_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } has_province_modifier = anbexp_hold_restless } } }
+    text = { localisation_key = h12_bench9_mood_2 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } has_province_modifier = anbexp_hold_watchful } } }
+    text = { localisation_key = h12_bench9_mood_3 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } has_province_modifier = anbexp_hold_content } } }
+    text = { localisation_key = h12_bench9_mood_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_bench9_vote_get
+    random = no
+    text = { localisation_key = h12_bench9_vote_0 trigger = { has_active_debate = no } }
+    text = { localisation_key = h12_bench9_vote_1 trigger = { any_owned_province = { has_seat_in_parliament = yes is_variable_equal = { which = h12_slot value = 9 } is_backing_current_issue = yes } } }
+    text = { localisation_key = h12_bench9_vote_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_agenda_get
+    random = no
+    text = { localisation_key = h12_agenda_0 trigger = { has_active_debate = yes } }
+    text = { localisation_key = h12_agenda_1 trigger = { h12_notice = yes } }
+    text = { localisation_key = h12_agenda_2 trigger = { h12_ordinary = yes } }
+    text = { localisation_key = h12_agenda_3 trigger = { has_country_modifier = h12_session } }
+    text = { localisation_key = h12_agenda_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_rank_get
+    random = no
+    text = { localisation_key = h12_rank_0 trigger = { h12_throne3 = yes } }
+    text = { localisation_key = h12_rank_1 trigger = { h12_throne2 = yes } }
+    text = { localisation_key = h12_rank_2 trigger = { h12_throne1 = yes } }
+    text = { localisation_key = h12_rank_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_current_get
+    random = no
+    text = { localisation_key = h12_current_0 trigger = { is_variable_equal = { which = h12_oath value = 4 } } }
+    text = { localisation_key = h12_current_1 trigger = { is_variable_equal = { which = h12_oath value = 5 } } }
+    text = { localisation_key = h12_current_2 trigger = { is_variable_equal = { which = h12_oath value = 6 } } }
+    text = { localisation_key = h12_current_3 trigger = { is_variable_equal = { which = h12_oath value = 1 } } }
+    text = { localisation_key = h12_current_4 trigger = { is_variable_equal = { which = h12_oath value = 2 } } }
+    text = { localisation_key = h12_current_5 trigger = { is_variable_equal = { which = h12_oath value = 3 } } }
+    text = { localisation_key = h12_current_6 trigger = { h12_may_swear = yes } }
+    text = { localisation_key = h12_current_7 trigger = { h12_throne3 = yes } }
+    text = { localisation_key = h12_current_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_result_get
+    random = no
+    text = { localisation_key = h12_result_0 trigger = { is_variable_equal = { which = h12_oath value = 4 } } }
+    text = { localisation_key = h12_result_1 trigger = { is_variable_equal = { which = h12_oath value = 5 } } }
+    text = { localisation_key = h12_result_2 trigger = { is_variable_equal = { which = h12_oath value = 6 } } }
+    text = { localisation_key = h12_result_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_previous_get
+    random = no
+    text = { localisation_key = h12_previous_0 trigger = { is_variable_equal = { which = h12_last value = 1 } } }
+    text = { localisation_key = h12_previous_1 trigger = { is_variable_equal = { which = h12_last value = 4 } } }
+    text = { localisation_key = h12_previous_2 trigger = { is_variable_equal = { which = h12_last value = 2 } } }
+    text = { localisation_key = h12_previous_3 trigger = { is_variable_equal = { which = h12_last value = 5 } } }
+    text = { localisation_key = h12_previous_4 trigger = { is_variable_equal = { which = h12_last value = 3 } } }
+    text = { localisation_key = h12_previous_5 trigger = { is_variable_equal = { which = h12_last value = 6 } } }
+    text = { localisation_key = h12_previous_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_visits_now_get
+    random = no
+    text = { localisation_key = h12_visits_now_0 trigger = { NOT = { AND = { h12_council = yes } } } }
+    text = { localisation_key = h12_visits_now_1 trigger = { has_country_modifier = h12_heard } }
+    text = { localisation_key = h12_visits_now_2 trigger = { h12_audience_ready = yes any_owned_province = { h12_petitioner = yes } } }
+    text = { localisation_key = h12_visits_now_3 trigger = { NOT = { AND = { any_owned_province = { h12_petitioner = yes } } } } }
+    text = { localisation_key = h12_visits_now_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h12_tours_now_get
+    random = no
+    text = { localisation_key = h12_tours_now_0 trigger = { NOT = { AND = { h12_council = yes } } } }
+    text = { localisation_key = h12_tours_now_1 trigger = { has_country_modifier = h12_toured } }
+    text = { localisation_key = h12_tours_now_2 trigger = { h12_tour_ready = yes } }
+    text = { localisation_key = h12_tours_now_3 trigger = { always = yes } }
+}

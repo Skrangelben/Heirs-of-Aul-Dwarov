@@ -1,0 +1,28 @@
+anbexp_sund_debate = { parliament_backing_chance = -0.02 }
+
+anbexp_sund_peace = { legitimacy = 0.25 }
+
+anbexp_sund_compact = { holds_influence_modifier = 0.10 parliament_backing_chance = -0.1 }
+
+anbexp_sund_authority = { yearly_absolutism = 0.5 global_unrest = -1 }
+
+anbexp_sund_silenced = { local_unrest = 1 }
+
+anbexp_sund_fracture = { legitimacy = -1 parliament_backing_chance = -0.1 }
+
+anbexp_sund_strike = { local_tax_modifier = -0.75 local_manpower_modifier = -0.75 local_unrest = 3 }
+
+anbexp_sund_rebel_levy = { land_forcelimit = 5 land_morale = 0.1 }
+
+anbexp_sund_threat = { global_unrest = 1 }
+
+anbexp_sund_charter = { holds_influence_modifier = 0.05 global_tax_modifier = -0.05 }
+
+anbexp_sund_intercession = { parliament_backing_chance = 0.05 }
+
+anbexp_sund_fear = { global_unrest = 2 yearly_absolutism = 0.5 }
+
+anbexp_sund_aid = { global_tax_modifier = -0.02 }
+
+anbexp_sund_docket = { }
+

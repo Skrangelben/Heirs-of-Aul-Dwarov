@@ -1,0 +1,8 @@
+h20_barons_bill = {
+    category = 2
+    allow = { h20_session = yes }
+    effect = { custom_tooltip = h20_vote_tt hidden_effect = { h20_pass = yes } }
+    modifier = { }
+    chance = { factor = 100 }
+    ai_will_do = { factor = 0 }
+}

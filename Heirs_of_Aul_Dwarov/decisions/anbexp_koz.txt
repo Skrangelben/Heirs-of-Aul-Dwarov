@@ -1,0 +1,61 @@
+country_decisions = {
+	anbexp_koz_network = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_koz_chair }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_koz_safe_tt anbexp_koz_safe = yes } NOT = { has_country_modifier = anbexp_koz_busy } treasury = 75 dip_power = 25 }
+		effect = {
+			custom_tooltip = anbexp_koz_network_tt
+			hidden_effect = {
+				if = { limit = { anbexp_koz_operate = yes }
+					country_event = { id = anbexp_koz.11 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_koz_favour = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_ledger value = 2 } NOT = { check_variable = { which = anbexp_koz_spent value = 1 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_koz_favour_tt anbexp_koz_use_secret = yes } }
+		effect = {
+			custom_tooltip = anbexp_koz_aid_tt
+			hidden_effect = {
+				if = { limit = { anbexp_koz_use_secret = yes }
+					set_variable = { which = anbexp_koz_spent value = 1 }
+					4056 = { back_current_issue = yes }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_koz_reopen = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { is_variable_equal = { which = anbexp_koz_train value = 11 } is_variable_equal = { which = anbexp_koz_king value = 11 } is_variable_equal = { which = anbexp_koz_ledger value = 11 } is_variable_equal = { which = anbexp_koz_fate value = 11 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_koz_safe_tt anbexp_koz_safe = yes } }
+		effect = {
+			custom_tooltip = anbexp_koz_reopen_tt
+			hidden_effect = {
+				if = { limit = { anbexp_koz_safe = yes }
+					if = { limit = { is_variable_equal = { which = anbexp_koz_train value = 11 } }
+						set_variable = { which = anbexp_koz_train value = 10 }
+						country_event = { id = anbexp_koz.4 }
+					}
+					else_if = { limit = { is_variable_equal = { which = anbexp_koz_king value = 11 } }
+						set_variable = { which = anbexp_koz_king value = 10 }
+						country_event = { id = anbexp_koz.6 }
+					}
+					else_if = { limit = { is_variable_equal = { which = anbexp_koz_ledger value = 11 } }
+						set_variable = { which = anbexp_koz_ledger value = 10 }
+						country_event = { id = anbexp_koz.9 }
+					}
+					else_if = { limit = { is_variable_equal = { which = anbexp_koz_fate value = 11 } }
+						set_variable = { which = anbexp_koz_fate value = 10 }
+						country_event = { id = anbexp_koz.10 }
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

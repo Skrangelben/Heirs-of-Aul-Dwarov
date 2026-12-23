@@ -1,0 +1,10 @@
+h27_port = { province_trade_power_modifier = 0.20 }
+h27_pilots = { local_production_efficiency = 0.10 }
+h27_supply = { supply_limit_modifier = 0.15 }
+h27_trade = { trade_efficiency = 0.10 }
+h27_doctrine = { army_tradition = 0.5 }
+h27_bond = { global_unrest = -1 }
+h27_families = { local_manpower_modifier = 0.15 }
+h27_council = { diplomatic_reputation = 1 prestige = 0.5 }
+h27_voyage = {  }
+h27_exercise = {  }

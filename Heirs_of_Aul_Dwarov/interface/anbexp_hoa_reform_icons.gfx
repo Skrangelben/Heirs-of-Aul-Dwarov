@@ -1,0 +1,39 @@
+spriteTypes = {
+	# ANBEXP 0.6.4 / 0.6.6: reform icons taken from Hold of Amldihr (interface/amld_government_reforms.gfx)
+	spriteType = {
+		name = "government_reform_amld_T5_merc_reform"
+		texturefile = "gfx//interface//government_reform_icons//amld_T5_merc_reform.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_T5_professional_reform"
+		texturefile = "gfx//interface//government_reform_icons//amld_T5_professional_reform.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_advanced_use_of_water"
+		texturefile = "gfx//interface//government_reform_icons//amld_advanced_use_of_water.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_direct_aministration"
+		texturefile = "gfx//interface//government_reform_icons//amld_direct_aministration.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_hall_of_the_ancestors_clergy"
+		texturefile = "gfx//interface//government_reform_icons//amld_hall_of_the_ancestors_clergy.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_indirect_aministration"
+		texturefile = "gfx//interface//government_reform_icons//amld_indirect_aministration.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_t1_amalharaz"
+		texturefile = "gfx//interface//government_reform_icons//amld_t1_amalharaz.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_t6_strengthen_king"
+		texturefile = "gfx//interface//government_reform_icons//amld_t6_strengthen_king.dds"
+	}
+	spriteType = {
+		name = "government_reform_amld_t6_strengthen_rights"
+		texturefile = "gfx//interface//government_reform_icons//amld_t6_strengthen_rights.dds"
+	}
+}

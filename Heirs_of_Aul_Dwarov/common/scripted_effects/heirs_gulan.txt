@@ -1,0 +1,40 @@
+h33_settle = {
+    change_culture = gold_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h33_late = {
+    verkal_gulan_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h33_settle = yes
+    }
+}
+h33_return = {
+    verkal_gulan_area = { limit = { owned_by = ROOT is_city = yes } h33_settle = yes }
+    if = { limit = { has_parliament = yes } 2914 = { set_seat_in_parliament = yes } }
+}
+h33_seat = {
+    if = { limit = { h33_old_hall = no } add_treasury = -40 } country_event = { id = heirs_toll.15 }
+}
+h33_ring = {
+    if = { limit = { h33_old_bell = no } add_treasury = -60 } country_event = { id = heirs_toll.16 }
+}
+h33_offer = {
+    if = { limit = { h33_safe = yes h33_paid = no h33_verdict_read = yes OR = { h33_unfiled = yes h33_deferred = yes } } set_variable = { which = h33_funding value = 1 } country_event = { id = heirs_toll.10 } }
+}
+h33_wait = {
+    if = { limit = { h33_pending = yes } set_variable = { which = h33_funding value = 4 } }
+}
+h33_charge_crown = {
+    if = { limit = { h33_can_crown = yes } add_treasury = -200 set_variable = { which = h33_funding value = 2 } } else = { h33_wait = yes }
+}
+h33_charge_audit = {
+    if = { limit = { h33_can_audit = yes } add_adm_power = -50 set_variable = { which = h33_funding value = 3 } } else = { h33_wait = yes }
+}
+h33_sync = {
+    if = { limit = { h33_safe = yes } h33_late = yes if = { limit = { h33_paid = yes } 2914 = { if = { limit = { h33_town = yes } if = { limit = { NOT = { has_province_modifier = h33_honest } } add_province_modifier = { name = h33_honest duration = -1 } } } else = { if = { limit = { has_province_modifier = h33_honest } remove_province_modifier = h33_honest } } } } } else = { 2914 = { if = { limit = { has_province_modifier = h33_honest } remove_province_modifier = h33_honest } } }
+}
+h33_award = {
+    if = { limit = { h33_finish = yes } set_variable = { which = h33_awarded value = 1 } if = { limit = { h33_royal = yes } add_country_modifier = { name = h33_crown duration = 3650 } } else = { add_country_modifier = { name = h33_audit duration = 3650 } } h33_sync = yes country_event = { id = heirs_toll.20 } }
+}

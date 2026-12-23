@@ -1,0 +1,25 @@
+# ROOT province. FROM is the country that gained the core, not necessarily its owner.
+on_core = {
+    if = {
+        limit = { OR = { area = mithradhum_area area = vazhatun_area area = orldhum_area area = jorkad_junction_area area = orlazam_area area = railyard_area area = stunad_kozenad_area area = khugdihr_area area = krakdhum_area } owned_by = FROM }
+        anbexp_check_homecoming = yes
+    }
+}
+# An acquired province may already have the new owner's core.
+on_province_owner_change = {
+    if = {
+        limit = { OR = { area = mithradhum_area area = vazhatun_area area = orldhum_area area = jorkad_junction_area area = orlazam_area area = railyard_area area = stunad_kozenad_area area = khugdihr_area area = krakdhum_area } }
+        clr_province_flag = anbexp_home_settled
+        if = {
+            limit = { is_city = yes is_core = owner }
+            anbexp_check_homecoming = yes
+        }
+    }
+}
+# The core may precede city status on a colony.
+on_colony_finished = {
+    if = {
+        limit = { OR = { area = mithradhum_area area = vazhatun_area area = orldhum_area area = jorkad_junction_area area = orlazam_area area = railyard_area area = stunad_kozenad_area area = khugdihr_area area = krakdhum_area } is_core = owner }
+        anbexp_check_homecoming = yes
+    }
+}

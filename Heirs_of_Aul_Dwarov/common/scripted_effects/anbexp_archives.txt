@@ -1,0 +1,184 @@
+anbexp_arc_index = {
+	set_variable = { which = anbexp_arc_count value = 0 }
+	if = { limit = { mission_completed = amld_capital_control }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { mission_completed = anbexp_mith_home }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { mission_completed = I01_reach_for_the_stars }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { mission_completed = I01_noble_hold }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { mission_completed = I01_day_of_infamy }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4149 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4149 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4149 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4128 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4128 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4128 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4122 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4122 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4122 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4208 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4208 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4208 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 2931 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		2931 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 2931 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4056 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4056 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4056 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4147 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4147 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4147 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 2863 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		2863 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 2863 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4100 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4100 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4100 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4039 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4039 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4039 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 2973 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		2973 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 2973 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4093 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4093 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4093 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 2942 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		2942 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 2942 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4238 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4238 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4238 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4217 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4217 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4217 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4218 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4218 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4218 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4078 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4078 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4078 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4124 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4124 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4124 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 2914 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		2914 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 2914 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4247 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4247 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4247 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4284 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4284 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4284 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4350 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4350 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4350 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4311 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4311 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4311 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4313 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4313 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4313 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4265 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4265 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4265 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4266 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4266 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4266 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { 4323 = { NOT = { has_province_flag = anbexp_arc_surveyed } owned_by = ROOT is_core = ROOT is_city = yes culture_group = dwarven NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+		4323 = { set_province_flag = anbexp_arc_surveyed }
+	}
+	if = { limit = { 4323 = { has_province_flag = anbexp_arc_surveyed } }
+		change_variable = { which = anbexp_arc_count value = 1 }
+	}
+	if = { limit = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_arc_count value = 4 } NOT = { has_country_modifier = anbexp_arc_collection } }
+		add_country_modifier = { name = anbexp_arc_collection duration = -1 }
+	}
+}
+

@@ -1,0 +1,10 @@
+defined_text = {
+	name = GetAnbexpSundering
+	random = no
+	text = { trigger = { has_country_flag = anbexp_sund_king } localisation_key = anbexp_sund_status_war }
+	text = { trigger = { has_country_modifier = anbexp_sund_peace } localisation_key = anbexp_sund_status_oath }
+	text = { trigger = { OR = { NOT = { government = monarchy } is_subject = yes has_any_disaster = yes NOT = { owns = 4119 } } } localisation_key = anbexp_sund_status_closed }
+	text = { trigger = { OR = { anbexp_sund_at_risk = yes has_disaster_progress = { disaster = anbexp_sundering value = 1 } } } localisation_key = anbexp_sund_status_risk }
+	text = { trigger = { always = yes } localisation_key = anbexp_sund_status_calm }
+}
+

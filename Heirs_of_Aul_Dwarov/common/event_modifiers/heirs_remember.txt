@@ -1,0 +1,43 @@
+h34_nine = { reinforce_speed = 0.05 }
+h34_ten = { reinforce_speed = 0.10 }
+h34_remission1 = { local_tax_modifier = -0.10 }
+h34_remission2 = { local_tax_modifier = -0.20 }
+h34_remission3 = { local_tax_modifier = -0.33 }
+h35_forges = { trade_goods_size_modifier = 0.05 }
+h35_peace = { trade_goods_size_modifier = 0.05 }
+h35_gate = { local_defensiveness = 0.10 }
+h35_whole = { local_unrest = -2 }
+h35_assess = { local_production_efficiency = 0.05 }
+h35_dock = { local_unrest = 1 }
+h35_excused = { local_manpower_modifier = -0.10 }
+h35_bond8 = { local_build_cost = -0.10 }
+h35_bond9 = { local_defensiveness = 0.20 }
+h35_bond10 = { local_unrest = -2 }
+h35_bond11 = { local_tax_modifier = -0.10 }
+h35_bond14 = { local_unrest = -1 }
+h35_bond16 = { local_state_maintenance_modifier = -0.10 }
+h35_command1 = { local_unrest = 1 }
+h35_tithe1 = { local_production_efficiency = -0.10 }
+h35_trade1 = { province_trade_power_modifier = -0.10 }
+h35_levy1 = { local_manpower_modifier = -0.10 }
+h35_command2 = { local_unrest = 2 }
+h35_tithe2 = { local_production_efficiency = -0.15 }
+h35_trade2 = { province_trade_power_modifier = -0.20 }
+h35_levy2 = { local_manpower_modifier = -0.25 }
+h35_command3 = { local_unrest = 3 }
+h35_tithe3 = { local_production_efficiency = -0.25 }
+h35_trade3 = { province_trade_power_modifier = -0.30 }
+h35_levy3 = { local_manpower_modifier = -0.40 }
+h36_wall13 = { local_defensiveness = 0.25 }
+h36_wall14 = { local_defensiveness = 0.35 }
+h36_wall15 = { local_defensiveness = 0.15 }
+h36_dispatch = { local_defensiveness = 0.20 }
+h37_18 = { local_unrest = -2 }
+h37_19 = { local_unrest = -2 local_tax_modifier = -0.10 }
+h37_20 = { local_unrest = -2 }
+h37_21 = { trade_goods_size_modifier = 0.10 }
+h37_22 = { local_build_cost = -0.10 local_manpower_modifier = -0.10 }
+h37_23 = { local_production_efficiency = 0.05 }
+h37_24 = { local_unrest = -2 }
+h37_25 = { province_trade_power_modifier = 0.10 local_tax_modifier = -0.10 }
+h37_26 = { local_state_maintenance_modifier = -0.10 }

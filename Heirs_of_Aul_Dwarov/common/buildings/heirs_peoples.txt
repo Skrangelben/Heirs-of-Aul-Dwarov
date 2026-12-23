@@ -1,0 +1,102 @@
+dwarven_castle = {
+    cost = 300
+    time = 18
+    one_per_country = no
+    allow_in_gold_provinces = yes
+    onmap = no
+    modifier = { local_defensiveness = 0.10 local_fort_maintenance_modifier = -0.10 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hp86_land_tt
+            FROM = { hp86_realm = yes }
+            continent = serpentspine
+            is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold }
+        }
+        custom_trigger_tooltip = {
+            tooltip = hp86_gate_tt
+            OR = { has_terrain = dwarven_hold has_terrain = dwarven_hold_surface has_fort_building_trigger = yes
+                AND = { has_terrain = dwarven_road development = 12 } }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+gnomish_communities = {
+    cost = 300
+    time = 18
+    one_per_country = no
+    allow_in_gold_provinces = yes
+    onmap = no
+    modifier = { local_institution_spread = 0.15 local_production_efficiency = 0.05 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hp86_land_tt
+            FROM = { hp86_realm = yes }
+            continent = serpentspine
+            is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_free_tt
+            NOT = { has_building = human_neighborhood }
+            NOT = { has_building = goblin_cave_system }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_gnomish_communities_tt
+            OR = {
+                AND = { OR = { has_gnomish_minority_trigger = yes has_gnomish_majority_trigger = yes } FROM = { high_tolerance_gnomish_race_trigger = yes NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } } }
+            }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+human_neighborhood = {
+    cost = 300
+    time = 18
+    one_per_country = no
+    allow_in_gold_provinces = yes
+    onmap = no
+    modifier = { province_trade_power_modifier = 0.15 local_tax_modifier = 0.05 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hp86_land_tt
+            FROM = { hp86_realm = yes }
+            continent = serpentspine
+            is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_free_tt
+            NOT = { has_building = gnomish_communities }
+            NOT = { has_building = goblin_cave_system }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_human_neighborhood_tt
+            OR = {
+                AND = { OR = { has_human_minority_trigger = yes has_human_majority_trigger = yes } FROM = { high_tolerance_human_race_trigger = yes NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } } }
+                AND = { OR = { has_elven_minority_trigger = yes has_elven_majority_trigger = yes } FROM = { high_tolerance_elven_race_trigger = yes NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } } }
+                AND = { OR = { has_halfling_minority_trigger = yes has_halfling_majority_trigger = yes } FROM = { high_tolerance_halfling_race_trigger = yes NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } } }
+            }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+goblin_cave_system = {
+    cost = 300
+    time = 18
+    one_per_country = no
+    allow_in_gold_provinces = yes
+    onmap = no
+    modifier = { local_build_time = -0.1 local_production_efficiency = 0.05 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hp86_land_tt
+            FROM = { hp86_realm = yes }
+            continent = serpentspine
+            is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_free_tt
+            NOT = { has_building = gnomish_communities }
+            NOT = { has_building = human_neighborhood }
+        }
+        custom_trigger_tooltip = { tooltip = hp86_goblin_cave_system_tt
+            OR = {
+                AND = { OR = { has_goblin_minority_trigger = yes has_goblin_majority_trigger = yes } FROM = { high_tolerance_goblin_race_trigger = yes NOT = { has_country_modifier = racial_pop_goblin_expulsion } NOT = { has_country_modifier = racial_pop_goblin_purge } } }
+                AND = { OR = { has_kobold_minority_trigger = yes has_kobold_majority_trigger = yes } FROM = { high_tolerance_kobold_race_trigger = yes NOT = { has_country_modifier = racial_pop_kobold_expulsion } NOT = { has_country_modifier = racial_pop_kobold_purge } } }
+            }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}

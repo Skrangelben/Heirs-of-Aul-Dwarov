@@ -1,0 +1,35 @@
+# Taken unchanged from ACE (common/scripted_triggers/ACE_misc_scripted_triggers.txt)
+ace_province_is_or_accepts_culture = {
+	custom_trigger_tooltip = {
+		tooltip = ace_province_is_or_accepts_culture_tooltip
+		OR = {
+			has_owner_culture = yes
+			has_owner_accepted_culture = yes
+		}
+	}
+}
+
+scornfully_insulted_check = {
+	if = {
+		limit = {
+			ROOT = {
+				ai = no
+			}
+		}
+		if = {
+			limit = {
+				has_dlc = "Dharma"
+			}
+			has_opinion_modifier = {
+				who = ROOT
+				modifier = scornfully_insulted
+			}
+		}
+		else = {
+			has_opinion_modifier = {
+				who = ROOT
+				modifier = insulted
+			}
+		}
+	}
+}

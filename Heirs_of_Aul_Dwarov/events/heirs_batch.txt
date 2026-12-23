@@ -1,0 +1,357 @@
+namespace = heirs_batch
+
+country_event = {
+    id = heirs_batch.1
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { check_variable = { which = hf_turn value = 4 } } set_variable = { which = hf_turn value = 0 } } change_variable = { which = hf_turn value = 1 } }
+    set_variable = { which = h16_danger value = 0 }
+    set_variable = { which = h16_cap value = 0 }
+    set_variable = { which = h16_count value = 0 }
+    set_variable = { which = h16_rate value = 0 }
+    h16_policy_sync = yes
+    if = { limit = { h16_source = yes } if = { limit = { 4147 = { has_great_project = { type = orlazam_food_silos tier = 3 } } } set_variable = { which = h16_cap value = 18 } set_variable = { which = h16_count value = 5 } } else_if = { limit = { 4147 = { has_great_project = { type = orlazam_food_silos tier = 2 } } } set_variable = { which = h16_cap value = 12 } set_variable = { which = h16_count value = 3 } } else_if = { limit = { 4147 = { has_great_project = { type = orlazam_food_silos tier = 1 } } } set_variable = { which = h16_cap value = 6 } set_variable = { which = h16_count value = 1 } } if = { limit = { h18_icebound = yes } if = { limit = { is_variable_equal = { which = h16_live value = 3 } } set_variable = { which = h16_cap value = 15.75 } } else = { change_variable = { which = h16_cap value = 3 } } } else_if = { limit = { is_variable_equal = { which = h16_live value = 3 } } set_variable = { which = h16_cap value = 13.5 } } set_variable = { which = h16_rate value = 1 } if = { limit = { any_owned_province = { h16_vale = yes } } set_variable = { which = h16_rate value = 2 } } }
+    h16_run0 = yes
+    if = { limit = { check_variable = { which = h16_slot1 value = 1 } } h16_run1 = yes }
+    if = { limit = { check_variable = { which = h16_slot2 value = 1 } } h16_run2 = yes }
+    if = { limit = { check_variable = { which = h16_slot3 value = 1 } } h16_run3 = yes }
+    if = { limit = { check_variable = { which = h16_slot4 value = 1 } } h16_run4 = yes }
+    if = { limit = { check_variable = { which = h16_slot5 value = 1 } } h16_run5 = yes }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } mission_completed = h20_flame } set_variable = { which = h16_pulse value = 0 } h20_harvest = yes }
+    set_variable = { which = h16_pulse value = 0 }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.2
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food1 value = 6 } } set_variable = { which = h16_food1 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food1 value = 12 } } set_variable = { which = h16_food1 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food1 value = 13.5 } } set_variable = { which = h16_food1 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food1 value = 18 } } set_variable = { which = h16_food1 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food1 value = 9 } } set_variable = { which = h16_food1 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food1 value = 15 } } set_variable = { which = h16_food1 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food1 value = 15.75 } } set_variable = { which = h16_food1 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food1 value = 21 } } set_variable = { which = h16_food1 value = 21 } }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state1 value = 3 } } } set_variable = { which = h16_paid1 value = 0 } set_variable = { which = h16_hunger1 value = 0 } }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { is_variable_equal = { which = h16_state1 value = 2 } NOT = { AND = { is_variable_equal = { which = h16_slot1 value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes NOT = { AND = { check_variable = { which = h16_food1 value = 4 } } } } } } if = { limit = { OR = { NOT = { AND = { check_variable = { which = hf_cut1 value = 5 } } } AND = { hl_ncover1 = yes NOT = { AND = { check_variable = { which = hf_cut1 value = 6 } } } } } } change_variable = { which = hf_cut1 value = 1 } } if = { limit = { hl_ndraw1 = yes check_variable = { which = h16_food1 value = 1 } OR = { AND = { check_variable = { which = hf_cut1 value = 5 } } AND = { check_variable = { which = hf_cut1 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut1 value = 3 } NOT = { AND = { hf_traps1 = yes } } } } } change_variable = { which = h16_food1 value = -1 } } } else = { set_variable = { which = hf_cut1 value = 0 } } set_variable = { which = h16_paid1 value = 0 } if = { limit = { is_variable_equal = { which = h16_state1 value = 1 } } change_variable = { which = h16_food1 value = 1 } if = { limit = { OR = { AND = { hf_fast1 = yes } AND = { is_variable_equal = { which = hf_turn value = 4 } hf_faster1 = yes } AND = { is_variable_equal = { which = hf_turn value = 2 } hf_faster2 = yes } } } change_variable = { which = h16_food1 value = 1 } } if = { limit = { is_variable_equal = { which = h16_rate value = 2 } } change_variable = { which = h16_food1 value = 1 } } if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food1 value = 6 } } set_variable = { which = h16_food1 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food1 value = 12 } } set_variable = { which = h16_food1 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food1 value = 13.5 } } set_variable = { which = h16_food1 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food1 value = 18 } } set_variable = { which = h16_food1 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food1 value = 9 } } set_variable = { which = h16_food1 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food1 value = 15 } } set_variable = { which = h16_food1 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food1 value = 15.75 } } set_variable = { which = h16_food1 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food1 value = 21 } } set_variable = { which = h16_food1 value = 21 } } } else_if = { limit = { is_variable_equal = { which = h16_state1 value = 3 } } if = { limit = { check_variable = { which = h16_food1 value = 1 } } change_variable = { which = h16_food1 value = -1 } set_variable = { which = h16_paid1 value = 1 } set_variable = { which = h16_hunger1 value = 0 } } else = { if = { limit = { NOT = { check_variable = { which = h16_hunger1 value = 4 } } } change_variable = { which = h16_hunger1 value = 1 } } } } }
+    set_variable = { which = h16_fed1 value = 0 }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state1 value = 4 } } OR = { check_variable = { which = h16_food1 value = 1 } is_variable_equal = { which = h16_paid1 value = 1 } } } set_variable = { which = h16_fed1 value = 1 } }
+    if = { limit = { is_variable_equal = { which = h16_state1 value = 3 } NOT = { check_variable = { which = h16_food1 value = 2 } } } set_variable = { which = h16_danger value = 2 } }
+    if = { limit = { is_variable_equal = { which = h16_state1 value = 3 } NOT = { check_variable = { which = h16_food1 value = 4 } } NOT = { check_variable = { which = h16_danger value = 1 } } } set_variable = { which = h16_danger value = 1 } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.3
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food2 value = 6 } } set_variable = { which = h16_food2 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food2 value = 12 } } set_variable = { which = h16_food2 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food2 value = 13.5 } } set_variable = { which = h16_food2 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food2 value = 18 } } set_variable = { which = h16_food2 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food2 value = 9 } } set_variable = { which = h16_food2 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food2 value = 15 } } set_variable = { which = h16_food2 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food2 value = 15.75 } } set_variable = { which = h16_food2 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food2 value = 21 } } set_variable = { which = h16_food2 value = 21 } }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state2 value = 3 } } } set_variable = { which = h16_paid2 value = 0 } set_variable = { which = h16_hunger2 value = 0 } }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { is_variable_equal = { which = h16_state2 value = 2 } NOT = { AND = { is_variable_equal = { which = h16_slot2 value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes NOT = { AND = { check_variable = { which = h16_food2 value = 4 } } } } } } if = { limit = { OR = { NOT = { AND = { check_variable = { which = hf_cut2 value = 5 } } } AND = { hl_ncover2 = yes NOT = { AND = { check_variable = { which = hf_cut2 value = 6 } } } } } } change_variable = { which = hf_cut2 value = 1 } } if = { limit = { hl_ndraw2 = yes check_variable = { which = h16_food2 value = 1 } OR = { AND = { check_variable = { which = hf_cut2 value = 5 } } AND = { check_variable = { which = hf_cut2 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut2 value = 3 } NOT = { AND = { hf_traps1 = yes } } } } } change_variable = { which = h16_food2 value = -1 } } } else = { set_variable = { which = hf_cut2 value = 0 } } set_variable = { which = h16_paid2 value = 0 } if = { limit = { is_variable_equal = { which = h16_state2 value = 1 } } change_variable = { which = h16_food2 value = 1 } if = { limit = { OR = { AND = { hf_fast2 = yes } AND = { is_variable_equal = { which = hf_turn value = 4 } hf_faster1 = yes } AND = { is_variable_equal = { which = hf_turn value = 2 } hf_faster2 = yes } } } change_variable = { which = h16_food2 value = 1 } } if = { limit = { is_variable_equal = { which = h16_rate value = 2 } } change_variable = { which = h16_food2 value = 1 } } if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food2 value = 6 } } set_variable = { which = h16_food2 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food2 value = 12 } } set_variable = { which = h16_food2 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food2 value = 13.5 } } set_variable = { which = h16_food2 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food2 value = 18 } } set_variable = { which = h16_food2 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food2 value = 9 } } set_variable = { which = h16_food2 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food2 value = 15 } } set_variable = { which = h16_food2 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food2 value = 15.75 } } set_variable = { which = h16_food2 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food2 value = 21 } } set_variable = { which = h16_food2 value = 21 } } } else_if = { limit = { is_variable_equal = { which = h16_state2 value = 3 } } if = { limit = { check_variable = { which = h16_food2 value = 1 } } change_variable = { which = h16_food2 value = -1 } set_variable = { which = h16_paid2 value = 1 } set_variable = { which = h16_hunger2 value = 0 } } else = { if = { limit = { NOT = { check_variable = { which = h16_hunger2 value = 4 } } } change_variable = { which = h16_hunger2 value = 1 } } } } }
+    set_variable = { which = h16_fed2 value = 0 }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state2 value = 4 } } OR = { check_variable = { which = h16_food2 value = 1 } is_variable_equal = { which = h16_paid2 value = 1 } } } set_variable = { which = h16_fed2 value = 1 } }
+    if = { limit = { is_variable_equal = { which = h16_state2 value = 3 } NOT = { check_variable = { which = h16_food2 value = 2 } } } set_variable = { which = h16_danger value = 2 } }
+    if = { limit = { is_variable_equal = { which = h16_state2 value = 3 } NOT = { check_variable = { which = h16_food2 value = 4 } } NOT = { check_variable = { which = h16_danger value = 1 } } } set_variable = { which = h16_danger value = 1 } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.4
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food3 value = 6 } } set_variable = { which = h16_food3 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food3 value = 12 } } set_variable = { which = h16_food3 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food3 value = 13.5 } } set_variable = { which = h16_food3 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food3 value = 18 } } set_variable = { which = h16_food3 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food3 value = 9 } } set_variable = { which = h16_food3 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food3 value = 15 } } set_variable = { which = h16_food3 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food3 value = 15.75 } } set_variable = { which = h16_food3 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food3 value = 21 } } set_variable = { which = h16_food3 value = 21 } }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state3 value = 3 } } } set_variable = { which = h16_paid3 value = 0 } set_variable = { which = h16_hunger3 value = 0 } }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { is_variable_equal = { which = h16_state3 value = 2 } NOT = { AND = { is_variable_equal = { which = h16_slot3 value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes NOT = { AND = { check_variable = { which = h16_food3 value = 4 } } } } } } if = { limit = { OR = { NOT = { AND = { check_variable = { which = hf_cut3 value = 5 } } } AND = { hl_ncover3 = yes NOT = { AND = { check_variable = { which = hf_cut3 value = 6 } } } } } } change_variable = { which = hf_cut3 value = 1 } } if = { limit = { hl_ndraw3 = yes check_variable = { which = h16_food3 value = 1 } OR = { AND = { check_variable = { which = hf_cut3 value = 5 } } AND = { check_variable = { which = hf_cut3 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut3 value = 3 } NOT = { AND = { hf_traps1 = yes } } } } } change_variable = { which = h16_food3 value = -1 } } } else = { set_variable = { which = hf_cut3 value = 0 } } set_variable = { which = h16_paid3 value = 0 } if = { limit = { is_variable_equal = { which = h16_state3 value = 1 } } change_variable = { which = h16_food3 value = 1 } if = { limit = { OR = { AND = { hf_fast3 = yes } AND = { is_variable_equal = { which = hf_turn value = 4 } hf_faster1 = yes } AND = { is_variable_equal = { which = hf_turn value = 2 } hf_faster2 = yes } } } change_variable = { which = h16_food3 value = 1 } } if = { limit = { is_variable_equal = { which = h16_rate value = 2 } } change_variable = { which = h16_food3 value = 1 } } if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food3 value = 6 } } set_variable = { which = h16_food3 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food3 value = 12 } } set_variable = { which = h16_food3 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food3 value = 13.5 } } set_variable = { which = h16_food3 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food3 value = 18 } } set_variable = { which = h16_food3 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food3 value = 9 } } set_variable = { which = h16_food3 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food3 value = 15 } } set_variable = { which = h16_food3 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food3 value = 15.75 } } set_variable = { which = h16_food3 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food3 value = 21 } } set_variable = { which = h16_food3 value = 21 } } } else_if = { limit = { is_variable_equal = { which = h16_state3 value = 3 } } if = { limit = { check_variable = { which = h16_food3 value = 1 } } change_variable = { which = h16_food3 value = -1 } set_variable = { which = h16_paid3 value = 1 } set_variable = { which = h16_hunger3 value = 0 } } else = { if = { limit = { NOT = { check_variable = { which = h16_hunger3 value = 4 } } } change_variable = { which = h16_hunger3 value = 1 } } } } }
+    set_variable = { which = h16_fed3 value = 0 }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state3 value = 4 } } OR = { check_variable = { which = h16_food3 value = 1 } is_variable_equal = { which = h16_paid3 value = 1 } } } set_variable = { which = h16_fed3 value = 1 } }
+    if = { limit = { is_variable_equal = { which = h16_state3 value = 3 } NOT = { check_variable = { which = h16_food3 value = 2 } } } set_variable = { which = h16_danger value = 2 } }
+    if = { limit = { is_variable_equal = { which = h16_state3 value = 3 } NOT = { check_variable = { which = h16_food3 value = 4 } } NOT = { check_variable = { which = h16_danger value = 1 } } } set_variable = { which = h16_danger value = 1 } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.5
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food4 value = 6 } } set_variable = { which = h16_food4 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food4 value = 12 } } set_variable = { which = h16_food4 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food4 value = 13.5 } } set_variable = { which = h16_food4 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food4 value = 18 } } set_variable = { which = h16_food4 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food4 value = 9 } } set_variable = { which = h16_food4 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food4 value = 15 } } set_variable = { which = h16_food4 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food4 value = 15.75 } } set_variable = { which = h16_food4 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food4 value = 21 } } set_variable = { which = h16_food4 value = 21 } }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state4 value = 3 } } } set_variable = { which = h16_paid4 value = 0 } set_variable = { which = h16_hunger4 value = 0 } }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { is_variable_equal = { which = h16_state4 value = 2 } NOT = { AND = { is_variable_equal = { which = h16_slot4 value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes NOT = { AND = { check_variable = { which = h16_food4 value = 4 } } } } } } if = { limit = { OR = { NOT = { AND = { check_variable = { which = hf_cut4 value = 5 } } } AND = { hl_ncover4 = yes NOT = { AND = { check_variable = { which = hf_cut4 value = 6 } } } } } } change_variable = { which = hf_cut4 value = 1 } } if = { limit = { hl_ndraw4 = yes check_variable = { which = h16_food4 value = 1 } OR = { AND = { check_variable = { which = hf_cut4 value = 5 } } AND = { check_variable = { which = hf_cut4 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut4 value = 3 } NOT = { AND = { hf_traps1 = yes } } } } } change_variable = { which = h16_food4 value = -1 } } } else = { set_variable = { which = hf_cut4 value = 0 } } set_variable = { which = h16_paid4 value = 0 } if = { limit = { is_variable_equal = { which = h16_state4 value = 1 } } change_variable = { which = h16_food4 value = 1 } if = { limit = { OR = { AND = { hf_fast4 = yes } AND = { is_variable_equal = { which = hf_turn value = 4 } hf_faster1 = yes } AND = { is_variable_equal = { which = hf_turn value = 2 } hf_faster2 = yes } } } change_variable = { which = h16_food4 value = 1 } } if = { limit = { is_variable_equal = { which = h16_rate value = 2 } } change_variable = { which = h16_food4 value = 1 } } if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food4 value = 6 } } set_variable = { which = h16_food4 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food4 value = 12 } } set_variable = { which = h16_food4 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food4 value = 13.5 } } set_variable = { which = h16_food4 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food4 value = 18 } } set_variable = { which = h16_food4 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food4 value = 9 } } set_variable = { which = h16_food4 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food4 value = 15 } } set_variable = { which = h16_food4 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food4 value = 15.75 } } set_variable = { which = h16_food4 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food4 value = 21 } } set_variable = { which = h16_food4 value = 21 } } } else_if = { limit = { is_variable_equal = { which = h16_state4 value = 3 } } if = { limit = { check_variable = { which = h16_food4 value = 1 } } change_variable = { which = h16_food4 value = -1 } set_variable = { which = h16_paid4 value = 1 } set_variable = { which = h16_hunger4 value = 0 } } else = { if = { limit = { NOT = { check_variable = { which = h16_hunger4 value = 4 } } } change_variable = { which = h16_hunger4 value = 1 } } } } }
+    set_variable = { which = h16_fed4 value = 0 }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state4 value = 4 } } OR = { check_variable = { which = h16_food4 value = 1 } is_variable_equal = { which = h16_paid4 value = 1 } } } set_variable = { which = h16_fed4 value = 1 } }
+    if = { limit = { is_variable_equal = { which = h16_state4 value = 3 } NOT = { check_variable = { which = h16_food4 value = 2 } } } set_variable = { which = h16_danger value = 2 } }
+    if = { limit = { is_variable_equal = { which = h16_state4 value = 3 } NOT = { check_variable = { which = h16_food4 value = 4 } } NOT = { check_variable = { which = h16_danger value = 1 } } } set_variable = { which = h16_danger value = 1 } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.6
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food5 value = 6 } } set_variable = { which = h16_food5 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food5 value = 12 } } set_variable = { which = h16_food5 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food5 value = 13.5 } } set_variable = { which = h16_food5 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food5 value = 18 } } set_variable = { which = h16_food5 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food5 value = 9 } } set_variable = { which = h16_food5 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food5 value = 15 } } set_variable = { which = h16_food5 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food5 value = 15.75 } } set_variable = { which = h16_food5 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food5 value = 21 } } set_variable = { which = h16_food5 value = 21 } }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state5 value = 3 } } } set_variable = { which = h16_paid5 value = 0 } set_variable = { which = h16_hunger5 value = 0 } }
+    if = { limit = { is_variable_equal = { which = h16_pulse value = 1 } } if = { limit = { is_variable_equal = { which = h16_state5 value = 2 } NOT = { AND = { is_variable_equal = { which = h16_slot5 value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes NOT = { AND = { check_variable = { which = h16_food5 value = 4 } } } } } } if = { limit = { OR = { NOT = { AND = { check_variable = { which = hf_cut5 value = 5 } } } AND = { hl_ncover5 = yes NOT = { AND = { check_variable = { which = hf_cut5 value = 6 } } } } } } change_variable = { which = hf_cut5 value = 1 } } if = { limit = { hl_ndraw5 = yes check_variable = { which = h16_food5 value = 1 } OR = { AND = { check_variable = { which = hf_cut5 value = 5 } } AND = { check_variable = { which = hf_cut5 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { check_variable = { which = hf_cut5 value = 3 } NOT = { AND = { hf_traps1 = yes } } } } } change_variable = { which = h16_food5 value = -1 } } } else = { set_variable = { which = hf_cut5 value = 0 } } set_variable = { which = h16_paid5 value = 0 } if = { limit = { is_variable_equal = { which = h16_state5 value = 1 } } change_variable = { which = h16_food5 value = 1 } if = { limit = { OR = { AND = { hf_fast5 = yes } AND = { is_variable_equal = { which = hf_turn value = 4 } hf_faster1 = yes } AND = { is_variable_equal = { which = hf_turn value = 2 } hf_faster2 = yes } } } change_variable = { which = h16_food5 value = 1 } } if = { limit = { is_variable_equal = { which = h16_rate value = 2 } } change_variable = { which = h16_food5 value = 1 } } if = { limit = { is_variable_equal = { which = h16_cap value = 6 } check_variable = { which = h16_food5 value = 6 } } set_variable = { which = h16_food5 value = 6 } } if = { limit = { is_variable_equal = { which = h16_cap value = 12 } check_variable = { which = h16_food5 value = 12 } } set_variable = { which = h16_food5 value = 12 } } if = { limit = { is_variable_equal = { which = h16_cap value = 13.5 } check_variable = { which = h16_food5 value = 13.5 } } set_variable = { which = h16_food5 value = 13.5 } } if = { limit = { is_variable_equal = { which = h16_cap value = 18 } check_variable = { which = h16_food5 value = 18 } } set_variable = { which = h16_food5 value = 18 } } if = { limit = { is_variable_equal = { which = h16_cap value = 9 } check_variable = { which = h16_food5 value = 9 } } set_variable = { which = h16_food5 value = 9 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15 } check_variable = { which = h16_food5 value = 15 } } set_variable = { which = h16_food5 value = 15 } } if = { limit = { is_variable_equal = { which = h16_cap value = 15.75 } check_variable = { which = h16_food5 value = 15.75 } } set_variable = { which = h16_food5 value = 15.75 } } if = { limit = { is_variable_equal = { which = h16_cap value = 21 } check_variable = { which = h16_food5 value = 21 } } set_variable = { which = h16_food5 value = 21 } } } else_if = { limit = { is_variable_equal = { which = h16_state5 value = 3 } } if = { limit = { check_variable = { which = h16_food5 value = 1 } } change_variable = { which = h16_food5 value = -1 } set_variable = { which = h16_paid5 value = 1 } set_variable = { which = h16_hunger5 value = 0 } } else = { if = { limit = { NOT = { check_variable = { which = h16_hunger5 value = 4 } } } change_variable = { which = h16_hunger5 value = 1 } } } } }
+    set_variable = { which = h16_fed5 value = 0 }
+    if = { limit = { NOT = { is_variable_equal = { which = h16_state5 value = 4 } } OR = { check_variable = { which = h16_food5 value = 1 } is_variable_equal = { which = h16_paid5 value = 1 } } } set_variable = { which = h16_fed5 value = 1 } }
+    if = { limit = { is_variable_equal = { which = h16_state5 value = 3 } NOT = { check_variable = { which = h16_food5 value = 2 } } } set_variable = { which = h16_danger value = 2 } }
+    if = { limit = { is_variable_equal = { which = h16_state5 value = 3 } NOT = { check_variable = { which = h16_food5 value = 4 } } NOT = { check_variable = { which = h16_danger value = 1 } } } set_variable = { which = h16_danger value = 1 } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.7
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    h34_seats = yes
+    h34_finish_roll = yes
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.8
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+    if = { limit = { check_variable = { which = hf_page value = 1 } hf_here = yes } hf_settle = yes hf_counts = yes }
+    set_variable = { which = h14_lines value = 0 }
+    set_variable = { which = h14_stops value = 0 }
+    set_variable = { which = h14_rate value = 0 }
+    if = { limit = { DA_RW_working_1 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_2 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_3 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_4 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_5 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_6 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_7 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_8 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_9 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_10 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_11 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_12 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_13 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_14 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_15 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_16 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_17 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_18 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_19 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_20 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_21 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_22 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_23 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_24 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_25 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_26 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_27 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_28 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_29 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_30 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { DA_RW_working_31 = yes } change_variable = { which = h14_lines value = 1 } }
+    if = { limit = { h12_yard3 = yes check_variable = { which = h14_lines value = 13 } } set_variable = { which = h14_rate value = 13 } }
+    else_if = { limit = { h12_yard2 = yes check_variable = { which = h14_lines value = 10 } } set_variable = { which = h14_rate value = 10 } }
+    else_if = { limit = { h12_yard2 = yes check_variable = { which = h14_lines value = 6 } } set_variable = { which = h14_rate value = 6 } }
+    else_if = { limit = { h12_yard1 = yes check_variable = { which = h14_lines value = 4 } } set_variable = { which = h14_rate value = 4 } }
+    else_if = { limit = { h12_yard1 = yes check_variable = { which = h14_lines value = 2 } } set_variable = { which = h14_rate value = 2 } }
+    if = { limit = { is_variable_equal = { which = h14_rate value = 2 } } if = { limit = { NOT = { has_country_modifier = h14_network_2 } } add_country_modifier = { name = h14_network_2 duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_network_2 } remove_country_modifier = h14_network_2 } }
+    if = { limit = { is_variable_equal = { which = h14_rate value = 4 } } if = { limit = { NOT = { has_country_modifier = h14_network_4 } } add_country_modifier = { name = h14_network_4 duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_network_4 } remove_country_modifier = h14_network_4 } }
+    if = { limit = { is_variable_equal = { which = h14_rate value = 6 } } if = { limit = { NOT = { has_country_modifier = h14_network_6 } } add_country_modifier = { name = h14_network_6 duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_network_6 } remove_country_modifier = h14_network_6 } }
+    if = { limit = { is_variable_equal = { which = h14_rate value = 10 } } if = { limit = { NOT = { has_country_modifier = h14_network_10 } } add_country_modifier = { name = h14_network_10 duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_network_10 } remove_country_modifier = h14_network_10 } }
+    if = { limit = { is_variable_equal = { which = h14_rate value = 13 } } if = { limit = { NOT = { has_country_modifier = h14_network_13 } } add_country_modifier = { name = h14_network_13 duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_network_13 } remove_country_modifier = h14_network_13 } }
+    if = { limit = { h14_serving = yes is_variable_equal = { which = h14_service value = 3 } is_at_war = yes } if = { limit = { NOT = { has_country_modifier = h14_mobilised } } add_country_modifier = { name = h14_mobilised duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h14_mobilised } remove_country_modifier = h14_mobilised } }
+    if = { limit = { h12_yard1 = yes h14_gate_4119 = yes } change_variable = { which = h14_stops value = 1 } 4119 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4119 } 4119 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4236 = yes } change_variable = { which = h14_stops value = 1 } 4236 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4236 } 4236 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4020 = yes } change_variable = { which = h14_stops value = 1 } 4020 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4020 } 4020 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2868 = yes } change_variable = { which = h14_stops value = 1 } 2868 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2868 } 2868 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2963 = yes } change_variable = { which = h14_stops value = 1 } 2963 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2963 } 2963 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4147 = yes } change_variable = { which = h14_stops value = 1 } 4147 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4147 } 4147 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2931 = yes } change_variable = { which = h14_stops value = 1 } 2931 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2931 } 2931 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4056 = yes } change_variable = { which = h14_stops value = 1 } 4056 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4056 } 4056 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4208 = yes } change_variable = { which = h14_stops value = 1 } 4208 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4208 } 4208 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_526 = yes } change_variable = { which = h14_stops value = 1 } 526 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 526 } 526 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4149 = yes } change_variable = { which = h14_stops value = 1 } 4149 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4149 } 4149 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4128 = yes } change_variable = { which = h14_stops value = 1 } 4128 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4128 } 4128 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4122 = yes } change_variable = { which = h14_stops value = 1 } 4122 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4122 } 4122 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4039 = yes } change_variable = { which = h14_stops value = 1 } 4039 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4039 } 4039 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2973 = yes } change_variable = { which = h14_stops value = 1 } 2973 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2973 } 2973 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4093 = yes } change_variable = { which = h14_stops value = 1 } 4093 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4093 } 4093 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4217 = yes } change_variable = { which = h14_stops value = 1 } 4217 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4217 } 4217 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4218 = yes } change_variable = { which = h14_stops value = 1 } 4218 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4218 } 4218 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4078 = yes } change_variable = { which = h14_stops value = 1 } 4078 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4078 } 4078 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4247 = yes } change_variable = { which = h14_stops value = 1 } 4247 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4247 } 4247 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4284 = yes } change_variable = { which = h14_stops value = 1 } 4284 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4284 } 4284 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4350 = yes } change_variable = { which = h14_stops value = 1 } 4350 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4350 } 4350 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4311 = yes } change_variable = { which = h14_stops value = 1 } 4311 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4311 } 4311 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4313 = yes } change_variable = { which = h14_stops value = 1 } 4313 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4313 } 4313 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4265 = yes } change_variable = { which = h14_stops value = 1 } 4265 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4265 } 4265 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4266 = yes } change_variable = { which = h14_stops value = 1 } 4266 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4266 } 4266 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4323 = yes } change_variable = { which = h14_stops value = 1 } 4323 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4323 } 4323 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2863 = yes } change_variable = { which = h14_stops value = 1 } 2863 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2863 } 2863 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4097 = yes } change_variable = { which = h14_stops value = 1 } 4097 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4097 } 4097 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4100 = yes } change_variable = { which = h14_stops value = 1 } 4100 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4100 } 4100 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2942 = yes } change_variable = { which = h14_stops value = 1 } 2942 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2942 } 2942 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4238 = yes } change_variable = { which = h14_stops value = 1 } 4238 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4238 } 4238 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_4124 = yes } change_variable = { which = h14_stops value = 1 } 4124 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 4124 } 4124 = { h14_station_clear = yes } }
+    if = { limit = { h12_yard1 = yes h14_gate_2914 = yes } change_variable = { which = h14_stops value = 1 } 2914 = { h14_station_apply = yes } }
+    else_if = { limit = { owns = 2914 } 2914 = { h14_station_clear = yes } }
+}
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.11
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h15_alarm = yes  } anbexp_water_refresh = yes if = { limit = { heirs_vault_access = yes } set_variable = { which = anbexp_arc_page value = 0 } set_variable = { which = h12_view value = 5 } set_variable = { which = h15_sheet value = 0 } } else = { country_event = { id = anbexp_water.4 } } } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.12
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h16_alert = yes  } if = { limit = { heirs_vault_access = yes } set_variable = { which = anbexp_arc_page value = 0 } set_variable = { which = h12_view value = 6 } set_variable = { which = h16_sheet value = 1 } set_variable = { which = h16_focus value = 0 } set_variable = { which = h16_pick value = 0 } h16_sync = yes } else = { h16_sync = yes country_event = { id = heirs_grain.3 } } } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.13
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h34_alert = yes  } h34_enter = yes if = { limit = { h34_ballot37 = yes } h34_election37 = yes } } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.14
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { OR = { AND = { h12_notice = yes NOT = { is_variable_equal = { which = h12_view value = 2 } } } h12_unread = yes }  } if = { limit = { h12_unread = yes } h12_open = yes set_variable = { which = h12_view value = 1 } } else = { h12_open = yes set_variable = { which = h12_view value = 2 } } } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.15
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { hl_alert = yes  } hl_enter = yes } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.16
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h43_company = yes h43_reading = no check_variable = { which = h44_pending value = 1 } check_variable = { which = h44_count which = h44_pending }  } h44_open = yes set_variable = { which = h43_leaf which = h44_pending } h44_seen = yes } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.17
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h45_keeper = yes h45_reading = no check_variable = { which = h45_pending value = 1 } NOT = { check_variable = { which = h45_pending value = 13 } } h43_reading = no  } h45_news = yes } }
+    option = { name = OK }
+}
+
+country_event = {
+    id = heirs_batch.18
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = { if = { limit = { h46_keeper = yes h46_reading = no check_variable = { which = h46_pending value = 1 } NOT = { check_variable = { which = h46_pending value = 13 } } h43_reading = no h45_reading = no  } h46_news = yes } }
+    option = { name = OK }
+}

@@ -1,0 +1,121 @@
+anbexp_water_clear = {
+	h15_clear = yes
+	if = { limit = { has_province_modifier = anbexp_water_dry }
+		remove_province_modifier = anbexp_water_dry
+	}
+	if = { limit = { has_province_modifier = anbexp_water_short }
+		remove_province_modifier = anbexp_water_short
+	}
+	if = { limit = { has_province_modifier = anbexp_water_stone }
+		remove_province_modifier = anbexp_water_stone
+	}
+	if = { limit = { has_province_modifier = anbexp_water_flow }
+		remove_province_modifier = anbexp_water_flow
+	}
+}
+
+anbexp_water_refresh = {
+	anbexp_ghul_sync = yes
+	h15_gauge = yes
+	if = { limit = { check_variable = { which = anbexp_water_works value = 1 } }
+		if = { limit = { NOT = { anbexp_water_sound = yes } }
+			set_variable = { which = anbexp_water_state value = 1 }
+		}
+		else_if = { limit = { h15_emergency = yes NOT = { h15_protected = yes } }
+			set_variable = { which = anbexp_water_state value = 2 }
+		}
+		else_if = { limit = { check_variable = { which = anbexp_water_works value = 4 } anbexp_water_full = yes }
+			set_variable = { which = anbexp_water_state value = 4 }
+		}
+		else = { set_variable = { which = anbexp_water_state value = 3 } }
+		h15_orders = yes
+		if = { limit = { NOT = { is_variable_equal = { which = anbexp_water_state value = 2 } } }
+			set_variable = { which = anbexp_water_watch value = 0 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_water_state value = 1 } }
+			hold_province = {
+				limit = { continent = serpentspine owned_by = ROOT }
+				h15_clear = yes
+				if = { limit = { province_id = 2963 }
+					if = { limit = { NOT = { has_province_modifier = anbexp_water_dry } }
+						add_province_modifier = { name = anbexp_water_dry duration = -1 }
+					}
+					if = { limit = { has_province_modifier = anbexp_water_short }
+						remove_province_modifier = anbexp_water_short
+					}
+					if = { limit = { has_province_modifier = anbexp_water_stone }
+						remove_province_modifier = anbexp_water_stone
+					}
+					if = { limit = { has_province_modifier = anbexp_water_flow }
+						remove_province_modifier = anbexp_water_flow
+					}
+				}
+				else_if = { limit = { ROOT = { check_variable = { which = anbexp_water_works value = 3 } } }
+					if = { limit = { has_province_modifier = anbexp_water_dry }
+						remove_province_modifier = anbexp_water_dry
+					}
+					if = { limit = { has_province_modifier = anbexp_water_short }
+						remove_province_modifier = anbexp_water_short
+					}
+					if = { limit = { NOT = { has_province_modifier = anbexp_water_stone } }
+						add_province_modifier = { name = anbexp_water_stone duration = -1 }
+					}
+					if = { limit = { has_province_modifier = anbexp_water_flow }
+						remove_province_modifier = anbexp_water_flow
+					}
+				}
+				else = { anbexp_water_clear = yes }
+			}
+		}
+		else_if = { limit = { is_variable_equal = { which = anbexp_water_state value = 2 } }
+			hold_province = {
+				limit = { continent = serpentspine owned_by = ROOT }
+				h15_clear = yes
+				if = { limit = { province_id = 2963 }
+					if = { limit = { has_province_modifier = anbexp_water_dry }
+						remove_province_modifier = anbexp_water_dry
+					}
+					if = { limit = { NOT = { has_province_modifier = anbexp_water_short } }
+						add_province_modifier = { name = anbexp_water_short duration = -1 }
+					}
+					if = { limit = { has_province_modifier = anbexp_water_stone }
+						remove_province_modifier = anbexp_water_stone
+					}
+					if = { limit = { has_province_modifier = anbexp_water_flow }
+						remove_province_modifier = anbexp_water_flow
+					}
+				}
+				else = { anbexp_water_clear = yes }
+			}
+		}
+		else_if = { limit = { is_variable_equal = { which = anbexp_water_state value = 4 } }
+			hold_province = {
+				limit = { continent = serpentspine owned_by = ROOT }
+				if = { limit = { has_province_modifier = anbexp_water_dry }
+					remove_province_modifier = anbexp_water_dry
+				}
+				if = { limit = { has_province_modifier = anbexp_water_short }
+					remove_province_modifier = anbexp_water_short
+				}
+				if = { limit = { has_province_modifier = anbexp_water_stone }
+					remove_province_modifier = anbexp_water_stone
+				}
+				h15_flow = yes
+			}
+		}
+		else = {
+			hold_province = {
+				limit = { continent = serpentspine owned_by = ROOT }
+				anbexp_water_clear = yes
+			}
+		}
+	}
+}
+
+anbexp_water_land = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_water_survey value = 2 } anbexp_water_sound = yes }
+		set_variable = { which = anbexp_water_survey value = 3 }
+		country_event = { id = anbexp_water.2 }
+	}
+}
+

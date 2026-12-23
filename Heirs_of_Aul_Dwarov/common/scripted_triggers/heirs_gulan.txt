@@ -1,0 +1,97 @@
+h33_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h33_safe = { heirs_vault_realm = yes 2914 = { h33_town = yes is_core = ROOT } }
+h33_old_hall = { 2914 = { has_province_modifier = verkalgulan_the_hall_of_elders } }
+h33_old_bell = { 2914 = { has_province_modifier = verkalgulan_the_rotunda_of_bells } }
+h33_shears = { mission_completed = h28_refused check_variable = { which = h28_read_testimony value = 1 } }
+h33_open_seam = { 2914 = { has_province_flag = DA_MV_seam_opened } }
+h33_closed_seam = { 2914 = { has_province_flag = DA_MV_off_books } }
+h33_heard = {
+    check_variable = { which = h33_read_heard value = 1 }
+}
+h33_caravan = {
+    check_variable = { which = h33_read_caravan value = 1 }
+}
+h33_porter = {
+    check_variable = { which = h33_read_porter value = 1 }
+}
+h33_rate_filed = {
+    check_variable = { which = h33_read_rate_filed value = 1 }
+}
+h33_supper = {
+    check_variable = { which = h33_read_supper value = 1 }
+}
+h33_receipt_filed = {
+    check_variable = { which = h33_read_receipt_filed value = 1 }
+}
+h33_walk = {
+    check_variable = { which = h33_read_walk value = 1 }
+}
+h33_examined = {
+    check_variable = { which = h33_read_examined value = 1 }
+}
+h33_verdict_read = {
+    check_variable = { which = h33_read_verdict_read value = 1 }
+}
+h33_pens = {
+    check_variable = { which = h33_read_pens value = 1 }
+}
+h33_escort = {
+    check_variable = { which = h33_read_escort value = 1 }
+}
+h33_roll_filed = {
+    check_variable = { which = h33_read_roll_filed value = 1 }
+}
+h33_reform = {
+    check_variable = { which = h33_read_reform value = 1 }
+}
+h33_room = {
+    check_variable = { which = h33_read_room value = 1 }
+}
+h33_bell = {
+    check_variable = { which = h33_read_bell value = 1 }
+}
+h33_watch_read = {
+    check_variable = { which = h33_read_watch_read value = 1 }
+}
+h33_payday = {
+    check_variable = { which = h33_read_payday value = 1 }
+}
+h33_exhibits = {
+    h33_rate_filed = yes h33_receipt_filed = yes h33_roll_filed = yes
+}
+h33_paid = {
+    check_variable = { which = h33_awarded value = 1 }
+}
+h33_unfiled = {
+    NOT = { check_variable = { which = h33_funding value = 1 } }
+}
+h33_pending = {
+    is_variable_equal = { which = h33_funding value = 1 }
+}
+h33_royal = {
+    is_variable_equal = { which = h33_funding value = 2 }
+}
+h33_houses = {
+    is_variable_equal = { which = h33_funding value = 3 }
+}
+h33_deferred = {
+    is_variable_equal = { which = h33_funding value = 4 }
+}
+h33_can_crown = {
+    h33_safe = yes h33_pending = yes treasury = 200
+}
+h33_can_audit = {
+    h33_safe = yes h33_pending = yes adm_power = 50
+}
+h33_finish = {
+    h33_safe = yes h33_paid = no OR = { h33_royal = yes h33_houses = yes }
+}
+h33_found_1 = {
+    2914 = { has_province_flag = DA_Gulan_exp1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h33_found_2 = {
+    2914 = { has_province_flag = DA_Gulan_exp2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h33_found_3 = {
+    2914 = { has_province_flag = DA_Gulan_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+}

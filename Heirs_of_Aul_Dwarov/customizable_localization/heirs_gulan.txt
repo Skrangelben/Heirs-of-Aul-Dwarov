@@ -1,0 +1,131 @@
+defined_text = {
+    name = h33_wage_get
+    random = no
+    text = { localisation_key = h33_line_wage_0 trigger = { heirs_vault_access = yes mission_completed = h33_final h33_paid = yes h33_payday = yes h33_shears = yes } }
+    text = { localisation_key = h33_line_wage_1 trigger = { heirs_vault_access = yes mission_completed = h33_final h33_paid = yes h33_payday = yes  } }
+    text = { localisation_key = h33_line_wage_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_gate_story_get
+    random = no
+    text = { localisation_key = h33_line_gate_story_0 trigger = { h33_shears = yes } }
+    text = { localisation_key = h33_line_gate_story_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_law_get
+    random = no
+    text = { localisation_key = h33_line_law_0 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } }
+    text = { localisation_key = h33_line_law_1 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } }
+    text = { localisation_key = h33_line_law_2 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } } }
+    text = { localisation_key = h33_line_law_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_room_story_get
+    random = no
+    text = { localisation_key = h33_line_room_story_0 trigger = { h33_old_hall = yes } }
+    text = { localisation_key = h33_line_room_story_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_bell_story_get
+    random = no
+    text = { localisation_key = h33_line_bell_story_0 trigger = { h33_old_bell = yes } }
+    text = { localisation_key = h33_line_bell_story_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_cart_get
+    random = no
+    text = { localisation_key = h33_line_cart_0 trigger = { h33_royal = yes } }
+    text = { localisation_key = h33_line_cart_1 trigger = { h33_houses = yes } }
+    text = { localisation_key = h33_line_cart_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_hall_fee_get
+    random = no
+    text = { localisation_key = h33_line_hall_fee_0 trigger = { h33_old_hall = yes } }
+    text = { localisation_key = h33_line_hall_fee_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_bell_fee_get
+    random = no
+    text = { localisation_key = h33_line_bell_fee_0 trigger = { h33_old_bell = yes } }
+    text = { localisation_key = h33_line_bell_fee_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_mandate_get
+    random = no
+    text = { localisation_key = h33_line_mandate_0 trigger = { h33_royal = yes } }
+    text = { localisation_key = h33_line_mandate_1 trigger = { h33_houses = yes } }
+    text = { localisation_key = h33_line_mandate_2 trigger = { h33_deferred = yes } }
+    text = { localisation_key = h33_line_mandate_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_benefit_get
+    random = no
+    text = { localisation_key = h33_line_benefit_0 trigger = { h33_royal = yes } }
+    text = { localisation_key = h33_line_benefit_1 trigger = { h33_houses = yes } }
+    text = { localisation_key = h33_line_benefit_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_rate_get
+    random = no
+    text = { localisation_key = h33_line_rate_0 trigger = { h33_rate_filed = yes } }
+    text = { localisation_key = h33_line_rate_1 trigger = { mission_completed = h33_rate } }
+    text = { localisation_key = h33_line_rate_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_receipt_get
+    random = no
+    text = { localisation_key = h33_line_receipt_0 trigger = { h33_receipt_filed = yes } }
+    text = { localisation_key = h33_line_receipt_1 trigger = { mission_completed = h33_receipt } }
+    text = { localisation_key = h33_line_receipt_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_roll_get
+    random = no
+    text = { localisation_key = h33_line_roll_0 trigger = { h33_roll_filed = yes } }
+    text = { localisation_key = h33_line_roll_1 trigger = { mission_completed = h33_roll } }
+    text = { localisation_key = h33_line_roll_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_segh_get
+    random = no
+    text = { localisation_key = h33_line_segh_0 trigger = { owns = 4124 4124 = { has_province_modifier = DA_MV_debt_collected NOT = { has_province_modifier = DA_MV_debt_forgiven } } } }
+    text = { localisation_key = h33_line_segh_1 trigger = { owns = 4124 4124 = { has_province_modifier = DA_MV_debt_forgiven NOT = { has_province_modifier = DA_MV_debt_collected } } } }
+    text = { localisation_key = h33_line_segh_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_ozum_get
+    random = no
+    text = { localisation_key = h33_line_ozum_0 trigger = { owns = 4218 4218 = { has_province_modifier = DA_MV_debt_collected NOT = { has_province_modifier = DA_MV_debt_forgiven } } } }
+    text = { localisation_key = h33_line_ozum_1 trigger = { owns = 4218 4218 = { has_province_modifier = DA_MV_debt_forgiven NOT = { has_province_modifier = DA_MV_debt_collected } } } }
+    text = { localisation_key = h33_line_ozum_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_heho_get
+    random = no
+    text = { localisation_key = h33_line_heho_0 trigger = { owns = 4078 4078 = { has_province_modifier = DA_MV_debt_collected NOT = { has_province_modifier = DA_MV_debt_forgiven } } } }
+    text = { localisation_key = h33_line_heho_1 trigger = { owns = 4078 4078 = { has_province_modifier = DA_MV_debt_forgiven NOT = { has_province_modifier = DA_MV_debt_collected } } } }
+    text = { localisation_key = h33_line_heho_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_vaz_get
+    random = no
+    text = { localisation_key = h33_line_vaz_0 trigger = { owns = 4217 4217 = { has_province_modifier = DA_MV_debt_collected NOT = { has_province_modifier = DA_MV_debt_forgiven } } } }
+    text = { localisation_key = h33_line_vaz_1 trigger = { owns = 4217 4217 = { has_province_modifier = DA_MV_debt_forgiven NOT = { has_province_modifier = DA_MV_debt_collected } } } }
+    text = { localisation_key = h33_line_vaz_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_watch_get
+    random = no
+    text = { localisation_key = h33_line_watch_0 trigger = { h33_open_seam = yes h33_closed_seam = no } }
+    text = { localisation_key = h33_line_watch_1 trigger = { h33_closed_seam = yes h33_open_seam = no } }
+    text = { localisation_key = h33_line_watch_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h33_seam_get
+    random = no
+    text = { localisation_key = h33_line_seam_0 trigger = { heirs_vault_access = yes owns = 2914 mission_completed = h33_seam h33_watch_read = yes h33_open_seam = yes h33_closed_seam = no } }
+    text = { localisation_key = h33_line_seam_1 trigger = { heirs_vault_access = yes owns = 2914 mission_completed = h33_seam h33_watch_read = yes h33_closed_seam = yes h33_open_seam = no } }
+    text = { localisation_key = h33_line_seam_2 trigger = { heirs_vault_access = yes owns = 2914 mission_completed = h33_seam h33_watch_read = yes always = yes } }
+    text = { localisation_key = h33_line_seam_3 trigger = { always = yes } }
+}

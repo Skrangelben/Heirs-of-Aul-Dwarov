@@ -1,0 +1,1397 @@
+custom_button = {
+    name = h46_from_archive
+    potential = { heirs_vault_realm = yes is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { owns = 4236 mission_completed = anbexp_mith_home } }
+    tooltip = h46_from_archive_tip
+    effect = { hidden_effect = { if = { limit = { heirs_vault_realm = yes is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { owns = 4236 mission_completed = anbexp_mith_home }  } h46_read = yes set_variable = { which = h46_back value = 1 } } } }
+}
+
+custom_text_box = {
+    name = h46_label
+    potential = { heirs_vault_realm = yes is_variable_equal = { which = anbexp_arc_page value = 2 } OR = { owns = 4236 mission_completed = anbexp_mith_home } }
+}
+
+custom_button = {
+    name = h46_notice
+    potential = { check_variable = { which = h46_pending value = 1 } NOT = { OR = { DA_AM_on_research = yes DA_AM_count_school = yes DA_AM_count_facility = yes DA_AM_on_capacity = yes DA_AM_count_works = yes DA_AM_on_el_exp = yes DA_AM_on_el_level = yes DA_AM_on_el_aside = yes DA_AM_on_el_marvel = yes h49_explore = yes h49_due_1 = yes h49_due_2 = yes h49_due_3 = yes h49_due_4 = yes h49_due_5 = yes h49_due_6 = yes h49_due_7 = yes } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_2
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 1 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_3
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_4
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_5
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_6
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_7
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_8
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_9
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_10
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_11
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 11 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_12
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 11 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 12 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_13
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 12 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 13 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_14
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 13 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 14 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_15
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 14 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 15 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_16
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 15 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 16 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_17
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 16 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } NOT = { calc_true_if = { amount = 17 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_button = {
+    name = h46_notice_18
+    potential = { check_variable = { which = h46_pending value = 1 } calc_true_if = { amount = 17 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } OR = { h49_due_6 = yes } OR = { h49_due_7 = yes } } h49_due_8 = yes }
+    tooltip = h46_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.18 } } }
+}
+
+custom_window = {
+    name = h46_c_book
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p0l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p0r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p1l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p1r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_vow value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p1r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_vow value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p2l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p2r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_brothers value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p2r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_brothers value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p3l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p3r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p3r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p3r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p3r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p4l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p4l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p4r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p4r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p5l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p5l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p5l2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p5r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p5r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 1 } is_variable_equal = { which = h46_weight value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 1 } is_variable_equal = { which = h46_siege value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6l3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p6r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7l2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 2 } is_variable_equal = { which = h46_yards value = 3 } is_variable_equal = { which = h46_yards value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7l5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_c_p7r5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_c_p8l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 0 } is_variable_equal = { which = h46_posted value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p8l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 1 } is_variable_equal = { which = h46_posted value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p8r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 0 } is_variable_equal = { which = h46_posted value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p8r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p8r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 1 } is_variable_equal = { which = h46_manual value = 2 } is_variable_equal = { which = h46_manual value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p9r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10l2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 2 } is_variable_equal = { which = h46_proof value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10l4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 4 } is_variable_equal = { which = h46_proof value = 5 } is_variable_equal = { which = h46_proof value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_c_p10r6
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 1 } is_variable_equal = { which = h46_orders value = 2 } is_variable_equal = { which = h46_orders value = 3 } is_variable_equal = { which = h46_orders value = 4 } is_variable_equal = { which = h46_orders value = 5 } is_variable_equal = { which = h46_orders value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_c_p11r6
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12l1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12l2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12l3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12r2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_c_p12r3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_c_p13l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_c_p13r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_c_p14l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_c_p14r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_c_p15l0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_c_p15r0
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } OR = { is_variable_equal = { which = h46_master value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_c_p15r1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } OR = { is_variable_equal = { which = h46_master value = 1 } } }
+}
+
+custom_button = {
+    name = h46_c_toc1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc1_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new1
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new1 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc2_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 2 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new2
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new2 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc3_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 3 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new3
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new3 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc4_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 4 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new4
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new4 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc5_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 5 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new5
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new5 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc6
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc6_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 6 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new6
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new6 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc7
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc7_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 7 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new7
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new7 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc8
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc8_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 8 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new8
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new8 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc9
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc9_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 9 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new9
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new9 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc10
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc10_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 10 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new10
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new10 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc11
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc11_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 11 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new11
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new11 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_toc12
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_toc12_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 12 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_c_new12
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new12 value = 1 } }
+}
+
+custom_button = {
+    name = h46_c_study
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } OR = { AND = { is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_weight value = 1 } } AND = { is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_yards value = 2 } } AND = { is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_proof value = 3 } } } NOT = { check_variable = { which = h46_lift value = 1 } } }
+    tooltip = h46_c_study_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } OR = { AND = { is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_weight value = 1 } } AND = { is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_yards value = 2 } } AND = { is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_proof value = 3 } } } NOT = { check_variable = { which = h46_lift value = 1 } }  } set_variable = { which = h46_lift value = 1 } } } }
+}
+
+custom_button = {
+    name = h46_c_return
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_lift value = 1 } }
+    tooltip = h46_c_return_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_lift value = 1 }  } set_variable = { which = h46_lift value = 0 } } } }
+}
+
+custom_button = {
+    name = h46_c_prev
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_leaf value = 1 } }
+    tooltip = h46_c_prev_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_leaf value = 1 }  } set_variable = { which = h46_lift value = 0 } subtract_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_c_next
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } NOT = { check_variable = { which = h46_leaf value = 12 } } }
+    tooltip = h46_c_next_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } NOT = { check_variable = { which = h46_leaf value = 12 } }  } set_variable = { which = h46_lift value = 0 } change_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_c_index
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_leaf value = 1 } }
+    tooltip = h46_c_index_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } check_variable = { which = h46_leaf value = 1 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 0 } } } }
+}
+
+custom_button = {
+    name = h46_c_resume
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_c_resume_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf which = h46_mark } if = { limit = { NOT = { check_variable = { which = h46_mark value = 1 } } } set_variable = { which = h46_leaf value = 1 } } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_c_resize
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } always = yes }
+    tooltip = h46_c_resize_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } always = yes  } set_variable = { which = h46_big value = 1 } } } }
+}
+
+custom_button = {
+    name = h46_c_close
+    potential = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } always = yes }
+    tooltip = h46_c_close_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes NOT = { check_variable = { which = h46_big value = 1 } } always = yes  } h46_close = yes } } }
+}
+
+custom_window = {
+    name = h46_l_book
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p0l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p0r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p1l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p1r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_vow value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p1r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_vow value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p2l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p2r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_brothers value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p2r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 2 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_brothers value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p3l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p3r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p3r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p3r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p3r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 3 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_school value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p4l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p4l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p4r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p4r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 4 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_excised value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p5l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p5l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p5l2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p5r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p5r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_weight value = 1 } is_variable_equal = { which = h46_weight value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 1 } is_variable_equal = { which = h46_siege value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6l3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p6r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 6 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_siege value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7l2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 2 } is_variable_equal = { which = h46_yards value = 3 } is_variable_equal = { which = h46_yards value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7l5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_l_p7r5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_yards value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_l_p8l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 0 } is_variable_equal = { which = h46_posted value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p8l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 1 } is_variable_equal = { which = h46_posted value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p8r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 0 } is_variable_equal = { which = h46_posted value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p8r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p8r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 8 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_posted value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 1 } is_variable_equal = { which = h46_manual value = 2 } is_variable_equal = { which = h46_manual value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p9r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 9 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_manual value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10l2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 2 } is_variable_equal = { which = h46_proof value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10l4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 4 } is_variable_equal = { which = h46_proof value = 5 } is_variable_equal = { which = h46_proof value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_l_p10r6
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_proof value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 1 } is_variable_equal = { which = h46_orders value = 2 } is_variable_equal = { which = h46_orders value = 3 } is_variable_equal = { which = h46_orders value = 4 } is_variable_equal = { which = h46_orders value = 5 } is_variable_equal = { which = h46_orders value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 4 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 5 } } }
+}
+
+custom_icon = {
+    name = h46_l_p11r6
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 11 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_orders value = 6 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12l1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12l2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12l3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 1 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12r2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 2 } } }
+}
+
+custom_icon = {
+    name = h46_l_p12r3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 12 } NOT = { check_variable = { which = h46_lift value = 1 } } OR = { is_variable_equal = { which = h46_course value = 3 } } }
+}
+
+custom_icon = {
+    name = h46_l_p13l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p13r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p14l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p14r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p15l0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } }
+}
+
+custom_icon = {
+    name = h46_l_p15r0
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } OR = { is_variable_equal = { which = h46_master value = 0 } } }
+}
+
+custom_icon = {
+    name = h46_l_p15r1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_lift value = 1 } OR = { is_variable_equal = { which = h46_master value = 1 } } }
+}
+
+custom_button = {
+    name = h46_l_toc1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc1_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new1
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new1 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc2_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 2 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new2
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new2 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc3_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 3 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new3
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new3 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc4_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 4 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new4
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new4 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc5_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 5 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new5
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new5 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc6
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc6_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 6 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new6
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new6 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc7
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc7_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 7 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new7
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new7 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc8
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc8_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 8 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new8
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new8 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc9
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc9_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 9 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new9
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new9 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc10
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc10_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 10 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new10
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new10 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc11
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc11_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 11 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new11
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new11 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_toc12
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_toc12_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 12 } h46_seen = yes } } }
+}
+
+custom_icon = {
+    name = h46_l_new12
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } check_variable = { which = h46_new12 value = 1 } }
+}
+
+custom_button = {
+    name = h46_l_study
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } OR = { AND = { is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_weight value = 1 } } AND = { is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_yards value = 2 } } AND = { is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_proof value = 3 } } } NOT = { check_variable = { which = h46_lift value = 1 } } }
+    tooltip = h46_l_study_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } OR = { AND = { is_variable_equal = { which = h46_leaf value = 5 } check_variable = { which = h46_weight value = 1 } } AND = { is_variable_equal = { which = h46_leaf value = 7 } check_variable = { which = h46_yards value = 2 } } AND = { is_variable_equal = { which = h46_leaf value = 10 } check_variable = { which = h46_proof value = 3 } } } NOT = { check_variable = { which = h46_lift value = 1 } }  } set_variable = { which = h46_lift value = 1 } } } }
+}
+
+custom_button = {
+    name = h46_l_return
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_lift value = 1 } }
+    tooltip = h46_l_return_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_lift value = 1 }  } set_variable = { which = h46_lift value = 0 } } } }
+}
+
+custom_button = {
+    name = h46_l_prev
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_leaf value = 1 } }
+    tooltip = h46_l_prev_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_leaf value = 1 }  } set_variable = { which = h46_lift value = 0 } subtract_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_l_next
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } NOT = { check_variable = { which = h46_leaf value = 12 } } }
+    tooltip = h46_l_next_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } NOT = { check_variable = { which = h46_leaf value = 12 } }  } set_variable = { which = h46_lift value = 0 } change_variable = { which = h46_leaf value = 1 } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_l_index
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_leaf value = 1 } }
+    tooltip = h46_l_index_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } check_variable = { which = h46_leaf value = 1 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf value = 0 } } } }
+}
+
+custom_button = {
+    name = h46_l_resume
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 } }
+    tooltip = h46_l_resume_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } is_variable_equal = { which = h46_leaf value = 0 }  } set_variable = { which = h46_lift value = 0 } set_variable = { which = h46_leaf which = h46_mark } if = { limit = { NOT = { check_variable = { which = h46_mark value = 1 } } } set_variable = { which = h46_leaf value = 1 } } h46_seen = yes } } }
+}
+
+custom_button = {
+    name = h46_l_resize
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } always = yes }
+    tooltip = h46_l_resize_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } always = yes  } set_variable = { which = h46_big value = 0 } } } }
+}
+
+custom_button = {
+    name = h46_l_close
+    potential = { h46_reading = yes check_variable = { which = h46_big value = 1 } always = yes }
+    tooltip = h46_l_close_tip
+    effect = { hidden_effect = { if = { limit = { h46_reading = yes check_variable = { which = h46_big value = 1 } always = yes  } h46_close = yes } } }
+}

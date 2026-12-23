@@ -1,0 +1,84 @@
+defined_text = {
+    name = hp86_session
+    random = no
+    text = { localisation_key = hp86_closed trigger = { has_country_modifier = hp86_recess } }
+    text = { localisation_key = hp86_open trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_gnomish
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish OR = { has_gnomish_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_gnomish_expulsion has_country_modifier = racial_pop_gnomish_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish owner = { low_tolerance_gnomish_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_gnomish always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_elven
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_elven OR = { has_elven_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_elven_expulsion has_country_modifier = racial_pop_elven_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_elven has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_elven owner = { low_tolerance_elven_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_elven has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_elven hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_elven has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_elven always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_human
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_human OR = { has_human_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_human_expulsion has_country_modifier = racial_pop_human_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_human has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_human owner = { low_tolerance_human_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_human has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_human hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_human has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_human always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_halfling
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling OR = { has_halfling_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_halfling_expulsion has_country_modifier = racial_pop_halfling_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling owner = { low_tolerance_halfling_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_halfling always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_goblin
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin OR = { has_goblin_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_goblin_expulsion has_country_modifier = racial_pop_goblin_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin owner = { low_tolerance_goblin_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_goblin always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hp86_roll_kobold
+    random = no
+    text = { localisation_key = hp86_state_end trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold OR = { has_kobold_minority_trigger = no owner = { OR = { has_country_modifier = racial_pop_kobold_expulsion has_country_modifier = racial_pop_kobold_purge } } } } } }
+    text = { localisation_key = hp86_state_sore trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold has_province_modifier = hp86_sore } } }
+    text = { localisation_key = hp86_state_low trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold owner = { low_tolerance_kobold_race_trigger = yes } } } }
+    text = { localisation_key = hp86_state_slow trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold has_province_modifier = hp86_service } } }
+    text = { localisation_key = hp86_state_ready trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold hp86_ward_ready = yes } } }
+    text = { localisation_key = hp86_state_calm trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold has_province_modifier = hp86_relief } } }
+    text = { localisation_key = hp86_state_away trigger = { any_owned_province = { has_province_modifier = hp86_family_kobold always = yes } } }
+    text = { localisation_key = hp86_state_none trigger = { always = yes } }
+}

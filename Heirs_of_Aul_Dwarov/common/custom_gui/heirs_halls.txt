@@ -1,0 +1,44 @@
+custom_text_box = { name = hh_title potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } } }
+custom_text_box = { name = hh_ledger potential = { has_province_flag = diggy_diggy_estimate_flag NOT = { owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } } } }
+custom_icon = {
+    name = hh_seal_content
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_content NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful } } }
+    tooltip = hh_seal_content_tt
+}
+custom_text_box = { name = hh_title_content potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_content NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful } } } }
+custom_icon = {
+    name = hh_seal_watchful
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_watchful NOT = { has_province_modifier = anbexp_hold_restless } }
+    tooltip = hh_seal_watchful_tt
+}
+custom_text_box = { name = hh_title_watchful potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_watchful NOT = { has_province_modifier = anbexp_hold_restless } } }
+custom_icon = {
+    name = hh_seal_restless
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_restless }
+    tooltip = hh_seal_restless_tt
+}
+custom_text_box = { name = hh_title_restless potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } has_province_modifier = anbexp_hold_restless } }
+custom_icon = {
+    name = hh_seal_pending
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } }
+    tooltip = hh_seal_pending_tt
+}
+custom_text_box = { name = hh_title_pending potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } owner = { has_parliament = yes } has_seat_in_parliament = yes NOT = { area = amldihr_area } NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+custom_icon = {
+    name = hh_seal_vacant
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } NOT = { AND = { owner = { has_parliament = yes } has_seat_in_parliament = yes } } NOT = { area = amldihr_area } }
+    tooltip = hh_seal_vacant_tt
+}
+custom_text_box = { name = hh_title_vacant potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } NOT = { AND = { owner = { has_parliament = yes } has_seat_in_parliament = yes } } NOT = { area = amldihr_area } } }
+custom_icon = {
+    name = hh_seal_king
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } area = amldihr_area owner = { has_parliament = yes } has_seat_in_parliament = yes }
+    tooltip = hh_seal_king_tt
+}
+custom_text_box = { name = hh_title_king potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } area = amldihr_area owner = { has_parliament = yes } has_seat_in_parliament = yes } }
+custom_icon = {
+    name = hh_seal_capital
+    potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } area = amldihr_area NOT = { AND = { owner = { has_parliament = yes } has_seat_in_parliament = yes } } }
+    tooltip = hh_seal_capital_tt
+}
+custom_text_box = { name = hh_title_capital potential = { has_province_flag = diggy_diggy_estimate_flag owner = { tag = FROM OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } area = amldihr_area NOT = { AND = { owner = { has_parliament = yes } has_seat_in_parliament = yes } } } }

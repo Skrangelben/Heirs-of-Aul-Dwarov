@@ -1,0 +1,3232 @@
+custom_text_box = {
+	name = province_name_label
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = capital_name_label
+	potential = { always = yes }
+}
+
+
+custom_icon = {
+	name = province_autonomy_icon 
+	potential = { }
+}
+
+custom_icon = {
+	name = province_unrest_icon 
+	potential = { }
+}
+
+custom_icon = {
+	name = province_garrison_icon 
+	potential = { }
+}
+
+
+#centaur
+custom_button = {
+	name = province_icon_centaur_so
+	potential = { has_province_modifier = centaur_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = centaur_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = centaur_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = centaur_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = centaur_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = centaur_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = centaur_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = centaur_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = centaur_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_centaur_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = centaur_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = centaur_majority_primary duration = -1 } }
+	}
+}
+
+
+#dwarven
+custom_button = {
+	name = province_icon_dwarven_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = dwarven_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = dwarven_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = dwarven_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = dwarven_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_dwarven_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = dwarven_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = dwarven_majority_primary duration = -1 } }
+	}
+}
+
+
+#elven
+custom_button = {
+	name = province_icon_elven_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = elven_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = elven_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = elven_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = elven_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_elven_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = elven_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = elven_majority_primary duration = -1 } }
+	}
+}
+
+
+#gnollish
+custom_button = {
+	name = province_icon_gnollish_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnollish_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnollish_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnollish_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnollish_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnollish_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnollish_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnollish_majority_primary duration = -1 } }
+	}
+}
+
+
+#gnomish
+custom_button = {
+	name = province_icon_gnomish_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = gnomish_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnomish_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnomish_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnomish_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_gnomish_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = gnomish_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = gnomish_majority_primary duration = -1 } }
+	}
+}
+
+
+#goblin
+custom_button = {
+	name = province_icon_goblin_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = goblin_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = goblin_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = goblin_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = goblin_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_goblin_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = goblin_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = goblin_majority_primary duration = -1 } }
+	}
+}
+
+
+#half_elven
+custom_button = {
+	name = province_icon_half_elven_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_elven_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_elven_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_elven_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_elven_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_elven_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_elven_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_elven_majority_primary duration = -1 } }
+	}
+}
+
+
+#half_orcish
+custom_button = {
+	name = province_icon_half_orcish_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = half_orcish_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_orcish_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_orcish_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_orcish_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_half_orcish_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = half_orcish_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = half_orcish_majority_primary duration = -1 } }
+	}
+}
+
+
+#halfling
+custom_button = {
+	name = province_icon_halfling_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = halfling_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = halfling_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = halfling_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = halfling_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_halfling_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = halfling_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = halfling_majority_primary duration = -1 } }
+	}
+}
+
+
+#harimari
+custom_button = {
+	name = province_icon_harimari_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harimari_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harimari_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harimari_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harimari_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harimari_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harimari_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harimari_majority_primary duration = -1 } }
+	}
+}
+
+
+#harpy
+custom_button = {
+	name = province_icon_harpy_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = harpy_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harpy_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harpy_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harpy_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_harpy_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = harpy_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = harpy_majority_primary duration = -1 } }
+	}
+}
+
+
+#hobgoblin
+custom_button = {
+	name = province_icon_hobgoblin_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = hobgoblin_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = hobgoblin_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = hobgoblin_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = hobgoblin_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_hobgoblin_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = hobgoblin_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = hobgoblin_majority_primary duration = -1 } }
+	}
+}
+
+
+#human
+custom_button = {
+	name = province_icon_human_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = human_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = human_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = human_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = human_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_human_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = human_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = human_majority_primary duration = -1 } }
+	}
+}
+
+
+#kobold
+custom_button = {
+	name = province_icon_kobold_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = kobold_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = kobold_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = kobold_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = kobold_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_kobold_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = kobold_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = kobold_majority_primary duration = -1 } }
+	}
+}
+
+
+#lizardfolk
+custom_button = {
+	name = province_icon_lizardfolk_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = lizardfolk_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = lizardfolk_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = lizardfolk_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = lizardfolk_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_lizardfolk_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = lizardfolk_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = lizardfolk_majority_primary duration = -1 } }
+	}
+}
+
+
+#mechanim
+custom_button = {
+	name = province_icon_mechanim_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = mechanim_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = mechanim_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = mechanim_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = mechanim_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_mechanim_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = mechanim_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = mechanim_majority_primary duration = -1 } }
+	}
+}
+
+
+#ogre
+custom_button = {
+	name = province_icon_ogre_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ogre_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ogre_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ogre_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ogre_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ogre_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ogre_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ogre_majority_primary duration = -1 } }
+	}
+}
+
+
+#orcish
+custom_button = {
+	name = province_icon_orcish_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = orcish_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = orcish_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = orcish_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = orcish_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_orcish_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = orcish_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = orcish_majority_primary duration = -1 } }
+	}
+}
+
+
+#ruinborn
+custom_button = {
+	name = province_icon_ruinborn_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = ruinborn_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ruinborn_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ruinborn_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ruinborn_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_ruinborn_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = ruinborn_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = ruinborn_majority_primary duration = -1 } }
+	}
+}
+
+
+#troll
+custom_button = {
+	name = province_icon_troll_so
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_oppressed_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_oppressed_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_lo
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_oppressed_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_oppressed_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_sa
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_coexisting_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_coexisting_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_la
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_coexisting_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_coexisting_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_si
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_integrated_small }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_integrated_small duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_li
+	tooltip = province_minority_tt
+	potential = { has_province_modifier = troll_minority_integrated_large }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_minority_integrated_large duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_mo
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = troll_majority_oppressed }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_majority_oppressed duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_ma
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = troll_majority_coexisting }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_majority_coexisting duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_mi
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = troll_majority_integrated }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_majority_integrated duration = -1 } }
+	}
+}
+custom_button = {
+	name = province_icon_troll_mp
+	tooltip = province_majority_tt
+	potential = { has_province_modifier = troll_majority_primary }
+	trigger = { }
+	effect = {
+		tooltip = { add_province_modifier = { name = troll_majority_primary duration = -1 } }
+	}
+}
+
+#Hold
+# hold info button for non-owned holds
+custom_button = {
+    name = hold_interface_button
+	tooltip = hold_button_tt
+	potential = {
+		OR = {
+			has_terrain = dwarven_hold
+			has_terrain = dwarven_hold_surface
+		}
+		owner = {
+			NOT = { tag = FROM }
+		}
+		NOT = { has_province_flag = diggy_diggy_estimate_flag }
+	}
+	effect = { set_province_flag = diggy_diggy_estimate_flag }
+}
+custom_text_box = {
+	name = hold_interface_button_text
+	potential = {
+		OR = {
+			has_terrain = dwarven_hold
+			has_terrain = dwarven_hold_surface
+		}
+		owner = {
+			NOT = { tag = FROM }
+		}
+		NOT = { has_province_flag = diggy_diggy_estimate_flag }
+	}
+}
+custom_button = {
+	name = hold_close_button
+	potential = {
+		OR = {
+			has_terrain = dwarven_hold
+			has_terrain = dwarven_hold_surface
+		}
+		owner = {
+			NOT = { tag = FROM }
+		}
+		has_province_flag = diggy_diggy_estimate_flag
+	}
+	effect = { clr_province_flag = diggy_diggy_estimate_flag }
+}
+custom_text_box = {
+	name = hold_close_button_text
+	potential = {
+		OR = {
+			has_terrain = dwarven_hold
+			has_terrain = dwarven_hold_surface
+		}
+		owner = {
+			NOT = { tag = FROM }
+		}
+		has_province_flag = diggy_diggy_estimate_flag
+	}
+}
+
+custom_button = {
+    name = hold_back_button
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		owner = {
+			tag = FROM
+		}
+	}
+	effect = { clr_province_flag = diggy_diggy_estimate_flag }
+}
+
+custom_icon = {
+    name = diggy_province_bg
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_icon = {
+	name = dig_build_cover
+	potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		OR = {
+			has_construction = digging_deeper
+			has_construction = restoring_hold
+		}
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_text_box = {
+	name = diggy_depth_label
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_text_box = {
+	name = diggy_depth_value
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_button = {
+	name = hold_level_1
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_1 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_2
+				has_province_modifier = dig_3
+				has_province_modifier = dig_4
+				has_province_modifier = dig_5
+				has_province_modifier = dig_6
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_1 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_2
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_2 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_3
+				has_province_modifier = dig_4
+				has_province_modifier = dig_5
+				has_province_modifier = dig_6
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_2 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_3
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_3 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_4
+				has_province_modifier = dig_5
+				has_province_modifier = dig_6
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_3 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_4
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_4 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_5
+				has_province_modifier = dig_6
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_4 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_5
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_5 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_6
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_5 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_6
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_6 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_7
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_6 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_7
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_7 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_8
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_7 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_8
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_8 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_9
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_8 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_9
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_9 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_10
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_9 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_10
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_10 duration = -1 } } }
+	frame = {
+		number = 1
+		trigger = {
+			OR = {
+				has_province_modifier = dig_11
+
+			}
+		}
+	}
+	frame = { number = 2 trigger = { has_province_modifier = dig_10 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_11
+	tooltip = hold_depth_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		OR = {
+			province_id = 4119 # Amldhir
+			province_id = 4311 # Gronstunad
+			AND = {
+				province_id = 4093 # Arg-Ordstun
+				owner = { has_country_flag = H76_reached_the_bottom }
+			}
+			AND = {
+				province_id = 2931 # Gor Vazumbrog
+				owner = { has_country_flag = I98_may_come_down_flag }
+			}
+		}
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = dig_11 duration = -1 } } }
+	frame = { number = 2 trigger = { has_province_modifier = dig_11 } }
+	frame = { number = 3 trigger = { always = yes } }
+}
+custom_button = {
+	name = hold_level_12
+    tooltip = hh_depth_12_tt
+    potential = { has_province_flag = diggy_diggy_estimate_flag has_province_modifier = dig_11 }
+    trigger = { }
+    effect = { }
+    frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = diggy_diggy_dig_button
+	potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		NOT = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = damaged_hold
+			owner = { dwarovar_orc_culture_primary = yes } 
+		}
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = {
+		has_subterranean_race = yes
+		owner = {
+			if = {
+				limit = { NOT = { has_country_modifier = dwarven_administration } }
+				if = {
+					limit = {
+						OR = {
+							dwarovar_goblin_culture_primary = yes
+							primary_culture = darkscale_kobold
+						}
+					}
+					adm_tech = 5
+				}
+				else = {
+					adm_tech = 7
+				}
+			}
+			if = {
+				limit = { has_disaster = remnant_stagnation_disaster }
+				NOT = { has_disaster = remnant_stagnation_disaster }
+			}
+		}
+		is_core = FROM
+		is_owned_by_trade_company = no
+		controlled_by = FROM
+		custom_trigger_tooltip = {
+			tooltip = diggy_no_building #This includes armies and such
+			NOT = { has_construction = any }
+		}
+		NOT = { has_construction = army } #For clarity
+		NOT = { has_construction = navy } #For clarity
+		if = {
+			limit = { is_capital = yes }
+			custom_trigger_tooltip = {
+				tooltip = building_diggy_tooltip
+				NOT = {
+					owner = {
+						has_country_flag = building_diggy
+					}
+				}
+			}
+		}
+		if = {
+			limit = { has_province_modifier = incomplete_hold }
+			NOT = { has_province_modifier = incomplete_hold }
+		}
+		if = { limit = { has_province_modifier = F23_flooded_depths }
+			if = {
+				# the flag: All Dwarven Missions Combined - Continued (ADMC-C), where Ovdal Tungr's missions drain the hold for
+				# every country that has taken Unify the Serpentspine. Nobody sets it without that mod (doc 208)
+				limit = { owner = { OR = { tag = F23 has_country_flag = unify_serpentspine_ambition } } }
+				custom_trigger_tooltip = {
+					tooltip = F23_cannot_dig_why
+					always = no
+				}
+			}
+			else = {
+				OR = {
+					owner = {
+						adm_tech = 10
+						treasury = 1000					
+					}
+					NOT = { has_province_modifier = F23_flooded_depths }
+				}
+			}
+		}
+		hidden_trigger = { NOT = { has_province_modifier = incomplete_hold_0 } }
+		custom_trigger_tooltip = {
+			tooltip = diggy_max_deepness_tooltip
+			if = {
+				limit = { OR = { province_id = 4119 province_id = 4311 AND = { province_id = 2931 OWNER = { has_country_flag = I98_may_come_down_flag } } AND = { province_id = 4093 owner = { has_country_flag = H76_reached_the_bottom } } } } #Big and Second capital
+				NOT = { has_province_modifier = dig_11 }
+			}
+			else = {
+				NOT = { has_province_modifier = dig_10 }
+			}
+		}
+		if = { 
+			limit = { hold_condition = { Damaged = yes } } 
+			hold_condition = { Repaired = yes }
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_1 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_2
+				has_province_flag = DA_looked_dig_adk_2
+			}
+			development = 40
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_2 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_3
+				has_province_flag = DA_looked_dig_adk_3
+			}
+			development = 50
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_3 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_4
+				has_province_flag = DA_looked_dig_adk_4
+			}
+			development = 60
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_4 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_5
+				has_province_flag = DA_looked_dig_adk_5
+			}
+			development = 70
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_5 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_6
+				has_province_flag = DA_looked_dig_adk_6
+			}
+			development = 80
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_6 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_7
+				has_province_flag = DA_looked_dig_adk_7
+			}
+			development = 90
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_7 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_8
+				has_province_flag = DA_looked_dig_adk_8
+			}
+			development = 100
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_8 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_9
+				has_province_flag = DA_looked_dig_adk_9
+			}
+			development = 110
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_9 }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_10
+				has_province_flag = DA_looked_dig_adk_10
+			}
+			development = 120
+		}
+		else_if = {
+			limit = { has_province_modifier = dig_10 OR = { province_id = 4119 province_id = 4311 } }
+			custom_trigger_tooltip = {
+				tooltip = DA_local_explored_dig_11
+				has_province_flag = DA_looked_dig_adk_11
+			}
+			development = 130
+		}
+		if = {
+			limit = { owner = { has_country_flag = I98_can_befuddle_flag } }
+			custom_trigger_tooltip = {
+				tooltip = I98_not_befuddling_tt
+				NOT = { has_province_flag = I98_befuddling_hold_flag }
+			}
+		}
+		if = {
+			limit = { has_province_modifier = gor_vazumbrog_dragons_wound }
+			custom_trigger_tooltip = {
+				tooltip = gor_vazumbrog_digging_blocked_tt
+				OR = {
+					AND = {
+						has_province_modifier = dig_1
+						has_province_flag = gor_vazumbrog_allowed_dig_2
+					}
+					AND = {
+						has_province_modifier = dig_2
+						has_province_flag = gor_vazumbrog_allowed_dig_3
+					}
+				}
+			}
+		}
+	}
+	effect = {
+		owner = {
+			PREV = {
+				if = {
+					limit = { is_capital = yes }
+					hidden_effect = { set_variable = { cProgress = 0 } }
+					setup_digging_deeper_capital = yes
+					start_digging_deeper = yes
+					owner = { set_country_flag = is_digging }
+				}
+				else = {
+					setup_digging_deeper_non_capital = yes
+					start_digging_deeper_non_capital = yes
+				}
+			}
+			play_sound = diggy_diggy_pickaxe_sfx
+		}
+		if = {
+			limit = { has_province_modifier = F23_flooded_depths }
+			remove_province_modifier = F23_flooded_depths
+			owner = { add_treasury = -1000 }
+		}
+	}
+	tooltip = dig_hold_go_button_tt
+}
+
+custom_button = {
+	name = diggy_stop_digging_button
+	tooltip = stop_digging_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_construction = digging_deeper
+	}
+	trigger = { }
+	effect = { cancel_construction = yes }
+}
+
+custom_icon = {
+    name = diggy_diggy_dig_icon
+	tooltip = diggy_diggy_bar_progress_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_construction = digging_deeper
+	}
+}
+
+custom_icon = {
+    name = diggy_diggy_bar_progress
+	tooltip = diggy_diggy_bar_progress_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_construction = digging_deeper
+	}
+	frame = { number = 10 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 90 } } else = { construction_progress = 0.90 } } }
+	frame = { number = 9 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 80 } } else = { construction_progress = 0.8 } } }
+	frame = { number = 8 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 70 } } else = { construction_progress = 0.7 } } }
+	frame = { number = 7 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 60 } } else = { construction_progress = 0.6 } } }
+	frame = { number = 6 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 50 } } else = { construction_progress = 0.5 } } }
+	frame = { number = 5 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 40 } } else = { construction_progress = 0.4 } } }
+	frame = { number = 4 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 30 } } else = { construction_progress = 0.3 } } }
+	frame = { number = 3 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 20 } } else = { construction_progress = 0.2 } } }
+	frame = { number = 2 trigger = { if = { limit = { is_capital = yes } check_variable = { cProgress = 10 } } else = { construction_progress = 0.1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_icon = {
+    name = diggy_diggy_bar_frame
+	tooltip = diggy_diggy_bar_progress_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_construction = digging_deeper
+	}
+}
+
+custom_text_box = {
+	name = diggy_operations_label
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_text_box = {
+	name = diggy_cost_label
+	tooltip = diggy_cost_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_text_box = {
+	name = diggy_cost_value
+	tooltip = diggy_cost_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		owner = {
+			tag = FROM
+		}
+		NOT = { has_province_modifier = infested_hold }
+	}
+}
+
+custom_icon = {
+	name = diggy_cost_value_gold
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		NOT = { has_province_modifier = infested_hold }
+	}
+}
+
+custom_text_box = {
+	name = diggy_time_label
+	tooltip = diggy_time_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+custom_text_box = {
+	name = diggy_time_value
+	tooltip = diggy_time_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		owner = {
+			tag = FROM
+		}
+		NOT = { has_province_modifier = infested_hold }
+	}
+}
+
+custom_text_box = {
+	name = diggy_condition_label
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+custom_button = {
+	name = diggy_ruined_icon
+	tooltip = diggy_condition_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = ruined_hold
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = ruined_hold duration = -1 } } }
+}
+custom_button = {
+	name = diggy_partially_ruined_icon
+	tooltip = diggy_condition_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = partially_ruined_hold
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = partially_ruined_hold duration = -1 } } }
+}
+custom_button = {
+	name = diggy_damaged_icon
+	tooltip = diggy_condition_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = damaged_hold
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = damaged_hold duration = -1 } } }
+}
+custom_button = {
+	name = diggy_infested_icon
+	tooltip = diggy_condition_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = infested_hold
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = infested_hold duration = -1 } } }
+}
+custom_icon = {
+	name = diggy_good_contion_icon
+	tooltip = diggy_condition_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		NOT = { has_province_modifier = ruined_hold }
+		NOT = { has_province_modifier = partially_ruined_hold }
+		NOT = { has_province_modifier = damaged_hold }
+		NOT = { has_province_modifier = infested_hold }
+	}
+}
+custom_text_box = {
+	name = diggy_condition_value
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+custom_button = {
+	name = diggy_repair_button
+
+	potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+		OR = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = damaged_hold
+		}
+		NOT = { has_construction = restoring_hold }
+#		owner = {
+#			tag = FROM
+#		}
+	}
+	trigger = {
+		NOT = { has_construction = any }
+		is_core = FROM
+		if = {
+			limit = { has_province_flag = cannot_repair_hold }
+			custom_trigger_tooltip = {
+				tooltip = diggy_cannot_repair_hold_tt
+				NOT = { has_province_flag = cannot_repair_hold }
+			}
+		}
+		owner = {
+			NOT = { num_of_rebel_armies = 1 }
+			is_at_war = no
+			if = {
+				limit = { ai = no }
+				mil_power = 50
+				adm_power = 50
+				dip_power = 50
+				treasury = 100
+			}
+		}
+	}
+	effect = {
+		hidden_effect = { setup_restoration_speed = yes }
+		if = {
+			limit = { owner = { dwarovar_orc_culture_primary = yes } }
+			remove_province_modifier = blorc_plunder_camp
+			remove_province_modifier = blorc_war_camp
+		}
+		repair_hold = yes
+		hidden_effect = {
+			if = {
+				limit = { is_capital = yes }
+				owner = {
+					PREV = {
+						setup_digging_deeper_capital = yes
+					}
+				}
+			}
+			else = {
+				owner = { PREV = { setup_digging_deeper_non_capital = yes } }
+			}
+		}
+	}
+	tooltip = diggy_repair_button_tt
+}
+
+custom_icon = {
+    name = hold_repair_progress
+	tooltip = hold_building_progress_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		owner = { tag = FROM }
+		has_construction = restoring_hold
+	}
+	frame = { number = 10 trigger = { construction_progress = 0.9 } }
+	frame = { number = 9 trigger = { construction_progress = 0.8 } }
+	frame = { number = 8 trigger = { construction_progress = 0.7 } }
+	frame = { number = 7 trigger = { construction_progress = 0.6 } }
+	frame = { number = 6 trigger = { construction_progress = 0.5 } }
+	frame = { number = 5 trigger = { construction_progress = 0.4 } }
+	frame = { number = 4 trigger = { construction_progress = 0.3 } }
+	frame = { number = 3 trigger = { construction_progress = 0.2 } }
+	frame = { number = 2 trigger = { construction_progress = 0.1 } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_icon = {
+    name = hold_repair_progress_frame
+	tooltip = hold_building_progress_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		owner = { tag = FROM }
+		has_construction = restoring_hold
+	}
+}
+custom_button = {
+	name = hold_repair_cancel
+	tooltip = hold_repair_cancel_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		owner = { tag = FROM }
+		has_construction = restoring_hold
+	}
+	trigger = { }
+	effect = { cancel_construction = yes }
+}
+
+custom_button = {
+	name = diggy_clear_button
+	tooltip = diggy_clear_button_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = infested_hold
+		owner = { tag = FROM }
+		NOT = { has_construction = restoring_hold }
+	}
+	trigger = {
+		FROM = {
+			is_at_war = no
+			NOT = {
+				has_spawned_rebels = cave_goblin_rebel
+				has_spawned_rebels = cave_orc_rebel
+			}
+		}
+	}
+	effect = {
+		infested_hold_clearing = yes
+		hidden_effect = { setup_restoration_speed = yes }
+	}
+}
+
+custom_text_box = {
+	name = diggy_specialisation_label
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+	}
+}
+
+###
+###	Add plundered infrastructures, assets and sprites are present, *_plundered
+###
+
+custom_icon = {
+    name = diggy_hold_specialisation_none
+	tooltip = hold_specialisation_none_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		NOT = { has_advanced_hold_infrastructure = yes }
+	}
+}
+custom_button = {
+	name = diggy_hold_foundry_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_foundry
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_foundry duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_foundry_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_foundry_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_foundry_2 duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_city_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_city
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_city duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_city_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_city_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_city_2 duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_artisan_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_artisan
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_artisan duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_artisan_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_artisan_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_artisan_2 duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_farm_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_farm
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_farm duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_farm_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_farm_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_farm_2 duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_military_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_military
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_military duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_military_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_military_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_military_2 duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_vaults_icon
+	tooltip = diggy_infrastructure_tt
+    potential = {
+        NOT = { has_province_modifier = hold_vaults_2 }
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_vaults
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_vaults duration = -1 } } }
+}
+custom_button = {
+	name = diggy_hold_vaults_2_icon
+	tooltip = diggy_improved_infrastructure_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = hold_vaults_2
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = hold_vaults_2 duration = -1 } } }
+}
+custom_icon = {
+    name = diggy_hold_wonder_none
+	tooltip = hold_wonder_none_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		NOT = { has_province_modifier = magma_forge }
+		NOT = { has_province_modifier = artificier_hall }
+		NOT = { has_province_modifier = engineer_manufactory }
+		NOT = { has_province_modifier = high_gardens }
+		NOT = { has_province_modifier = military_academy }
+		NOT = { has_province_modifier = vault_museum }
+	}
+}
+custom_button = {
+	name = diggy_magma_forge_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = magma_forge
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = magma_forge duration = -1 } } }
+}
+custom_button = {
+	name = diggy_artificier_hall_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = artificier_hall
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = artificier_hall duration = -1 } } }
+}
+custom_button = {
+	name = diggy_engineer_manufactory_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = engineer_manufactory
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = engineer_manufactory duration = -1 } } }
+}
+custom_button = {
+	name = diggy_high_gardens_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = high_gardens
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = high_gardens duration = -1 } } }
+}
+custom_button = {
+	name = diggy_military_academy_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = military_academy
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = military_academy duration = -1 } } }
+}
+custom_button = {
+	name = diggy_vault_museum_icon
+	tooltip = hold_wonder_tt
+    potential = {
+		has_province_flag = diggy_diggy_estimate_flag
+#		owner = {
+#			tag = FROM
+#		}
+		has_province_modifier = vault_museum
+	}
+	trigger = { }
+	effect = { tooltip = { add_province_modifier = { name = vault_museum duration = -1 } } }
+}
+
+# infra upgrade according to decisions/DiggyDiggyHole.txt -> diggy_improve_capital_infrastructure
+custom_button = {
+	name = diggy_specialisation_button
+	tooltip = diggy_specialisation_button_tt
+    potential = {
+		capital_scope = {
+			has_province_flag = specialized_hold
+			NOT = {
+				has_province_flag = upgraded_hold
+				has_province_modifier = developing_advanced_infrastructure
+			}
+		}
+		has_province_flag = diggy_diggy_estimate_flag
+	}
+	trigger = {
+		capital_scope = {
+			hidden_trigger = {
+				has_province_flag = specialized_hold
+				NOT = {
+					has_province_flag = upgraded_hold
+					has_province_modifier = developing_advanced_infrastructure
+				}
+			}
+			development = 90
+			if = {
+				limit = { trade_goods = damestear }
+				NOT = { trade_goods = damestear }
+			}
+		}
+		adm_power = 100
+		dip_power = 100
+		if = { limit = { has_country_flag = az_an_cheaper_infrastructure_upgrade }
+			treasury = 1500
+		}
+		else = {
+			treasury = 3000
+		}
+		custom_trigger_tooltip = {
+			tooltip = dont_dig_tooltip
+			NOT = { has_country_flag = is_digging }
+		}
+	}
+	effect = {
+		if = { limit = { has_country_flag = az_an_cheaper_infrastructure_upgrade }
+			owner = { add_treasury = -1500 }
+		}
+		else = {
+			owner = { add_treasury = -3000 }
+		}
+		owner = {
+			add_adm_power = -100
+			add_dip_power = -100
+		}
+		hidden_effect = {
+			owner = { set_country_flag = building_diggy }
+			capital_scope = {
+				trigger_switch = {
+					on_trigger = has_province_modifier
+					hold_foundry = { ROOT = { set_country_flag = building_magma_forge country_event = { id = diggy_project.1 } } }
+					hold_city = { ROOT = { set_country_flag = building_artificier_hall country_event = { id = diggy_project.3 } } }
+					hold_artisan = { ROOT = { set_country_flag = building_engineer_manufactory country_event = { id = diggy_project.5 } } }
+					hold_farm = { ROOT = { set_country_flag = building_high_gardens country_event = { id = diggy_project.7 } } }
+					hold_military = { ROOT = { set_country_flag = building_military_academy country_event = { id = diggy_project.9 } } }
+					hold_vaults = { ROOT = { set_country_flag = building_vault_museum country_event = { id = diggy_project.13 } } }
+				}
+			}
+		}
+		add_province_modifier = {
+			name = developing_advanced_infrastructure
+			duration = 18250
+		}
+	}
+}

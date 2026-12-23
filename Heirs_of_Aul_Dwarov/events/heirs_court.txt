@@ -1,0 +1,88 @@
+namespace = heirs_court
+province_event = {
+    id = heirs_court.1
+    title = heirs_court.1.t
+    desc = heirs_court.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_court.1.a
+        trigger = { h12_petitioner = yes owner = { h12_audience_ready = yes } }
+        if = {
+            limit = { h12_petitioner = yes owner = { h12_audience_ready = yes } }
+            if = { limit = { owner = { h13_benches_active = yes } } custom_tooltip = h13_audience_tt }
+            else = { custom_tooltip = h12_audience_tt }
+            hidden_effect = { owner = { add_treasury = -100 if = { limit = { h13_benches_active = yes } add_country_modifier = { name = h12_heard duration = 1095 } } else = { add_country_modifier = { name = h12_heard duration = 1825 } } } anbexp_hold_mood_up = yes }
+        }
+        else = { custom_tooltip = h12_lapsed_tt }
+    }
+    option = { name = h12_later custom_tooltip = h12_cancel_tt }
+}
+country_event = {
+    id = heirs_court.2
+    title = heirs_court.2.t
+    desc = heirs_court.2.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_court.2.a
+        trigger = { h12_tour_ready = yes }
+        if = {
+            limit = { h12_tour_ready = yes }
+            custom_tooltip = h12_progress_tt
+            hidden_effect = { add_treasury = -250 add_country_modifier = { name = h12_toured duration = 3650 } h12_stop = yes h12_stop = yes h12_stop = yes }
+        }
+        else = { custom_tooltip = h12_lapsed_tt }
+    }
+    option = { name = h12_later custom_tooltip = h12_cancel_tt }
+}
+country_event = {
+    id = heirs_court.3
+    title = heirs_court.3.t
+    desc = heirs_court.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_court.3.1
+        trigger = { h12_may_swear = yes }
+        if = {
+            limit = { h12_may_swear = yes }
+            custom_tooltip = h12_oath1_tt
+            if = { limit = { h13_match1 = yes } custom_tooltip = h13_credit1_tt }
+            hidden_effect = { h12_succession = yes set_ruler_flag = h12_sworn set_variable = { which = h12_oath value = 1 } set_variable = { which = h12_steps value = 0 } if = { limit = { h13_match1 = yes } set_variable = { which = h12_steps value = 12 } country_event = { id = heirs_throne.3 } } }
+        }
+        else = { custom_tooltip = h12_lapsed_tt }
+    }
+    option = {
+        name = heirs_court.3.2
+        trigger = { h12_may_swear = yes }
+        if = {
+            limit = { h12_may_swear = yes }
+            custom_tooltip = h12_oath2_tt
+            if = { limit = { NOT = { num_of_owned_provinces_with = { value = 3 h13_repair = yes } } } custom_tooltip = h13_short_tt }
+            if = { limit = { h13_match2 = yes } custom_tooltip = h13_credit2_tt }
+            hidden_effect = { h12_succession = yes set_ruler_flag = h12_sworn set_variable = { which = h12_oath value = 2 } set_variable = { which = h12_steps value = 0 } if = { limit = { h13_match2 = yes } set_variable = { which = h12_steps value = 1 } country_event = { id = heirs_throne.3 } } }
+        }
+        else = { custom_tooltip = h12_lapsed_tt }
+    }
+    option = {
+        name = heirs_court.3.3
+        trigger = { h12_may_swear = yes }
+        if = {
+            limit = { h12_may_swear = yes }
+            custom_tooltip = h12_oath3_tt
+            if = { limit = { h13_match3 = yes } custom_tooltip = h13_credit3_tt }
+            hidden_effect = { h12_succession = yes set_ruler_flag = h12_sworn set_variable = { which = h12_oath value = 3 } set_variable = { which = h12_steps value = 0 } if = { limit = { h13_match3 = yes } set_variable = { which = h12_steps value = 1 } country_event = { id = heirs_throne.3 } } }
+        }
+        else = { custom_tooltip = h12_lapsed_tt }
+    }
+    option = { name = h12_later custom_tooltip = h12_cancel_tt }
+}
+country_event = {
+    id = heirs_court.4
+    title = heirs_court.4.t
+    desc = heirs_court.4.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = { name = heirs_court.4.a }
+}

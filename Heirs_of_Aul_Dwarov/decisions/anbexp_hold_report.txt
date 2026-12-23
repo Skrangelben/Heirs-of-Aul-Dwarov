@@ -1,0 +1,12 @@
+country_decisions = {
+    anbexp_hold_report = {
+        major = no
+        potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } has_parliament = yes }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = anbexp_hold_report_tt
+            hidden_effect = { country_event = { id = anbexp_moods.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

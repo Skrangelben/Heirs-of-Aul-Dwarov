@@ -1,0 +1,8 @@
+# The engine files keep their original byte sequence, encoding and line endings.
+Heirs_of_Aul_Dwarov/** -text -filter -ident
+Heirs_of_Aul_Dwarov.mod -text -filter -ident
+*.dds binary
+*.tga binary
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

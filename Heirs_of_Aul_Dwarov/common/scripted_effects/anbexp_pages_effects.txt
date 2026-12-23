@@ -1,0 +1,9 @@
+anbexp_clear_pages = {
+	clr_country_flag = anbexp_pg_1
+	clr_country_flag = anbexp_pg_2
+	clr_country_flag = anbexp_pg_4
+	clr_country_flag = anbexp_pg_8
+	clr_country_flag = anbexp_pg_16
+	clr_country_flag = anbexp_pg_32
+}
+

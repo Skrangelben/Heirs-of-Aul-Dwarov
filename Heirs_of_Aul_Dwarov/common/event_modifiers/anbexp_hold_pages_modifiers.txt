@@ -1,0 +1,75 @@
+# ANBEXP 0.7.20 (2026-12-20): modifiers given by the missions on the holds' own pages.
+# Dur-Vazhatun, Back to School: the first stands on the hold (4020), the second on the country for twenty years.
+anbexp_vaz_school = {
+	local_institution_spread = 0.25
+}
+
+anbexp_vaz_back_to_school = {
+	innovativeness_gain = 0.25
+}
+
+# Haraz Orldhum, Establish a Perimeter: on the owned provinces of the area for twenty years.
+anbexp_orl_perimeter = {
+	local_unrest = -2
+}
+
+# Hul-Jorkad, Where Three Roads Meet: on the hold (2963).
+anbexp_jor_three_roads = {
+	province_trade_power_modifier = 0.25
+}
+
+# Dur-Vazhatun, the Astral Terror (anbexp_vaz.10-.19): on our provinces of vazhatun_area while the crisis lasts; the second if the first
+# cases were hushed up. The Other Watch: on the hold for twenty years after the crisis. The Closed Galleries: on the hold for fifteen years.
+anbexp_vaz_astral_terror = {
+	local_unrest = 2
+	local_development_cost = 0.1
+}
+
+anbexp_vaz_astral_terror_hushed = {
+	local_unrest = 4
+	local_development_cost = 0.2
+	local_manpower_modifier = -0.25
+}
+
+anbexp_vaz_other_watch = {
+	local_unrest = -2
+}
+
+anbexp_vaz_closed_galleries = {
+	local_unrest = -1
+	local_institution_spread = -0.25
+}
+
+# Haraz Orldhum, Platinum Chains (anbexp_orl.1-.4). The first two stand on our provinces of orldhum_area for twenty years; the third
+# (0.7.26) for ten years on our provinces with goblin or orc people.
+anbexp_orl_chains_war = {
+	local_production_efficiency = 0.1
+}
+
+anbexp_orl_chains_old = {
+	local_production_efficiency = 0.2
+	local_unrest = 1
+}
+
+anbexp_orl_chains_unrest = {
+	local_unrest = 1
+}
+
+# Hul-Jorkad, A Tale of Lead and Gold (anbexp_jor.1): on the country for twenty years.
+anbexp_jor_gold_work = {
+	innovativeness_gain = 0.25
+}
+
+anbexp_jor_lead_is_lead = {
+	artillery_cost = -0.1
+}
+
+# Hul-Jorkad, Remembering the Fallen (anbexp_jor.10): the first on the country for twenty years; the second (0.7.26) for ten years on
+# our provinces with orc people.
+anbexp_jor_ins_greed = {
+	tolerance_own = 1
+}
+
+anbexp_jor_ins_made = {
+	local_unrest = 1
+}

@@ -1,0 +1,9 @@
+spriteTypes = {
+    spriteType = { name = "GFX_anbexp_BW_grid" texturefile = "gfx/interface/anbexp/anbexp_BW_grid.dds" }
+    spriteType = { name = "GFX_metalworking_workshop" texturefile = "gfx/interface/buildings/metalworking_workshop.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_cannon_foundry" texturefile = "gfx/interface/buildings/cannon_foundry.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_munition_factory" texturefile = "gfx/interface/buildings/munition_factory.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_spectacle_factory" texturefile = "gfx/interface/buildings/spectacle_factory.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_jewellery_workshop" texturefile = "gfx/interface/buildings/jewellery_workshop.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_anbexp_grid_help" texturefile = "gfx/interface/buildings/anbexp_grid_help.tga" loadType = "INGAME" }
+}

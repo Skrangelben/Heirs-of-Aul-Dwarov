@@ -1,0 +1,1834 @@
+namespace = anbexp_khu
+
+country_event = {
+	id = anbexp_khu.1
+	title = anbexp_khu.1.t
+	desc = anbexp_khu.1.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.1.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.2
+	title = anbexp_khu.2.t
+	desc = anbexp_khu.2.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_successors }
+	option = {
+		name = anbexp_khu.2.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.3
+	title = anbexp_khu.3.t
+	desc = anbexp_khu.3.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_will }
+	option = {
+		name = anbexp_khu.3.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.4
+	title = anbexp_khu.4.t
+	desc = anbexp_khu.4.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_mint }
+	option = {
+		name = anbexp_khu.4.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.5
+	title = anbexp_khu.5.t
+	desc = anbexp_khu.5.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_shop }
+	option = {
+		name = anbexp_khu.5.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.6
+	title = anbexp_khu.6.t
+	desc = anbexp_khu.6.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_awaken }
+	option = {
+		name = anbexp_khu.6.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.7
+	title = anbexp_khu.7.t
+	desc = anbexp_khu.7.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_memory }
+	option = {
+		name = anbexp_khu.7.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.8
+	title = anbexp_khu.8.t
+	desc = anbexp_khu.8.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_house }
+	option = {
+		name = anbexp_khu.8.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.9
+	title = anbexp_khu.9.t
+	desc = anbexp_khu.9.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_gold }
+	option = {
+		name = anbexp_khu.9.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.50
+	title = anbexp_khu.50.t
+	desc = anbexp_khu.50.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_consult = yes }
+	option = {
+		name = anbexp_khu.50.a
+		hidden_effect = {
+			if = { limit = { anbexp_khu_consult = yes  }
+				add_country_modifier = { name = anbexp_khu_rest duration = 1825 }
+				set_variable = { which = anbexp_khu_last value = 1 }
+				DA_gain_adk_effect = { add = 2 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.50.b
+		hidden_effect = {
+			if = { limit = { anbexp_khu_consult = yes  }
+				add_country_modifier = { name = anbexp_khu_rest duration = 1825 }
+				set_variable = { which = anbexp_khu_last value = 2 }
+				add_country_modifier = { name = anbexp_khu_golems duration = 1825 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.50.c
+		trigger = { any_owned_province = { province_group = hold_province controlled_by = ROOT has_province_modifier = ruined_hold } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_consult = yes any_owned_province = { province_group = hold_province controlled_by = ROOT has_province_modifier = ruined_hold } }
+				add_country_modifier = { name = anbexp_khu_rest duration = 1825 }
+				set_variable = { which = anbexp_khu_last value = 3 }
+				add_treasury = 100
+				random_owned_province = { limit = { province_group = hold_province controlled_by = ROOT has_province_modifier = ruined_hold } add_province_modifier = { name = anbexp_khu_shores duration = 1825 } }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.50.d
+		hidden_effect = {
+			if = { limit = { anbexp_khu_consult = yes  }
+				add_country_modifier = { name = anbexp_khu_rest duration = 1825 }
+				set_variable = { which = anbexp_khu_last value = 4 }
+				add_adm_power = 25
+				set_variable = { which = anbexp_khu_decoded value = 1 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.50.e
+	}
+}
+
+country_event = {
+	id = anbexp_khu.10
+	title = anbexp_khu.10.t
+	desc = anbexp_khu.10.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_faith value = 10 } }
+	option = {
+		name = anbexp_khu.10.a
+		custom_tooltip = anbexp_khu_faith1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_faith value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_faith1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_faith value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.10.b
+		custom_tooltip = anbexp_khu_faith2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_faith value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_faith2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_faith value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.10.c
+		custom_tooltip = anbexp_khu_faith3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_faith value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_faith3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_faith value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.10.d
+		trigger = { anbexp_khu_table = yes }
+		custom_tooltip = anbexp_khu_ballot_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_faith value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes anbexp_khu_table = yes }
+					anbexp_khu_vote_faith = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_faith value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.20
+	title = anbexp_khu.20.t
+	desc = anbexp_khu.20.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_faith value = 1 } NOT = { check_variable = { which = anbexp_khu_faith value = 4 } } }
+	option = {
+		name = anbexp_khu.20.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.11
+	title = anbexp_khu.11.t
+	desc = anbexp_khu.11.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_charter value = 10 } }
+	option = {
+		name = anbexp_khu.11.a
+		custom_tooltip = anbexp_khu_charter1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_charter1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_charter value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.11.b
+		custom_tooltip = anbexp_khu_charter2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_charter2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_charter value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.11.c
+		custom_tooltip = anbexp_khu_charter3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes }
+					anbexp_khu_rule_charter3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_charter value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.11.d
+		trigger = { anbexp_khu_table = yes }
+		custom_tooltip = anbexp_khu_ballot_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 10 } }
+				if = { limit = { anbexp_khu_safe = yes anbexp_khu_table = yes }
+					anbexp_khu_vote_charter = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_charter value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.21
+	title = anbexp_khu.21.t
+	desc = anbexp_khu.21.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_charter value = 1 } NOT = { check_variable = { which = anbexp_khu_charter value = 4 } } }
+	option = {
+		name = anbexp_khu.21.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.60
+	title = anbexp_khu.60.t
+	desc = anbexp_khu.60.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.60.a
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.61 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.60.b
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.60.c
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.64 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.60.d
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.60.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.66 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.60.f
+	}
+}
+
+country_event = {
+	id = anbexp_khu.61
+	title = anbexp_khu.61.t
+	desc = anbexp_khu.61.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.61.a
+		trigger = { treasury = 100 }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes treasury = 100 }
+				add_treasury = -100
+				change_variable = { which = anbexp_khu_capital value = 100 }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.61 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.61.b
+		trigger = { treasury = 300 }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes treasury = 300 }
+				add_treasury = -300
+				change_variable = { which = anbexp_khu_capital value = 300 }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.61 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.61.c
+		trigger = { check_variable = { which = anbexp_khu_capital value = 100 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 } }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				add_treasury = 100
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.61 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.61.d
+		trigger = { adm_power = 50 NOT = { has_country_modifier = anbexp_khu_review } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes adm_power = 50 NOT = { has_country_modifier = anbexp_khu_review } }
+				add_adm_power = -50
+				add_country_modifier = { name = anbexp_khu_review duration = 365 }
+				change_variable = { which = anbexp_khu_trust value = 8 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = -8 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.61.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.61.f
+	}
+}
+
+country_event = {
+	id = anbexp_khu.62
+	title = anbexp_khu.62.t
+	desc = anbexp_khu.62.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.62.a
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4236 = yes NOT = { check_variable = { which = anbexp_khu_work4236 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4236 = yes NOT = { check_variable = { which = anbexp_khu_work4236 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work4236 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.62.b
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2868 = yes NOT = { check_variable = { which = anbexp_khu_work2868 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2868 = yes NOT = { check_variable = { which = anbexp_khu_work2868 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work2868 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.62.c
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4020 = yes NOT = { check_variable = { which = anbexp_khu_work4020 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4020 = yes NOT = { check_variable = { which = anbexp_khu_work4020 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work4020 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.62.d
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2963 = yes NOT = { check_variable = { which = anbexp_khu_work2963 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2963 = yes NOT = { check_variable = { which = anbexp_khu_work2963 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work2963 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.62.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.63 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.62.f
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.63
+	title = anbexp_khu.63.t
+	desc = anbexp_khu.63.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.63.a
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4147 = yes NOT = { check_variable = { which = anbexp_khu_work4147 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4147 = yes NOT = { check_variable = { which = anbexp_khu_work4147 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work4147 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.63 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.63.b
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2931 = yes NOT = { check_variable = { which = anbexp_khu_work2931 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2931 = yes NOT = { check_variable = { which = anbexp_khu_work2931 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work2931 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.63 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.63.c
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4056 = yes NOT = { check_variable = { which = anbexp_khu_work4056 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm4056 = yes NOT = { check_variable = { which = anbexp_khu_work4056 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work4056 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.63 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.63.d
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2863 = yes NOT = { check_variable = { which = anbexp_khu_work2863 value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } anbexp_khu_firm2863 = yes NOT = { check_variable = { which = anbexp_khu_work2863 value = 1 } } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				set_variable = { which = anbexp_khu_work2863 value = 1 }
+				change_variable = { which = anbexp_khu_power value = 4 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.63 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.63.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.62 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.63.f
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.64
+	title = anbexp_khu.64.t
+	desc = anbexp_khu.64.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.64.a
+		trigger = { NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 1 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 1 } } }
+				set_variable = { which = anbexp_khu_policy value = 1 }
+				add_country_modifier = { name = anbexp_khu_lock duration = 365 }
+				anbexp_khu_sync = yes
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.64.b
+		trigger = { NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 2 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 2 } } }
+				set_variable = { which = anbexp_khu_policy value = 2 }
+				add_country_modifier = { name = anbexp_khu_lock duration = 365 }
+				anbexp_khu_sync = yes
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.64.c
+		trigger = { NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 3 } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes NOT = { has_country_modifier = anbexp_khu_lock } NOT = { is_variable_equal = { which = anbexp_khu_policy value = 3 } } }
+				set_variable = { which = anbexp_khu_policy value = 3 }
+				add_country_modifier = { name = anbexp_khu_lock duration = 365 }
+				anbexp_khu_sync = yes
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.64.d
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.64.e
+	}
+}
+
+country_event = {
+	id = anbexp_khu.66
+	title = anbexp_khu.66.t
+	desc = anbexp_khu.66.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.66.a
+		trigger = { check_variable = { which = anbexp_khu_capital value = 300 } NOT = { check_variable = { which = anbexp_khu_advance value = 1 } } NOT = { mission_completed = amld_kronium_expedition } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 300 } NOT = { check_variable = { which = anbexp_khu_advance value = 1 } } NOT = { mission_completed = amld_kronium_expedition } }
+				change_variable = { which = anbexp_khu_capital value = -300 }
+				add_treasury = 300
+				set_variable = { which = anbexp_khu_advance value = 1 }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.66.b
+		trigger = { NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 } }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				set_variable = { which = anbexp_khu_trip value = 1 }
+				set_variable = { which = anbexp_khu_wait value = 6 }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.66.c
+		trigger = { NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 } OR = { AND = { exists = B17 B17 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H68 H68 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H69 H69 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H70 H70 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes NOT = { check_variable = { which = anbexp_khu_trip value = 1 } } check_variable = { which = anbexp_khu_capital value = 100 } OR = { AND = { exists = B17 B17 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H68 H68 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H69 H69 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } AND = { exists = H70 H70 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } } }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				if = { limit = { exists = B17 B17 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } B17 = { add_treasury = 100 } B17 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } }
+				else_if = { limit = { exists = H68 H68 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H68 = { add_treasury = 100 } H68 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } }
+				else_if = { limit = { exists = H69 H69 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H69 = { add_treasury = 100 } H69 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } }
+				else_if = { limit = { exists = H70 H70 = { has_reform = dwarovar_adventurer_reform is_subject = no NOT = { war_with = ROOT } } } H70 = { add_treasury = 100 } H70 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } } }
+				set_variable = { which = anbexp_khu_trip value = 2 }
+				set_variable = { which = anbexp_khu_wait value = 12 }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.66.d
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.66.e
+	}
+}
+
+country_event = {
+	id = anbexp_khu.67
+	title = anbexp_khu.67.t
+	desc = anbexp_khu.67.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.67.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.68
+	title = anbexp_khu.68.t
+	desc = anbexp_khu.68.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.68.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.69
+	title = anbexp_khu.69.t
+	desc = anbexp_khu.69.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.69.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.70
+	title = anbexp_khu.70.t
+	desc = anbexp_khu.70.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.70.a
+		trigger = { anbexp_khu_lendZ36 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendZ36 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				Z36 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateZ36 value = 2 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 60 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.70.b
+		trigger = { anbexp_khu_lendZ36 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendZ36 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				Z36 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateZ36 value = 4 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 60 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.70.c
+		trigger = { anbexp_khu_lendZ36 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendZ36 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				Z36 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateZ36 value = 6 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 60 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.70.d
+		trigger = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } }
+		hidden_effect = {
+			if = { limit = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.80 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.70.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.70.f
+	}
+}
+
+country_event = {
+	id = anbexp_khu.80
+	title = anbexp_khu.80.t
+	desc = anbexp_khu.80.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.80.a
+		trigger = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } }
+				set_variable = { which = anbexp_khu_rateZ36 value = 0 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				change_variable = { which = anbexp_khu_trust value = -5 }
+				anbexp_khu_bounds = yes
+				if = { limit = { exists = Z36 }
+					Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_mercy } }
+				}
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.80.b
+		trigger = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } exists = Z36 }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } exists = Z36 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 24 }
+				change_variable = { which = anbexp_khu_trust value = -2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.80.c
+		trigger = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } exists = Z36 Z36 = { is_bankrupt = no treasury = 100 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateZ36 value = 1 } check_variable = { which = anbexp_khu_dueZ36 value = 1 } exists = Z36 Z36 = { is_bankrupt = no treasury = 100 } }
+				Z36 = { add_treasury = -100 }
+				change_variable = { which = anbexp_khu_capital value = 100 }
+				set_variable = { which = anbexp_khu_rateZ36 value = 0 }
+				set_variable = { which = anbexp_khu_leftZ36 value = 0 }
+				set_variable = { which = anbexp_khu_dueZ36 value = 0 }
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.80.d
+	}
+}
+
+country_event = {
+	id = anbexp_khu.71
+	title = anbexp_khu.71.t
+	desc = anbexp_khu.71.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.71.a
+		trigger = { anbexp_khu_lendA73 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA73 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A73 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA73 value = 2 }
+				set_variable = { which = anbexp_khu_leftA73 value = 60 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.71.b
+		trigger = { anbexp_khu_lendA73 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA73 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A73 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA73 value = 4 }
+				set_variable = { which = anbexp_khu_leftA73 value = 60 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.71.c
+		trigger = { anbexp_khu_lendA73 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA73 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A73 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA73 value = 6 }
+				set_variable = { which = anbexp_khu_leftA73 value = 60 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.71.d
+		trigger = { check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } }
+		hidden_effect = {
+			if = { limit = { check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.81 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.71.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.71.f
+	}
+}
+
+country_event = {
+	id = anbexp_khu.81
+	title = anbexp_khu.81.t
+	desc = anbexp_khu.81.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.81.a
+		trigger = { check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } }
+				set_variable = { which = anbexp_khu_rateA73 value = 0 }
+				set_variable = { which = anbexp_khu_leftA73 value = 0 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				change_variable = { which = anbexp_khu_trust value = -5 }
+				anbexp_khu_bounds = yes
+				if = { limit = { exists = A73 }
+					A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_mercy } }
+				}
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.81.b
+		trigger = { check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } exists = A73 }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } exists = A73 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				set_variable = { which = anbexp_khu_leftA73 value = 24 }
+				change_variable = { which = anbexp_khu_trust value = -2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.81.c
+		trigger = { check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } exists = A73 A73 = { is_bankrupt = no treasury = 100 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA73 value = 1 } check_variable = { which = anbexp_khu_dueA73 value = 1 } exists = A73 A73 = { is_bankrupt = no treasury = 100 } }
+				A73 = { add_treasury = -100 }
+				change_variable = { which = anbexp_khu_capital value = 100 }
+				set_variable = { which = anbexp_khu_rateA73 value = 0 }
+				set_variable = { which = anbexp_khu_leftA73 value = 0 }
+				set_variable = { which = anbexp_khu_dueA73 value = 0 }
+				A73 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.81.d
+	}
+}
+
+country_event = {
+	id = anbexp_khu.72
+	title = anbexp_khu.72.t
+	desc = anbexp_khu.72.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.72.a
+		trigger = { anbexp_khu_lendA20 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA20 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A20 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA20 value = 2 }
+				set_variable = { which = anbexp_khu_leftA20 value = 60 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_easy } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.72.b
+		trigger = { anbexp_khu_lendA20 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA20 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A20 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA20 value = 4 }
+				set_variable = { which = anbexp_khu_leftA20 value = 60 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.72.c
+		trigger = { anbexp_khu_lendA20 = yes }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes anbexp_khu_lendA20 = yes }
+				change_variable = { which = anbexp_khu_capital value = -100 }
+				A20 = { add_treasury = 100 }
+				set_variable = { which = anbexp_khu_rateA20 value = 6 }
+				set_variable = { which = anbexp_khu_leftA20 value = 60 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				change_variable = { which = anbexp_khu_terms value = 1 }
+				A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				change_variable = { which = anbexp_khu_power value = 2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.72.d
+		trigger = { check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } }
+		hidden_effect = {
+			if = { limit = { check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.82 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.72.e
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.65 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.72.f
+	}
+}
+
+country_event = {
+	id = anbexp_khu.82
+	title = anbexp_khu.82.t
+	desc = anbexp_khu.82.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.82.a
+		trigger = { check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } }
+				set_variable = { which = anbexp_khu_rateA20 value = 0 }
+				set_variable = { which = anbexp_khu_leftA20 value = 0 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				change_variable = { which = anbexp_khu_trust value = -5 }
+				anbexp_khu_bounds = yes
+				if = { limit = { exists = A20 }
+					A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_mercy } }
+				}
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.82.b
+		trigger = { check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } exists = A20 }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } exists = A20 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				set_variable = { which = anbexp_khu_leftA20 value = 24 }
+				change_variable = { which = anbexp_khu_trust value = -2 }
+				anbexp_khu_bounds = yes
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.82.c
+		trigger = { check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } exists = A20 A20 = { is_bankrupt = no treasury = 100 } }
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_rateA20 value = 1 } check_variable = { which = anbexp_khu_dueA20 value = 1 } exists = A20 A20 = { is_bankrupt = no treasury = 100 } }
+				A20 = { add_treasury = -100 }
+				change_variable = { which = anbexp_khu_capital value = 100 }
+				set_variable = { which = anbexp_khu_rateA20 value = 0 }
+				set_variable = { which = anbexp_khu_leftA20 value = 0 }
+				set_variable = { which = anbexp_khu_dueA20 value = 0 }
+				A20 = { add_opinion = { who = ROOT modifier = anbexp_khu_dear } }
+				anbexp_khu_sync = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.82.d
+	}
+}
+
+country_event = {
+	id = anbexp_khu.65
+	title = anbexp_khu.65.t
+	desc = anbexp_khu.65.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.65.a
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.70 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.65.b
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.71 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.65.c
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				country_event = { id = anbexp_khu.72 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.65.d
+		hidden_effect = {
+			if = { limit = { anbexp_khu_open = yes }
+				hl_enter = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.65.e
+	}
+}
+
+country_event = {
+	id = anbexp_khu.90
+	title = anbexp_khu.90.t
+	desc = anbexp_khu.90.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_case_seat value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.90.a
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_seat value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_seat value = 2 }
+					add_country_modifier = { name = anbexp_khu_observer duration = 3650 }
+					change_variable = { which = anbexp_khu_power value = 10 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_seat value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.90.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_seat value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_seat value = 2 }
+					change_variable = { which = anbexp_khu_power value = -8 }
+					anbexp_khu_bounds = yes
+					change_variable = { which = anbexp_khu_trust value = -4 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_seat value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.91
+	title = anbexp_khu.91.t
+	desc = anbexp_khu.91.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_case_royal value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.91.a
+		trigger = { check_variable = { which = anbexp_khu_capital value = 200 } hl_clear = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_royal value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 200 } hl_clear = yes }
+					set_variable = { which = anbexp_khu_case_royal value = 2 }
+					change_variable = { which = anbexp_khu_capital value = -200 }
+					add_treasury = 200
+					set_variable = { which = anbexp_khu_royal_term value = 60 }
+					change_variable = { which = anbexp_khu_power value = 10 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_royal value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.91.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_royal value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_royal value = 2 }
+					change_variable = { which = anbexp_khu_trust value = 5 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_royal value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.92
+	title = anbexp_khu.92.t
+	desc = anbexp_khu.92.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_case_bribe value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.92.a
+		trigger = { mission_completed = anbexp_koz_chair anbexp_koz_safe = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_bribe value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes mission_completed = anbexp_koz_chair anbexp_koz_safe = yes }
+					set_variable = { which = anbexp_khu_case_bribe value = 2 }
+					change_variable = { which = anbexp_khu_power value = -20 }
+					anbexp_khu_bounds = yes
+					add_corruption = -0.5
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_bribe value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.92.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_bribe value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_bribe value = 2 }
+					add_prestige = -5
+					change_variable = { which = anbexp_khu_power value = -10 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_bribe value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.92.c
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_bribe value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_bribe value = 2 }
+					change_variable = { which = anbexp_khu_power value = 10 }
+					anbexp_khu_bounds = yes
+					add_corruption = 0.5
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_bribe value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.93
+	title = anbexp_khu.93.t
+	desc = anbexp_khu.93.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_case_giant value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.93.a
+		trigger = { treasury = 150 }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_giant value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes treasury = 150 }
+					set_variable = { which = anbexp_khu_case_giant value = 2 }
+					add_treasury = -150
+					change_variable = { which = anbexp_khu_power value = -25 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_giant value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.93.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_giant value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_giant value = 2 }
+					change_variable = { which = anbexp_khu_power value = 10 }
+					anbexp_khu_bounds = yes
+					change_variable = { which = anbexp_khu_trust value = -15 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_giant value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.94
+	title = anbexp_khu.94.t
+	desc = anbexp_khu.94.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_case_panic value = 1 } anbexp_khu_open = yes }
+	option = {
+		name = anbexp_khu.94.a
+		trigger = { treasury = 200 }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_panic value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes treasury = 200 }
+					set_variable = { which = anbexp_khu_case_panic value = 2 }
+					add_treasury = -200
+					change_variable = { which = anbexp_khu_capital value = 200 }
+					change_variable = { which = anbexp_khu_trust value = 30 }
+					anbexp_khu_bounds = yes
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_panic value = 0 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.94.b
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_case_panic value = 1 } }
+				set_variable = { which = anbexp_khu_hearing value = 0 }
+				if = { limit = { anbexp_khu_open = yes  }
+					set_variable = { which = anbexp_khu_case_panic value = 2 }
+					add_country_modifier = { name = anbexp_khu_freeze duration = 1825 }
+					change_variable = { which = anbexp_khu_trust value = 10 }
+					anbexp_khu_bounds = yes
+					if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+						2863 = { anbexp_hold_mood_down = yes }
+					}
+					anbexp_khu_sync = yes
+				}
+				else = {
+					set_variable = { which = anbexp_khu_case_panic value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.95
+	title = anbexp_khu.95.t
+	desc = anbexp_khu.95.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.95.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.96
+	title = anbexp_khu.96.t
+	desc = anbexp_khu.96.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_bank }
+	option = {
+		name = anbexp_khu.96.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.31
+	title = anbexp_khu.31.t
+	desc = anbexp_khu.31.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { tag = Z36 FROM = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 21 } } }
+	option = { name = anbexp_khu.31.a
+		ai_chance = { factor = 90 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 21 } }
+					country_event = { id = anbexp_khu.35 }
+				}
+			} }
+	}
+	option = { name = anbexp_khu.31.b
+		ai_chance = { factor = 10 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 21 } }
+					country_event = { id = anbexp_khu.40 }
+				}
+			} }
+	}
+}
+
+country_event = {
+	id = anbexp_khu.35
+	title = anbexp_khu.35.t
+	desc = anbexp_khu.35.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 21 } }
+	hidden = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 21 } }
+			if = { limit = { anbexp_khu_offer1 = yes }
+				set_variable = { which = anbexp_khu_west value = 1 }
+				set_variable = { which = anbexp_khu_timeout value = 0 }
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_compact } }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.41 }
+			}
+			else = {
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.35.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.32
+	title = anbexp_khu.32.t
+	desc = anbexp_khu.32.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { tag = Z36 FROM = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 22 } } }
+	option = { name = anbexp_khu.32.a
+		ai_chance = { factor = 75 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 22 } }
+					country_event = { id = anbexp_khu.36 }
+				}
+			} }
+	}
+	option = { name = anbexp_khu.32.b
+		ai_chance = { factor = 25 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 22 } }
+					country_event = { id = anbexp_khu.40 }
+				}
+			} }
+	}
+}
+
+country_event = {
+	id = anbexp_khu.36
+	title = anbexp_khu.36.t
+	desc = anbexp_khu.36.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 22 } }
+	hidden = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 22 } }
+			if = { limit = { anbexp_khu_offer2 = yes }
+				set_variable = { which = anbexp_khu_west value = 2 }
+				set_variable = { which = anbexp_khu_timeout value = 0 }
+				if = { limit = { NOT = { alliance_with = Z36 } }
+					create_alliance = Z36
+				}
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_compact } }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.41 }
+			}
+			else = {
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.36.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.33
+	title = anbexp_khu.33.t
+	desc = anbexp_khu.33.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { tag = Z36 FROM = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 23 } } }
+	option = { name = anbexp_khu.33.a
+		ai_chance = { factor = 45 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 23 } }
+					country_event = { id = anbexp_khu.37 }
+				}
+			} }
+	}
+	option = { name = anbexp_khu.33.b
+		ai_chance = { factor = 55 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 23 } }
+					country_event = { id = anbexp_khu.40 }
+				}
+			} }
+	}
+}
+
+country_event = {
+	id = anbexp_khu.37
+	title = anbexp_khu.37.t
+	desc = anbexp_khu.37.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 23 } }
+	hidden = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 23 } }
+			if = { limit = { anbexp_khu_offer3 = yes }
+				set_variable = { which = anbexp_khu_west value = 3 }
+				set_variable = { which = anbexp_khu_timeout value = 0 }
+				vassalize = Z36
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_compact } }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.41 }
+			}
+			else = {
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.37.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.34
+	title = anbexp_khu.34.t
+	desc = anbexp_khu.34.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { tag = Z36 FROM = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 24 } } }
+	option = { name = anbexp_khu.34.a
+		ai_chance = { factor = 30 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 24 } }
+					country_event = { id = anbexp_khu.38 }
+				}
+			} }
+	}
+	option = { name = anbexp_khu.34.b
+		ai_chance = { factor = 70 }
+		hidden_effect = { FROM = { if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 24 } }
+					country_event = { id = anbexp_khu.40 }
+				}
+			} }
+	}
+}
+
+country_event = {
+	id = anbexp_khu.38
+	title = anbexp_khu.38.t
+	desc = anbexp_khu.38.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 24 } }
+	hidden = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 24 } }
+			if = { limit = { anbexp_khu_offer4 = yes }
+				set_variable = { which = anbexp_khu_west value = 4 }
+				set_variable = { which = anbexp_khu_timeout value = 0 }
+				create_union = Z36
+				Z36 = { add_opinion = { who = ROOT modifier = anbexp_khu_compact } }
+				anbexp_khu_sync = yes
+				country_event = { id = anbexp_khu.41 }
+			}
+			else = {
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.38.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.30
+	title = anbexp_khu.30.t
+	desc = anbexp_khu.30.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 10 } }
+	option = {
+		name = anbexp_khu.30.a
+		trigger = { anbexp_khu_offer1 = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 10 } }
+				if = { limit = { anbexp_khu_offer1 = yes }
+					set_variable = { which = anbexp_khu_west value = 21 }
+					set_variable = { which = anbexp_khu_timeout value = 6 }
+					Z36 = { country_event = { id = anbexp_khu.31 } }
+				}
+				else = {
+					anbexp_khu_factors = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.30.b
+		trigger = { anbexp_khu_offer2 = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 10 } }
+				if = { limit = { anbexp_khu_offer2 = yes }
+					set_variable = { which = anbexp_khu_west value = 22 }
+					set_variable = { which = anbexp_khu_timeout value = 6 }
+					Z36 = { country_event = { id = anbexp_khu.32 } }
+				}
+				else = {
+					anbexp_khu_factors = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.30.c
+		trigger = { anbexp_khu_offer3 = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 10 } }
+				if = { limit = { anbexp_khu_offer3 = yes }
+					set_variable = { which = anbexp_khu_west value = 23 }
+					set_variable = { which = anbexp_khu_timeout value = 6 }
+					Z36 = { country_event = { id = anbexp_khu.33 } }
+				}
+				else = {
+					anbexp_khu_factors = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.30.d
+		trigger = { anbexp_khu_offer4 = yes }
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 10 } }
+				if = { limit = { anbexp_khu_offer4 = yes }
+					set_variable = { which = anbexp_khu_west value = 24 }
+					set_variable = { which = anbexp_khu_timeout value = 6 }
+					Z36 = { country_event = { id = anbexp_khu.34 } }
+				}
+				else = {
+					anbexp_khu_factors = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_khu.30.e
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 10 } }
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.39
+	title = anbexp_khu.39.t
+	desc = anbexp_khu.39.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_khu_west value = 5 } }
+	option = {
+		name = anbexp_khu.39.a
+	}
+}
+
+country_event = {
+	id = anbexp_khu.40
+	title = anbexp_khu.40.t
+	desc = anbexp_khu.40.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_west value = 21 } }
+	option = {
+		name = anbexp_khu.40.a
+		hidden_effect = {
+			if = { limit = { check_variable = { which = anbexp_khu_west value = 21 } }
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_khu.41
+	title = anbexp_khu.41.t
+	desc = anbexp_khu.41.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_khu_west value = 1 } NOT = { check_variable = { which = anbexp_khu_west value = 5 } } }
+	option = {
+		name = anbexp_khu.41.a
+	}
+}
+

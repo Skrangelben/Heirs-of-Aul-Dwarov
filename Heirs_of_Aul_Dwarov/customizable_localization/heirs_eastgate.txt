@@ -1,0 +1,66 @@
+defined_text = {
+    name = h28_door_get
+    random = no
+    text = { localisation_key = h28_line_door_0 trigger = { heirs_vault_access = yes mission_completed = h28_day } }
+    text = { localisation_key = h28_line_door_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_knock_get
+    random = no
+    text = { localisation_key = h28_line_knock_0 trigger = { 4247 = { h28_town = yes } } }
+    text = { localisation_key = h28_line_knock_1 trigger = { h28_contact = yes } }
+    text = { localisation_key = h28_line_knock_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_prepare_get
+    random = no
+    text = { localisation_key = h28_line_prepare_0 trigger = { is_variable_equal = { which = h28_hall value = 2 } } }
+    text = { localisation_key = h28_line_prepare_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_relief_get
+    random = no
+    text = { localisation_key = h28_line_relief_0 trigger = { is_variable_equal = { which = h28_hall value = 2 } } }
+    text = { localisation_key = h28_line_relief_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_last_get
+    random = no
+    text = { localisation_key = h28_line_last_0 trigger = { h28_peace = yes } }
+    text = { localisation_key = h28_line_last_1 trigger = { h28_resolved = yes } }
+    text = { localisation_key = h28_line_last_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_exchange_get
+    random = no
+    text = { localisation_key = h28_line_exchange_0 trigger = { 4218 = { has_province_modifier = DA_RH_four_roads } } }
+    text = { localisation_key = h28_line_exchange_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_stair_get
+    random = no
+    text = { localisation_key = h28_line_stair_0 trigger = { h28_resolved = yes } }
+    text = { localisation_key = h28_line_stair_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_fate_get
+    random = no
+    text = { localisation_key = h28_line_fate_0 trigger = { is_variable_equal = { which = h28_fate value = 1 } } }
+    text = { localisation_key = h28_line_fate_1 trigger = { is_variable_equal = { which = h28_fate value = 2 } } }
+    text = { localisation_key = h28_line_fate_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_proof_get
+    random = no
+    text = { localisation_key = h28_line_proof_0 trigger = { h27_published = yes h27_burned = no } }
+    text = { localisation_key = h28_line_proof_1 trigger = { h27_burned = yes } }
+    text = { localisation_key = h28_line_proof_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h28_letter_get
+    random = no
+    text = { localisation_key = h28_line_letter_0 trigger = { is_variable_equal = { which = h27_verdict value = 2 } } }
+    text = { localisation_key = h28_line_letter_1 trigger = { is_variable_equal = { which = h27_verdict value = 3 } } }
+    text = { localisation_key = h28_line_letter_2 trigger = { is_variable_equal = { which = h27_verdict value = 4 } } }
+    text = { localisation_key = h28_line_letter_3 trigger = { always = yes } }
+}

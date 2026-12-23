@@ -1,0 +1,56 @@
+namespace = heirs_rail
+
+country_event = {
+    id = heirs_rail.1
+    title = heirs_rail.1.t
+    desc = heirs_rail.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 2931
+    option = {
+        name = heirs_work.105.a
+        trigger = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 1 } } }
+        if = {
+            limit = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 1 } } }
+            custom_tooltip = h14_change_1_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h14_service value = 1 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.105.b
+        trigger = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 2 } } }
+        if = {
+            limit = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 2 } } }
+            custom_tooltip = h14_change_2_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h14_service value = 2 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.105.c
+        trigger = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 3 } } }
+        if = {
+            limit = { h14_change = yes NOT = { is_variable_equal = { which = h14_service value = 3 } } }
+            custom_tooltip = h14_change_3_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h14_service value = 3 }
+                add_country_modifier = { name = h14_timetable duration = 3650 }
+                h12_network = yes
+            }
+        }
+        else = { custom_tooltip = h14_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = h14_defer_tt }
+}

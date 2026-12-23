@@ -1,0 +1,86 @@
+namespace = anbexp_tenth
+
+country_event = {
+	id = anbexp_tenth.1
+	title = anbexp_tenth.1.t
+	desc = anbexp_tenth.1.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } anbexp_vote_parties = yes }
+	option = {
+		name = anbexp_tenth.1.option_a
+		if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } anbexp_vote_parties = yes  }
+			set_variable = { which = anbexp_vote_judgement value = 1 }
+			4236 = { add_province_modifier = { name = anbexp_vote_forges duration = 3650 } }
+			4236 = { anbexp_hold_mood_up = yes }
+			2868 = { anbexp_hold_mood_down = yes }
+			if = { limit = { has_estate = estate_nobles }
+				add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_vote_stale_tt
+		}
+	}
+	option = {
+		name = anbexp_tenth.1.option_b
+		if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } anbexp_vote_parties = yes  }
+			set_variable = { which = anbexp_vote_judgement value = 2 }
+			add_country_modifier = { name = anbexp_vote_charter duration = 3650 }
+			4236 = { anbexp_hold_mood_down = yes }
+			2868 = { anbexp_hold_mood_up = yes }
+			if = { limit = { has_estate = estate_nobles }
+				add_estate_loyalty = { estate = estate_nobles loyalty = 5 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_vote_stale_tt
+		}
+	}
+	option = {
+		name = anbexp_tenth.1.option_c
+		trigger = { treasury = 200 }
+		if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } anbexp_vote_parties = yes treasury = 200 }
+			set_variable = { which = anbexp_vote_judgement value = 3 }
+			add_treasury = -200
+			4236 = { anbexp_hold_mood_up = yes }
+			2868 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_vote_stale_tt
+		}
+	}
+	option = {
+		name = anbexp_tenth.1.option_d
+		if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } anbexp_vote_parties = yes  }
+			custom_tooltip = anbexp_vote_refer_tt
+			hidden_effect = { anbexp_vote_refer = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_vote_stale_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_tenth.2
+	title = anbexp_tenth.2.t
+	desc = anbexp_tenth.2.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_tenth.2.option_a
+	}
+}
+
+country_event = {
+	id = anbexp_tenth.3
+	title = anbexp_tenth.3.t
+	desc = anbexp_tenth.3.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_tenth.3.option_a
+	}
+}
+

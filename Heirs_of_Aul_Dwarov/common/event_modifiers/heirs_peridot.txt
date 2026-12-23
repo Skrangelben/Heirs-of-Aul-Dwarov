@@ -1,0 +1,3 @@
+h31_welcome = { province_trade_power_modifier = 0.25 local_unrest = -1 }
+h31_office = { reform_progress_growth = 0.10 advisor_cost = -0.10 }
+h31_travellers = { diplomats = 1 trade_steering = 0.10 }

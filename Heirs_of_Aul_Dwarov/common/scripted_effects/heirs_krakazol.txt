@@ -1,0 +1,28 @@
+h32_settle = {
+    change_culture = amethyst_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h32_late = {
+    hul_az_krakazol_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h32_settle = yes
+    }
+}
+h32_return = {
+    hul_az_krakazol_area = { limit = { owned_by = ROOT is_city = yes } h32_settle = yes }
+    if = { limit = { has_parliament = yes } 4266 = { set_seat_in_parliament = yes } }
+}
+h32_muster = {
+    if = { limit = { h32_departable = yes } if = { limit = { h32_keg = no } set_variable = { which = h32_outfit value = 1 } } else_if = { limit = { h32_bearers = no } set_variable = { which = h32_outfit value = 2 } } else_if = { limit = { h32_guard = no } set_variable = { which = h32_outfit value = 3 } } else = { set_variable = { which = h32_outfit value = 4 } add_army_tradition = 5 } country_event = { id = heirs_round.10 } }
+}
+h32_report = {
+    if = { limit = { is_variable_equal = { which = h32_outfit value = 4 } } country_event = { id = heirs_round.12 } } else = { set_variable = { which = h32_rescued value = 1 } }
+}
+h32_sync = {
+    if = { limit = { h32_safe = yes } h32_late = yes if = { limit = { h32_paid = yes } 4266 = { if = { limit = { h32_town = yes } if = { limit = { NOT = { has_province_modifier = h32_brigades } } add_province_modifier = { name = h32_brigades duration = -1 } } } else = { if = { limit = { has_province_modifier = h32_brigades } remove_province_modifier = h32_brigades } } } } } else = { 4266 = { if = { limit = { has_province_modifier = h32_brigades } remove_province_modifier = h32_brigades } } }
+}
+h32_award = {
+    if = { limit = { h32_finish = yes } set_variable = { which = h32_awarded value = 1 } add_country_modifier = { name = h32_below duration = 3650 } h32_sync = yes country_event = { id = heirs_round.11 } }
+}

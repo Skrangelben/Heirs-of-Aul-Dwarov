@@ -1,0 +1,124 @@
+# ANBEXP 0.6.8 (2026-12-20): Coup of the Holds.
+# From Hold of Amldihr (Workshop 3393503483), common/disasters/estate_holds_disaster.txt
+estate_holds_disaster = {
+	potential = {
+		has_estate = estate_holds
+		estate_influence = {
+			estate = estate_holds
+			influence = 80
+		}
+	}
+
+
+	can_start = {
+		has_any_disaster = no
+		estate_influence = {
+			estate = estate_holds
+			influence = 100
+		}
+		is_at_war = no
+	}
+	
+	can_stop = {
+		OR = {
+			has_any_disaster = yes
+			NOT = {
+				estate_influence = {
+					estate = estate_holds
+					influence = 100
+				}		
+			}
+		}
+	}
+	
+	down_progress = {
+		factor = 0
+		modifier = {
+			factor = 1
+			NOT = {
+				estate_influence = {
+					estate = estate_holds
+					influence = 100
+				}
+			}
+		}
+	}
+	
+	progress = {
+		modifier = { #1.35
+			factor = 0.5
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 60
+				}
+			}
+			is_at_war = no
+		}
+		modifier = {
+			factor = 0.5
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 50
+				}
+			}
+			is_at_war = no
+		}
+		modifier = {
+			factor = 0.5
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 40
+				}
+			}
+			is_at_war = no
+		}
+		modifier = {
+			factor = 1
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 30
+				}
+			}
+			is_at_war = no
+		}
+		modifier = {
+			factor = 1
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 20
+				}
+			}
+			is_at_war = no
+		}
+	}
+	
+	can_end = {
+		custom_trigger_tooltip = {
+			tooltip = EST_CRUSHED_HOLDS
+			NOT = {
+				has_country_flag = estate_holds_in_power
+			}
+		}
+	}
+	
+	modifier = {
+		global_tax_modifier = -0.25
+		global_trade_power = -0.25
+		trade_efficiency = -0.25
+	}
+
+	on_start = disaster_holds.1
+	on_end = disaster_holds.2
+	
+	on_monthly = {
+		events = {
+			anbexp_holds.1 ### ANBEXP 0.7.2: after ten years of the coup the Holds set the crown aside (user decision 2026-12-20)
+		}
+	}
+}
+

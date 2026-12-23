@@ -1,0 +1,71 @@
+# Blade states. 0 lost, 1 awaiting judgment, 2 sealed, 3 studied, 4 borne,
+# 5 referred, 6 debating, 7 ratified, 8 rejected, 9 surrendered, 10 retained.
+heirs_vault_record = {
+    if = {
+        limit = {
+            heirs_vault_realm = yes
+            heirs_vault_found_staff = yes
+            OR = { owns = 4284 heirs_vault_charged = yes }
+            NOT = { check_variable = { which = heirs_staff_recorded value = 1 } }
+        }
+        set_variable = { which = heirs_staff_recorded value = 1 }
+    }
+    if = {
+        limit = { heirs_vault_find = yes }
+        set_variable = { which = heirs_blade value = 1 }
+        if = {
+            limit = { NOT = { has_country_modifier = artifact_owned_raqhar } }
+            add_country_modifier = { name = artifact_owned_raqhar duration = -1 hidden = yes }
+            country_event = { id = heirs_vault.2 }
+        }
+    }
+}
+heirs_vault_seal = {
+    if = {
+        limit = { has_estate = estate_church }
+        add_estate_loyalty = { estate = estate_church loyalty = 10 }
+    }
+    add_prestige = 5
+    if = { limit = { 2963 = { owned_by = ROOT anbexp_sund_seat = yes } }
+        2963 = { anbexp_hold_mood_up = yes }
+    }
+}
+heirs_vault_study = {
+    add_country_modifier = { name = heirs_blade_measured duration = 3650 }
+    random_list = {
+        25 = { country_event = { id = heirs_vault.5 days = 180 } }
+        75 = { country_event = { id = heirs_vault.6 days = 180 } }
+    }
+}
+heirs_vault_backers = {
+    if = {
+        limit = { is_variable_equal = { which = heirs_blade value = 5 } heirs_vault_council = yes }
+        set_variable = { which = heirs_blade value = 6 }
+        every_owned_province = {
+            limit = {
+                anbexp_sund_can_petition = yes
+                controlled_by = ROOT
+                has_province_modifier = anbexp_hold_content
+            }
+            back_current_issue = yes
+        }
+    }
+}
+heirs_vault_table = {
+    if = {
+        limit = {
+            is_variable_equal = { which = heirs_blade value = 5 }
+            heirs_vault_council = yes
+            heirs_vault_free = yes
+        }
+        start_debate = heirs_measure_blade
+        if = { limit = { current_debate = heirs_measure_blade } heirs_vault_backers = yes }
+    }
+}
+heirs_vault_set_aside = {
+    if = {
+        limit = { heirs_vault_pending = yes }
+        set_variable = { which = heirs_blade value = 1 }
+        country_event = { id = heirs_vault.9 }
+    }
+}

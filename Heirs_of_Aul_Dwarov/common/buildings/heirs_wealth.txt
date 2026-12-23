@@ -1,0 +1,139 @@
+metalworking_workshop = {
+    cost = 250
+    time = 18
+    allow_in_gold_provinces = yes
+    one_per_country = no
+    onmap = no
+    modifier = { local_production_efficiency = 0.10 local_build_time = -0.05 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hw87_site_tt hw87_site = yes }
+        has_production_building_trigger = yes
+        custom_trigger_tooltip = { tooltip = hw87_empty_tt
+            NOT = { has_building = cannon_foundry }
+            NOT = { has_building = munition_factory }
+            NOT = { has_building = spectacle_factory }
+            NOT = { has_building = jewellery_workshop }
+        }
+        custom_trigger_tooltip = { tooltip = hw87_metalworking_workshop_tt
+            FROM = { hw87_metalworking_workshop_supply = yes }
+        }
+    }
+    on_built = {
+        add_province_triggered_modifier = hw87_metalworking_workshop
+        hidden_effect = { hw87_register = yes }
+    }
+    on_destroyed = { hidden_effect = { province_event = { id = hw87.5 } } }
+    ai_will_do = { factor = 0 }
+}
+
+cannon_foundry = {
+    cost = 350
+    time = 18
+    allow_in_gold_provinces = yes
+    one_per_country = no
+    onmap = no
+    modifier = { regiment_recruit_speed = -0.10 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hw87_site_tt hw87_site = yes }
+        has_production_building_trigger = yes
+        custom_trigger_tooltip = { tooltip = hw87_empty_tt
+            NOT = { has_building = metalworking_workshop }
+            NOT = { has_building = munition_factory }
+            NOT = { has_building = spectacle_factory }
+            NOT = { has_building = jewellery_workshop }
+        }
+        custom_trigger_tooltip = { tooltip = hw87_cannon_foundry_tt
+            FROM = { hw87_cannon_foundry_supply = yes }
+        }
+    }
+    on_built = {
+        add_province_triggered_modifier = hw87_cannon_foundry
+        hidden_effect = { hw87_register = yes }
+    }
+    on_destroyed = { hidden_effect = { province_event = { id = hw87.6 } } }
+    ai_will_do = { factor = 0 }
+}
+
+munition_factory = {
+    cost = 300
+    time = 18
+    allow_in_gold_provinces = yes
+    one_per_country = no
+    onmap = no
+    modifier = { local_regiment_cost = -0.05 local_manpower_modifier = 0.10 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hw87_site_tt hw87_site = yes }
+        has_production_building_trigger = yes
+        custom_trigger_tooltip = { tooltip = hw87_empty_tt
+            NOT = { has_building = metalworking_workshop }
+            NOT = { has_building = cannon_foundry }
+            NOT = { has_building = spectacle_factory }
+            NOT = { has_building = jewellery_workshop }
+        }
+        custom_trigger_tooltip = { tooltip = hw87_munition_factory_tt
+            FROM = { hw87_munition_factory_supply = yes }
+        }
+    }
+    on_built = {
+        add_province_triggered_modifier = hw87_munition_factory
+        hidden_effect = { hw87_register = yes }
+    }
+    on_destroyed = { hidden_effect = { province_event = { id = hw87.7 } } }
+    ai_will_do = { factor = 0 }
+}
+
+spectacle_factory = {
+    cost = 300
+    time = 18
+    allow_in_gold_provinces = yes
+    one_per_country = no
+    onmap = no
+    modifier = { local_institution_spread = 0.15 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hw87_site_tt hw87_site = yes }
+        has_production_building_trigger = yes
+        custom_trigger_tooltip = { tooltip = hw87_empty_tt
+            NOT = { has_building = metalworking_workshop }
+            NOT = { has_building = cannon_foundry }
+            NOT = { has_building = munition_factory }
+            NOT = { has_building = jewellery_workshop }
+        }
+        custom_trigger_tooltip = { tooltip = hw87_spectacle_factory_tt
+            FROM = { hw87_spectacle_factory_supply = yes }
+        }
+    }
+    on_built = {
+        add_province_triggered_modifier = hw87_spectacle_factory
+        hidden_effect = { hw87_register = yes }
+    }
+    on_destroyed = { hidden_effect = { province_event = { id = hw87.8 } } }
+    ai_will_do = { factor = 0 }
+}
+
+jewellery_workshop = {
+    cost = 300
+    time = 18
+    allow_in_gold_provinces = yes
+    one_per_country = no
+    onmap = no
+    modifier = { province_trade_power_value = 1 local_production_efficiency = 0.05 }
+    build_trigger = {
+        custom_trigger_tooltip = { tooltip = hw87_site_tt hw87_site = yes }
+        has_production_building_trigger = yes
+        custom_trigger_tooltip = { tooltip = hw87_empty_tt
+            NOT = { has_building = metalworking_workshop }
+            NOT = { has_building = cannon_foundry }
+            NOT = { has_building = munition_factory }
+            NOT = { has_building = spectacle_factory }
+        }
+        custom_trigger_tooltip = { tooltip = hw87_jewellery_workshop_tt
+            FROM = { hw87_jewellery_workshop_supply = yes }
+        }
+    }
+    on_built = {
+        add_province_triggered_modifier = hw87_jewellery_workshop
+        hidden_effect = { hw87_register = yes }
+    }
+    on_destroyed = { hidden_effect = { province_event = { id = hw87.9 } } }
+    ai_will_do = { factor = 0 }
+}

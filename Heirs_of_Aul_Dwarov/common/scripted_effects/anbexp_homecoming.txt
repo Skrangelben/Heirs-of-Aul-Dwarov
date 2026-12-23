@@ -1,0 +1,102 @@
+# Province scope. One settlement per owner. The holder must own a city and its core.
+anbexp_check_homecoming = {
+	if = {
+		limit = {
+			area = mithradhum_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_mith_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = mithril_dwarf } } change_culture = mithril_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = vazhatun_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = I01_reach_for_the_stars }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = sapphire_dwarf } } change_culture = sapphire_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = orldhum_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = I01_noble_hold }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = platinum_dwarf } } change_culture = platinum_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = jorkad_junction_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = I01_day_of_infamy }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = lead_dwarf } } change_culture = lead_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = orlazam_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_ram_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = ramsteel_dwarf } } change_culture = ramsteel_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = railyard_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_rail_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = dagrite_dwarf } } change_culture = dagrite_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = stunad_kozenad_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_koz_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = opal_dwarf } } change_culture = opal_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = khugdihr_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = agate_dwarf } } change_culture = agate_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+	if = {
+		limit = {
+			area = krakdhum_area
+			is_city = yes
+			NOT = { has_province_flag = anbexp_home_settled }
+			owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_frost_home }
+		}
+		set_province_flag = anbexp_home_settled
+		if = { limit = { NOT = { culture = quartz_dwarf } } change_culture = quartz_dwarf }
+		if = { limit = { NOT = { religion = ancestor_worship } } change_religion = ancestor_worship }
+	}
+}

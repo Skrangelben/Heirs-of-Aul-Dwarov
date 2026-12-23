@@ -1,0 +1,5 @@
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = anbexp_khu_bank } hl_settle_bank = yes }
+    h34_month = yes
+    if = { limit = { heirs_vault_realm = yes mission_completed = anbexp_khu_bank } hl_tick = yes }
+}

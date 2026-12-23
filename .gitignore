@@ -1,0 +1,28 @@
+# Local game data
+*.eu4
+*.sav
+*.log
+*.tmp
+*.dmp
+*.bak
+*.zip
+*.7z
+*.tar
+*.gz
+/save games/
+/logs/
+/crashes/
+/anvil/
+/Spelprov_*/
+/dlc_load.json
+/settings.txt
+/launcher-v2.sqlite*
+/.cache/
+# Machine and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

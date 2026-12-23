@@ -1,0 +1,302 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_hl_after"
+        texturefile = "gfx/interface/heirs_court/hl_after.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_anvil"
+        texturefile = "gfx/interface/heirs_court/hl_anvil.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_aqueduct"
+        texturefile = "gfx/interface/heirs_court/hl_aqueduct.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_book"
+        texturefile = "gfx/interface/heirs_court/hl_book.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_calendar"
+        texturefile = "gfx/interface/heirs_court/hl_calendar.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_clock"
+        texturefile = "gfx/interface/heirs_court/hl_clock.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_coins"
+        texturefile = "gfx/interface/heirs_court/hl_coins.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_dot"
+        texturefile = "gfx/interface/heirs_court/hl_dot.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_forge"
+        texturefile = "gfx/interface/heirs_court/hl_forge.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_gate"
+        texturefile = "gfx/interface/heirs_court/hl_gate.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_illustration"
+        texturefile = "gfx/interface/heirs_court/hl_illustration.dds"
+        noOfFrames = 6
+    }
+    spriteType = {
+        name = "GFX_hl_letter"
+        texturefile = "gfx/interface/heirs_court/hl_letter.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_mid"
+        texturefile = "gfx/interface/heirs_court/hl_mid.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_mini"
+        texturefile = "gfx/interface/heirs_court/hl_mini.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_note"
+        texturefile = "gfx/interface/heirs_court/hl_note.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_notice"
+        texturefile = "gfx/interface/heirs_court/hl_notice.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_panel"
+        texturefile = "gfx/interface/heirs_court/hl_panel.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_pick"
+        texturefile = "gfx/interface/heirs_court/hl_pick.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_quote"
+        texturefile = "gfx/interface/heirs_court/hl_quote.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_ram"
+        texturefile = "gfx/interface/heirs_court/hl_ram.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_ring"
+        texturefile = "gfx/interface/heirs_court/hl_ring.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_row"
+        texturefile = "gfx/interface/heirs_court/hl_row.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_rule"
+        texturefile = "gfx/interface/heirs_court/hl_rule.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_scales"
+        texturefile = "gfx/interface/heirs_court/hl_scales.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_seal"
+        texturefile = "gfx/interface/heirs_court/hl_seal.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_short"
+        texturefile = "gfx/interface/heirs_court/hl_short.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_slip"
+        texturefile = "gfx/interface/heirs_court/hl_slip.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_strongbox"
+        texturefile = "gfx/interface/heirs_court/hl_strongbox.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_tabs"
+        texturefile = "gfx/interface/heirs_court/hl_tabs.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_total"
+        texturefile = "gfx/interface/heirs_court/hl_total.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_train"
+        texturefile = "gfx/interface/heirs_court/hl_train.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_wide"
+        texturefile = "gfx/interface/heirs_court/hl_wide.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hl_x"
+        texturefile = "gfx/interface/heirs_court/hl_x.dds"
+        noOfFrames = 1
+    }
+    bitmapfont = {
+        name = "hl_ink18"
+        path = "gfx/fonts/vic_18"
+        color = 0xff301b12
+    }
+    bitmapfont = {
+        name = "hl_ink22"
+        path = "gfx/fonts/vic_22"
+        color = 0xff301b12
+    }
+    bitmapfont = {
+        name = "hl_ink29"
+        path = "gfx/fonts/vic_29"
+        color = 0xff301b12
+    }
+    bitmapfont = {
+        name = "hl_red18"
+        path = "gfx/fonts/vic_18"
+        color = 0xff791627
+    }
+    bitmapfont = {
+        name = "hl_red22"
+        path = "gfx/fonts/vic_22"
+        color = 0xff791627
+    }
+    bitmapfont = {
+        name = "hl_red29"
+        path = "gfx/fonts/vic_29"
+        color = 0xff791627
+    }
+    bitmapfont = {
+        name = "hl_green18"
+        path = "gfx/fonts/vic_18"
+        color = 0xff164a26
+    }
+    bitmapfont = {
+        name = "hl_green22"
+        path = "gfx/fonts/vic_22"
+        color = 0xff164a26
+    }
+    bitmapfont = {
+        name = "hl_green29"
+        path = "gfx/fonts/vic_29"
+        color = 0xff164a26
+    }
+    bitmapfont = {
+        name = "hl_gold18"
+        path = "gfx/fonts/vic_18"
+        color = 0xffffdc83
+    }
+    bitmapfont = {
+        name = "hl_gold22"
+        path = "gfx/fonts/vic_22"
+        color = 0xffffdc83
+    }
+    bitmapfont = {
+        name = "hl_gold29"
+        path = "gfx/fonts/vic_29"
+        color = 0xffffdc83
+    }
+    bitmapfont = {
+        name = "hl_light18"
+        path = "gfx/fonts/vic_18"
+        color = 0xfffff1d2
+    }
+    bitmapfont = {
+        name = "hl_light22"
+        path = "gfx/fonts/vic_22"
+        color = 0xfffff1d2
+    }
+    bitmapfont = {
+        name = "hl_light29"
+        path = "gfx/fonts/vic_29"
+        color = 0xfffff1d2
+    }
+    spriteType = {
+        name = "GFX_hl_night"
+        texturefile = "gfx/interface/heirs_court/hl_night.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_agate"
+        texturefile = "gfx/interface/heirs_court/hl_agate.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_face"
+        texturefile = "gfx/interface/heirs_court/hl_erin_face.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hl_erin_agate"
+        texturefile = "gfx/interface/heirs_court/hl_erin_agate.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_scales"
+        texturefile = "gfx/interface/heirs_court/hl_erin_scales.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_gate"
+        texturefile = "gfx/interface/heirs_court/hl_erin_gate.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_wax"
+        texturefile = "gfx/interface/heirs_court/hl_erin_wax.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_sign"
+        texturefile = "gfx/interface/heirs_court/hl_erin_sign.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_rule"
+        texturefile = "gfx/interface/heirs_court/hl_erin_rule.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_choice"
+        texturefile = "gfx/interface/heirs_court/hl_erin_choice.dds"
+        noOfFrames = 3
+    }
+    spriteType = {
+        name = "GFX_hl_erin_index"
+        texturefile = "gfx/interface/heirs_court/hl_erin_index.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hl_erin_mark"
+        texturefile = "gfx/interface/heirs_court/hl_erin_mark.dds"
+        noOfFrames = 1
+    }
+}

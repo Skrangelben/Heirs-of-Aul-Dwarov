@@ -1,0 +1,64 @@
+on_monthly_pulse = {
+	if = { limit = { has_disaster = anbexp_sundering NOT = { has_country_flag = anbexp_sund_king } }
+		country_event = { id = anbexp_sund.10 }
+	}
+	else_if = { limit = { anbexp_sund_live = yes has_disaster = anbexp_sundering }
+		anbexp_sund_tick = yes
+	}
+	else = {
+		if = { limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no government = monarchy has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } has_any_disaster = no }
+			if = { limit = { NOT = { has_disaster_progress = { disaster = anbexp_sundering value = 1 } } }
+				set_variable = { which = anbexp_sund_notice value = 0 }
+			}
+			else = {
+				if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 25 } NOT = { check_variable = { which = anbexp_sund_notice value = 1 } } }
+					set_variable = { which = anbexp_sund_notice value = 1 }
+					country_event = { id = anbexp_sund.1 }
+				}
+				else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 50 } NOT = { check_variable = { which = anbexp_sund_notice value = 2 } } }
+					set_variable = { which = anbexp_sund_notice value = 2 }
+					country_event = { id = anbexp_sund.2 }
+				}
+				else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 75 } NOT = { check_variable = { which = anbexp_sund_notice value = 3 } } }
+					set_variable = { which = anbexp_sund_notice value = 3 }
+					country_event = { id = anbexp_sund.3 }
+				}
+				else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 90 } NOT = { check_variable = { which = anbexp_sund_notice value = 4 } } }
+					set_variable = { which = anbexp_sund_notice value = 4 }
+					country_event = { id = anbexp_sund.4 }
+				}
+			}
+		}
+	}
+}
+
+on_parliament_debate_failed = {
+	if = { limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no government = monarchy has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } }
+		add_country_modifier = { name = anbexp_sund_debate duration = 730 }
+		random_owned_province = { limit = { anbexp_sund_seat = yes NOT = { has_province_modifier = anbexp_hold_restless } } anbexp_hold_mood_down = yes }
+	}
+}
+
+on_war_won = {
+	if = { limit = { anbexp_sund_live = yes FROM = { has_country_flag = anbexp_sund_rebel } }
+		FROM = { set_country_flag = anbexp_sund_beaten }
+	}
+}
+
+on_war_lost = {
+	if = { limit = { anbexp_sund_live = yes FROM = { has_country_flag = anbexp_sund_rebel } }
+		FROM = { set_country_flag = anbexp_sund_won }
+	}
+}
+
+on_yearly_pulse = {
+	if = { limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no has_parliament = yes government = monarchy has_any_disaster = no NOT = { has_country_flag = anbexp_sund_king } NOT = { has_country_modifier = anbexp_sund_docket } OR = { AND = { 4208 = { owned_by = ROOT anbexp_sund_seat = yes } 4147 = { owned_by = ROOT anbexp_sund_seat = yes } } AND = { 4093 = { owned_by = ROOT anbexp_sund_seat = yes } 4039 = { owned_by = ROOT anbexp_sund_seat = yes } } AND = { 4039 = { owned_by = ROOT anbexp_sund_seat = yes } 2973 = { owned_by = ROOT anbexp_sund_seat = yes } } AND = { 4208 = { owned_by = ROOT anbexp_sund_seat = yes } 4093 = { owned_by = ROOT anbexp_sund_seat = yes } } } }
+		random_list = {
+			1 = { trigger = { 4208 = { owned_by = ROOT anbexp_sund_seat = yes } 4147 = { owned_by = ROOT anbexp_sund_seat = yes } } add_country_modifier = { name = anbexp_sund_docket duration = 3650 } country_event = { id = anbexp_sund.61 } }
+			1 = { trigger = { 4093 = { owned_by = ROOT anbexp_sund_seat = yes } 4039 = { owned_by = ROOT anbexp_sund_seat = yes } } add_country_modifier = { name = anbexp_sund_docket duration = 3650 } country_event = { id = anbexp_sund.62 } }
+			1 = { trigger = { 4039 = { owned_by = ROOT anbexp_sund_seat = yes } 2973 = { owned_by = ROOT anbexp_sund_seat = yes } } add_country_modifier = { name = anbexp_sund_docket duration = 3650 } country_event = { id = anbexp_sund.63 } }
+			1 = { trigger = { 4208 = { owned_by = ROOT anbexp_sund_seat = yes } 4093 = { owned_by = ROOT anbexp_sund_seat = yes } } add_country_modifier = { name = anbexp_sund_docket duration = 3650 } country_event = { id = anbexp_sund.64 } }
+		}
+	}
+}
+

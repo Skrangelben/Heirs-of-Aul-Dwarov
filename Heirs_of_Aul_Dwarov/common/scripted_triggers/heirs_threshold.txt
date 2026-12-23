@@ -1,0 +1,47 @@
+h30_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h30_safe = { heirs_vault_realm = yes 4284 = { h30_town = yes is_core = ROOT } }
+h30_roads = {
+    OR = { AND = { 4256 = { h30_town = yes } 4257 = { h30_town = yes } } AND = { 4256 = { h30_town = yes } 4258 = { h30_town = yes } } AND = { 4257 = { h30_town = yes } 4258 = { h30_town = yes } } }
+}
+h30_chosen = {
+    check_variable = { which = h30_first value = 1 }
+}
+h30_teaching = {
+    check_variable = { which = h30_school_open value = 1 }
+}
+h30_heard = {
+    check_variable = { which = h30_read_heard value = 1 }
+}
+h30_roll = {
+    check_variable = { which = h30_read_roll value = 1 }
+}
+h30_tale = {
+    check_variable = { which = h30_read_tale value = 1 }
+}
+h30_rubbing = {
+    check_variable = { which = h30_read_rubbing value = 1 }
+}
+h30_doorway = {
+    check_variable = { which = h30_read_doorway value = 1 }
+}
+h30_receipt = {
+    check_variable = { which = h30_read_receipt value = 1 }
+}
+h30_registered = {
+    check_variable = { which = h30_read_registered value = 1 }
+}
+h30_envoys = {
+    check_variable = { which = h30_read_envoys value = 1 }
+}
+h30_found_1 = {
+    4284 = { has_province_flag = DA_Argrastun_Cathedral_found_secondary_shrine_1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h30_found_2 = {
+    4284 = { has_province_flag = DA_Argrastun_Cathedral_found_secondary_shrine_2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h30_found_3 = {
+    4284 = { has_province_flag = DA_Argrastun_Cathedral_found_Main_Cathedral NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h30_found_4 = {
+    4284 = { has_province_flag = DA_Argrastun_Cathedral_found_Vurodrmonir NOT = { has_province_flag = DA_expedition_in_progress } }
+}

@@ -1,0 +1,12 @@
+country_decisions = {
+    hp86_open_roll = {
+        major = no
+        potential = { hp86_realm = yes any_owned_province = { hp86_lease = yes } }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = hp86_read_tt
+            hidden_effect = { country_event = { id = hp86.40 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

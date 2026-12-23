@@ -1,0 +1,283 @@
+spriteTypes = {
+	# ANBEXP 0.7.0 / 0.7.1: mission icons taken from Hold of Amldihr (interface/missionicons_amld.gfx)
+	spriteType = {
+		name = "amld_into_the_tunnels"
+		texturefile = "gfx//interface//missions//amld_into_the_tunnels.dds"
+	}
+	spriteType = {
+		name = "mission_amld_a_high_king"
+		texturefile = "gfx//interface//missions//mission_amld_a_high_king.dds"
+	}
+	spriteType = {
+		name = "mission_amld_a_hoard_put_to_use"
+		texturefile = "gfx//interface//missions//mission_amld_a_hoard_put_to_use.dds"
+	}
+	spriteType = {
+		name = "mission_amld_a_propper_government"
+		texturefile = "gfx//interface//missions//mission_amld_a_propper_government.dds"
+	}
+	spriteType = {
+		name = "mission_amld_adventurer_past"
+		texturefile = "gfx//interface//missions//mission_amld_adventurer_past.dds"
+	}
+	spriteType = {
+		name = "mission_amld_all_or_nothing"
+		texturefile = "gfx//interface//missions//mission_amld_all_or_nothing.dds"
+	}
+	spriteType = {
+		name = "mission_amld_amalhaz_restoration"
+		texturefile = "gfx//interface//missions//mission_amld_amalhaz_restoration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_amlharaz"
+		texturefile = "gfx//interface//missions//mission_amld_amlharaz.dds"
+	}
+	spriteType = {
+		name = "mission_amld_aul_dwarov"
+		texturefile = "gfx//interface//missions//mission_amld_aul_dwarov.dds"
+	}
+	spriteType = {
+		name = "mission_amld_beacon_of_immigration"
+		texturefile = "gfx//interface//missions//mission_amld_beacon_of_immigration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_capital_control"
+		texturefile = "gfx//interface//missions//mission_amld_capital_control.dds"
+	}
+	spriteType = {
+		name = "mission_amld_capital_not_in_name"
+		texturefile = "gfx//interface//missions//mission_amld_capital_not_in_name.dds"
+	}
+	spriteType = {
+		name = "mission_amld_capital_restoration"
+		texturefile = "gfx//interface//missions//mission_amld_capital_restoration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_castanor_influence"
+		texturefile = "gfx//interface//missions//mission_amld_castanor_influence.dds"
+	}
+	spriteType = {
+		name = "mission_amld_castanor_presence"
+		texturefile = "gfx//interface//missions//mission_amld_castanor_presence.dds"
+	}
+	spriteType = {
+		name = "mission_amld_cental_station"
+		texturefile = "gfx//interface//missions//mission_amld_cental_station.dds"
+	}
+	spriteType = {
+		name = "mission_amld_citadel_hold_restoration"
+		texturefile = "gfx//interface//missions//mission_amld_citadel_hold_restoration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_clearing_the_vale"
+		texturefile = "gfx//interface//missions//mission_amld_clearing_the_vale.dds"
+	}
+	spriteType = {
+		name = "mission_amld_critical_assembly"
+		texturefile = "gfx//interface//missions//mission_amld_critical_assembly.dds"
+	}
+	spriteType = {
+		name = "mission_amld_dwarven_expansion"
+		texturefile = "gfx//interface//missions//mission_amld_dwarven_expansion.dds"
+	}
+	spriteType = {
+		name = "mission_amld_dwarven_hegemony"
+		texturefile = "gfx//interface//missions//mission_amld_dwarven_hegemony.dds"
+	}
+	spriteType = {
+		name = "mission_amld_empire_of_many_capitals"
+		texturefile = "gfx//interface//missions//mission_amld_empire_of_many_capitals.dds"
+	}
+	spriteType = {
+		name = "mission_amld_eyes_on_the_forest"
+		texturefile = "gfx//interface//missions//mission_amld_eyes_on_the_forest.dds"
+	}
+	spriteType = {
+		name = "mission_amld_face_of_the_administration"
+		texturefile = "gfx//interface//missions//mission_amld_face_of_the_administration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_faith_dominance"
+		texturefile = "gfx//interface//missions//mission_amld_faith_dominance.dds"
+	}
+	spriteType = {
+		name = "mission_amld_flooded_vale"
+		texturefile = "gfx//interface//missions//mission_amld_flooded_vale.dds"
+	}
+	spriteType = {
+		name = "mission_amld_fruits_of_tradition"
+		texturefile = "gfx//interface//missions//mission_amld_fruits_of_tradition.dds"
+	}
+	spriteType = {
+		name = "mission_amld_full_castanor_influence"
+		texturefile = "gfx//interface//missions//mission_amld_full_castanor_influence.dds"
+	}
+	spriteType = {
+		name = "mission_amld_great_army"
+		texturefile = "gfx//interface//missions//mission_amld_great_army.dds"
+	}
+	spriteType = {
+		name = "mission_amld_great_projects"
+		texturefile = "gfx//interface//missions//mission_amld_great_projects.dds"
+	}
+	spriteType = {
+		name = "mission_amld_hall_of_the_ancestors"
+		texturefile = "gfx//interface//missions//mission_amld_hall_of_the_ancestors.dds"
+	}
+	spriteType = {
+		name = "mission_amld_heartlands"
+		texturefile = "gfx//interface//missions//mission_amld_heartlands.dds"
+	}
+	spriteType = {
+		name = "mission_amld_holy_sites"
+		texturefile = "gfx//interface//missions//mission_amld_holy_sites.dds"
+	}
+	spriteType = {
+		name = "mission_amld_imperial_administration"
+		texturefile = "gfx//interface//missions//mission_amld_imperial_administration.dds"
+	}
+	spriteType = {
+		name = "mission_amld_jade_mines"
+		texturefile = "gfx//interface//missions//mission_amld_jade_mines.dds"
+	}
+	spriteType = {
+		name = "mission_amld_jade_mines_security"
+		texturefile = "gfx//interface//missions//mission_amld_jade_mines_security.dds"
+	}
+	spriteType = {
+		name = "mission_amld_kronium_expedition"
+		texturefile = "gfx//interface//missions//mission_amld_kronium_expedition.dds"
+	}
+	spriteType = {
+		name = "mission_amld_megalopolis"
+		texturefile = "gfx//interface//missions//mission_amld_megalopolis.dds"
+	}
+	spriteType = {
+		name = "mission_amld_middle_dwarovar"
+		texturefile = "gfx//interface//missions//mission_amld_middle_dwarovar.dds"
+	}
+	spriteType = {
+		name = "mission_amld_middle_dwarovar_trade"
+		texturefile = "gfx//interface//missions//mission_amld_middle_dwarovar_trade.dds"
+	}
+	spriteType = {
+		name = "mission_amld_monopoly_on_northern_goods"
+		texturefile = "gfx//interface//missions//mission_amld_monopoly_on_northern_goods.dds"
+	}
+	spriteType = {
+		name = "mission_amld_monsters"
+		texturefile = "gfx//interface//missions//mission_amld_monsters.dds"
+	}
+	spriteType = {
+		name = "mission_amld_northern_pass"
+		texturefile = "gfx//interface//missions//mission_amld_northern_pass.dds"
+	}
+	spriteType = {
+		name = "mission_amld_once_great_command"
+		texturefile = "gfx//interface//missions//mission_amld_once_great_command.dds"
+	}
+	spriteType = {
+		name = "mission_amld_organised_worship"
+		texturefile = "gfx//interface//missions//mission_amld_organised_worship.dds"
+	}
+	spriteType = {
+		name = "mission_amld_plug_the_pass"
+		texturefile = "gfx//interface//missions//mission_amld_plug_the_pass.dds"
+	}
+	spriteType = {
+		name = "mission_amld_prayer"
+		texturefile = "gfx//interface//missions//mission_amld_prayer.dds"
+	}
+	spriteType = {
+		name = "mission_amld_presence_at_sea"
+		texturefile = "gfx//interface//missions//mission_amld_presence_at_sea.dds"
+	}
+	spriteType = {
+		name = "mission_amld_reconnecting_with_the_expedition"
+		texturefile = "gfx//interface//missions//mission_amld_reconnecting_with_the_expedition.dds"
+	}
+	spriteType = {
+		name = "mission_amld_reformation"
+		texturefile = "gfx//interface//missions//mission_amld_reformation.dds"
+	}
+	spriteType = {
+		name = "mission_amld_restore_irrigation"
+		texturefile = "gfx//interface//missions//mission_amld_restore_irrigation.dds"
+	}
+	spriteType = {
+		name = "mission_amld_restore_the_dam"
+		texturefile = "gfx//interface//missions//mission_amld_restore_the_dam.dds"
+	}
+	spriteType = {
+		name = "mission_amld_rights_of_many"
+		texturefile = "gfx//interface//missions//mission_amld_rights_of_many.dds"
+	}
+	spriteType = {
+		name = "mission_amld_secure_serpentreach"
+		texturefile = "gfx//interface//missions//mission_amld_secure_serpentreach.dds"
+	}
+	spriteType = {
+		name = "mission_amld_secure_the_north-west"
+		texturefile = "gfx//interface//missions//mission_amld_secure_the_north-west.dds"
+	}
+	spriteType = {
+		name = "mission_amld_secure_the_waterworks"
+		texturefile = "gfx//interface//missions//mission_amld_secure_the_waterworks.dds"
+	}
+	spriteType = {
+		name = "mission_amld_securing_the_capital"
+		texturefile = "gfx//interface//missions//mission_amld_securing_the_capital.dds"
+	}
+	spriteType = {
+		name = "mission_amld_self-reliance"
+		texturefile = "gfx//interface//missions//mission_amld_self-reliance.dds"
+	}
+	spriteType = {
+		name = "mission_amld_serpentreach"
+		texturefile = "gfx//interface//missions//mission_amld_serpentreach.dds"
+	}
+	spriteType = {
+		name = "mission_amld_the_acts_of_the_government"
+		texturefile = "gfx//interface//missions//mission_amld_the_acts_of_the_government.dds"
+	}
+	spriteType = {
+		name = "mission_amld_the_assembly"
+		texturefile = "gfx//interface//missions//mission_amld_the_assembly.dds"
+	}
+	spriteType = {
+		name = "mission_amld_the_junction"
+		texturefile = "gfx//interface//missions//mission_amld_the_junction.dds"
+	}
+	spriteType = {
+		name = "mission_amld_the_syphon"
+		texturefile = "gfx//interface//missions//mission_amld_the_syphon.dds"
+	}
+	spriteType = {
+		name = "mission_amld_to_our_founders"
+		texturefile = "gfx//interface//missions//mission_amld_to_our_founders.dds"
+	}
+	spriteType = {
+		name = "mission_amld_trade_dominance"
+		texturefile = "gfx//interface//missions//mission_amld_trade_dominance.dds"
+	}
+	spriteType = {
+		name = "mission_amld_tree_of_stone"
+		texturefile = "gfx//interface//missions//mission_amld_tree_of_stone.dds"
+	}
+	spriteType = {
+		name = "mission_amld_tree_of_stone_security"
+		texturefile = "gfx//interface//missions//mission_amld_tree_of_stone_security.dds"
+	}
+	spriteType = {
+		name = "mission_amld_west_dwarovar"
+		texturefile = "gfx//interface//missions//mission_amld_west_dwarovar.dds"
+	}
+	spriteType = {
+		name = "mission_amld_window_on_escann"
+		texturefile = "gfx//interface//missions//mission_amld_window_on_escann.dds"
+	}
+	spriteType = {
+		name = "mission_armies_of_the_holds"
+		texturefile = "gfx//interface//missions//mission_armies_of_the_holds.dds"
+	}
+}

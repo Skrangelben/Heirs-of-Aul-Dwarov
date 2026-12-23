@@ -1,0 +1,46 @@
+h47_recorder = {
+    ai = no
+    OR = { tag = H70 heirs_vault_realm = yes }
+}
+h47_reading = {
+    heirs_vault_access = yes
+    is_variable_equal = { which = h12_view value = -47 }
+    NOT = { check_variable = { which = anbexp_arc_page value = 1 } }
+}
+h47_space = { OR = { NOT = { check_variable = { which = h47_place1 value = 1 } } NOT = { check_variable = { which = h47_place2 value = 1 } } NOT = { check_variable = { which = h47_place3 value = 1 } } } }
+h47_source1 = { has_country_modifier = dwarovkron_full }
+h47_source2 = { owns = 4119 4119 = { has_province_flag = DA_Amldihr_maps } }
+h47_source3 = { mission_completed = anbexp_orl_age }
+h47_source4 = { OR = { heirs_vault_agate = yes has_country_modifier = dwarovkron_full } }
+h47_source5 = { mission_completed = anbexp_two_metals }
+h47_source6 = { mission_completed = anbexp_mith_foundry }
+h47_source7 = { mission_completed = anbexp_vaz_centre }
+h47_source8 = { mission_completed = anbexp_ram_charter }
+h47_source9 = { OR = { has_country_flag = DA_can_build_ramsteel_forges AND = { owns = 4147 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } } } }
+h47_source10 = { OR = { has_country_flag = DA_Khugdihr_dragon_slain AND = { owns = 2863 2863 = { has_province_flag = DA_Khugdihr_dragon_dead } } } }
+h47_source11 = { owns = 4122 4122 = { has_province_flag = DA_Gatewarden_done } }
+h47_source12 = { owns = 4056 4056 = { has_province_flag = DA_Verkal_koz_king_dead } }
+h47_source13 = { owns = 4218 4218 = { has_province_flag = DA_Ombrindal_done } }
+h47_source14 = { owns = 4217 4217 = { OR = { has_province_flag = DA_Hunter_dead has_province_flag = DA_Hunter_sane } } }
+h47_source15 = { mission_completed = h26_nest }
+h47_source16 = { mission_completed = h26_seal }
+h47_source17 = { mission_completed = h26_vault }
+h47_source18 = { mission_completed = h27_cord }
+h47_source19 = { mission_completed = h27_tally }
+h47_source20 = { mission_completed = h27_table }
+h47_source21 = { owns = 4217 4217 = { has_province_flag = DA_Titanium_Vault_Relic.Eternity_Clock } }
+h47_source22 = { owns = 4217 4217 = { has_province_flag = DA_Titanium_Vault_Relic.Obsidian_Seal } }
+h47_source23 = { OR = { check_variable = { which = heirs_staff_recorded value = 1 } AND = { owns = 4284 heirs_vault_found_staff = yes } } }
+h47_source24 = { check_variable = { which = heirs_blade value = 1 } }
+h48_in_use = {
+    OR = { check_variable = { which = h47_place1 value = 1 } check_variable = { which = h47_place2 value = 1 } check_variable = { which = h47_place3 value = 1 } check_variable = { which = h47_offer value = 1 } }
+}
+h48_due = {
+    OR = { AND = { is_variable_equal = { which = h47_slot value = 1 } check_variable = { which = h47_bound1 value = 1 } check_variable = { which = h47_place1 value = 1 } } AND = { is_variable_equal = { which = h47_slot value = 2 } check_variable = { which = h47_bound2 value = 1 } check_variable = { which = h47_place2 value = 1 } } AND = { is_variable_equal = { which = h47_slot value = 3 } check_variable = { which = h47_bound3 value = 1 } check_variable = { which = h47_place3 value = 1 } } }
+}
+h48_valid = {
+    OR = { AND = { is_variable_equal = { which = h47_offer value = 1 } check_variable = { which = h47_got1 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 1 } is_variable_equal = { which = h47_place2 value = 1 } is_variable_equal = { which = h47_place3 value = 1 } } } } AND = { is_variable_equal = { which = h47_offer value = 2 } check_variable = { which = h47_got2 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 2 } is_variable_equal = { which = h47_place2 value = 2 } is_variable_equal = { which = h47_place3 value = 2 } } } } AND = { is_variable_equal = { which = h47_offer value = 3 } check_variable = { which = h47_got3 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 3 } is_variable_equal = { which = h47_place2 value = 3 } is_variable_equal = { which = h47_place3 value = 3 } } } } AND = { is_variable_equal = { which = h47_offer value = 4 } check_variable = { which = h47_got4 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 4 } is_variable_equal = { which = h47_place2 value = 4 } is_variable_equal = { which = h47_place3 value = 4 } } } } AND = { is_variable_equal = { which = h47_offer value = 5 } check_variable = { which = h47_got5 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 5 } is_variable_equal = { which = h47_place2 value = 5 } is_variable_equal = { which = h47_place3 value = 5 } } } } AND = { is_variable_equal = { which = h47_offer value = 6 } check_variable = { which = h47_got6 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 6 } is_variable_equal = { which = h47_place2 value = 6 } is_variable_equal = { which = h47_place3 value = 6 } } } } AND = { is_variable_equal = { which = h47_offer value = 7 } check_variable = { which = h47_got7 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 7 } is_variable_equal = { which = h47_place2 value = 7 } is_variable_equal = { which = h47_place3 value = 7 } } } } AND = { is_variable_equal = { which = h47_offer value = 8 } check_variable = { which = h47_got8 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 8 } is_variable_equal = { which = h47_place2 value = 8 } is_variable_equal = { which = h47_place3 value = 8 } } } } AND = { is_variable_equal = { which = h47_offer value = 9 } check_variable = { which = h47_got9 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 9 } is_variable_equal = { which = h47_place2 value = 9 } is_variable_equal = { which = h47_place3 value = 9 } } } } AND = { is_variable_equal = { which = h47_offer value = 10 } check_variable = { which = h47_got10 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 10 } is_variable_equal = { which = h47_place2 value = 10 } is_variable_equal = { which = h47_place3 value = 10 } } } } AND = { is_variable_equal = { which = h47_offer value = 11 } check_variable = { which = h47_got11 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 11 } is_variable_equal = { which = h47_place2 value = 11 } is_variable_equal = { which = h47_place3 value = 11 } } } } AND = { is_variable_equal = { which = h47_offer value = 12 } check_variable = { which = h47_got12 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 12 } is_variable_equal = { which = h47_place2 value = 12 } is_variable_equal = { which = h47_place3 value = 12 } } } } AND = { is_variable_equal = { which = h47_offer value = 13 } check_variable = { which = h47_got13 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 13 } is_variable_equal = { which = h47_place2 value = 13 } is_variable_equal = { which = h47_place3 value = 13 } } } } AND = { is_variable_equal = { which = h47_offer value = 14 } check_variable = { which = h47_got14 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 14 } is_variable_equal = { which = h47_place2 value = 14 } is_variable_equal = { which = h47_place3 value = 14 } } } } AND = { is_variable_equal = { which = h47_offer value = 15 } check_variable = { which = h47_got15 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 15 } is_variable_equal = { which = h47_place2 value = 15 } is_variable_equal = { which = h47_place3 value = 15 } } } } AND = { is_variable_equal = { which = h47_offer value = 16 } check_variable = { which = h47_got16 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 16 } is_variable_equal = { which = h47_place2 value = 16 } is_variable_equal = { which = h47_place3 value = 16 } } } } AND = { is_variable_equal = { which = h47_offer value = 17 } check_variable = { which = h47_got17 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 17 } is_variable_equal = { which = h47_place2 value = 17 } is_variable_equal = { which = h47_place3 value = 17 } } } } AND = { is_variable_equal = { which = h47_offer value = 18 } check_variable = { which = h47_got18 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 18 } is_variable_equal = { which = h47_place2 value = 18 } is_variable_equal = { which = h47_place3 value = 18 } } } } AND = { is_variable_equal = { which = h47_offer value = 19 } check_variable = { which = h47_got19 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 19 } is_variable_equal = { which = h47_place2 value = 19 } is_variable_equal = { which = h47_place3 value = 19 } } } } AND = { is_variable_equal = { which = h47_offer value = 20 } check_variable = { which = h47_got20 value = 1 } NOT = { OR = { is_variable_equal = { which = h47_place1 value = 20 } is_variable_equal = { which = h47_place2 value = 20 } is_variable_equal = { which = h47_place3 value = 20 } } } } }
+}
+h48_review = {
+    h47_reading = yes is_variable_equal = { which = h47_room value = 6 } check_variable = { which = h47_offer value = 1 } h48_valid = yes OR = { is_variable_equal = { which = h47_slot value = 1 } is_variable_equal = { which = h47_slot value = 2 } is_variable_equal = { which = h47_slot value = 3 } }
+}

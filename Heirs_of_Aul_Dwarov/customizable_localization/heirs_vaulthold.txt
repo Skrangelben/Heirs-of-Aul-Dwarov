@@ -1,0 +1,41 @@
+defined_text = {
+    name = h26_relics_get
+    random = no
+    text = { localisation_key = h26_line_relics_0 trigger = { heirs_vault_access = yes mission_completed = h26_nest mission_completed = h26_seal mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_relics_1 trigger = { heirs_vault_access = yes mission_completed = h26_nest mission_completed = h26_seal } }
+    text = { localisation_key = h26_line_relics_2 trigger = { heirs_vault_access = yes mission_completed = h26_nest mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_relics_3 trigger = { heirs_vault_access = yes mission_completed = h26_seal mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_relics_4 trigger = { heirs_vault_access = yes mission_completed = h26_nest } }
+    text = { localisation_key = h26_line_relics_5 trigger = { heirs_vault_access = yes mission_completed = h26_seal } }
+    text = { localisation_key = h26_line_relics_6 trigger = { heirs_vault_access = yes mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_relics_7 trigger = { always = yes } }
+}
+defined_text = {
+    name = h26_order_get
+    random = no
+    text = { localisation_key = h26_line_order_0 trigger = { mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_order_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h26_memory_get
+    random = no
+    text = { localisation_key = h26_line_memory_0 trigger = { mission_completed = h26_vault } }
+    text = { localisation_key = h26_line_memory_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h26_end_get
+    random = no
+    text = { localisation_key = h26_line_end_0 trigger = { is_variable_equal = { which = h26_verdict value = 2 } } }
+    text = { localisation_key = h26_line_end_1 trigger = { is_variable_equal = { which = h26_verdict value = 3 } } }
+    text = { localisation_key = h26_line_end_2 trigger = { is_variable_equal = { which = h26_verdict value = 4 } } }
+    text = { localisation_key = h26_line_end_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h26_nadir_get
+    random = no
+    text = { localisation_key = h26_line_nadir_0 trigger = { 4217 = { has_province_flag = DA_Nadir_lost } } }
+    text = { localisation_key = h26_line_nadir_1 trigger = { 4217 = { has_province_flag = DA_Hunter_sane } } }
+    text = { localisation_key = h26_line_nadir_2 trigger = { 4217 = { has_province_flag = DA_Hunter_dead } } }
+    text = { localisation_key = h26_line_nadir_3 trigger = { 4217 = { has_province_flag = DA_Nadir_open } } }
+    text = { localisation_key = h26_line_nadir_4 trigger = { always = yes } }
+}

@@ -1,0 +1,70 @@
+# Use a single check in the monthly pulse. Only the Blueshields have an open book.
+on_monthly_pulse = {
+    if = {
+        limit = { h43_company = yes }
+        h43_memories = yes
+        h44_update = yes
+        h43_transfer = yes
+        if = {
+            limit = {
+                NOT = { check_variable = { which = h43_called value = 1 } }
+                h43_open_roll = yes
+            }
+            set_variable = { which = h43_called value = 1 }
+            set_ruler_flag = h43_pen
+            country_event = { id = heirs_testament.1 }
+        }
+    }
+}
+on_new_monarch = {
+    if = { limit = { h43_company = yes } h43_transfer = yes }
+}
+
+on_battle_won_country = {
+    if = { limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } tag = H70 NOT = { check_variable = { which = h44_pos_ogres value = 1 } } FROM = { has_country_modifier = ogre_military } } h44_init = yes h44_add_ogres = yes }
+}
+on_battle_lost_country = {
+    if = { limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } tag = H70 NOT = { check_variable = { which = h44_pos_loss value = 1 } } FROM = { tag = H72 } } h44_init = yes h44_add_loss = yes }
+}
+on_siege_won_country = {
+    if = { limit = { h43_company = yes NOT = { check_variable = { which = h44_sealed value = 1 } } tag = H70 NOT = { check_variable = { which = h44_pos_stair value = 1 } } FROM = { province_id = 4119 owned_by = H72 } } h44_init = yes h44_add_stair = yes }
+}
+on_province_owner_change = {
+    if = {
+        limit = { province_id = 4119 }
+        FROM = {
+            if = {
+                limit = { h43_company = yes tag = H70 NOT = { owns = 4119 } check_variable = { which = h44_pos_gate value = 1 } }
+                h44_add_away = yes
+            }
+        }
+        owner = {
+            if = {
+                limit = { h43_company = yes tag = H70 }
+                h44_init = yes
+                h43_memories = yes
+                h44_add_gate = yes
+                if = { limit = { check_variable = { which = h44_pos_away value = 1 } } h44_add_back = yes }
+            }
+        }
+    }
+    if = {
+        limit = { OR = { province_id = 4119 province_id = 4149 province_id = 4128 province_id = 4122 } }
+        owner = {
+            if = {
+                limit = { h43_company = yes tag = H70 owns = 4119 owns = 4149 owns = 4128 owns = 4122 }
+                h44_init = yes
+                h44_add_rock = yes
+            }
+        }
+    }
+    if = {
+        limit = { province_id = 4147 }
+        owner = {
+            if = {
+                limit = { h43_company = yes tag = H70 check_variable = { which = h44_pos_loss value = 1 } }
+                h44_add_ram = yes
+            }
+        }
+    }
+}

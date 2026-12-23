@@ -1,0 +1,51 @@
+
+namespace = disaster_holds
+
+# The Holds take control
+country_event = {
+	id = disaster_holds.1
+	title = disaster_holds.1.t
+	desc = disaster_holds.1.d
+	picture = NOBLE_ESTATE_TAKE_OVER_eventPicture
+	
+	major = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = estate_holds_in_power
+			set_country_flag = has_estate_disaster_flag
+		}
+	}
+	
+	option = {
+		name = disaster_holds.1.a	
+		add_stability = -1
+		add_country_modifier = {
+			name = "holds_power_taken"
+			duration = -1
+		}
+		custom_tooltip = disaster_holds.1.a.tt
+	}
+}
+
+# Holds brought to heel
+country_event = {
+	id = disaster_holds.2
+	title = disaster_holds.2.t
+	desc = disaster_holds.2.d
+	picture = NOBLE_ESTATE_eventPicture
+	
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = has_estate_disaster_flag
+		}
+	}
+	
+	option = {
+		name = disaster_holds.2.a
+	}
+}

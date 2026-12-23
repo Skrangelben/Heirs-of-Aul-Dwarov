@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = { name = "GFX_h12_hammer" texturefile = "gfx/interface/heirs_court/h12_hammer.dds" }
+    spriteType = { name = "GFX_h12_register" texturefile = "gfx/interface/heirs_court/h12_register.dds" }
+    spriteType = { name = "GFX_h12_call" texturefile = "gfx/interface/heirs_court/h12_call.dds" }
+    spriteType = { name = "GFX_h12_seat" texturefile = "gfx/interface/heirs_court/h12_seat.dds" }
+}

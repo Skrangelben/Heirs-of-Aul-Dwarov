@@ -1,0 +1,58 @@
+# H70 owns the contract. A different adventurer may still found Amldihr normally.
+h43_company = {
+    ai = no
+    OR = {
+        tag = H70
+        AND = {
+            was_tag = H70
+            OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+        }
+    }
+}
+h43_duran = {
+    has_ruler = "Duran"
+    dynasty = "Blueshield"
+    ruler_age = 154
+}
+h43_safe_court = {
+    has_regency = no
+    is_subject = no
+    NOT = { has_country_flag = DA_Halanna_rules }
+    NOT = { has_ruler_flag = DA_Halanna_ruler }
+    NOT = { has_country_flag = in_adventurer_heir_selection }
+    NOT = { has_government_attribute = is_elective }
+    has_government_attribute = heir
+}
+h43_open_roll = {
+    h43_company = yes
+    is_year = 1475
+    NOT = { is_year = 1525 }
+    h43_safe_court = yes
+    NOT = { check_variable = { which = h43_choice value = 1 } }
+    OR = {
+        AND = { tag = H70 has_reform = dwarovar_adventurer_reform }
+        AND = { is_variable_equal = { which = h43_book value = 1 } has_ruler_flag = h43_founder government = monarchy }
+    }
+}
+h43_appointment = {
+    h43_open_roll = yes
+    has_ruler_flag = h43_pen
+    NOT = { has_ruler_flag = h43_olin }
+    NOT = { has_heir_flag = h43_olin }
+    NOT = { has_heir_flag = hl_erin_match }
+    NOT = { has_heir_flag = khug_daughter }
+    NOT = { check_variable = { which = hl_evow value = 1 } }
+    NOT = { check_variable = { which = hl_eson value = 1 } }
+}
+h43_take_book = {
+    h43_company = yes
+    is_variable_equal = { which = h43_book value = 1 }
+    NOT = { has_ruler_flag = h43_founder }
+    has_regency = no
+}
+
+h43_reading = {
+    h43_company = yes
+    is_variable_equal = { which = h12_view value = -43 }
+    NOT = { check_variable = { which = anbexp_arc_page value = 1 } }
+}

@@ -1,0 +1,13 @@
+country_decisions = {
+    h22_compact = {
+        major = no
+        potential = { h22_contact = yes }
+        allow = {
+            custom_trigger_tooltip = { tooltip = h22_ties_tt h22_ties = yes check_variable = { which = h22_months value = 120 } }
+            custom_trigger_tooltip = { tooltip = h22_borders_tt h22_borders = yes }
+            custom_trigger_tooltip = { tooltip = h22_offer_tt h22_offerable = yes }
+        }
+        effect = { custom_tooltip = h22_compact_tt hidden_effect = { h22_embassy = yes } }
+        ai_will_do = { factor = 0 }
+    }
+}

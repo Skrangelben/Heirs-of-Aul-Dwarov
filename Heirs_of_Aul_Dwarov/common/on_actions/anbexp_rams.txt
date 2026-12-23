@@ -1,0 +1,9 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		anbexp_ram_record = yes
+		if = { limit = { is_variable_equal = { which = anbexp_ram_phase value = 2 } }
+			anbexp_ram_dispatch = yes
+		}
+	}
+}
+

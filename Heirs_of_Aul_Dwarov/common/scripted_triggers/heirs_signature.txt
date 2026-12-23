@@ -1,0 +1,46 @@
+h27_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h27_safe = { heirs_vault_realm = yes 4124 = { h27_town = yes is_core = ROOT } }
+h27_ready = { h27_minutes = yes NOT = { check_variable = { which = h27_verdict value = 1 } } }
+h27_open = { h27_safe = yes is_variable_equal = { which = h27_verdict value = 1 } }
+h27_signed = {
+    OR = {
+        is_variable_equal = { which = h27_verdict value = 2 }
+        is_variable_equal = { which = h27_verdict value = 3 }
+        is_variable_equal = { which = h27_verdict value = 4 }
+    }
+}
+h27_published = { 4124 = { has_province_flag = DA_Seghdihr_contract_published } }
+h27_burned = { 4124 = { has_province_flag = DA_Seghdihr_contract_burned } }
+h27_case_found = {
+    4124 = { has_province_flag = DA_Seghdihr_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+    OR = { h27_published = yes h27_burned = yes }
+}
+h27_stairs_found = { 4124 = { has_province_flag = DA_Seghdihr_exp1 NOT = { has_province_flag = DA_expedition_in_progress } } }
+h27_table_found = { 4124 = { has_province_flag = DA_Seghdihr_exp2 NOT = { has_province_flag = DA_expedition_in_progress } } }
+h27_household = { owned_by = ROOT is_city = yes has_human_minority_trigger = yes hp86_lease = yes }
+h27_spare = { h27_town = yes hp86_invite_human = yes }
+h27_can_host = { hp86_permit_human = yes 4124 = { has_human_majority_trigger = no } }
+h27_heard = {
+    check_variable = { which = h27_read_heard value = 1 }
+}
+h27_porter = {
+    check_variable = { which = h27_read_porter value = 1 }
+}
+h27_escorted = {
+    check_variable = { which = h27_read_escorted value = 1 }
+}
+h27_witness = {
+    check_variable = { which = h27_read_witness value = 1 }
+}
+h27_minutes = {
+    check_variable = { which = h27_read_minutes value = 1 }
+}
+h27_residents = {
+    OR = { AND = { is_variable_equal = { which = h27_pier value = 1 } 4124 = { h27_household = yes  } } AND = { is_variable_equal = { which = h27_pier value = 2 } 4082 = { h27_household = yes  } } AND = { is_variable_equal = { which = h27_pier value = 3 } 4216 = { h27_household = yes  } } AND = { is_variable_equal = { which = h27_pier value = 4 } 4230 = { h27_household = yes  } } }
+}
+h27_permanent = {
+    OR = { AND = { is_variable_equal = { which = h27_pier value = 1 } 4124 = { h27_household = yes has_province_modifier = hp86_family_human } } AND = { is_variable_equal = { which = h27_pier value = 2 } 4082 = { h27_household = yes has_province_modifier = hp86_family_human } } AND = { is_variable_equal = { which = h27_pier value = 3 } 4216 = { h27_household = yes has_province_modifier = hp86_family_human } } AND = { is_variable_equal = { which = h27_pier value = 4 } 4230 = { h27_household = yes has_province_modifier = hp86_family_human } } }
+}
+h27_working = {
+    hp86_permit_human = yes OR = { AND = { is_variable_equal = { which = h27_pier value = 1 } 4124 = { h27_household = yes h27_town = yes NOT = { has_province_modifier = hp86_sore } } } AND = { is_variable_equal = { which = h27_pier value = 2 } 4082 = { h27_household = yes h27_town = yes NOT = { has_province_modifier = hp86_sore } } } AND = { is_variable_equal = { which = h27_pier value = 3 } 4216 = { h27_household = yes h27_town = yes NOT = { has_province_modifier = hp86_sore } } } AND = { is_variable_equal = { which = h27_pier value = 4 } 4230 = { h27_household = yes h27_town = yes NOT = { has_province_modifier = hp86_sore } } } }
+}

@@ -1,0 +1,8 @@
+anbexp_legacy_external = {
+	custom_trigger_tooltip = {
+		tooltip = anbexp_legacy_external_tt
+		capital_scope = { NOT = { continent = serpentspine } }
+		NOT = { any_owned_province = { OR = { province_group = hold_province has_terrain = dwarven_hold has_terrain = dwarven_hold_surface } } }
+	}
+}
+

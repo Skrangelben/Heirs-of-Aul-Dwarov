@@ -1,0 +1,660 @@
+﻿Workshop ID,Mod,Path in Heirs,Contents
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,common/buildings/00_buildings.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,common/institutions/00_Core.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,common/prices/00_prices.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,common/technologies/dip.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,common/tradegoods/00_tradegoods.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,decisions/GronstunadDecisions.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,events/DiggyDiggyHoleEvents.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,events/Flavour_GorBurad_I16.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,gfx/interface/resources.dds,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,gfx/interface/resources_small.dds,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,interface/macrobuildinterface.gui,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,missions/Gronstunad_Missions.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,missions/HulazKrakazol_Missions.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,missions/Krakdhumvror_Missions.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,missions/SkeweredDrake_Missions.txt,Different
+2803852011,1.37 Doge's Anbennar - Goods & Buildings,missions/Truedagger_Missions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/ages/00_default.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/buildings/00_buildings.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/cb_types/magmascale_cb.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/countries/Magmascale.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/cultures/anb_cultures.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/custom_gui/countrydecisionsview.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/custom_gui/provinceview.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/diplomatic_actions/00_diplomatic_actions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estate_crown_land/00_interactions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estate_privileges/01_church_privileges.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estate_privileges/03_burgher_privileges.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estate_privileges/estate_mages_privileges.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estates/01_church.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estates/98_adventurers.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/estates/99_artificers.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/event_modifiers/ACE_amldihr_modifiers.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/event_modifiers/magmascale_modifiers.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/governments/00_governments.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/great_projects/anb_monuments_aelantir.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/great_projects/anb_monuments_sarhal.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/ideas/anb_country_ideas.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/institutions/00_Core.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/mercenary_companies/_0_amldihr_special_mercenaries.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/peace_treaties/magmascale_po.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/peace_treaties/magmascale_po_2.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/rebel_types/AmlavadazNez_revolutionaries.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/religions/00_anb_religion.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_effects/01_scripted_effects_for_estates.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_effects/01_scripted_effects_for_on_actions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_effects/anb_scripted_effects_for_racial_tolerances.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_effects/magmascale_scripted_effects.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,common/scripted_triggers/00_scripted_triggers.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_triggers/00_scripted_triggers_estates.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_triggers/anb_scripted_triggers_artifice.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_triggers/anb_scripted_triggers_diggy.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/scripted_triggers/anb_scripted_triggers_racial.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/technologies/mil.txt,Different
+3327090985,ACE - Anbennar Content Expanded,common/tradegoods/00_tradegoods.txt,Different
+3327090985,ACE - Anbennar Content Expanded,customizable_localization/anb_custom_artifice_localization.txt,Different
+3327090985,ACE - Anbennar Content Expanded,decisions/ACE_Amldihr.txt,Different
+3327090985,ACE - Anbennar Content Expanded,decisions/ACE_Magmascale.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,events/ACE_Flavor_Amldihr_I02.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/anb_racial_pop_events_human.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/anb_settings.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/DiggyDiggySerpentRot.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/Elections.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/EstatePrivilegesAndAgendasEvents.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/Flavour_Magmascales.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,gfx/flags/AC5.tga,Identical
+3327090985,ACE - Anbennar Content Expanded,gfx/interface/custom_gui/province_UI/province_button_magmascale.dds,Identical
+3327090985,ACE - Anbennar Content Expanded,gfx/interface/estates_icons.dds,Different
+3327090985,ACE - Anbennar Content Expanded,gfx/interface/great_projects/great_project_zaranzutar.dds,Identical
+3327090985,ACE - Anbennar Content Expanded,history/countries/AC5 - Magmascale.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,history/provinces/2949 - Buradforge.txt,Different
+3327090985,ACE - Anbennar Content Expanded,history/provinces/4040 - Lavawater.txt,Different
+3327090985,ACE - Anbennar Content Expanded,history/provinces/4041 - Molten_Core.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,history/provinces/4042 - Burad_Depths.txt,Different
+3327090985,ACE - Anbennar Content Expanded,interface/countryestatesview.gfx,Different
+3327090985,ACE - Anbennar Content Expanded,interface/countrymissionsview.gui,Different
+3327090985,ACE - Anbennar Content Expanded,interface/provinceview.gui,Different
+3327090985,ACE - Anbennar Content Expanded,interface/topbar.gui,Different
+3327090985,ACE - Anbennar Content Expanded,localisation/Flavour_Amldihr_I02_l_english.yml,Different
+3327090985,ACE - Anbennar Content Expanded,localisation/Flavour_Magmascale_AC5_l_english.yml,Identical
+3327090985,ACE - Anbennar Content Expanded,map/adjacencies.csv,Different
+3327090985,ACE - Anbennar Content Expanded,missions/00_Generic_missions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,missions/Amldihr_Missions.txt,Different
+3327090985,ACE - Anbennar Content Expanded,missions/Magmascale_Missions.txt,Identical
+3844956934,AKT + ACE - Compatibility Patch,common/buildings/00_buildings.txt,Different
+3844956934,AKT + ACE - Compatibility Patch,common/custom_gui/DA_provinceview.txt,Identical
+3844956934,AKT + ACE - Compatibility Patch,common/custom_gui/provinceview.txt,Different
+3844956934,AKT + ACE - Compatibility Patch,common/technologies/mil.txt,Different
+3844956934,AKT + ACE - Compatibility Patch,interface/provinceview.gui,Different
+3844956934,AKT + ACE - Compatibility Patch,interface/topbar.gui,Different
+3844957212,AKT + Doge's Goods & Buildings - Compatibility Patch,common/buildings/00_buildings.txt,Different
+3844957212,AKT + Doge's Goods & Buildings - Compatibility Patch,common/static_modifiers/zzzzzz_DA_static_modifiers.txt,Identical
+3844957212,AKT + Doge's Goods & Buildings - Compatibility Patch,common/technologies/dip.txt,Different
+3844957212,AKT + Doge's Goods & Buildings - Compatibility Patch,interface/macrobuildinterface.gui,Different
+3844957212,AKT + Doge's Goods & Buildings - Compatibility Patch,localisation/replace/DA_replace_l_english.yml,Identical
+3844958412,AKT + GUIbennar: Reborn - Compatibility Patch,common/custom_gui/province_ui.txt,Different
+3844958412,AKT + GUIbennar: Reborn - Compatibility Patch,gfx/interface/provinceview_bg_new.dds,Identical
+3844958412,AKT + GUIbennar: Reborn - Compatibility Patch,interface/provinceview.gui,Different
+3844958412,AKT + GUIbennar: Reborn - Compatibility Patch,interface/topbar.gui,Different
+3844958221,AKT + More Artillery Names - Compatibility Patch,common/technologies/mil.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/estates/01_church.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/estates/98_adventurers.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/governments/00_governments.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/great_projects/anb_dwarovar_dungeons.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/scripted_effects/01_scripted_effects_for_on_actions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,common/scripted_effects/anb_digging_effects.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,decisions/DiggyDwarvenFormables.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,decisions/GronstunadDecisions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,decisions/MagicDecisions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,events/Flavour_GorBurad_I16.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,interface/countrymissionsview.gui,Different
+3534446875,All Dwarven Missions Combined - Continued,missions/Amldihr_Missions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,missions/Gronstunad_Missions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,missions/HulazKrakazol_Missions.txt,Different
+3534446875,All Dwarven Missions Combined - Continued,missions/Krakdhumvror_Missions.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_dwarovar_dungeons.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_great_projects.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_monuments_aelantir.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_monuments_insyaa.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_monuments_missions.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_monuments_rahen_haless.txt,Different
+2811184350,Anbennar - Cannorian Monuments,common/great_projects/anb_monuments_sarhal.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_dwarovar_dungeons.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_great_projects.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_monuments_aelantir.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_monuments_insyaa.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_monuments_missions.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_monuments_rahen_haless.txt,Different
+2791499822,Anbennar - Dwarven Monuments,common/great_projects/anb_monuments_sarhal.txt,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_arg_ordstun_great_clast_shafts.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_earthseed.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_emerald_spire.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_er_natvir_railyard.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_gor_burad_fireglass_forge.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_gor_ozumbrog_the_topaz_throne.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_gronstunad_trade_halls.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_grozumdhir_green_gate.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_hehodovar_school_of_architecture.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_jorkad_aqueduct.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_kozenad_brothel.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_krakdhumvror_hold.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_kronium_throne.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_mithradhum_academy.dds,Identical
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_orlazam_food_silos.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_orldhum_estates.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_orlghelovar_great_waterfall.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_ovdal_az_an_grand_lake_ballroom.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_ovdal_kanzad_cannon_foundry.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_ovdal_lodhum_tunnel_of_love.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_ramvault_mines.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_sedadhum_mining_settlement.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_seghdihr_home_of_the_seg_band.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_shaztundihr_marble_gate.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_tuwad_dhumakon_gardens.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_verkal_dromak_mage_academy.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_verkal_gulan_golden_delve.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_verkal_skomdihr_warding_gate.dds,Different
+2791499822,Anbennar - Dwarven Monuments,gfx/interface/great_projects/great_project_vurdriz_andriz_bastion.dds,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_dwarovar_dungeons.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_great_projects.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_monuments_aelantir.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_monuments_insyaa.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_monuments_missions.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_monuments_rahen_haless.txt,Different
+2826077458,Anbennar - Haless & Aelantir Monuments,common/great_projects/anb_monuments_sarhal.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/custom_gui/krak_icecraft_spell_list.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/estate_privileges/estate_mages_privileges.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/scripted_effects/anb_scripted_effects_for_magic_spells.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/scripted_effects/krak_icecraft_effects.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/scripted_triggers/anb_scripted_triggers_magic.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,common/scripted_triggers/krak_icecraft_triggers.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,customizable_localization/anb_magic_menus_localization.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,customizable_localization/krak_icecraft_menus_localization.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,decisions/MagicDecisions.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,events/krak_icecraft_port.txt,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,interface/topbar.gui,Different
+3842478438,Anbennar - Krakdhumvror Ice-Craft Magic,localisation/krak_icecraft_port_l_english.yml,Different
+3722813172,Anbennar - Larger Government Modifiers Box,interface/countrygovernmentview.gui,Different
+3804681037,Anbennar - Magic on Topbar,interface/topbar.gui,Different
+3136132030,Anbennar - More Artillery Names Submod,common/technologies/mil.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/chambered_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/chambered_demi_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/coehorn_mortar.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/culverin.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/demi_culverin.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_10_battle_furnace.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_10_restored_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_13_dwarovar_bombard.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_13_fire_ale_sprayer.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_16_dwarovar_volley_gun.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_16_magma_launcher.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_18_firespewer.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_18_pristine_dwarovar_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_20_heavy_flamer.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_20_multi_volley_gun.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_22_dwarven_howitzer.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_22_inferno_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_25_crown_citadel_battery.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_25_iron_drake.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_29_kronium_grand_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_29_mechanical_dragon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_7_recovered_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/dwarven_7_weaponised_furnace.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/flying_battery.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/grand_battery.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/horse_artillery_unit.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/houfnice.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/howitzer.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/large_cast_bronze_mortar.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/large_cast_iron_bombard.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/leather_cannon.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/licorne.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/pedrero.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/royal_mortar.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/small_cast_iron_bombard.txt,Different
+3136132030,Anbennar - More Artillery Names Submod,common/units/swivel_cannon.txt,Different
+3026327981,Anbennar Racial Buildings,common/custom_gui/00_zz_gui_province_ui.txt,Different
+3026327981,Anbennar Racial Buildings,common/technologies/adm.txt,Different
+3026327981,Anbennar Racial Buildings,events/00_zz_guisubmod_events.txt,Different
+3026327981,Anbennar Racial Buildings,events/anb_racial_pop_calculations.txt,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/buildings/dwarven_castle.tga,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/buildings/gnomish_communities.tga,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/buildings/goblin_cave_system.tga,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/buildings/human_neighborhood.tga,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/country_ideas_view_bg.dds,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/provinceview_bg_new.dds,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/provinceview_building_bg.dds,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/provinceview_foreign_bg_new.dds,Different
+3026327981,Anbennar Racial Buildings,gfx/interface/select_building_large_bg2.dds,Different
+3026327981,Anbennar Racial Buildings,interface/countryideasview.gui,Different
+3026327981,Anbennar Racial Buildings,interface/macrobuildinterface.gui,Different
+3026327981,Anbennar Racial Buildings,interface/provinceview.gui,Different
+3568709278,Anbennar – Racial Idea Groups (Submod),decisions/DiggyDiggyHole.txt,Different
+3568709278,Anbennar – Racial Idea Groups (Submod),gfx/interface/ideas/idea_dwarf_ras_ideas.dds,Identical
+3818931353,Anbennar: Magisterium Rework,common/buildings/00_buildings.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/diplomatic_actions/00_diplomatic_actions.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/estates/01_church.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/governments/00_governments.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/technologies/mil.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/chambered_cannon.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/chambered_demi_cannon.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/coehorn_mortar.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/culverin.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/demi_culverin.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/flying_battery.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/grand_battery.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/horse_artillery_unit.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/houfnice.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/howitzer.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/large_cast_bronze_mortar.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/large_cast_iron_bombard.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/leather_cannon.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/licorne.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/pedrero.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/royal_mortar.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/small_cast_iron_bombard.txt,Different
+3818931353,Anbennar: Magisterium Rework,common/units/swivel_cannon.txt,Different
+3818931353,Anbennar: Magisterium Rework,customizable_localization/anb_magic_menus_localization.txt,Different
+3818931353,Anbennar: Magisterium Rework,decisions/MagicDecisions.txt,Different
+3818931353,Anbennar: Magisterium Rework,gfx/interface/resources.dds,Different
+3818931353,Anbennar: Magisterium Rework,gfx/interface/resources_small.dds,Different
+3818931353,Anbennar: Magisterium Rework,interface/countrymissionsview.gui,Different
+3818931353,Anbennar: Magisterium Rework,interface/provinceview.gui,Different
+3818931353,Anbennar: Magisterium Rework,interface/topbar.gui,Different
+3818931353,Anbennar: Magisterium Rework,map/adjacencies.csv,Different
+3818931353,Anbennar: Magisterium Rework,missions/00_Generic_missions.txt,Different
+3779297673,BEUA - Ages,common/ages/00_default.txt,Identical
+3779297673,BEUA - Ages,common/ages/beua_1_Age_of_Monsters.txt,Identical
+3779297673,BEUA - Ages,common/ages/beua_2_Age_of_Unraveling.txt,Identical
+3779297673,BEUA - Ages,common/ages/beua_3_Age_of_Witchkings.txt,Identical
+3779297673,BEUA - Ages,common/ages/beua_4_Age_of_Artificers.txt,Identical
+3779297673,BEUA - Ages,common/event_modifiers/beua_ability_modifiers.txt,Identical
+3779297673,BEUA - Ages,common/scripted_effects/beua_scripted_effects.txt,Identical
+3779297673,BEUA - Ages,common/scripted_triggers/beua_scripted_triggers.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_artificers_initial_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_artificers_threshold_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_monsters_initial_bonuses_.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_monsters_threshold_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_unraveling_initial_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_unraveling_threshold_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_witchkings_initial_bonuses.txt,Identical
+3779297673,BEUA - Ages,common/triggered_modifiers/beua_ages_witchkings_threshold_bonuses.txt,Identical
+3779297673,BEUA - Ages,gfx/fonts/beua_arefdesc.fnt,Identical
+3779297673,BEUA - Ages,gfx/fonts/beua_arefdesc.tga,Identical
+3779297673,BEUA - Ages,gfx/interface/achievements_entry_bg.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_adm_efficiency.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_advisor_pool.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_ae_impact.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_allow_anti_revolutionary_zeal.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_allow_edict_of_absolutism.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_allow_feudal_de_jure_law.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_allow_religion_enforced.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_artillery_impact.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_attack_bonus_in_capital_terrain.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_autonomy.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_backrow_artillery.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_build_cost.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_cavalry_armies.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_colonists.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_colony_boost_development.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_core_cost.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_core_cost_2.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_fire_damage.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_force_march.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_free_war_taxes.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_global_colonial_growth.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_global_ship_cost.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_harsh_treatment.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_institution_spread_from_true_faith.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_justified_wars.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_local_colonial_growth.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_max_absolutism.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_merc_maintenance_modifier.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_more_ships_can_fire.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_no_distance_for_core.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_prestige_per_development_from_conversion.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_reform_progress_growth.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_ship_power_propagation.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_siege_blockades.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_stability.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_technology_cost.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_transfer_vassal_wargoal.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_tributary_conversion_cost_modifier.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_warscore_vs_religion.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/ab_yearly_absolutism.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_alert_bg.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_bar.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_base.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_golden_age_button.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_of_absolutism.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_of_discovery.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_of_reformation.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/age_of_revolutions.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_additional_diplomat.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_growing_bureaucracy.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_imperial_projects.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_international_missions.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_large_empire.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_quick_landings.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_raise_taxes.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_royal_navy.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_scientific_academies.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_scurvy_cured.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_siege_blockades.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_artificers_tolerant_people.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_balanced_books.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_changing_world.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_cheap_counsel.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_competent_diplomats.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_early_colonial_interest.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_hardened_soldiers.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_insecure_castles.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_loyal_vassals.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_mercenary_discipline.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_savvy_merchants.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_monsters_tyrant_acceptance.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_accepting_new_ideas.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_additional_missionary.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_attentive_listening.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_colonial_charter.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_colony_boost_development.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_converted_merchants.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_god_over_country.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_hardened_soldiers.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_like_minded_immigration.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_persecution_migration.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_religious_refugees.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_unraveling_secret_religion.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_developing_economies.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_divine_right.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_expel_minorities.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_faster_trade_connections.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_fervent_march.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_financial_opportunities.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_holy_kingdom.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_rival_change.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_royal_endorsement_of_science.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_slave_soldiers.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_spy_networks.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/beua_ages_witchkings_urgent_construction.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/golden_age_banner.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/golden_age_banner_tattered.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/hint_nationbonuses.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/hint_objectivebonus.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/hint_questionmark.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_bar.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_l.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_of_absolutism_g.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_of_discovery_g.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_of_reformation_g.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_age_s.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/icon_completed_objective.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_30_development_city.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_3_trade_companies.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_5_centers_of_trade.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_90_absolutism.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_anb_foothold_aelantir.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_anb_two_continents.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_150_development.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_50_development.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_audit_government.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_competent_court.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_enlarge_crownland.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_large_native_force.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_magical_or_artificer_infrastructure.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_beua_pillars.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_cannorian_convert.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_colonial_empire.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_convert_10_provinces.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_cultures_accepted.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_dig_holds.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_disc_army.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_discover_america.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_emperor.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_emperor_of_china.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_force_converted.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_great_general.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_high_temples.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_huge_capital.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_humanism_religious.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_humiliate_rival.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_large_forcelimit.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_large_subject.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_many_vassals.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_parliament.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_precursor_relics.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_precursor_relics_5.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_renaissance.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_sarhal_monuments.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_two_continents.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_two_institutions.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_two_unions.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_universities.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/ages/obj_win_religious_war.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/beua_scroll_down.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/beua_scroll_drager.dds,Identical
+3779297673,BEUA - Ages,gfx/interface/beua_scroll_up.dds,Identical
+3779297673,BEUA - Ages,interface/ages_view.gui,Identical
+3779297673,BEUA - Ages,interface/beua_abilities.gfx,Identical
+3779297673,BEUA - Ages,interface/beua_fonts.gfx,Identical
+3779297673,BEUA - Ages,interface/beua_interface.gfx,Identical
+3779297673,BEUA - Ages,interface/beua_objectives.gfx,Identical
+3779297673,BEUA - Ages,interface/beua_scroll.gui,Identical
+3779297673,BEUA - Ages,interface/new_age_popup.gui,Identical
+3779297673,BEUA - Ages,localisation/beua_ages_abilities_l_english.yml,Identical
+3779297673,BEUA - Ages,localisation/beua_ages_modifiers_l_english.yml,Identical
+3779297673,BEUA - Ages,localisation/beua_ages_objectives_l_english.yml,Identical
+3779297673,BEUA - Ages,localisation/beua_ages_others_l_english.yml,Identical
+3779297673,BEUA - Ages,localisation/beua_ages_tooltip_l_english.yml,Identical
+3748145220,BEUA - Ideas,common/defines/beua_ideas_defines.lua,Different
+3748145220,BEUA - Ideas,common/technologies/adm.txt,Different
+3748145220,BEUA - Ideas,gfx/interface/country_ideas_view_bg.dds,Different
+3748145220,BEUA - Ideas,gfx/interface/endgame.dds,Identical
+3748145220,BEUA - Ideas,gfx/interface/new_choose_idea_bg.dds,Different
+3748145220,BEUA - Ideas,interface/countryideasview.gui,Different
+3748145220,BEUA - Ideas,interface/endgamedialog.gui,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,common/defines/beua_ideas_defines.lua,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,common/technologies/adm.txt,Different
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,gfx/interface/country_ideas_view_bg.dds,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,gfx/interface/endgame.dds,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,gfx/interface/new_choose_idea_bg.dds,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,interface/countryideasview.gui,Identical
+3848955414,BEUA - Ideas & Dwarven Knowledge Compatch,interface/endgamedialog.gui,Identical
+3816622795,Eborthil Expanded,common/custom_gui/countrydecisionsview.txt,Different
+3816622795,Eborthil Expanded,common/estates/99_artificers.txt,Different
+3816622795,Eborthil Expanded,common/governments/00_governments.txt,Different
+3816622795,Eborthil Expanded,common/scripted_triggers/anb_scripted_triggers_artifice.txt,Different
+3816622795,Eborthil Expanded,interface/countrygovernmentview.gui,Different
+3816622795,Eborthil Expanded,interface/provinceview.gui,Different
+3816622795,Eborthil Expanded,missions/00_Generic_missions.txt,Different
+3738185020,GUIbennar: Reborn,common/custom_gui/province_ui.txt,Different
+3738185020,GUIbennar: Reborn,common/custom_gui/provinceview.txt,Different
+3738185020,GUIbennar: Reborn,common/custom_gui/topbar.txt,Identical
+3738185020,GUIbennar: Reborn,common/scripted_effects/anb_scripted_effects_for_racial_tolerances.txt,Different
+3738185020,GUIbennar: Reborn,events/anb_racial_pop_calculations.txt,Different
+3738185020,GUIbennar: Reborn,events/anb_settings.txt,Identical
+3738185020,GUIbennar: Reborn,events/DiggyDiggyHoleEvents.txt,Different
+3738185020,GUIbennar: Reborn,events/guisubmod_events.txt,Different
+3738185020,GUIbennar: Reborn,gfx/interface/hre_indicators.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/provinceview_bg_foreign_large_state.dds,Different
+3738185020,GUIbennar: Reborn,gfx/interface/provinceview_bg_large_state.dds,Different
+3738185020,GUIbennar: Reborn,gfx/interface/provinceview_bg_new.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/provinceview_foreign_bg_new.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_alert_strip.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_bg.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_bulwar.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_bulwar_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_cannor.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_cannor_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_deepwoods.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_deepwoods_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_east_sarhal.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_east_sarhal_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_east_serpentspine.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_east_serpentspine_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_empty_button.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_forbidden_plains.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_forbidden_plains_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_gozenguun.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_gozenguun_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_haless.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_haless_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_insyaa.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_insyaa_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_north_aelantir.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_north_aelantir_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_north_sarhal.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_north_sarhal_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_rahen.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_rahen_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_south_aelantir.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_south_aelantir_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_south_sarhal.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_south_sarhal_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_west_serpentspine.dds,Identical
+3738185020,GUIbennar: Reborn,gfx/interface/settings/settings_west_serpentspine_disabled.dds,Identical
+3738185020,GUIbennar: Reborn,interface/provinceview.gui,Different
+3738185020,GUIbennar: Reborn,interface/topbar.gui,Different
+3393503483,Hold of Amldihr,common/cultures/anb_cultures.txt,Different
+3393503483,Hold of Amldihr,common/diplomatic_actions/00_diplomatic_actions.txt,Different
+3393503483,Hold of Amldihr,common/estate_crown_land/00_interactions.txt,Identical
+3393503483,Hold of Amldihr,common/estate_privileges/01_church_privileges.txt,Different
+3393503483,Hold of Amldihr,common/estate_privileges/03_burgher_privileges.txt,Different
+3393503483,Hold of Amldihr,common/estate_privileges/estate_mages_privileges.txt,Different
+3393503483,Hold of Amldihr,common/estates/01_church.txt,Different
+3393503483,Hold of Amldihr,common/estates/98_adventurers.txt,Identical
+3393503483,Hold of Amldihr,common/governments/00_governments.txt,Different
+3393503483,Hold of Amldihr,common/religions/00_anb_religion.txt,Different
+3393503483,Hold of Amldihr,common/scripted_effects/01_scripted_effects_for_estates.txt,Different
+3393503483,Hold of Amldihr,common/scripted_effects/01_scripted_effects_for_on_actions.txt,Different
+3393503483,Hold of Amldihr,common/scripted_effects/anb_digging_effects.txt,Different
+3393503483,Hold of Amldihr,common/scripted_functions/00_scripted_functions.txt,Different
+3393503483,Hold of Amldihr,common/scripted_triggers/00_scripted_triggers.txt,Different
+3393503483,Hold of Amldihr,common/scripted_triggers/00_scripted_triggers_estates.txt,Identical
+3393503483,Hold of Amldihr,common/scripted_triggers/anb_scripted_triggers_racial.txt,Different
+3393503483,Hold of Amldihr,decisions/DiggyDiggyHole.txt,Different
+3393503483,Hold of Amldihr,decisions/DiggyDwarvenFormables.txt,Different
+3393503483,Hold of Amldihr,events/DiggyDiggyHoleEvents.txt,Different
+3393503483,Hold of Amldihr,events/EstatePrivilegesAndAgendasEvents.txt,Different
+3393503483,Hold of Amldihr,gfx/interface/disasters/estates_holds.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/disasters/nobles_vs_holds.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/estates_icons.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/estates_icons_colour-stroke.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_emulate_greatness_button.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_pick_blessings_button.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_record_personality_button.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_advanced_use_of_water.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_direct_aministration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_hall_of_the_ancestors_clergy.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_indirect_aministration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t1_amalharaz.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_merc_reform.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_professional_reform.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t6_strengthen_king.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t6_strengthen_rights.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_artifice_halls.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_assembly_halls.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_bleakbeards_barracks.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_bronze_palace.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_central_bank.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_citadel_hold.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_golem_factory.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_halfling_district.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_hall_of_ancestors.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_magic_academy.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_mithril_market.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_ruby_palace.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_silver_palace.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/ideas_EU4/holds_influence_modifier.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/ideas_EU4/holds_loyalty_modifier.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/ideas_EU4/holds_loyalty_modifier_opposite.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/amld_into_the_tunnels.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_a_high_king.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_a_hoard_put_to_use.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_a_propper_government.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_adventurer_past.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_all_or_nothing.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_amalhaz_restoration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_amlharaz.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_aul_dwarov.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_beacon_of_immigration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_capital_control.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_capital_not_in_name.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_capital_restoration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_castanor_influence.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_castanor_presence.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_cental_station.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_citadel_hold_restoration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_clearing_the_vale.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_critical_assembly.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_dwarven_expansion.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_dwarven_hegemony.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_empire_of_many_capitals.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_eyes_on_the_forest.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_face_of_the_administration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_faith_dominance.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_flooded_vale.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_fruits_of_tradition.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_full_castanor_influence.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_great_army.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_great_projects.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_hall_of_the_ancestors.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_heartlands.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_holy_sites.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_imperial_administration.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_jade_mines.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_jade_mines_security.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_kronium_expedition.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_megalopolis.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_middle_dwarovar.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_middle_dwarovar_trade.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_monopoly_on_northern_goods.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_monsters.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_northern_pass.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_once_great_command.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_organised_worship.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_plug_the_pass.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_prayer.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_presence_at_sea.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_reconnecting_with_the_expedition.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_reformation.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_restore_irrigation.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_restore_the_dam.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_rights_of_many.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_secure_serpentreach.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_secure_the_north-west.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_secure_the_waterworks.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_securing_the_capital.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_self-reliance.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_serpentreach.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_the_acts_of_the_government.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_the_assembly.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_the_junction.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_the_syphon.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_to_our_founders.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_trade_dominance.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_tree_of_stone.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_tree_of_stone_security.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_west_dwarovar.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_amld_window_on_escann.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/missions/mission_armies_of_the_holds.dds,Identical
+3393503483,Hold of Amldihr,interface/countryestatesview.gfx,Identical
+3393503483,Hold of Amldihr,missions/Amldihr_Missions.txt,Different
+3816622106,Magisterium Expanded,common/scripted_effects/anb_scripted_effects_for_magic_spells.txt,Different
+3816622106,Magisterium Expanded,common/scripted_triggers/anb_scripted_triggers_magic.txt,Different
+3816622106,Magisterium Expanded,customizable_localization/anb_magic_menus_localization.txt,Different
+3816622106,Magisterium Expanded,interface/countrygovernmentview.gui,Different
+3816622106,Magisterium Expanded,interface/parliament.gui,Different
+3816622106,Magisterium Expanded,interface/topbar.gui,Different
+3845918060,Relics of Anbennar + AKT/GUIbennar - Compatibility Patch,decisions/DiggyDiggyHole.txt,Different
+3845918060,Relics of Anbennar + AKT/GUIbennar - Compatibility Patch,interface/topbar.gui,Different
+3840298303,Relics of Anbennar - Updated,decisions/DiggyDiggyHole.txt,Different
+3840298303,Relics of Anbennar - Updated,events/DiggyDiggyFallenDwarf.txt,Different
+3840298303,Relics of Anbennar - Updated,interface/topbar.gui,Different
+3424791106,Sarhal Monuments - Anbennar submod,common/scripted_effects/anb_scripted_effects_for_magic_spells.txt,Different
+3424791106,Sarhal Monuments - Anbennar submod,common/scripted_triggers/00_scripted_triggers.txt,Different
+3424791106,Sarhal Monuments - Anbennar submod,common/scripted_triggers/anb_scripted_triggers_magic.txt,Different
+3816621563,The Asra Bank,common/governments/00_governments.txt,Different
+3816621563,The Asra Bank,interface/countrygovernmentview.gui,Different
+3816621563,The Asra Bank,interface/provinceview.gui,Different

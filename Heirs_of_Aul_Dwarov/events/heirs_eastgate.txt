@@ -1,0 +1,287 @@
+namespace = heirs_eastgate
+
+country_event = {
+    id = heirs_eastgate.1
+    title = heirs_eastgate.1.t
+    desc = heirs_eastgate.1.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.1.option_a
+        hidden_effect = { set_variable = { which = h28_read_heard value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.2
+    title = heirs_eastgate.2.t
+    desc = heirs_eastgate.2.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.3
+    title = heirs_eastgate.3.t
+    desc = heirs_eastgate.3.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.4
+    title = heirs_eastgate.4.t
+    desc = heirs_eastgate.4.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.4.option_a
+        hidden_effect = { set_variable = { which = h28_read_pact value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.5
+    title = heirs_eastgate.5.t
+    desc = heirs_eastgate.5.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.5.option_a
+        hidden_effect = { set_variable = { which = h28_read_testimony value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.6
+    title = heirs_eastgate.6.t
+    desc = heirs_eastgate.6.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.7
+    title = heirs_eastgate.7.t
+    desc = heirs_eastgate.7.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.7.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.8
+    title = heirs_eastgate.8.t
+    desc = heirs_eastgate.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.8.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.9
+    title = heirs_eastgate.9.t
+    desc = heirs_eastgate.9.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.9.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.10
+    title = heirs_eastgate.10.t
+    desc = heirs_eastgate.10.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.10.option_a
+        trigger = { h28_can_choose = yes }
+        custom_tooltip = heirs_eastgate.10.option_a_tt
+        hidden_effect = { h28_choose_shelter = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_eastgate.10.option_b
+        trigger = { h28_can_choose = yes }
+        custom_tooltip = heirs_eastgate.10.option_b_tt
+        hidden_effect = { h28_choose_relay = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_eastgate.10.option_c
+        trigger = { h28_can_choose = no }
+        custom_tooltip = heirs_eastgate.10.option_c_tt
+        hidden_effect = { h28_postpone = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.11
+    title = heirs_eastgate.11.t
+    desc = heirs_eastgate.11.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.11.option_a
+        hidden_effect = { set_variable = { which = h28_read_counted value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.12
+    title = heirs_eastgate.12.t
+    desc = heirs_eastgate.12.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.12.option_a
+        custom_tooltip = heirs_eastgate.12.option_a_tt
+        hidden_effect = { h28_accept = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.13
+    title = heirs_eastgate.13.t
+    desc = heirs_eastgate.13.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.13.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.14
+    title = heirs_eastgate.14.t
+    desc = heirs_eastgate.14.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.15
+    title = heirs_eastgate.15.t
+    desc = heirs_eastgate.15.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.16
+    title = heirs_eastgate.16.t
+    desc = heirs_eastgate.16.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.16.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.17
+    title = heirs_eastgate.17.t
+    desc = heirs_eastgate.17.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.18
+    title = heirs_eastgate.18.t
+    desc = heirs_eastgate.18.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.19
+    title = heirs_eastgate.19.t
+    desc = heirs_eastgate.19.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    option = {
+        name = heirs_eastgate.19.option_a
+        custom_tooltip = heirs_eastgate.19.option_a_tt
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_eastgate.20
+    title = heirs_eastgate.20.t
+    desc = heirs_eastgate.20.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4218
+    hidden = yes
+    immediate = { h28_overnight = yes }
+    option = {
+        name = heirs_eastgate.20.option_a
+        ai_chance = { factor = 1 }
+    }
+}

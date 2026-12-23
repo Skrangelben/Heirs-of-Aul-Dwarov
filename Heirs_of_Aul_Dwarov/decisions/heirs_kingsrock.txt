@@ -1,0 +1,12 @@
+country_decisions = {
+    h45_volume = {
+        major = no
+        potential = { h45_keeper = yes h45_reading = no }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = h45_volume_tt
+            hidden_effect = { h45_read = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

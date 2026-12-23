@@ -1,0 +1,214 @@
+namespace = heirs_vaulthold
+
+country_event = {
+    id = heirs_vaulthold.1
+    title = heirs_vaulthold.1.t
+    desc = heirs_vaulthold.1.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.1.option_a
+        hidden_effect = { h26_read_chapter_1 = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.2
+    title = heirs_vaulthold.2.t
+    desc = heirs_vaulthold.2.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.2.option_a
+        hidden_effect = { h26_read_chapter_2 = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.3
+    title = heirs_vaulthold.3.t
+    desc = heirs_vaulthold.3.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.3.option_a
+        hidden_effect = { h26_read_chapter_3 = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.4
+    title = heirs_vaulthold.4.t
+    desc = heirs_vaulthold.4.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.4.option_a
+        hidden_effect = { h26_read_chapter_4 = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.5
+    title = heirs_vaulthold.5.t
+    desc = heirs_vaulthold.5.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.5.option_a
+        trigger = { h26_open = yes }
+        custom_tooltip = heirs_vaulthold.5.option_a_tt
+        hidden_effect = { h26_remember = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_vaulthold.5.option_b
+        trigger = { h26_open = yes }
+        custom_tooltip = heirs_vaulthold.5.option_b_tt
+        hidden_effect = { h26_study = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_vaulthold.5.option_c
+        trigger = { h26_open = yes }
+        custom_tooltip = heirs_vaulthold.5.option_c_tt
+        hidden_effect = { h26_seal_way = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_vaulthold.5.option_d
+        trigger = { h26_open = no }
+        custom_tooltip = heirs_vaulthold.5.option_d_tt
+        hidden_effect = { h26_wait = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.6
+    title = heirs_vaulthold.6.t
+    desc = heirs_vaulthold.6.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.7
+    title = heirs_vaulthold.7.t
+    desc = heirs_vaulthold.7.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.7.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.8
+    title = heirs_vaulthold.8.t
+    desc = heirs_vaulthold.8.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.8.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.9
+    title = heirs_vaulthold.9.t
+    desc = heirs_vaulthold.9.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.9.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.10
+    title = heirs_vaulthold.10.t
+    desc = heirs_vaulthold.10.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.10.option_a
+        custom_tooltip = heirs_vaulthold.10.option_a_tt
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.11
+    title = heirs_vaulthold.11.t
+    desc = heirs_vaulthold.11.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.12
+    title = heirs_vaulthold.12.t
+    desc = heirs_vaulthold.12.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.12.option_a
+        custom_tooltip = heirs_vaulthold.12.option_a_tt
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.13
+    title = heirs_vaulthold.13.t
+    desc = heirs_vaulthold.13.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.13.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_vaulthold.14
+    title = heirs_vaulthold.14.t
+    desc = heirs_vaulthold.14.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4217
+    option = {
+        name = heirs_vaulthold.14.option_a
+        custom_tooltip = heirs_vaulthold.14.option_a_tt
+        ai_chance = { factor = 1 }
+    }
+}

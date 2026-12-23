@@ -1,0 +1,35 @@
+anbexp_metal_keys_open = {
+	set_variable = { which = anbexp_metal_keys value = 5 }
+	country_event = { id = anbexp_metals.6 }
+}
+
+anbexp_metal_table = {
+	if = {
+		limit = { anbexp_metal_can_hear = yes is_variable_equal = { which = anbexp_metal_keys value = 7 } has_active_debate = no NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } }
+		start_debate = anbexp_inheritance
+		if = { limit = { current_debate = anbexp_inheritance } set_variable = { which = anbexp_metal_keys value = 8 } }
+	}
+}
+
+anbexp_metal_restore = {
+	if = { limit = { mission_completed = anbexp_mith_foundry owns = 4236 }
+		if = { limit = { 4236 = { owned_by = ROOT NOT = { has_province_modifier = anbexp_metal_seams } } }
+			4236 = { add_permanent_province_modifier = { name = anbexp_metal_seams duration = -1 } }
+		}
+		if = { limit = { 4050 = { owned_by = ROOT NOT = { has_province_modifier = anbexp_metal_seams } } }
+			4050 = { add_permanent_province_modifier = { name = anbexp_metal_seams duration = -1 } }
+		}
+		if = { limit = { 4052 = { owned_by = ROOT NOT = { has_province_modifier = anbexp_metal_seams } } }
+			4052 = { add_permanent_province_modifier = { name = anbexp_metal_seams duration = -1 } }
+		}
+		if = { limit = { 4053 = { owned_by = ROOT NOT = { has_province_modifier = anbexp_metal_seams } } }
+			4053 = { add_permanent_province_modifier = { name = anbexp_metal_seams duration = -1 } }
+		}
+	}
+	if = { limit = { mission_completed = anbexp_orl_turrets owns = 2868 }
+		if = { limit = { 2868 = { owned_by = ROOT NOT = { has_province_modifier = anbexp_metal_turrets } } }
+			2868 = { add_permanent_province_modifier = { name = anbexp_metal_turrets duration = -1 } }
+		}
+	}
+}
+

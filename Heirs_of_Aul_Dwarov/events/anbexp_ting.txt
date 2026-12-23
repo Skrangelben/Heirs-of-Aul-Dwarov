@@ -1,0 +1,193 @@
+# ANBEXP 0.7.9, 0.7.14, 0.7.17 (2026-12-20): own event. The seats of the ting follow the holds (claude/TINGET_FORSLAG.md, section 2): once the
+# ting exists, the capital has its one seat in Amldihr (4119) and every restored hold outside the capital area gets a seat - also a hold
+# restored or retaken after The Assembly. A seated hold gets a mood (section 6), watchful to begin with. Called every month from
+# common/on_actions/anbexp_ting_on_actions.txt. A seat is never taken away here; the game removes the seat of a province that is lost.
+namespace = anbexp_ting
+
+country_event = {
+	id = anbexp_ting.1
+	title = anbexp_ting.1.t
+	desc = anbexp_ting.1.t
+	picture = GOOD_WITH_MONARCH_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			tag = I01
+			AND = {
+				tag = I24
+				was_tag = I01
+			}
+		}
+		has_parliament = yes
+		OR = {
+			4119 = {
+				owned_by = ROOT
+				has_seat_in_parliament = no
+			}
+			any_owned_province = {
+				province_group = hold_province
+				NOT = { area = amldihr_area }
+				is_city = yes
+				NOT = { has_province_modifier = ruined_hold }
+				NOT = { has_province_modifier = infested_hold }
+				has_seat_in_parliament = no
+				NOT = { # a hold with a page of its own gets its seat when its people have come home (the page's first mission)
+					AND = {
+						province_id = 4236
+						owner = { NOT = { mission_completed = anbexp_mith_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4020
+						owner = { NOT = { mission_completed = I01_reach_for_the_stars } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2868
+						owner = { NOT = { mission_completed = I01_noble_hold } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2963
+						owner = { NOT = { mission_completed = I01_day_of_infamy } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4147
+						owner = { NOT = { mission_completed = anbexp_ram_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2931
+						owner = { NOT = { mission_completed = anbexp_rail_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4056
+						owner = { NOT = { mission_completed = anbexp_koz_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2863
+						owner = { NOT = { mission_completed = anbexp_khu_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4208
+						owner = { NOT = { mission_completed = anbexp_frost_home } }
+					}
+				}
+			}
+			any_owned_province = {
+				province_group = hold_province
+				NOT = { area = amldihr_area }
+				has_seat_in_parliament = yes
+				NOT = { has_province_modifier = anbexp_hold_content }
+				NOT = { has_province_modifier = anbexp_hold_watchful }
+				NOT = { has_province_modifier = anbexp_hold_restless }
+			}
+		}
+	}
+
+	immediate = {
+		4119 = {
+			if = {
+				limit = {
+					owned_by = ROOT
+					has_seat_in_parliament = no
+				}
+				set_seat_in_parliament = yes
+			}
+		}
+		every_owned_province = {
+			limit = {
+				province_group = hold_province
+				NOT = { area = amldihr_area }
+				is_city = yes
+				NOT = { has_province_modifier = ruined_hold }
+				NOT = { has_province_modifier = infested_hold }
+				has_seat_in_parliament = no
+				NOT = { # a hold with a page of its own gets its seat when its people have come home (the page's first mission)
+					AND = {
+						province_id = 4236
+						owner = { NOT = { mission_completed = anbexp_mith_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4020
+						owner = { NOT = { mission_completed = I01_reach_for_the_stars } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2868
+						owner = { NOT = { mission_completed = I01_noble_hold } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2963
+						owner = { NOT = { mission_completed = I01_day_of_infamy } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4147
+						owner = { NOT = { mission_completed = anbexp_ram_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2931
+						owner = { NOT = { mission_completed = anbexp_rail_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4056
+						owner = { NOT = { mission_completed = anbexp_koz_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 2863
+						owner = { NOT = { mission_completed = anbexp_khu_home } }
+					}
+				}
+				NOT = {
+					AND = {
+						province_id = 4208
+						owner = { NOT = { mission_completed = anbexp_frost_home } }
+					}
+				}
+			}
+			set_seat_in_parliament = yes
+		}
+		every_owned_province = {
+			limit = {
+				province_group = hold_province
+				NOT = { area = amldihr_area }
+				has_seat_in_parliament = yes
+				NOT = { has_province_modifier = anbexp_hold_content }
+				NOT = { has_province_modifier = anbexp_hold_watchful }
+				NOT = { has_province_modifier = anbexp_hold_restless }
+			}
+			add_permanent_province_modifier = { name = anbexp_hold_watchful duration = -1 }
+		}
+	}
+
+	option = {
+		name = anbexp_ting.1.t
+	}
+}

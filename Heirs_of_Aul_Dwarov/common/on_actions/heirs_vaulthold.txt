@@ -1,0 +1,30 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h26_home } h26_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4217 } anbexp_page_18_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h26_home owns = 4217 }
+            h26_sync = yes
+            if = { limit = { is_variable_equal = { which = h26_verdict value = 5 } h26_safe = yes }
+                h26_summon = yes
+            }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { area = vazumbrog_area has_province_flag = anbexp_home_settled }
+        clr_province_flag = anbexp_home_settled
+    }
+    if = { limit = { province_id = 4217 }
+        h26_clear_local = yes
+        FROM = { if = { limit = { heirs_vault_realm = yes mission_completed = h26_home }
+            2884 = { if = { limit = { has_province_modifier = h26_little } remove_province_modifier = h26_little } }
+            h26_drop_road = yes
+        } }
+    }
+    if = { limit = { has_province_modifier = h26_little } remove_province_modifier = h26_little }
+    if = { limit = { has_province_modifier = h26_road } remove_province_modifier = h26_road }
+}

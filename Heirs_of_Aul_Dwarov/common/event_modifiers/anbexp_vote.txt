@@ -1,0 +1,12 @@
+anbexp_vote_mithril_share_1 = { local_production_efficiency = -0.10 }
+
+anbexp_vote_mithril_share_2 = { local_production_efficiency = -0.20 }
+
+anbexp_vote_mithril_share_3 = { local_production_efficiency = -0.30 }
+
+anbexp_vote_mithril_share_4 = { local_production_efficiency = -0.40 }
+
+anbexp_vote_forges = { local_production_efficiency = 0.20 }
+
+anbexp_vote_charter = { land_morale = 0.05 }
+

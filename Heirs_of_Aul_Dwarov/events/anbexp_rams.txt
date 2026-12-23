@@ -1,0 +1,73 @@
+namespace = anbexp_ram
+
+country_event = {
+	id = anbexp_ram.10
+	title = anbexp_ram_last_expedition_title
+	desc = anbexp_ram_last_expedition_desc
+	picture = COLONIZATION_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = { limit = { is_variable_equal = { which = anbexp_ram_phase value = 1 } }
+			set_variable = { which = anbexp_ram_phase value = 2 }
+			anbexp_ram_dispatch = yes
+		}
+	}
+	option = { name = anbexp_ram_last_expedition_title }
+}
+
+country_event = {
+	id = anbexp_ram.1
+	title = anbexp_ram_1.t
+	desc = anbexp_ram_1.d
+	picture = EKLUZAGNU_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_ram_1.a
+		if = { limit = { is_variable_equal = { which = anbexp_ram_phase value = 11 } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 4147 }
+				if = { limit = { NOT = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } } }
+					4147 = { set_province_flag = DA_Orlazam_az_dihr_exp1 }
+					set_country_flag = DA_can_build_ramsteel_forges
+				}
+				else = { custom_tooltip = anbexp_ram_late_tt }
+				if = { limit = { NOT = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp2 } } }
+					hidden_effect = {
+						set_variable = { which = anbexp_ram_phase value = 1 }
+						country_event = { id = anbexp_ram.10 days = 30 }
+					}
+				}
+				else = { set_variable = { which = anbexp_ram_phase value = 99 } }
+			}
+			else = { custom_tooltip = anbexp_ram_return_tt set_variable = { which = anbexp_ram_phase value = 2 } }
+		}
+		else = { custom_tooltip = anbexp_ram_stale_tt }
+	}
+}
+
+country_event = {
+	id = anbexp_ram.2
+	title = anbexp_ram_2.t
+	desc = anbexp_ram_2.d
+	picture = ULMISBAR_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = anbexp_ram_2.a
+		if = { limit = { is_variable_equal = { which = anbexp_ram_phase value = 12 } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 4147 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } }
+				if = { limit = { NOT = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp2 } } }
+					4147 = { set_province_flag = DA_Orlazam_az_dihr_exp2 }
+					if = { limit = { NOT = { has_country_flag = DA_Dark_Rams_tamed } NOT = { 4147 = { has_province_modifier = DA_Dark_Rams } } }
+						4147 = { add_permanent_province_modifier = { name = DA_Dark_Rams duration = -1 } }
+					}
+					add_prestige = 5
+				}
+				else = { custom_tooltip = anbexp_ram_late_tt }
+				set_variable = { which = anbexp_ram_phase value = 99 }
+			}
+			else = { custom_tooltip = anbexp_ram_return_tt set_variable = { which = anbexp_ram_phase value = 2 } }
+		}
+		else = { custom_tooltip = anbexp_ram_stale_tt }
+	}
+}
+

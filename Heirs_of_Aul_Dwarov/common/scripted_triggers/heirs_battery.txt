@@ -1,0 +1,57 @@
+h29_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h29_safe = { heirs_vault_realm = yes 4247 = { h29_town = yes is_core = ROOT } }
+h29_mithril = { 4236 = { h29_town = yes } }
+h29_topaz = { 4218 = { h29_town = yes } }
+h29_watch = { 4247 = { OR = { base_manpower = 8 has_fort_building_trigger = yes } } }
+h29_company = {
+    4247 = {
+        num_of_units_in_province = { who = ROOT type = infantry amount = 1 }
+        num_of_units_in_province = { who = ROOT type = artillery amount = 1 }
+    }
+}
+h29_peak = { 4247 = { has_great_project = { type = DA_Upward_Digger tier = 3 } } }
+h29_chosen = { OR = { h29_gate = yes h29_escort = yes } }
+h29_proof_ready = {
+    h29_safe = yes
+    NOT = { check_variable = { which = h29_passed value = 1 } }
+    OR = {
+        AND = { h29_gate = yes h29_watch = yes }
+        AND = { h29_escort = yes OR = { h29_company = yes treasury = 100 } }
+    }
+}
+h29_roads = {
+    4245 = { h29_town = yes } 4248 = { h29_town = yes }
+}
+h29_can_choose = {
+    h29_safe = yes is_variable_equal = { which = h29_authority value = 1 }
+}
+h29_gate = {
+    is_variable_equal = { which = h29_authority value = 2 }
+}
+h29_escort = {
+    is_variable_equal = { which = h29_authority value = 3 }
+}
+h29_heard = {
+    check_variable = { which = h29_read_heard value = 1 }
+}
+h29_treaty = {
+    check_variable = { which = h29_read_treaty value = 1 }
+}
+h29_walked = {
+    check_variable = { which = h29_read_walked value = 1 }
+}
+h29_receipt = {
+    check_variable = { which = h29_read_receipt value = 1 }
+}
+h29_drilled = {
+    check_variable = { which = h29_read_drilled value = 1 }
+}
+h29_found_1 = {
+    4247 = { has_province_flag = DA_Kanzad_exp1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h29_found_2 = {
+    4247 = { has_province_flag = DA_Kanzad_exp2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h29_found_3 = {
+    4247 = { has_province_flag = DA_Kanzad_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+}

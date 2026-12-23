@@ -1,0 +1,24 @@
+anbexp_rail_bill = {
+	category = 2
+	allow = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } OR = { AND = { is_variable_equal = { which = anbexp_rail_law value = 7 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 8 } } } }
+	on_issue_taken = { hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 7 } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } }
+				set_variable = { which = anbexp_rail_law value = 8 }
+			}
+		} }
+	effect = {
+		custom_tooltip = anbexp_rail_vote_tt
+		if = { limit = { OR = { AND = { is_variable_equal = { which = anbexp_rail_law value = 8 } } AND = { is_variable_equal = { which = anbexp_rail_law value = 7 } } } }
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } }
+				set_variable = { which = anbexp_rail_law value = 4 }
+				add_country_modifier = { name = anbexp_rail_local duration = 3650 }
+				2931 = { anbexp_hold_mood_up = yes }
+				add_prestige = 5
+			}
+			else = { set_variable = { which = anbexp_rail_law value = 7 } }
+		}
+	}
+	chance = { factor = 100 }
+	ai_will_do = { factor = 0 }
+}
+

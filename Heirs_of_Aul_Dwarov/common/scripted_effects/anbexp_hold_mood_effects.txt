@@ -1,0 +1,39 @@
+# ANBEXP 0.7.17 (2026-12-20): one step up or down in a hold's mood (restless - watchful - content). Province scope: the hold.
+# A hold without a mood counts as watchful.
+anbexp_hold_mood_up = {
+	custom_tooltip = anbexp_hold_mood_up_tt
+	hidden_effect = {
+		if = {
+			limit = { has_province_modifier = anbexp_hold_restless }
+			remove_province_modifier = anbexp_hold_restless
+			add_permanent_province_modifier = { name = anbexp_hold_watchful duration = -1 }
+		}
+		else_if = {
+			limit = { NOT = { has_province_modifier = anbexp_hold_content } }
+			if = {
+				limit = { has_province_modifier = anbexp_hold_watchful }
+				remove_province_modifier = anbexp_hold_watchful
+			}
+			add_permanent_province_modifier = { name = anbexp_hold_content duration = -1 }
+		}
+	}
+}
+
+anbexp_hold_mood_down = {
+	custom_tooltip = anbexp_hold_mood_down_tt
+	hidden_effect = {
+		if = {
+			limit = { has_province_modifier = anbexp_hold_content }
+			remove_province_modifier = anbexp_hold_content
+			add_permanent_province_modifier = { name = anbexp_hold_watchful duration = -1 }
+		}
+		else_if = {
+			limit = { NOT = { has_province_modifier = anbexp_hold_restless } }
+			if = {
+				limit = { has_province_modifier = anbexp_hold_watchful }
+				remove_province_modifier = anbexp_hold_watchful
+			}
+			add_permanent_province_modifier = { name = anbexp_hold_restless duration = -1 }
+		}
+	}
+}

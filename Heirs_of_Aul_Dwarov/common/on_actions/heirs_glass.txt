@@ -1,0 +1,28 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h23_home } h23_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4238 } anbexp_page_15_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h23_home }
+            h23_sync = yes
+            if = { limit = { is_variable_equal = { which = h23_guest_choice value = 7 } h23_safe = yes } h23_open_guest = yes }
+            if = { limit = { is_variable_equal = { which = h23_council_choice value = 7 } h23_safe = yes } h23_open_council = yes }
+            if = { limit = { is_variable_equal = { which = h23_light_choice value = 7 } h23_trial = yes } h23_open_light = yes }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { province_id = 4238 }
+        2939 = { if = { limit = { has_province_modifier = h23_ore } remove_province_modifier = h23_ore } } 4238 = { if = { limit = { has_province_modifier = h23_bench } remove_province_modifier = h23_bench } } 4238 = { if = { limit = { has_province_modifier = h23_seal } remove_province_modifier = h23_seal } }
+        FROM = { if = { limit = { heirs_vault_realm = yes }
+            if = { limit = { has_country_modifier = h23_doctors } remove_country_modifier = h23_doctors } if = { limit = { has_country_modifier = h23_centre } remove_country_modifier = h23_centre }
+        } }
+    }
+    if = { limit = { province_id = 2939 } if = { limit = { has_province_modifier = h23_ore } remove_province_modifier = h23_ore } }
+    if = { limit = { province_id = 4093 }
+        FROM = { if = { limit = { heirs_vault_realm = yes } if = { limit = { has_country_modifier = h23_centre } remove_country_modifier = h23_centre } } }
+    }
+}

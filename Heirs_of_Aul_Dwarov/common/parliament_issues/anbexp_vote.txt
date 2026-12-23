@@ -1,0 +1,122 @@
+anbexp_vote_survey = {
+	category = 1
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		has_parliament = yes
+	}
+	effect = {
+	}
+	modifier = { build_time = -0.10 }
+	chance = { factor = 2 }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_vote_schools = {
+	category = 1
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		has_parliament = yes
+	}
+	effect = {
+	}
+	modifier = { DA_fake_research_speed_gain_percentage = 0.05 }
+	chance = { factor = 2 }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_vote_return = {
+	category = 1
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		has_parliament = yes
+	}
+	effect = {
+	}
+	modifier = { core_creation = -0.10 }
+	chance = { factor = 2 }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_vote_mithril = {
+	category = 2
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		has_parliament = yes
+		4236 = { owned_by = ROOT anbexp_sund_can_petition = yes }
+		mission_completed = anbexp_mith_foundry
+	}
+	on_issue_taken = { hidden_effect = {
+			if = { limit = { 4236 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+				4236 = { back_current_issue = yes }
+			}
+		} }
+	effect = {
+		if = { limit = { 4236 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+			4236 = { anbexp_hold_mood_up = yes }
+			if = { limit = { NOT = { has_country_modifier = anbexp_metal_peace } 2868 = { owned_by = ROOT anbexp_sund_seat = yes } }
+				2868 = { anbexp_hold_mood_down = yes }
+			}
+		}
+	}
+	modifier = { discipline = 0.025 }
+	chance = { factor = 2 modifier = { factor = 2 has_country_modifier = anbexp_sund_compact } }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_vote_sky = {
+	category = 2
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		has_parliament = yes
+		4020 = { owned_by = ROOT anbexp_sund_can_petition = yes }
+		mission_completed = anbexp_vaz_centre
+	}
+	on_issue_taken = { hidden_effect = {
+			if = { limit = { 4020 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+				4020 = { back_current_issue = yes }
+			}
+		} }
+	effect = {
+		if = { limit = { 4020 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+			4020 = { anbexp_hold_mood_up = yes }
+		}
+	}
+	modifier = { DA_fake_research_speed_gain_percentage = 0.05 innovativeness_gain = 0.10 }
+	chance = { factor = 2 modifier = { factor = 2 has_country_modifier = anbexp_sund_compact } }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_vote_tenth = {
+	category = 2
+	allow = { anbexp_vote_parties = yes NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } OR = { is_variable_equal = { which = anbexp_vote_judgement value = 7 } is_variable_equal = { which = anbexp_vote_judgement value = 8 } } }
+	on_issue_taken = {
+		hidden_effect = {
+			if = { limit = { anbexp_vote_parties = yes is_variable_equal = { which = anbexp_vote_judgement value = 7 } } set_variable = { which = anbexp_vote_judgement value = 8 } if = { limit = { 4236 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+					4236 = { back_current_issue = yes }
+				}
+			}
+		}
+	}
+	effect = {
+		custom_tooltip = anbexp_vote_bill_tt
+		if = { limit = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } is_variable_equal = { which = anbexp_vote_judgement value = 7 } } }
+			if = { limit = { anbexp_vote_parties = yes }
+				set_variable = { which = anbexp_vote_judgement value = 4 }
+				4236 = { add_province_modifier = { name = anbexp_vote_forges duration = 3650 } }
+				4236 = { anbexp_hold_mood_up = yes }
+				2868 = { anbexp_hold_mood_down = yes }
+				if = { limit = { has_estate = estate_nobles }
+					add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+				}
+				add_prestige = 5
+				country_event = { id = anbexp_tenth.2 }
+			}
+			else = {
+				set_variable = { which = anbexp_vote_judgement value = 7 }
+			}
+		}
+	}
+	chance = { factor = 100 }
+	ai_will_do = { factor = 0 }
+}
+

@@ -1,0 +1,1467 @@
+# Heirs 0.8.38. AKT retains every rail and dispatch control. Country scope.
+hf_track_1 = {
+    DA_RW_working_1 = yes controls = 2864 controls = 2935 controls = 2865 controls = 2866 controls = 2867 controls = 2871 controls = 4043 controls = 2872 controls = 2933
+}
+
+hf_visible_1 = {
+    always = yes
+}
+
+hf_track_2 = {
+    DA_RW_working_2 = yes controls = 2873 controls = 2874 controls = 2934 controls = 2875 controls = 2932 controls = 4104 controls = 2876 controls = 2988 controls = 2989 controls = 2990 controls = 2991 controls = 2986 controls = 4065
+}
+
+hf_visible_2 = {
+    always = yes
+}
+
+hf_track_3 = {
+    DA_RW_working_3 = yes controls = 2992 controls = 2993 controls = 2994 controls = 2996 controls = 2997 controls = 2998 controls = 2999 controls = 3000 controls = 3001 controls = 3002 controls = 3003 controls = 4120 controls = 4121
+}
+
+hf_visible_3 = {
+    always = yes
+}
+
+hf_track_4 = {
+    DA_RW_working_4 = yes controls = 2877 controls = 2937 controls = 2878 controls = 2879 controls = 4103
+}
+
+hf_visible_4 = {
+    always = yes
+}
+
+hf_track_5 = {
+    DA_RW_working_5 = yes controls = 2880 controls = 2881 controls = 2882 controls = 2883 controls = 4029 controls = 2884
+}
+
+hf_visible_5 = {
+    always = yes
+}
+
+hf_track_6 = {
+    DA_RW_working_6 = yes controls = 2980 controls = 2981 controls = 2984 controls = 2985 controls = 4036 controls = 4037 controls = 4038
+}
+
+hf_visible_6 = {
+    always = yes
+}
+
+hf_track_7 = {
+    DA_RW_working_7 = yes controls = 2944 controls = 2945 controls = 2946 controls = 2962 controls = 4240 controls = 2969 controls = 2968 controls = 2970 controls = 2979
+}
+
+hf_visible_7 = {
+    always = yes
+}
+
+hf_track_8 = {
+    DA_RW_working_8 = yes controls = 2987 controls = 2957 controls = 2956 controls = 2954 controls = 2955 controls = 2943
+}
+
+hf_visible_8 = {
+    always = yes
+}
+
+hf_track_9 = {
+    DA_RW_working_9 = yes controls = 2885 controls = 4028 controls = 2886 controls = 2887 controls = 2888 controls = 2889 controls = 2890 controls = 2891 controls = 4027 controls = 4082
+}
+
+hf_visible_9 = {
+    always = yes
+}
+
+hf_track_10 = {
+    DA_RW_working_10 = yes controls = 2892 controls = 2893 controls = 2894 controls = 2895 controls = 4231 controls = 4091 controls = 4111 controls = 4112 controls = 4113 controls = 4114 controls = 4090
+}
+
+hf_visible_10 = {
+    always = yes
+}
+
+hf_track_11 = {
+    DA_RW_working_11 = yes controls = 4242 controls = 4243 controls = 4244 controls = 4246 controls = 4245 controls = 4248 controls = 4249 controls = 4250 controls = 4251 controls = 4252 controls = 4253 controls = 4254
+}
+
+hf_visible_11 = {
+    always = yes
+}
+
+hf_track_12 = {
+    DA_RW_working_12 = yes controls = 4255 controls = 4256 controls = 4257 controls = 4258 controls = 4259 controls = 4260 controls = 4261 controls = 4262 controls = 4263 controls = 4264 controls = 4297 controls = 4298 controls = 4300
+}
+
+hf_visible_12 = {
+    always = yes
+}
+
+hf_track_13 = {
+    DA_RW_working_13 = yes controls = 4360 controls = 4301 controls = 4312 controls = 4302 controls = 4303 controls = 4304 controls = 4305 controls = 4306 controls = 4307 controls = 4308 controls = 4309 controls = 4310 controls = 4314 controls = 4315 controls = 4316 controls = 4317 controls = 4318 controls = 4319 controls = 4320 controls = 4356 controls = 4359
+}
+
+hf_visible_13 = {
+    always = yes
+}
+
+hf_track_14 = {
+    DA_RW_working_14 = yes controls = 4207 controls = 4206 controls = 4205 controls = 4204 controls = 4203 controls = 4201 controls = 4198 controls = 4209 controls = 4210 controls = 4211
+}
+
+hf_visible_14 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_14 = yes has_country_flag = DA_RW_laying_14 }
+}
+
+hf_track_15 = {
+    DA_RW_working_15 = yes controls = 4200 controls = 4191 controls = 4189 controls = 4184 controls = 4176 controls = 4174 controls = 4173
+}
+
+hf_visible_15 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_15 = yes has_country_flag = DA_RW_laying_15 }
+}
+
+hf_track_16 = {
+    DA_RW_working_16 = yes controls = 992 controls = 990 controls = 740 controls = 735 controls = 718 controls = 717
+}
+
+hf_visible_16 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_16 = yes has_country_flag = DA_RW_laying_16 }
+}
+
+hf_track_17 = {
+    DA_RW_working_17 = yes controls = 991 controls = 988 controls = 986 controls = 6280 controls = 6278 controls = 6272 controls = 979 controls = 977 controls = 975
+}
+
+hf_visible_17 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_17 = yes has_country_flag = DA_RW_laying_17 }
+}
+
+hf_track_18 = {
+    DA_RW_working_18 = yes controls = 5303 controls = 5005 controls = 5020
+}
+
+hf_visible_18 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_18 = yes has_country_flag = DA_RW_laying_18 }
+}
+
+hf_track_19 = {
+    DA_RW_working_19 = yes controls = 849 controls = 845 controls = 843 controls = 833 controls = 832
+}
+
+hf_visible_19 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_19 = yes has_country_flag = DA_RW_laying_19 }
+}
+
+hf_track_20 = {
+    DA_RW_working_20 = yes controls = 839 controls = 837 controls = 754 controls = 748 controls = 730 controls = 729
+}
+
+hf_visible_20 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_20 = yes has_country_flag = DA_RW_laying_20 }
+}
+
+hf_track_21 = {
+    DA_RW_working_21 = yes controls = 4097 controls = 896 controls = 897 controls = 882 controls = 880
+}
+
+hf_visible_21 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_21 = yes has_country_flag = DA_RW_laying_21 }
+}
+
+hf_track_22 = {
+    DA_RW_working_22 = yes controls = 511 controls = 509 controls = 450 controls = 3720 controls = 3714 controls = 442 controls = 431
+}
+
+hf_visible_22 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_22 = yes has_country_flag = DA_RW_laying_22 }
+}
+
+hf_track_23 = {
+    DA_RW_working_23 = yes controls = 3065 controls = 3038 controls = 3037 controls = 3033 controls = 3058 controls = 3025 controls = 3024
+}
+
+hf_visible_23 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_23 = yes has_country_flag = DA_RW_laying_23 }
+}
+
+hf_track_24 = {
+    DA_RW_working_24 = yes controls = 3023 controls = 7011 controls = 3055 controls = 7010 controls = 3019 controls = 3020
+}
+
+hf_visible_24 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_24 = yes has_country_flag = DA_RW_laying_24 }
+}
+
+hf_track_25 = {
+    DA_RW_working_25 = yes controls = 534 controls = 531 controls = 530 controls = 528 controls = 527 controls = 525 controls = 526
+}
+
+hf_visible_25 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_25 = yes has_country_flag = DA_RW_laying_25 }
+}
+
+hf_track_26 = {
+    DA_RW_working_26 = yes controls = 677 controls = 678 controls = 674 controls = 673 controls = 672 controls = 669 controls = 668 controls = 665
+}
+
+hf_visible_26 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_26 = yes has_country_flag = DA_RW_laying_26 }
+}
+
+hf_track_27 = {
+    DA_RW_working_27 = yes controls = 643 controls = 642 controls = 641 controls = 638 controls = 634 controls = 631
+}
+
+hf_visible_27 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_27 = yes has_country_flag = DA_RW_laying_27 }
+}
+
+hf_track_28 = {
+    DA_RW_working_28 = yes controls = 681 controls = 690 controls = 607 controls = 604 controls = 601
+}
+
+hf_visible_28 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_28 = yes has_country_flag = DA_RW_laying_28 }
+}
+
+hf_track_29 = {
+    DA_RW_working_29 = yes controls = 2915 controls = 2916 controls = 2901
+}
+
+hf_visible_29 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_29 = yes has_country_flag = DA_RW_laying_29 }
+}
+
+hf_track_30 = {
+    DA_RW_working_30 = yes controls = 4462 controls = 4463 controls = 4459 controls = 4460
+}
+
+hf_visible_30 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_30 = yes has_country_flag = DA_RW_laying_30 }
+}
+
+hf_track_31 = {
+    DA_RW_working_31 = yes controls = 4834 controls = 4832 controls = 5430
+}
+
+hf_visible_31 = {
+    OR = { DA_RW_tier_3 = yes DA_RW_laid_31 = yes has_country_flag = DA_RW_laying_31 }
+}
+
+hf_pass_4149 = {
+    owns = 4149 controls = 4149 4149 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4149 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } }
+}
+
+hf_water_4149 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } }
+}
+
+hf_iron_4149 = {
+    OR = { AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes } }
+}
+
+hf_express_4149 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes DA_RW_over_3 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4149 = yes h14_gate_4149 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_1 = yes } } } }
+}
+
+hf_pass_4128 = {
+    owns = 4128 controls = 4128 4128 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4128 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes
+}
+
+hf_water_4128 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4128 = yes h14_gate_4128 = yes } }
+}
+
+hf_iron_4128 = {
+    OR = { AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes } AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4128 = yes h14_gate_4128 = yes } }
+}
+
+hf_express_4128 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes DA_RW_over_3 = yes
+}
+
+hf_pass_4122 = {
+    owns = 4122 controls = 4122 4122 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4122 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes } }
+}
+
+hf_water_4122 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes } }
+}
+
+hf_iron_4122 = {
+    OR = { AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes } AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes } }
+}
+
+hf_express_4122 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes DA_RW_over_3 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_1 = yes } } } }
+}
+
+hf_pass_4313 = {
+    owns = 4313 controls = 4313 4313 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4313 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes } }
+}
+
+hf_water_4313 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes
+}
+
+hf_iron_4313 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes
+}
+
+hf_express_4313 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4313 = yes h14_gate_4313 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } }
+}
+
+hf_pass_526 = {
+    owns = 526 controls = 526 526 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_526 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes } }
+}
+
+hf_water_526 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes
+}
+
+hf_iron_526 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes
+}
+
+hf_express_526 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } AND = { DA_RW_over_25 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes hf_track_25 = yes hf_pass_526 = yes h14_gate_526 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } AND = { DA_RW_over_25 = yes } } } }
+}
+
+hf_pass_4097 = {
+    owns = 4097 controls = 4097 4097 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4097 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_pass_4097 = yes h14_gate_4097 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_pass_4097 = yes h14_gate_4097 = yes } }
+}
+
+hf_water_4097 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_4097 = yes h14_gate_4097 = yes
+}
+
+hf_iron_4097 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_pass_4097 = yes h14_gate_4097 = yes
+}
+
+hf_express_4097 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_pass_4097 = yes h14_gate_4097 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_pass_4097 = yes h14_gate_4097 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } } } }
+}
+
+hf_pass_2963 = {
+    owns = 2963 controls = 2963 2963 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2963 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_pass_2963 = yes h14_gate_2963 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_pass_2963 = yes h14_gate_2963 = yes } }
+}
+
+hf_water_2963 = {
+    hf_pass_2963 = yes
+}
+
+hf_iron_2963 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_pass_2963 = yes h14_gate_2963 = yes
+}
+
+hf_express_2963 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_pass_2963 = yes h14_gate_2963 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_pass_2963 = yes h14_gate_2963 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } } } }
+}
+
+hf_pass_2931 = {
+    owns = 2931 controls = 2931 2931 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2931 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes
+}
+
+hf_water_2931 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes
+}
+
+hf_iron_2931 = {
+    hf_pass_2931 = yes
+}
+
+hf_express_2931 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } }
+}
+
+hf_pass_4119 = {
+    owns = 4119 controls = 4119 4119 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4119 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes } }
+}
+
+hf_water_4119 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes } }
+}
+
+hf_iron_4119 = {
+    OR = { AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes } AND = { hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes } }
+}
+
+hf_express_4119 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes DA_RW_over_3 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_1 = yes } } } }
+}
+
+hf_pass_4147 = {
+    owns = 4147 controls = 4147 4147 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4147 = {
+    hf_pass_4147 = yes
+}
+
+hf_water_4147 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4147 = yes h14_gate_4147 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_track_3 = yes hf_pass_4147 = yes h14_gate_4147 = yes } }
+}
+
+hf_iron_4147 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4147 = yes h14_gate_4147 = yes
+}
+
+hf_express_4147 = {
+    hf_pass_4147 = yes always = no
+}
+
+hf_pass_2868 = {
+    owns = 2868 controls = 2868 2868 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2868 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes } }
+}
+
+hf_water_2868 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes
+}
+
+hf_iron_2868 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes
+}
+
+hf_express_2868 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_1 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_pass_2868 = yes h14_gate_2868 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } } } }
+}
+
+hf_pass_4236 = {
+    owns = 4236 controls = 4236 4236 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4236 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_pass_4236 = yes h14_gate_4236 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_pass_4236 = yes h14_gate_4236 = yes } }
+}
+
+hf_water_4236 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_4236 = yes h14_gate_4236 = yes
+}
+
+hf_iron_4236 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_pass_4236 = yes h14_gate_4236 = yes
+}
+
+hf_express_4236 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_pass_4236 = yes h14_gate_4236 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_pass_4236 = yes h14_gate_4236 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } } } }
+}
+
+hf_pass_4020 = {
+    owns = 4020 controls = 4020 4020 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4020 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes
+}
+
+hf_water_4020 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes } }
+}
+
+hf_iron_4020 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes
+}
+
+hf_express_4020 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes DA_RW_over_3 = yes
+}
+
+hf_pass_4056 = {
+    owns = 4056 controls = 4056 4056 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4056 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes } }
+}
+
+hf_water_4056 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes
+}
+
+hf_iron_4056 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes
+}
+
+hf_express_4056 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_pass_4056 = yes h14_gate_4056 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } } } }
+}
+
+hf_pass_4208 = {
+    owns = 4208 controls = 4208 4208 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4208 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes hf_track_14 = yes hf_pass_4208 = yes h14_gate_4208 = yes
+}
+
+hf_water_4208 = {
+    OR = { AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes hf_track_14 = yes hf_pass_4208 = yes h14_gate_4208 = yes } AND = { hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes hf_track_14 = yes hf_pass_4208 = yes h14_gate_4208 = yes } }
+}
+
+hf_iron_4208 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes hf_track_14 = yes hf_pass_4208 = yes h14_gate_4208 = yes
+}
+
+hf_express_4208 = {
+    hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4020 = yes h14_gate_4020 = yes hf_track_14 = yes hf_pass_4208 = yes h14_gate_4208 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_14 = yes } }
+}
+
+hf_pass_4039 = {
+    owns = 4039 controls = 4039 4039 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4039 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes } }
+}
+
+hf_water_4039 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes
+}
+
+hf_iron_4039 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes
+}
+
+hf_express_4039 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_pass_4039 = yes h14_gate_4039 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } } } }
+}
+
+hf_pass_2973 = {
+    owns = 2973 controls = 2973 2973 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2973 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes } }
+}
+
+hf_water_2973 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes
+}
+
+hf_iron_2973 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes
+}
+
+hf_express_2973 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_2973 = yes h14_gate_2973 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } } } }
+}
+
+hf_pass_4093 = {
+    owns = 4093 controls = 4093 4093 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4093 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes } }
+}
+
+hf_water_4093 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes
+}
+
+hf_iron_4093 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes
+}
+
+hf_express_4093 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4093 = yes h14_gate_4093 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } }
+}
+
+hf_pass_4217 = {
+    owns = 4217 controls = 4217 4217 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4217 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes } }
+}
+
+hf_water_4217 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes
+}
+
+hf_iron_4217 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes
+}
+
+hf_express_4217 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4217 = yes h14_gate_4217 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } }
+}
+
+hf_pass_4218 = {
+    owns = 4218 controls = 4218 4218 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4218 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes } }
+}
+
+hf_water_4218 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes
+}
+
+hf_iron_4218 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes
+}
+
+hf_express_4218 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_4218 = yes h14_gate_4218 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } } } }
+}
+
+hf_pass_4078 = {
+    owns = 4078 controls = 4078 4078 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4078 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes } }
+}
+
+hf_water_4078 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes
+}
+
+hf_iron_4078 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes
+}
+
+hf_express_4078 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4078 = yes h14_gate_4078 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } }
+}
+
+hf_pass_4247 = {
+    owns = 4247 controls = 4247 4247 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4247 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes } }
+}
+
+hf_water_4247 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes
+}
+
+hf_iron_4247 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes
+}
+
+hf_express_4247 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } } } }
+}
+
+hf_pass_4284 = {
+    owns = 4284 controls = 4284 4284 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4284 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes } }
+}
+
+hf_water_4284 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes
+}
+
+hf_iron_4284 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes
+}
+
+hf_express_4284 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4284 = yes h14_gate_4284 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } } } }
+}
+
+hf_pass_4350 = {
+    owns = 4350 controls = 4350 4350 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4350 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes } }
+}
+
+hf_water_4350 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes
+}
+
+hf_iron_4350 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes
+}
+
+hf_express_4350 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4350 = yes h14_gate_4350 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } }
+}
+
+hf_pass_4311 = {
+    owns = 4311 controls = 4311 4311 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4311 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes } }
+}
+
+hf_water_4311 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes
+}
+
+hf_iron_4311 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes
+}
+
+hf_express_4311 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } }
+}
+
+hf_pass_4265 = {
+    owns = 4265 controls = 4265 4265 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4265 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes } }
+}
+
+hf_water_4265 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes
+}
+
+hf_iron_4265 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes
+}
+
+hf_express_4265 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_pass_4265 = yes h14_gate_4265 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } } } }
+}
+
+hf_pass_4266 = {
+    owns = 4266 controls = 4266 4266 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4266 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes } }
+}
+
+hf_water_4266 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes
+}
+
+hf_iron_4266 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes
+}
+
+hf_express_4266 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_pass_4266 = yes h14_gate_4266 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } } } }
+}
+
+hf_pass_4323 = {
+    owns = 4323 controls = 4323 4323 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4323 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes } }
+}
+
+hf_water_4323 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes
+}
+
+hf_iron_4323 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes
+}
+
+hf_express_4323 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_track_11 = yes hf_pass_4247 = yes h14_gate_4247 = yes hf_track_12 = yes hf_track_13 = yes hf_pass_4311 = yes h14_gate_4311 = yes hf_pass_4323 = yes h14_gate_4323 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } AND = { DA_RW_over_11 = yes } AND = { DA_RW_over_12 = yes } AND = { DA_RW_over_13 = yes } } } }
+}
+
+hf_pass_2863 = {
+    owns = 2863 controls = 2863 2863 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2863 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes } }
+}
+
+hf_water_2863 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes
+}
+
+hf_iron_2863 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes
+}
+
+hf_express_2863 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_1 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_pass_2863 = yes h14_gate_2863 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } } } }
+}
+
+hf_pass_4100 = {
+    owns = 4100 controls = 4100 4100 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4100 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes } }
+}
+
+hf_water_4100 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes
+}
+
+hf_iron_4100 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes
+}
+
+hf_express_4100 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_pass_4100 = yes h14_gate_4100 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } } } }
+}
+
+hf_pass_2942 = {
+    owns = 2942 controls = 2942 2942 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2942 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes } }
+}
+
+hf_water_2942 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes
+}
+
+hf_iron_2942 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes
+}
+
+hf_express_2942 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_2942 = yes h14_gate_2942 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } }
+}
+
+hf_pass_4238 = {
+    owns = 4238 controls = 4238 4238 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4238 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes } }
+}
+
+hf_water_4238 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes
+}
+
+hf_iron_4238 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes
+}
+
+hf_express_4238 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_6 = yes hf_track_7 = yes hf_track_8 = yes hf_pass_4238 = yes h14_gate_4238 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_6 = yes } AND = { DA_RW_over_7 = yes } AND = { DA_RW_over_8 = yes } } } }
+}
+
+hf_pass_4124 = {
+    owns = 4124 controls = 4124 4124 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_4124 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes } }
+}
+
+hf_water_4124 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes
+}
+
+hf_iron_4124 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes
+}
+
+hf_express_4124 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_pass_4124 = yes h14_gate_4124 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } } } }
+}
+
+hf_pass_2914 = {
+    owns = 2914 controls = 2914 2914 = { hw_sound = yes has_siege = no }
+}
+
+hf_grain_2914 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes } }
+}
+
+hf_water_2914 = {
+    hf_pass_2963 = yes h14_gate_2963 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes
+}
+
+hf_iron_2914 = {
+    hf_pass_2931 = yes h14_gate_2931 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes
+}
+
+hf_express_2914 = {
+    OR = { AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_track_2 = yes hf_pass_2931 = yes h14_gate_2931 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } } } AND = { hf_pass_4147 = yes h14_gate_4147 = yes hf_track_3 = yes hf_pass_4128 = yes h14_gate_4128 = yes hf_pass_4119 = yes h14_gate_4119 = yes hf_pass_4122 = yes h14_gate_4122 = yes hf_track_1 = yes hf_track_2 = yes hf_track_4 = yes hf_track_5 = yes hf_track_9 = yes hf_track_10 = yes hf_pass_2914 = yes h14_gate_2914 = yes OR = { AND = { DA_RW_over_3 = yes } AND = { DA_RW_over_1 = yes } AND = { DA_RW_over_2 = yes } AND = { DA_RW_over_4 = yes } AND = { DA_RW_over_5 = yes } AND = { DA_RW_over_9 = yes } AND = { DA_RW_over_10 = yes } } } }
+}
+
+hf_slot0 = {
+    is_variable_equal = { which = hf_depot value = 4147 } h16_source = yes
+}
+
+hf_slot1 = {
+    check_variable = { which = h16_count value = 1 } OR = { AND = { is_variable_equal = { which = hf_depot value = 4119 } is_variable_equal = { which = h16_slot1 value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } is_variable_equal = { which = h16_slot1 value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } is_variable_equal = { which = h16_slot1 value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } is_variable_equal = { which = h16_slot1 value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } is_variable_equal = { which = h16_slot1 value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } is_variable_equal = { which = h16_slot1 value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } is_variable_equal = { which = h16_slot1 value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } is_variable_equal = { which = h16_slot1 value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4149 } is_variable_equal = { which = h16_slot1 value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } is_variable_equal = { which = h16_slot1 value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } is_variable_equal = { which = h16_slot1 value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } is_variable_equal = { which = h16_slot1 value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } is_variable_equal = { which = h16_slot1 value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } is_variable_equal = { which = h16_slot1 value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } is_variable_equal = { which = h16_slot1 value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } is_variable_equal = { which = h16_slot1 value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } is_variable_equal = { which = h16_slot1 value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } is_variable_equal = { which = h16_slot1 value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } is_variable_equal = { which = h16_slot1 value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } is_variable_equal = { which = h16_slot1 value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } is_variable_equal = { which = h16_slot1 value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } is_variable_equal = { which = h16_slot1 value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } is_variable_equal = { which = h16_slot1 value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } is_variable_equal = { which = h16_slot1 value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } is_variable_equal = { which = h16_slot1 value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } is_variable_equal = { which = h16_slot1 value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } is_variable_equal = { which = h16_slot1 value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } is_variable_equal = { which = h16_slot1 value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } is_variable_equal = { which = h16_slot1 value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } is_variable_equal = { which = h16_slot1 value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } is_variable_equal = { which = h16_slot1 value = 2914 } } }
+}
+
+hf_slot2 = {
+    check_variable = { which = h16_count value = 2 } OR = { AND = { is_variable_equal = { which = hf_depot value = 4119 } is_variable_equal = { which = h16_slot2 value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } is_variable_equal = { which = h16_slot2 value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } is_variable_equal = { which = h16_slot2 value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } is_variable_equal = { which = h16_slot2 value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } is_variable_equal = { which = h16_slot2 value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } is_variable_equal = { which = h16_slot2 value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } is_variable_equal = { which = h16_slot2 value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } is_variable_equal = { which = h16_slot2 value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4149 } is_variable_equal = { which = h16_slot2 value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } is_variable_equal = { which = h16_slot2 value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } is_variable_equal = { which = h16_slot2 value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } is_variable_equal = { which = h16_slot2 value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } is_variable_equal = { which = h16_slot2 value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } is_variable_equal = { which = h16_slot2 value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } is_variable_equal = { which = h16_slot2 value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } is_variable_equal = { which = h16_slot2 value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } is_variable_equal = { which = h16_slot2 value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } is_variable_equal = { which = h16_slot2 value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } is_variable_equal = { which = h16_slot2 value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } is_variable_equal = { which = h16_slot2 value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } is_variable_equal = { which = h16_slot2 value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } is_variable_equal = { which = h16_slot2 value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } is_variable_equal = { which = h16_slot2 value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } is_variable_equal = { which = h16_slot2 value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } is_variable_equal = { which = h16_slot2 value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } is_variable_equal = { which = h16_slot2 value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } is_variable_equal = { which = h16_slot2 value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } is_variable_equal = { which = h16_slot2 value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } is_variable_equal = { which = h16_slot2 value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } is_variable_equal = { which = h16_slot2 value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } is_variable_equal = { which = h16_slot2 value = 2914 } } }
+}
+
+hf_slot3 = {
+    check_variable = { which = h16_count value = 3 } OR = { AND = { is_variable_equal = { which = hf_depot value = 4119 } is_variable_equal = { which = h16_slot3 value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } is_variable_equal = { which = h16_slot3 value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } is_variable_equal = { which = h16_slot3 value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } is_variable_equal = { which = h16_slot3 value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } is_variable_equal = { which = h16_slot3 value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } is_variable_equal = { which = h16_slot3 value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } is_variable_equal = { which = h16_slot3 value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } is_variable_equal = { which = h16_slot3 value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4149 } is_variable_equal = { which = h16_slot3 value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } is_variable_equal = { which = h16_slot3 value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } is_variable_equal = { which = h16_slot3 value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } is_variable_equal = { which = h16_slot3 value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } is_variable_equal = { which = h16_slot3 value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } is_variable_equal = { which = h16_slot3 value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } is_variable_equal = { which = h16_slot3 value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } is_variable_equal = { which = h16_slot3 value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } is_variable_equal = { which = h16_slot3 value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } is_variable_equal = { which = h16_slot3 value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } is_variable_equal = { which = h16_slot3 value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } is_variable_equal = { which = h16_slot3 value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } is_variable_equal = { which = h16_slot3 value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } is_variable_equal = { which = h16_slot3 value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } is_variable_equal = { which = h16_slot3 value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } is_variable_equal = { which = h16_slot3 value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } is_variable_equal = { which = h16_slot3 value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } is_variable_equal = { which = h16_slot3 value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } is_variable_equal = { which = h16_slot3 value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } is_variable_equal = { which = h16_slot3 value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } is_variable_equal = { which = h16_slot3 value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } is_variable_equal = { which = h16_slot3 value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } is_variable_equal = { which = h16_slot3 value = 2914 } } }
+}
+
+hf_slot4 = {
+    check_variable = { which = h16_count value = 4 } OR = { AND = { is_variable_equal = { which = hf_depot value = 4119 } is_variable_equal = { which = h16_slot4 value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } is_variable_equal = { which = h16_slot4 value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } is_variable_equal = { which = h16_slot4 value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } is_variable_equal = { which = h16_slot4 value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } is_variable_equal = { which = h16_slot4 value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } is_variable_equal = { which = h16_slot4 value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } is_variable_equal = { which = h16_slot4 value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } is_variable_equal = { which = h16_slot4 value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4149 } is_variable_equal = { which = h16_slot4 value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } is_variable_equal = { which = h16_slot4 value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } is_variable_equal = { which = h16_slot4 value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } is_variable_equal = { which = h16_slot4 value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } is_variable_equal = { which = h16_slot4 value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } is_variable_equal = { which = h16_slot4 value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } is_variable_equal = { which = h16_slot4 value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } is_variable_equal = { which = h16_slot4 value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } is_variable_equal = { which = h16_slot4 value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } is_variable_equal = { which = h16_slot4 value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } is_variable_equal = { which = h16_slot4 value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } is_variable_equal = { which = h16_slot4 value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } is_variable_equal = { which = h16_slot4 value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } is_variable_equal = { which = h16_slot4 value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } is_variable_equal = { which = h16_slot4 value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } is_variable_equal = { which = h16_slot4 value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } is_variable_equal = { which = h16_slot4 value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } is_variable_equal = { which = h16_slot4 value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } is_variable_equal = { which = h16_slot4 value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } is_variable_equal = { which = h16_slot4 value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } is_variable_equal = { which = h16_slot4 value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } is_variable_equal = { which = h16_slot4 value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } is_variable_equal = { which = h16_slot4 value = 2914 } } }
+}
+
+hf_slot5 = {
+    check_variable = { which = h16_count value = 5 } OR = { AND = { is_variable_equal = { which = hf_depot value = 4119 } is_variable_equal = { which = h16_slot5 value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } is_variable_equal = { which = h16_slot5 value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } is_variable_equal = { which = h16_slot5 value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } is_variable_equal = { which = h16_slot5 value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } is_variable_equal = { which = h16_slot5 value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } is_variable_equal = { which = h16_slot5 value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } is_variable_equal = { which = h16_slot5 value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } is_variable_equal = { which = h16_slot5 value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4149 } is_variable_equal = { which = h16_slot5 value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } is_variable_equal = { which = h16_slot5 value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } is_variable_equal = { which = h16_slot5 value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } is_variable_equal = { which = h16_slot5 value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } is_variable_equal = { which = h16_slot5 value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } is_variable_equal = { which = h16_slot5 value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } is_variable_equal = { which = h16_slot5 value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } is_variable_equal = { which = h16_slot5 value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } is_variable_equal = { which = h16_slot5 value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } is_variable_equal = { which = h16_slot5 value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } is_variable_equal = { which = h16_slot5 value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } is_variable_equal = { which = h16_slot5 value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } is_variable_equal = { which = h16_slot5 value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } is_variable_equal = { which = h16_slot5 value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } is_variable_equal = { which = h16_slot5 value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } is_variable_equal = { which = h16_slot5 value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } is_variable_equal = { which = h16_slot5 value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } is_variable_equal = { which = h16_slot5 value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } is_variable_equal = { which = h16_slot5 value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } is_variable_equal = { which = h16_slot5 value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } is_variable_equal = { which = h16_slot5 value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } is_variable_equal = { which = h16_slot5 value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } is_variable_equal = { which = h16_slot5 value = 2914 } } }
+}
+
+hf_local_grain = {
+    is_variable_equal = { which = hf_depot value = 4039 } mission_completed = h20_flame h20_flame_safe = yes h20_safe = yes OR = { AND = { hf_slot1 = yes NOT = { AND = { check_variable = { which = h16_food1 value = 4 } } } } AND = { hf_slot2 = yes NOT = { AND = { check_variable = { which = h16_food2 value = 4 } } } } AND = { hf_slot3 = yes NOT = { AND = { check_variable = { which = h16_food3 value = 4 } } } } AND = { hf_slot4 = yes NOT = { AND = { check_variable = { which = h16_food4 value = 4 } } } } AND = { hf_slot5 = yes NOT = { AND = { check_variable = { which = h16_food5 value = 4 } } } } }
+}
+
+hf_stocked = {
+    OR = { AND = { hf_slot0 = yes } AND = { hf_slot1 = yes } AND = { hf_slot2 = yes } AND = { hf_slot3 = yes } AND = { hf_slot4 = yes } AND = { hf_slot5 = yes } }
+}
+
+hf_known = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } owns = 4149 } AND = { is_variable_equal = { which = hf_depot value = 4128 } owns = 4128 } AND = { is_variable_equal = { which = hf_depot value = 4122 } owns = 4122 } AND = { is_variable_equal = { which = hf_depot value = 4313 } owns = 4313 } AND = { is_variable_equal = { which = hf_depot value = 526 } owns = 526 } AND = { is_variable_equal = { which = hf_depot value = 4097 } owns = 4097 } AND = { is_variable_equal = { which = hf_depot value = 2963 } owns = 2963 } AND = { is_variable_equal = { which = hf_depot value = 2931 } owns = 2931 } AND = { is_variable_equal = { which = hf_depot value = 4119 } owns = 4119 } AND = { is_variable_equal = { which = hf_depot value = 4147 } owns = 4147 } AND = { is_variable_equal = { which = hf_depot value = 2868 } owns = 2868 } AND = { is_variable_equal = { which = hf_depot value = 4236 } owns = 4236 } AND = { is_variable_equal = { which = hf_depot value = 4020 } owns = 4020 } AND = { is_variable_equal = { which = hf_depot value = 4056 } owns = 4056 } AND = { is_variable_equal = { which = hf_depot value = 4208 } owns = 4208 } AND = { is_variable_equal = { which = hf_depot value = 4039 } owns = 4039 } AND = { is_variable_equal = { which = hf_depot value = 2973 } owns = 2973 } AND = { is_variable_equal = { which = hf_depot value = 4093 } owns = 4093 } AND = { is_variable_equal = { which = hf_depot value = 4217 } owns = 4217 } AND = { is_variable_equal = { which = hf_depot value = 4218 } owns = 4218 } AND = { is_variable_equal = { which = hf_depot value = 4078 } owns = 4078 } AND = { is_variable_equal = { which = hf_depot value = 4247 } owns = 4247 } AND = { is_variable_equal = { which = hf_depot value = 4284 } owns = 4284 } AND = { is_variable_equal = { which = hf_depot value = 4350 } owns = 4350 } AND = { is_variable_equal = { which = hf_depot value = 4311 } owns = 4311 } AND = { is_variable_equal = { which = hf_depot value = 4265 } owns = 4265 } AND = { is_variable_equal = { which = hf_depot value = 4266 } owns = 4266 } AND = { is_variable_equal = { which = hf_depot value = 4323 } owns = 4323 } AND = { is_variable_equal = { which = hf_depot value = 2863 } owns = 2863 } AND = { is_variable_equal = { which = hf_depot value = 4100 } owns = 4100 } AND = { is_variable_equal = { which = hf_depot value = 2942 } owns = 2942 } AND = { is_variable_equal = { which = hf_depot value = 4238 } owns = 4238 } AND = { is_variable_equal = { which = hf_depot value = 4124 } owns = 4124 } AND = { is_variable_equal = { which = hf_depot value = 2914 } owns = 2914 } }
+}
+
+hf_pick = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 hf_visible_1 = yes } AND = { has_country_flag = DA_RW_sel_2 hf_visible_2 = yes } AND = { has_country_flag = DA_RW_sel_3 hf_visible_3 = yes } AND = { has_country_flag = DA_RW_sel_4 hf_visible_4 = yes } AND = { has_country_flag = DA_RW_sel_5 hf_visible_5 = yes } AND = { has_country_flag = DA_RW_sel_6 hf_visible_6 = yes } AND = { has_country_flag = DA_RW_sel_7 hf_visible_7 = yes } AND = { has_country_flag = DA_RW_sel_8 hf_visible_8 = yes } AND = { has_country_flag = DA_RW_sel_9 hf_visible_9 = yes } AND = { has_country_flag = DA_RW_sel_10 hf_visible_10 = yes } AND = { has_country_flag = DA_RW_sel_11 hf_visible_11 = yes } AND = { has_country_flag = DA_RW_sel_12 hf_visible_12 = yes } AND = { has_country_flag = DA_RW_sel_13 hf_visible_13 = yes } AND = { has_country_flag = DA_RW_sel_14 hf_visible_14 = yes } AND = { has_country_flag = DA_RW_sel_15 hf_visible_15 = yes } AND = { has_country_flag = DA_RW_sel_16 hf_visible_16 = yes } AND = { has_country_flag = DA_RW_sel_17 hf_visible_17 = yes } AND = { has_country_flag = DA_RW_sel_18 hf_visible_18 = yes } AND = { has_country_flag = DA_RW_sel_19 hf_visible_19 = yes } AND = { has_country_flag = DA_RW_sel_20 hf_visible_20 = yes } AND = { has_country_flag = DA_RW_sel_21 hf_visible_21 = yes } AND = { has_country_flag = DA_RW_sel_22 hf_visible_22 = yes } AND = { has_country_flag = DA_RW_sel_23 hf_visible_23 = yes } AND = { has_country_flag = DA_RW_sel_24 hf_visible_24 = yes } AND = { has_country_flag = DA_RW_sel_25 hf_visible_25 = yes } AND = { has_country_flag = DA_RW_sel_26 hf_visible_26 = yes } AND = { has_country_flag = DA_RW_sel_27 hf_visible_27 = yes } AND = { has_country_flag = DA_RW_sel_28 hf_visible_28 = yes } AND = { has_country_flag = DA_RW_sel_29 hf_visible_29 = yes } AND = { has_country_flag = DA_RW_sel_30 hf_visible_30 = yes } AND = { has_country_flag = DA_RW_sel_31 hf_visible_31 = yes } }
+}
+
+hf_access = {
+    heirs_vault_realm = yes DA_RW_tier_1 = yes
+}
+
+hf_here = {
+    DA_has_Racial_Interface_on_Dwarven_wonders_open = yes has_country_flag = DA_show_wonder_Railway_HQ hf_access = yes
+}
+
+hf_focus_line = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 hf_track_1 = yes } AND = { has_country_flag = DA_RW_sel_2 hf_track_2 = yes } AND = { has_country_flag = DA_RW_sel_3 hf_track_3 = yes } AND = { has_country_flag = DA_RW_sel_4 hf_track_4 = yes } AND = { has_country_flag = DA_RW_sel_5 hf_track_5 = yes } AND = { has_country_flag = DA_RW_sel_6 hf_track_6 = yes } AND = { has_country_flag = DA_RW_sel_7 hf_track_7 = yes } AND = { has_country_flag = DA_RW_sel_8 hf_track_8 = yes } AND = { has_country_flag = DA_RW_sel_9 hf_track_9 = yes } AND = { has_country_flag = DA_RW_sel_10 hf_track_10 = yes } AND = { has_country_flag = DA_RW_sel_11 hf_track_11 = yes } AND = { has_country_flag = DA_RW_sel_12 hf_track_12 = yes } AND = { has_country_flag = DA_RW_sel_13 hf_track_13 = yes } AND = { has_country_flag = DA_RW_sel_14 hf_track_14 = yes } AND = { has_country_flag = DA_RW_sel_15 hf_track_15 = yes } AND = { has_country_flag = DA_RW_sel_16 hf_track_16 = yes } AND = { has_country_flag = DA_RW_sel_17 hf_track_17 = yes } AND = { has_country_flag = DA_RW_sel_18 hf_track_18 = yes } AND = { has_country_flag = DA_RW_sel_19 hf_track_19 = yes } AND = { has_country_flag = DA_RW_sel_20 hf_track_20 = yes } AND = { has_country_flag = DA_RW_sel_21 hf_track_21 = yes } AND = { has_country_flag = DA_RW_sel_22 hf_track_22 = yes } AND = { has_country_flag = DA_RW_sel_23 hf_track_23 = yes } AND = { has_country_flag = DA_RW_sel_24 hf_track_24 = yes } AND = { has_country_flag = DA_RW_sel_25 hf_track_25 = yes } AND = { has_country_flag = DA_RW_sel_26 hf_track_26 = yes } AND = { has_country_flag = DA_RW_sel_27 hf_track_27 = yes } AND = { has_country_flag = DA_RW_sel_28 hf_track_28 = yes } AND = { has_country_flag = DA_RW_sel_29 hf_track_29 = yes } AND = { has_country_flag = DA_RW_sel_30 hf_track_30 = yes } AND = { has_country_flag = DA_RW_sel_31 hf_track_31 = yes } }
+}
+
+hf_to_grain = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } hf_grain_4149 = yes } AND = { is_variable_equal = { which = hf_depot value = 4128 } hf_grain_4128 = yes } AND = { is_variable_equal = { which = hf_depot value = 4122 } hf_grain_4122 = yes } AND = { is_variable_equal = { which = hf_depot value = 4313 } hf_grain_4313 = yes } AND = { is_variable_equal = { which = hf_depot value = 526 } hf_grain_526 = yes } AND = { is_variable_equal = { which = hf_depot value = 4097 } hf_grain_4097 = yes } AND = { is_variable_equal = { which = hf_depot value = 2963 } hf_grain_2963 = yes } AND = { is_variable_equal = { which = hf_depot value = 2931 } hf_grain_2931 = yes } AND = { is_variable_equal = { which = hf_depot value = 4119 } hf_grain_4119 = yes } AND = { is_variable_equal = { which = hf_depot value = 4147 } hf_grain_4147 = yes } AND = { is_variable_equal = { which = hf_depot value = 2868 } hf_grain_2868 = yes } AND = { is_variable_equal = { which = hf_depot value = 4236 } hf_grain_4236 = yes } AND = { is_variable_equal = { which = hf_depot value = 4020 } hf_grain_4020 = yes } AND = { is_variable_equal = { which = hf_depot value = 4056 } hf_grain_4056 = yes } AND = { is_variable_equal = { which = hf_depot value = 4208 } hf_grain_4208 = yes } AND = { is_variable_equal = { which = hf_depot value = 4039 } hf_grain_4039 = yes } AND = { is_variable_equal = { which = hf_depot value = 2973 } hf_grain_2973 = yes } AND = { is_variable_equal = { which = hf_depot value = 4093 } hf_grain_4093 = yes } AND = { is_variable_equal = { which = hf_depot value = 4217 } hf_grain_4217 = yes } AND = { is_variable_equal = { which = hf_depot value = 4218 } hf_grain_4218 = yes } AND = { is_variable_equal = { which = hf_depot value = 4078 } hf_grain_4078 = yes } AND = { is_variable_equal = { which = hf_depot value = 4247 } hf_grain_4247 = yes } AND = { is_variable_equal = { which = hf_depot value = 4284 } hf_grain_4284 = yes } AND = { is_variable_equal = { which = hf_depot value = 4350 } hf_grain_4350 = yes } AND = { is_variable_equal = { which = hf_depot value = 4311 } hf_grain_4311 = yes } AND = { is_variable_equal = { which = hf_depot value = 4265 } hf_grain_4265 = yes } AND = { is_variable_equal = { which = hf_depot value = 4266 } hf_grain_4266 = yes } AND = { is_variable_equal = { which = hf_depot value = 4323 } hf_grain_4323 = yes } AND = { is_variable_equal = { which = hf_depot value = 2863 } hf_grain_2863 = yes } AND = { is_variable_equal = { which = hf_depot value = 4100 } hf_grain_4100 = yes } AND = { is_variable_equal = { which = hf_depot value = 2942 } hf_grain_2942 = yes } AND = { is_variable_equal = { which = hf_depot value = 4238 } hf_grain_4238 = yes } AND = { is_variable_equal = { which = hf_depot value = 4124 } hf_grain_4124 = yes } AND = { is_variable_equal = { which = hf_depot value = 2914 } hf_grain_2914 = yes } }
+}
+
+hf_via_grain_1 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_2 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_3 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_4 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_5 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_6 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_grain_7 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_grain_8 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_grain_9 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_10 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_grain_11 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_grain_12 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_grain_13 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_grain_14 = {
+    is_variable_equal = { which = hf_depot value = 4208 }
+}
+
+hf_via_grain_15 = {
+    always = no
+}
+
+hf_via_grain_16 = {
+    always = no
+}
+
+hf_via_grain_17 = {
+    always = no
+}
+
+hf_via_grain_18 = {
+    always = no
+}
+
+hf_via_grain_19 = {
+    always = no
+}
+
+hf_via_grain_20 = {
+    always = no
+}
+
+hf_via_grain_21 = {
+    always = no
+}
+
+hf_via_grain_22 = {
+    always = no
+}
+
+hf_via_grain_23 = {
+    always = no
+}
+
+hf_via_grain_24 = {
+    always = no
+}
+
+hf_via_grain_25 = {
+    is_variable_equal = { which = hf_depot value = 526 }
+}
+
+hf_via_grain_26 = {
+    always = no
+}
+
+hf_via_grain_27 = {
+    always = no
+}
+
+hf_via_grain_28 = {
+    always = no
+}
+
+hf_via_grain_29 = {
+    always = no
+}
+
+hf_via_grain_30 = {
+    always = no
+}
+
+hf_via_grain_31 = {
+    always = no
+}
+
+hf_via_grain = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 hf_via_grain_1 = yes } AND = { has_country_flag = DA_RW_sel_2 hf_via_grain_2 = yes } AND = { has_country_flag = DA_RW_sel_3 hf_via_grain_3 = yes } AND = { has_country_flag = DA_RW_sel_4 hf_via_grain_4 = yes } AND = { has_country_flag = DA_RW_sel_5 hf_via_grain_5 = yes } AND = { has_country_flag = DA_RW_sel_6 hf_via_grain_6 = yes } AND = { has_country_flag = DA_RW_sel_7 hf_via_grain_7 = yes } AND = { has_country_flag = DA_RW_sel_8 hf_via_grain_8 = yes } AND = { has_country_flag = DA_RW_sel_9 hf_via_grain_9 = yes } AND = { has_country_flag = DA_RW_sel_10 hf_via_grain_10 = yes } AND = { has_country_flag = DA_RW_sel_11 hf_via_grain_11 = yes } AND = { has_country_flag = DA_RW_sel_12 hf_via_grain_12 = yes } AND = { has_country_flag = DA_RW_sel_13 hf_via_grain_13 = yes } AND = { has_country_flag = DA_RW_sel_14 hf_via_grain_14 = yes } AND = { has_country_flag = DA_RW_sel_15 hf_via_grain_15 = yes } AND = { has_country_flag = DA_RW_sel_16 hf_via_grain_16 = yes } AND = { has_country_flag = DA_RW_sel_17 hf_via_grain_17 = yes } AND = { has_country_flag = DA_RW_sel_18 hf_via_grain_18 = yes } AND = { has_country_flag = DA_RW_sel_19 hf_via_grain_19 = yes } AND = { has_country_flag = DA_RW_sel_20 hf_via_grain_20 = yes } AND = { has_country_flag = DA_RW_sel_21 hf_via_grain_21 = yes } AND = { has_country_flag = DA_RW_sel_22 hf_via_grain_22 = yes } AND = { has_country_flag = DA_RW_sel_23 hf_via_grain_23 = yes } AND = { has_country_flag = DA_RW_sel_24 hf_via_grain_24 = yes } AND = { has_country_flag = DA_RW_sel_25 hf_via_grain_25 = yes } AND = { has_country_flag = DA_RW_sel_26 hf_via_grain_26 = yes } AND = { has_country_flag = DA_RW_sel_27 hf_via_grain_27 = yes } AND = { has_country_flag = DA_RW_sel_28 hf_via_grain_28 = yes } AND = { has_country_flag = DA_RW_sel_29 hf_via_grain_29 = yes } AND = { has_country_flag = DA_RW_sel_30 hf_via_grain_30 = yes } AND = { has_country_flag = DA_RW_sel_31 hf_via_grain_31 = yes } }
+}
+
+hf_to_water = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } hf_water_4149 = yes } AND = { is_variable_equal = { which = hf_depot value = 4128 } hf_water_4128 = yes } AND = { is_variable_equal = { which = hf_depot value = 4122 } hf_water_4122 = yes } AND = { is_variable_equal = { which = hf_depot value = 4313 } hf_water_4313 = yes } AND = { is_variable_equal = { which = hf_depot value = 526 } hf_water_526 = yes } AND = { is_variable_equal = { which = hf_depot value = 4097 } hf_water_4097 = yes } AND = { is_variable_equal = { which = hf_depot value = 2963 } hf_water_2963 = yes } AND = { is_variable_equal = { which = hf_depot value = 2931 } hf_water_2931 = yes } AND = { is_variable_equal = { which = hf_depot value = 4119 } hf_water_4119 = yes } AND = { is_variable_equal = { which = hf_depot value = 4147 } hf_water_4147 = yes } AND = { is_variable_equal = { which = hf_depot value = 2868 } hf_water_2868 = yes } AND = { is_variable_equal = { which = hf_depot value = 4236 } hf_water_4236 = yes } AND = { is_variable_equal = { which = hf_depot value = 4020 } hf_water_4020 = yes } AND = { is_variable_equal = { which = hf_depot value = 4056 } hf_water_4056 = yes } AND = { is_variable_equal = { which = hf_depot value = 4208 } hf_water_4208 = yes } AND = { is_variable_equal = { which = hf_depot value = 4039 } hf_water_4039 = yes } AND = { is_variable_equal = { which = hf_depot value = 2973 } hf_water_2973 = yes } AND = { is_variable_equal = { which = hf_depot value = 4093 } hf_water_4093 = yes } AND = { is_variable_equal = { which = hf_depot value = 4217 } hf_water_4217 = yes } AND = { is_variable_equal = { which = hf_depot value = 4218 } hf_water_4218 = yes } AND = { is_variable_equal = { which = hf_depot value = 4078 } hf_water_4078 = yes } AND = { is_variable_equal = { which = hf_depot value = 4247 } hf_water_4247 = yes } AND = { is_variable_equal = { which = hf_depot value = 4284 } hf_water_4284 = yes } AND = { is_variable_equal = { which = hf_depot value = 4350 } hf_water_4350 = yes } AND = { is_variable_equal = { which = hf_depot value = 4311 } hf_water_4311 = yes } AND = { is_variable_equal = { which = hf_depot value = 4265 } hf_water_4265 = yes } AND = { is_variable_equal = { which = hf_depot value = 4266 } hf_water_4266 = yes } AND = { is_variable_equal = { which = hf_depot value = 4323 } hf_water_4323 = yes } AND = { is_variable_equal = { which = hf_depot value = 2863 } hf_water_2863 = yes } AND = { is_variable_equal = { which = hf_depot value = 4100 } hf_water_4100 = yes } AND = { is_variable_equal = { which = hf_depot value = 2942 } hf_water_2942 = yes } AND = { is_variable_equal = { which = hf_depot value = 4238 } hf_water_4238 = yes } AND = { is_variable_equal = { which = hf_depot value = 4124 } hf_water_4124 = yes } AND = { is_variable_equal = { which = hf_depot value = 2914 } hf_water_2914 = yes } }
+}
+
+hf_via_water_1 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } }
+}
+
+hf_via_water_2 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } }
+}
+
+hf_via_water_3 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } }
+}
+
+hf_via_water_4 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_water_5 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2931 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_water_6 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_water_7 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_water_8 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_water_9 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_water_10 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_water_11 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_water_12 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_water_13 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_water_14 = {
+    is_variable_equal = { which = hf_depot value = 4208 }
+}
+
+hf_via_water_15 = {
+    always = no
+}
+
+hf_via_water_16 = {
+    always = no
+}
+
+hf_via_water_17 = {
+    always = no
+}
+
+hf_via_water_18 = {
+    always = no
+}
+
+hf_via_water_19 = {
+    always = no
+}
+
+hf_via_water_20 = {
+    always = no
+}
+
+hf_via_water_21 = {
+    always = no
+}
+
+hf_via_water_22 = {
+    always = no
+}
+
+hf_via_water_23 = {
+    always = no
+}
+
+hf_via_water_24 = {
+    always = no
+}
+
+hf_via_water_25 = {
+    is_variable_equal = { which = hf_depot value = 526 }
+}
+
+hf_via_water_26 = {
+    always = no
+}
+
+hf_via_water_27 = {
+    always = no
+}
+
+hf_via_water_28 = {
+    always = no
+}
+
+hf_via_water_29 = {
+    always = no
+}
+
+hf_via_water_30 = {
+    always = no
+}
+
+hf_via_water_31 = {
+    always = no
+}
+
+hf_via_water = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 hf_via_water_1 = yes } AND = { has_country_flag = DA_RW_sel_2 hf_via_water_2 = yes } AND = { has_country_flag = DA_RW_sel_3 hf_via_water_3 = yes } AND = { has_country_flag = DA_RW_sel_4 hf_via_water_4 = yes } AND = { has_country_flag = DA_RW_sel_5 hf_via_water_5 = yes } AND = { has_country_flag = DA_RW_sel_6 hf_via_water_6 = yes } AND = { has_country_flag = DA_RW_sel_7 hf_via_water_7 = yes } AND = { has_country_flag = DA_RW_sel_8 hf_via_water_8 = yes } AND = { has_country_flag = DA_RW_sel_9 hf_via_water_9 = yes } AND = { has_country_flag = DA_RW_sel_10 hf_via_water_10 = yes } AND = { has_country_flag = DA_RW_sel_11 hf_via_water_11 = yes } AND = { has_country_flag = DA_RW_sel_12 hf_via_water_12 = yes } AND = { has_country_flag = DA_RW_sel_13 hf_via_water_13 = yes } AND = { has_country_flag = DA_RW_sel_14 hf_via_water_14 = yes } AND = { has_country_flag = DA_RW_sel_15 hf_via_water_15 = yes } AND = { has_country_flag = DA_RW_sel_16 hf_via_water_16 = yes } AND = { has_country_flag = DA_RW_sel_17 hf_via_water_17 = yes } AND = { has_country_flag = DA_RW_sel_18 hf_via_water_18 = yes } AND = { has_country_flag = DA_RW_sel_19 hf_via_water_19 = yes } AND = { has_country_flag = DA_RW_sel_20 hf_via_water_20 = yes } AND = { has_country_flag = DA_RW_sel_21 hf_via_water_21 = yes } AND = { has_country_flag = DA_RW_sel_22 hf_via_water_22 = yes } AND = { has_country_flag = DA_RW_sel_23 hf_via_water_23 = yes } AND = { has_country_flag = DA_RW_sel_24 hf_via_water_24 = yes } AND = { has_country_flag = DA_RW_sel_25 hf_via_water_25 = yes } AND = { has_country_flag = DA_RW_sel_26 hf_via_water_26 = yes } AND = { has_country_flag = DA_RW_sel_27 hf_via_water_27 = yes } AND = { has_country_flag = DA_RW_sel_28 hf_via_water_28 = yes } AND = { has_country_flag = DA_RW_sel_29 hf_via_water_29 = yes } AND = { has_country_flag = DA_RW_sel_30 hf_via_water_30 = yes } AND = { has_country_flag = DA_RW_sel_31 hf_via_water_31 = yes } }
+}
+
+hf_to_iron = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } hf_iron_4149 = yes } AND = { is_variable_equal = { which = hf_depot value = 4128 } hf_iron_4128 = yes } AND = { is_variable_equal = { which = hf_depot value = 4122 } hf_iron_4122 = yes } AND = { is_variable_equal = { which = hf_depot value = 4313 } hf_iron_4313 = yes } AND = { is_variable_equal = { which = hf_depot value = 526 } hf_iron_526 = yes } AND = { is_variable_equal = { which = hf_depot value = 4097 } hf_iron_4097 = yes } AND = { is_variable_equal = { which = hf_depot value = 2963 } hf_iron_2963 = yes } AND = { is_variable_equal = { which = hf_depot value = 2931 } hf_iron_2931 = yes } AND = { is_variable_equal = { which = hf_depot value = 4119 } hf_iron_4119 = yes } AND = { is_variable_equal = { which = hf_depot value = 4147 } hf_iron_4147 = yes } AND = { is_variable_equal = { which = hf_depot value = 2868 } hf_iron_2868 = yes } AND = { is_variable_equal = { which = hf_depot value = 4236 } hf_iron_4236 = yes } AND = { is_variable_equal = { which = hf_depot value = 4020 } hf_iron_4020 = yes } AND = { is_variable_equal = { which = hf_depot value = 4056 } hf_iron_4056 = yes } AND = { is_variable_equal = { which = hf_depot value = 4208 } hf_iron_4208 = yes } AND = { is_variable_equal = { which = hf_depot value = 4039 } hf_iron_4039 = yes } AND = { is_variable_equal = { which = hf_depot value = 2973 } hf_iron_2973 = yes } AND = { is_variable_equal = { which = hf_depot value = 4093 } hf_iron_4093 = yes } AND = { is_variable_equal = { which = hf_depot value = 4217 } hf_iron_4217 = yes } AND = { is_variable_equal = { which = hf_depot value = 4218 } hf_iron_4218 = yes } AND = { is_variable_equal = { which = hf_depot value = 4078 } hf_iron_4078 = yes } AND = { is_variable_equal = { which = hf_depot value = 4247 } hf_iron_4247 = yes } AND = { is_variable_equal = { which = hf_depot value = 4284 } hf_iron_4284 = yes } AND = { is_variable_equal = { which = hf_depot value = 4350 } hf_iron_4350 = yes } AND = { is_variable_equal = { which = hf_depot value = 4311 } hf_iron_4311 = yes } AND = { is_variable_equal = { which = hf_depot value = 4265 } hf_iron_4265 = yes } AND = { is_variable_equal = { which = hf_depot value = 4266 } hf_iron_4266 = yes } AND = { is_variable_equal = { which = hf_depot value = 4323 } hf_iron_4323 = yes } AND = { is_variable_equal = { which = hf_depot value = 2863 } hf_iron_2863 = yes } AND = { is_variable_equal = { which = hf_depot value = 4100 } hf_iron_4100 = yes } AND = { is_variable_equal = { which = hf_depot value = 2942 } hf_iron_2942 = yes } AND = { is_variable_equal = { which = hf_depot value = 4238 } hf_iron_4238 = yes } AND = { is_variable_equal = { which = hf_depot value = 4124 } hf_iron_4124 = yes } AND = { is_variable_equal = { which = hf_depot value = 2914 } hf_iron_2914 = yes } }
+}
+
+hf_via_iron_1 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } }
+}
+
+hf_via_iron_2 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4097 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 2868 } } AND = { is_variable_equal = { which = hf_depot value = 4236 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2863 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_iron_3 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } } AND = { is_variable_equal = { which = hf_depot value = 4128 } } AND = { is_variable_equal = { which = hf_depot value = 4122 } } AND = { is_variable_equal = { which = hf_depot value = 4119 } } AND = { is_variable_equal = { which = hf_depot value = 4147 } } AND = { is_variable_equal = { which = hf_depot value = 4020 } } AND = { is_variable_equal = { which = hf_depot value = 4208 } } }
+}
+
+hf_via_iron_4 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4056 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_iron_5 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_iron_6 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4039 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_iron_7 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 2973 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 4100 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_iron_8 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 526 } } AND = { is_variable_equal = { which = hf_depot value = 4093 } } AND = { is_variable_equal = { which = hf_depot value = 2942 } } AND = { is_variable_equal = { which = hf_depot value = 4238 } } }
+}
+
+hf_via_iron_9 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4217 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4078 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 4124 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_iron_10 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4218 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } AND = { is_variable_equal = { which = hf_depot value = 2914 } } }
+}
+
+hf_via_iron_11 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4247 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4265 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_iron_12 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4284 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4266 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_iron_13 = {
+    OR = { AND = { is_variable_equal = { which = hf_depot value = 4313 } } AND = { is_variable_equal = { which = hf_depot value = 4350 } } AND = { is_variable_equal = { which = hf_depot value = 4311 } } AND = { is_variable_equal = { which = hf_depot value = 4323 } } }
+}
+
+hf_via_iron_14 = {
+    is_variable_equal = { which = hf_depot value = 4208 }
+}
+
+hf_via_iron_15 = {
+    always = no
+}
+
+hf_via_iron_16 = {
+    always = no
+}
+
+hf_via_iron_17 = {
+    always = no
+}
+
+hf_via_iron_18 = {
+    always = no
+}
+
+hf_via_iron_19 = {
+    always = no
+}
+
+hf_via_iron_20 = {
+    always = no
+}
+
+hf_via_iron_21 = {
+    always = no
+}
+
+hf_via_iron_22 = {
+    always = no
+}
+
+hf_via_iron_23 = {
+    always = no
+}
+
+hf_via_iron_24 = {
+    always = no
+}
+
+hf_via_iron_25 = {
+    is_variable_equal = { which = hf_depot value = 526 }
+}
+
+hf_via_iron_26 = {
+    always = no
+}
+
+hf_via_iron_27 = {
+    always = no
+}
+
+hf_via_iron_28 = {
+    always = no
+}
+
+hf_via_iron_29 = {
+    always = no
+}
+
+hf_via_iron_30 = {
+    always = no
+}
+
+hf_via_iron_31 = {
+    always = no
+}
+
+hf_via_iron = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 hf_via_iron_1 = yes } AND = { has_country_flag = DA_RW_sel_2 hf_via_iron_2 = yes } AND = { has_country_flag = DA_RW_sel_3 hf_via_iron_3 = yes } AND = { has_country_flag = DA_RW_sel_4 hf_via_iron_4 = yes } AND = { has_country_flag = DA_RW_sel_5 hf_via_iron_5 = yes } AND = { has_country_flag = DA_RW_sel_6 hf_via_iron_6 = yes } AND = { has_country_flag = DA_RW_sel_7 hf_via_iron_7 = yes } AND = { has_country_flag = DA_RW_sel_8 hf_via_iron_8 = yes } AND = { has_country_flag = DA_RW_sel_9 hf_via_iron_9 = yes } AND = { has_country_flag = DA_RW_sel_10 hf_via_iron_10 = yes } AND = { has_country_flag = DA_RW_sel_11 hf_via_iron_11 = yes } AND = { has_country_flag = DA_RW_sel_12 hf_via_iron_12 = yes } AND = { has_country_flag = DA_RW_sel_13 hf_via_iron_13 = yes } AND = { has_country_flag = DA_RW_sel_14 hf_via_iron_14 = yes } AND = { has_country_flag = DA_RW_sel_15 hf_via_iron_15 = yes } AND = { has_country_flag = DA_RW_sel_16 hf_via_iron_16 = yes } AND = { has_country_flag = DA_RW_sel_17 hf_via_iron_17 = yes } AND = { has_country_flag = DA_RW_sel_18 hf_via_iron_18 = yes } AND = { has_country_flag = DA_RW_sel_19 hf_via_iron_19 = yes } AND = { has_country_flag = DA_RW_sel_20 hf_via_iron_20 = yes } AND = { has_country_flag = DA_RW_sel_21 hf_via_iron_21 = yes } AND = { has_country_flag = DA_RW_sel_22 hf_via_iron_22 = yes } AND = { has_country_flag = DA_RW_sel_23 hf_via_iron_23 = yes } AND = { has_country_flag = DA_RW_sel_24 hf_via_iron_24 = yes } AND = { has_country_flag = DA_RW_sel_25 hf_via_iron_25 = yes } AND = { has_country_flag = DA_RW_sel_26 hf_via_iron_26 = yes } AND = { has_country_flag = DA_RW_sel_27 hf_via_iron_27 = yes } AND = { has_country_flag = DA_RW_sel_28 hf_via_iron_28 = yes } AND = { has_country_flag = DA_RW_sel_29 hf_via_iron_29 = yes } AND = { has_country_flag = DA_RW_sel_30 hf_via_iron_30 = yes } AND = { has_country_flag = DA_RW_sel_31 hf_via_iron_31 = yes } }
+}
+
+hf_grain_live = {
+    hf_stocked = yes hf_to_grain = yes OR = { AND = { is_variable_equal = { which = hf_depot value = 4147 } h16_source = yes } AND = { h16_exports = yes } }
+}
+
+hf_water_live = {
+    hf_to_water = yes h15_pressure = yes OR = { AND = { is_variable_equal = { which = hf_depot value = 2963 } } AND = { h14_serving = yes is_variable_equal = { which = h14_service value = 1 } h14_gate_2963 = yes } }
+}
+
+hf_iron_live = {
+    hf_to_iron = yes h14_serving = yes is_variable_equal = { which = h14_service value = 2 } h14_gate_2931 = yes
+}
+
+hf_industry_site = {
+    OR = { AND = { province_id = 4149 owner = { hf_iron_4149 = yes h14_gate_2931 = yes } } AND = { province_id = 4128 owner = { hf_iron_4128 = yes h14_gate_2931 = yes } } AND = { province_id = 4122 owner = { hf_iron_4122 = yes h14_gate_2931 = yes } } AND = { province_id = 4313 owner = { hf_iron_4313 = yes h14_gate_2931 = yes } } AND = { province_id = 526 owner = { hf_iron_526 = yes h14_gate_2931 = yes } } AND = { province_id = 4097 owner = { hf_iron_4097 = yes h14_gate_2931 = yes } } AND = { province_id = 2963 owner = { hf_iron_2963 = yes h14_gate_2931 = yes } } AND = { province_id = 2931 owner = { hf_iron_2931 = yes h14_gate_2931 = yes } } AND = { province_id = 4119 owner = { hf_iron_4119 = yes h14_gate_2931 = yes } } AND = { province_id = 4147 owner = { hf_iron_4147 = yes h14_gate_2931 = yes } } AND = { province_id = 2868 owner = { hf_iron_2868 = yes h14_gate_2931 = yes } } AND = { province_id = 4236 owner = { hf_iron_4236 = yes h14_gate_2931 = yes } } AND = { province_id = 4020 owner = { hf_iron_4020 = yes h14_gate_2931 = yes } } AND = { province_id = 4056 owner = { hf_iron_4056 = yes h14_gate_2931 = yes } } AND = { province_id = 4208 owner = { hf_iron_4208 = yes h14_gate_2931 = yes } } AND = { province_id = 4039 owner = { hf_iron_4039 = yes h14_gate_2931 = yes } } AND = { province_id = 2973 owner = { hf_iron_2973 = yes h14_gate_2931 = yes } } AND = { province_id = 4093 owner = { hf_iron_4093 = yes h14_gate_2931 = yes } } AND = { province_id = 4217 owner = { hf_iron_4217 = yes h14_gate_2931 = yes } } AND = { province_id = 4218 owner = { hf_iron_4218 = yes h14_gate_2931 = yes } } AND = { province_id = 4078 owner = { hf_iron_4078 = yes h14_gate_2931 = yes } } AND = { province_id = 4247 owner = { hf_iron_4247 = yes h14_gate_2931 = yes } } AND = { province_id = 4284 owner = { hf_iron_4284 = yes h14_gate_2931 = yes } } AND = { province_id = 4350 owner = { hf_iron_4350 = yes h14_gate_2931 = yes } } AND = { province_id = 4311 owner = { hf_iron_4311 = yes h14_gate_2931 = yes } } AND = { province_id = 4265 owner = { hf_iron_4265 = yes h14_gate_2931 = yes } } AND = { province_id = 4266 owner = { hf_iron_4266 = yes h14_gate_2931 = yes } } AND = { province_id = 4323 owner = { hf_iron_4323 = yes h14_gate_2931 = yes } } AND = { province_id = 2863 owner = { hf_iron_2863 = yes h14_gate_2931 = yes } } AND = { province_id = 4100 owner = { hf_iron_4100 = yes h14_gate_2931 = yes } } AND = { province_id = 2942 owner = { hf_iron_2942 = yes h14_gate_2931 = yes } } AND = { province_id = 4238 owner = { hf_iron_4238 = yes h14_gate_2931 = yes } } AND = { province_id = 4124 owner = { hf_iron_4124 = yes h14_gate_2931 = yes } } AND = { province_id = 2914 owner = { hf_iron_2914 = yes h14_gate_2931 = yes } } }
+}
+
+hf_trade1 = {
+    OR = { AND = { has_country_flag = DA_rail_trade1_c } AND = { has_country_flag = DA_rail_trade2_c } } 2873 = { OR = { AND = { has_province_modifier = DA_rail_trade_mod_1 } AND = { has_province_modifier = DA_rail_trade_mod_2 } } }
+}
+
+hf_trade2 = {
+    has_country_flag = DA_rail_trade2_c 2873 = { has_province_modifier = DA_rail_trade_mod_2 }
+}
+
+hf_faster1 = {
+    OR = { AND = { has_country_flag = DA_rail_faster1_c } AND = { has_country_flag = DA_rail_faster2_c } } 2992 = { OR = { AND = { has_province_modifier = DA_rail_faster_mod_1 } AND = { has_province_modifier = DA_rail_faster_mod_2 } } }
+}
+
+hf_faster2 = {
+    has_country_flag = DA_rail_faster2_c 2992 = { has_province_modifier = DA_rail_faster_mod_2 }
+}
+
+hf_supply1 = {
+    OR = { AND = { has_country_flag = DA_rail_supply1_c } AND = { has_country_flag = DA_rail_supply2_c } } 2877 = { OR = { AND = { has_province_modifier = DA_rail_supply_mod_1 } AND = { has_province_modifier = DA_rail_supply_mod_2 } } } 2880 = { OR = { AND = { has_province_modifier = DA_rail_supply_mod_1 } AND = { has_province_modifier = DA_rail_supply_mod_2 } } }
+}
+
+hf_supply2 = {
+    has_country_flag = DA_rail_supply2_c 2877 = { has_province_modifier = DA_rail_supply_mod_2 } 2880 = { has_province_modifier = DA_rail_supply_mod_2 }
+}
+
+hf_traps1 = {
+    OR = { AND = { has_country_flag = DA_rail_traps1_c } AND = { has_country_flag = DA_rail_traps2_c } } 2992 = { OR = { AND = { has_province_modifier = DA_rail_traps_mod_1 } AND = { has_province_modifier = DA_rail_traps_mod_2 } } }
+}
+
+hf_traps2 = {
+    has_country_flag = DA_rail_traps2_c 2992 = { has_province_modifier = DA_rail_traps_mod_2 }
+}
+
+hf_fast1 = {
+    OR = { AND = { is_variable_equal = { which = h16_slot1 value = 4119 } hf_express_4119 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4236 } hf_express_4236 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4020 } hf_express_4020 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2868 } hf_express_2868 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2963 } hf_express_2963 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2931 } hf_express_2931 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4056 } hf_express_4056 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4208 } hf_express_4208 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4149 } hf_express_4149 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4128 } hf_express_4128 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4122 } hf_express_4122 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4039 } hf_express_4039 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2973 } hf_express_2973 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4093 } hf_express_4093 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4217 } hf_express_4217 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4218 } hf_express_4218 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4078 } hf_express_4078 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4247 } hf_express_4247 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4284 } hf_express_4284 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4350 } hf_express_4350 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4311 } hf_express_4311 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4313 } hf_express_4313 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4265 } hf_express_4265 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4266 } hf_express_4266 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4323 } hf_express_4323 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2863 } hf_express_2863 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4100 } hf_express_4100 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2942 } hf_express_2942 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4238 } hf_express_4238 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 4124 } hf_express_4124 = yes } AND = { is_variable_equal = { which = h16_slot1 value = 2914 } hf_express_2914 = yes } }
+}
+
+hf_fast2 = {
+    OR = { AND = { is_variable_equal = { which = h16_slot2 value = 4119 } hf_express_4119 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4236 } hf_express_4236 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4020 } hf_express_4020 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2868 } hf_express_2868 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2963 } hf_express_2963 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2931 } hf_express_2931 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4056 } hf_express_4056 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4208 } hf_express_4208 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4149 } hf_express_4149 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4128 } hf_express_4128 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4122 } hf_express_4122 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4039 } hf_express_4039 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2973 } hf_express_2973 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4093 } hf_express_4093 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4217 } hf_express_4217 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4218 } hf_express_4218 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4078 } hf_express_4078 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4247 } hf_express_4247 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4284 } hf_express_4284 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4350 } hf_express_4350 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4311 } hf_express_4311 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4313 } hf_express_4313 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4265 } hf_express_4265 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4266 } hf_express_4266 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4323 } hf_express_4323 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2863 } hf_express_2863 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4100 } hf_express_4100 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2942 } hf_express_2942 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4238 } hf_express_4238 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 4124 } hf_express_4124 = yes } AND = { is_variable_equal = { which = h16_slot2 value = 2914 } hf_express_2914 = yes } }
+}
+
+hf_fast3 = {
+    OR = { AND = { is_variable_equal = { which = h16_slot3 value = 4119 } hf_express_4119 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4236 } hf_express_4236 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4020 } hf_express_4020 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2868 } hf_express_2868 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2963 } hf_express_2963 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2931 } hf_express_2931 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4056 } hf_express_4056 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4208 } hf_express_4208 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4149 } hf_express_4149 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4128 } hf_express_4128 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4122 } hf_express_4122 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4039 } hf_express_4039 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2973 } hf_express_2973 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4093 } hf_express_4093 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4217 } hf_express_4217 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4218 } hf_express_4218 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4078 } hf_express_4078 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4247 } hf_express_4247 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4284 } hf_express_4284 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4350 } hf_express_4350 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4311 } hf_express_4311 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4313 } hf_express_4313 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4265 } hf_express_4265 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4266 } hf_express_4266 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4323 } hf_express_4323 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2863 } hf_express_2863 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4100 } hf_express_4100 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2942 } hf_express_2942 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4238 } hf_express_4238 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 4124 } hf_express_4124 = yes } AND = { is_variable_equal = { which = h16_slot3 value = 2914 } hf_express_2914 = yes } }
+}
+
+hf_fast4 = {
+    OR = { AND = { is_variable_equal = { which = h16_slot4 value = 4119 } hf_express_4119 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4236 } hf_express_4236 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4020 } hf_express_4020 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2868 } hf_express_2868 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2963 } hf_express_2963 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2931 } hf_express_2931 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4056 } hf_express_4056 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4208 } hf_express_4208 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4149 } hf_express_4149 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4128 } hf_express_4128 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4122 } hf_express_4122 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4039 } hf_express_4039 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2973 } hf_express_2973 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4093 } hf_express_4093 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4217 } hf_express_4217 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4218 } hf_express_4218 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4078 } hf_express_4078 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4247 } hf_express_4247 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4284 } hf_express_4284 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4350 } hf_express_4350 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4311 } hf_express_4311 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4313 } hf_express_4313 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4265 } hf_express_4265 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4266 } hf_express_4266 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4323 } hf_express_4323 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2863 } hf_express_2863 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4100 } hf_express_4100 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2942 } hf_express_2942 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4238 } hf_express_4238 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 4124 } hf_express_4124 = yes } AND = { is_variable_equal = { which = h16_slot4 value = 2914 } hf_express_2914 = yes } }
+}
+
+hf_fast5 = {
+    OR = { AND = { is_variable_equal = { which = h16_slot5 value = 4119 } hf_express_4119 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4236 } hf_express_4236 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4020 } hf_express_4020 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2868 } hf_express_2868 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2963 } hf_express_2963 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2931 } hf_express_2931 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4056 } hf_express_4056 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4208 } hf_express_4208 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4149 } hf_express_4149 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4128 } hf_express_4128 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4122 } hf_express_4122 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4039 } hf_express_4039 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2973 } hf_express_2973 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4093 } hf_express_4093 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4217 } hf_express_4217 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4218 } hf_express_4218 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4078 } hf_express_4078 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4247 } hf_express_4247 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4284 } hf_express_4284 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4350 } hf_express_4350 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4311 } hf_express_4311 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4313 } hf_express_4313 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4265 } hf_express_4265 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4266 } hf_express_4266 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4323 } hf_express_4323 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2863 } hf_express_2863 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4100 } hf_express_4100 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2942 } hf_express_2942 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4238 } hf_express_4238 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 4124 } hf_express_4124 = yes } AND = { is_variable_equal = { which = h16_slot5 value = 2914 } hf_express_2914 = yes } }
+}
+
+
+hf_signal_0 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_14 has_country_flag = DA_RW_laying_14 } AND = { has_country_flag = DA_RW_sel_15 has_country_flag = DA_RW_laying_15 } AND = { has_country_flag = DA_RW_sel_16 has_country_flag = DA_RW_laying_16 } AND = { has_country_flag = DA_RW_sel_17 has_country_flag = DA_RW_laying_17 } AND = { has_country_flag = DA_RW_sel_18 has_country_flag = DA_RW_laying_18 } AND = { has_country_flag = DA_RW_sel_19 has_country_flag = DA_RW_laying_19 } AND = { has_country_flag = DA_RW_sel_20 has_country_flag = DA_RW_laying_20 } AND = { has_country_flag = DA_RW_sel_21 has_country_flag = DA_RW_laying_21 } AND = { has_country_flag = DA_RW_sel_22 has_country_flag = DA_RW_laying_22 } AND = { has_country_flag = DA_RW_sel_23 has_country_flag = DA_RW_laying_23 } AND = { has_country_flag = DA_RW_sel_24 has_country_flag = DA_RW_laying_24 } AND = { has_country_flag = DA_RW_sel_25 has_country_flag = DA_RW_laying_25 } AND = { has_country_flag = DA_RW_sel_26 has_country_flag = DA_RW_laying_26 } AND = { has_country_flag = DA_RW_sel_27 has_country_flag = DA_RW_laying_27 } AND = { has_country_flag = DA_RW_sel_28 has_country_flag = DA_RW_laying_28 } AND = { has_country_flag = DA_RW_sel_29 has_country_flag = DA_RW_laying_29 } AND = { has_country_flag = DA_RW_sel_30 has_country_flag = DA_RW_laying_30 } AND = { has_country_flag = DA_RW_sel_31 has_country_flag = DA_RW_laying_31 } }
+}
+hf_signal_1 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_14 NOT = { AND = { DA_RW_laid_14 = yes } } } AND = { has_country_flag = DA_RW_sel_15 NOT = { AND = { DA_RW_laid_15 = yes } } } AND = { has_country_flag = DA_RW_sel_16 NOT = { AND = { DA_RW_laid_16 = yes } } } AND = { has_country_flag = DA_RW_sel_17 NOT = { AND = { DA_RW_laid_17 = yes } } } AND = { has_country_flag = DA_RW_sel_18 NOT = { AND = { DA_RW_laid_18 = yes } } } AND = { has_country_flag = DA_RW_sel_19 NOT = { AND = { DA_RW_laid_19 = yes } } } AND = { has_country_flag = DA_RW_sel_20 NOT = { AND = { DA_RW_laid_20 = yes } } } AND = { has_country_flag = DA_RW_sel_21 NOT = { AND = { DA_RW_laid_21 = yes } } } AND = { has_country_flag = DA_RW_sel_22 NOT = { AND = { DA_RW_laid_22 = yes } } } AND = { has_country_flag = DA_RW_sel_23 NOT = { AND = { DA_RW_laid_23 = yes } } } AND = { has_country_flag = DA_RW_sel_24 NOT = { AND = { DA_RW_laid_24 = yes } } } AND = { has_country_flag = DA_RW_sel_25 NOT = { AND = { DA_RW_laid_25 = yes } } } AND = { has_country_flag = DA_RW_sel_26 NOT = { AND = { DA_RW_laid_26 = yes } } } AND = { has_country_flag = DA_RW_sel_27 NOT = { AND = { DA_RW_laid_27 = yes } } } AND = { has_country_flag = DA_RW_sel_28 NOT = { AND = { DA_RW_laid_28 = yes } } } AND = { has_country_flag = DA_RW_sel_29 NOT = { AND = { DA_RW_laid_29 = yes } } } AND = { has_country_flag = DA_RW_sel_30 NOT = { AND = { DA_RW_laid_30 = yes } } } AND = { has_country_flag = DA_RW_sel_31 NOT = { AND = { DA_RW_laid_31 = yes } } } }
+}
+hf_signal_2 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 NOT = { AND = { DA_RW_owned_1 = yes } } } AND = { has_country_flag = DA_RW_sel_2 NOT = { AND = { DA_RW_owned_2 = yes } } } AND = { has_country_flag = DA_RW_sel_3 NOT = { AND = { DA_RW_owned_3 = yes } } } AND = { has_country_flag = DA_RW_sel_4 NOT = { AND = { DA_RW_owned_4 = yes } } } AND = { has_country_flag = DA_RW_sel_5 NOT = { AND = { DA_RW_owned_5 = yes } } } AND = { has_country_flag = DA_RW_sel_6 NOT = { AND = { DA_RW_owned_6 = yes } } } AND = { has_country_flag = DA_RW_sel_7 NOT = { AND = { DA_RW_owned_7 = yes } } } AND = { has_country_flag = DA_RW_sel_8 NOT = { AND = { DA_RW_owned_8 = yes } } } AND = { has_country_flag = DA_RW_sel_9 NOT = { AND = { DA_RW_owned_9 = yes } } } AND = { has_country_flag = DA_RW_sel_10 NOT = { AND = { DA_RW_owned_10 = yes } } } AND = { has_country_flag = DA_RW_sel_11 NOT = { AND = { DA_RW_owned_11 = yes } } } AND = { has_country_flag = DA_RW_sel_12 NOT = { AND = { DA_RW_owned_12 = yes } } } AND = { has_country_flag = DA_RW_sel_13 NOT = { AND = { DA_RW_owned_13 = yes } } } AND = { has_country_flag = DA_RW_sel_14 NOT = { AND = { DA_RW_owned_14 = yes } } } AND = { has_country_flag = DA_RW_sel_15 NOT = { AND = { DA_RW_owned_15 = yes } } } AND = { has_country_flag = DA_RW_sel_16 NOT = { AND = { DA_RW_owned_16 = yes } } } AND = { has_country_flag = DA_RW_sel_17 NOT = { AND = { DA_RW_owned_17 = yes } } } AND = { has_country_flag = DA_RW_sel_18 NOT = { AND = { DA_RW_owned_18 = yes } } } AND = { has_country_flag = DA_RW_sel_19 NOT = { AND = { DA_RW_owned_19 = yes } } } AND = { has_country_flag = DA_RW_sel_20 NOT = { AND = { DA_RW_owned_20 = yes } } } AND = { has_country_flag = DA_RW_sel_21 NOT = { AND = { DA_RW_owned_21 = yes } } } AND = { has_country_flag = DA_RW_sel_22 NOT = { AND = { DA_RW_owned_22 = yes } } } AND = { has_country_flag = DA_RW_sel_23 NOT = { AND = { DA_RW_owned_23 = yes } } } AND = { has_country_flag = DA_RW_sel_24 NOT = { AND = { DA_RW_owned_24 = yes } } } AND = { has_country_flag = DA_RW_sel_25 NOT = { AND = { DA_RW_owned_25 = yes } } } AND = { has_country_flag = DA_RW_sel_26 NOT = { AND = { DA_RW_owned_26 = yes } } } AND = { has_country_flag = DA_RW_sel_27 NOT = { AND = { DA_RW_owned_27 = yes } } } AND = { has_country_flag = DA_RW_sel_28 NOT = { AND = { DA_RW_owned_28 = yes } } } AND = { has_country_flag = DA_RW_sel_29 NOT = { AND = { DA_RW_owned_29 = yes } } } AND = { has_country_flag = DA_RW_sel_30 NOT = { AND = { DA_RW_owned_30 = yes } } } AND = { has_country_flag = DA_RW_sel_31 NOT = { AND = { DA_RW_owned_31 = yes } } } }
+}
+hf_signal_3 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 DA_RW_shut_1 = yes } AND = { has_country_flag = DA_RW_sel_2 DA_RW_shut_2 = yes } AND = { has_country_flag = DA_RW_sel_3 DA_RW_shut_3 = yes } AND = { has_country_flag = DA_RW_sel_4 DA_RW_shut_4 = yes } AND = { has_country_flag = DA_RW_sel_5 DA_RW_shut_5 = yes } AND = { has_country_flag = DA_RW_sel_6 DA_RW_shut_6 = yes } AND = { has_country_flag = DA_RW_sel_7 DA_RW_shut_7 = yes } AND = { has_country_flag = DA_RW_sel_8 DA_RW_shut_8 = yes } AND = { has_country_flag = DA_RW_sel_9 DA_RW_shut_9 = yes } AND = { has_country_flag = DA_RW_sel_10 DA_RW_shut_10 = yes } AND = { has_country_flag = DA_RW_sel_11 DA_RW_shut_11 = yes } AND = { has_country_flag = DA_RW_sel_12 DA_RW_shut_12 = yes } AND = { has_country_flag = DA_RW_sel_13 DA_RW_shut_13 = yes } AND = { has_country_flag = DA_RW_sel_14 DA_RW_shut_14 = yes } AND = { has_country_flag = DA_RW_sel_15 DA_RW_shut_15 = yes } AND = { has_country_flag = DA_RW_sel_16 DA_RW_shut_16 = yes } AND = { has_country_flag = DA_RW_sel_17 DA_RW_shut_17 = yes } AND = { has_country_flag = DA_RW_sel_18 DA_RW_shut_18 = yes } AND = { has_country_flag = DA_RW_sel_19 DA_RW_shut_19 = yes } AND = { has_country_flag = DA_RW_sel_20 DA_RW_shut_20 = yes } AND = { has_country_flag = DA_RW_sel_21 DA_RW_shut_21 = yes } AND = { has_country_flag = DA_RW_sel_22 DA_RW_shut_22 = yes } AND = { has_country_flag = DA_RW_sel_23 DA_RW_shut_23 = yes } AND = { has_country_flag = DA_RW_sel_24 DA_RW_shut_24 = yes } AND = { has_country_flag = DA_RW_sel_25 DA_RW_shut_25 = yes } AND = { has_country_flag = DA_RW_sel_26 DA_RW_shut_26 = yes } AND = { has_country_flag = DA_RW_sel_27 DA_RW_shut_27 = yes } AND = { has_country_flag = DA_RW_sel_28 DA_RW_shut_28 = yes } AND = { has_country_flag = DA_RW_sel_29 DA_RW_shut_29 = yes } AND = { has_country_flag = DA_RW_sel_30 DA_RW_shut_30 = yes } AND = { has_country_flag = DA_RW_sel_31 DA_RW_shut_31 = yes } }
+}
+hf_signal_4 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 DA_RW_ruined_1 = yes } AND = { has_country_flag = DA_RW_sel_2 DA_RW_ruined_2 = yes } AND = { has_country_flag = DA_RW_sel_3 DA_RW_ruined_3 = yes } AND = { has_country_flag = DA_RW_sel_4 DA_RW_ruined_4 = yes } AND = { has_country_flag = DA_RW_sel_5 DA_RW_ruined_5 = yes } AND = { has_country_flag = DA_RW_sel_6 DA_RW_ruined_6 = yes } AND = { has_country_flag = DA_RW_sel_7 DA_RW_ruined_7 = yes } AND = { has_country_flag = DA_RW_sel_8 DA_RW_ruined_8 = yes } AND = { has_country_flag = DA_RW_sel_9 DA_RW_ruined_9 = yes } AND = { has_country_flag = DA_RW_sel_10 DA_RW_ruined_10 = yes } AND = { has_country_flag = DA_RW_sel_11 DA_RW_ruined_11 = yes } AND = { has_country_flag = DA_RW_sel_12 DA_RW_ruined_12 = yes } AND = { has_country_flag = DA_RW_sel_13 DA_RW_ruined_13 = yes } AND = { has_country_flag = DA_RW_sel_14 DA_RW_ruined_14 = yes } AND = { has_country_flag = DA_RW_sel_15 DA_RW_ruined_15 = yes } AND = { has_country_flag = DA_RW_sel_16 DA_RW_ruined_16 = yes } AND = { has_country_flag = DA_RW_sel_17 DA_RW_ruined_17 = yes } AND = { has_country_flag = DA_RW_sel_18 DA_RW_ruined_18 = yes } AND = { has_country_flag = DA_RW_sel_19 DA_RW_ruined_19 = yes } AND = { has_country_flag = DA_RW_sel_20 DA_RW_ruined_20 = yes } AND = { has_country_flag = DA_RW_sel_21 DA_RW_ruined_21 = yes } AND = { has_country_flag = DA_RW_sel_22 DA_RW_ruined_22 = yes } AND = { has_country_flag = DA_RW_sel_23 DA_RW_ruined_23 = yes } AND = { has_country_flag = DA_RW_sel_24 DA_RW_ruined_24 = yes } AND = { has_country_flag = DA_RW_sel_25 DA_RW_ruined_25 = yes } AND = { has_country_flag = DA_RW_sel_26 DA_RW_ruined_26 = yes } AND = { has_country_flag = DA_RW_sel_27 DA_RW_ruined_27 = yes } AND = { has_country_flag = DA_RW_sel_28 DA_RW_ruined_28 = yes } AND = { has_country_flag = DA_RW_sel_29 DA_RW_ruined_29 = yes } AND = { has_country_flag = DA_RW_sel_30 DA_RW_ruined_30 = yes } AND = { has_country_flag = DA_RW_sel_31 DA_RW_ruined_31 = yes } }
+}
+hf_signal_5 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 NOT = { AND = { hf_track_1 = yes } } } AND = { has_country_flag = DA_RW_sel_2 NOT = { AND = { hf_track_2 = yes } } } AND = { has_country_flag = DA_RW_sel_3 NOT = { AND = { hf_track_3 = yes } } } AND = { has_country_flag = DA_RW_sel_4 NOT = { AND = { hf_track_4 = yes } } } AND = { has_country_flag = DA_RW_sel_5 NOT = { AND = { hf_track_5 = yes } } } AND = { has_country_flag = DA_RW_sel_6 NOT = { AND = { hf_track_6 = yes } } } AND = { has_country_flag = DA_RW_sel_7 NOT = { AND = { hf_track_7 = yes } } } AND = { has_country_flag = DA_RW_sel_8 NOT = { AND = { hf_track_8 = yes } } } AND = { has_country_flag = DA_RW_sel_9 NOT = { AND = { hf_track_9 = yes } } } AND = { has_country_flag = DA_RW_sel_10 NOT = { AND = { hf_track_10 = yes } } } AND = { has_country_flag = DA_RW_sel_11 NOT = { AND = { hf_track_11 = yes } } } AND = { has_country_flag = DA_RW_sel_12 NOT = { AND = { hf_track_12 = yes } } } AND = { has_country_flag = DA_RW_sel_13 NOT = { AND = { hf_track_13 = yes } } } AND = { has_country_flag = DA_RW_sel_14 NOT = { AND = { hf_track_14 = yes } } } AND = { has_country_flag = DA_RW_sel_15 NOT = { AND = { hf_track_15 = yes } } } AND = { has_country_flag = DA_RW_sel_16 NOT = { AND = { hf_track_16 = yes } } } AND = { has_country_flag = DA_RW_sel_17 NOT = { AND = { hf_track_17 = yes } } } AND = { has_country_flag = DA_RW_sel_18 NOT = { AND = { hf_track_18 = yes } } } AND = { has_country_flag = DA_RW_sel_19 NOT = { AND = { hf_track_19 = yes } } } AND = { has_country_flag = DA_RW_sel_20 NOT = { AND = { hf_track_20 = yes } } } AND = { has_country_flag = DA_RW_sel_21 NOT = { AND = { hf_track_21 = yes } } } AND = { has_country_flag = DA_RW_sel_22 NOT = { AND = { hf_track_22 = yes } } } AND = { has_country_flag = DA_RW_sel_23 NOT = { AND = { hf_track_23 = yes } } } AND = { has_country_flag = DA_RW_sel_24 NOT = { AND = { hf_track_24 = yes } } } AND = { has_country_flag = DA_RW_sel_25 NOT = { AND = { hf_track_25 = yes } } } AND = { has_country_flag = DA_RW_sel_26 NOT = { AND = { hf_track_26 = yes } } } AND = { has_country_flag = DA_RW_sel_27 NOT = { AND = { hf_track_27 = yes } } } AND = { has_country_flag = DA_RW_sel_28 NOT = { AND = { hf_track_28 = yes } } } AND = { has_country_flag = DA_RW_sel_29 NOT = { AND = { hf_track_29 = yes } } } AND = { has_country_flag = DA_RW_sel_30 NOT = { AND = { hf_track_30 = yes } } } AND = { has_country_flag = DA_RW_sel_31 NOT = { AND = { hf_track_31 = yes } } } }
+}
+hf_signal_6 = {
+    OR = { AND = { has_country_flag = DA_RW_sel_1 DA_RW_over_1 = yes } AND = { has_country_flag = DA_RW_sel_2 DA_RW_over_2 = yes } AND = { has_country_flag = DA_RW_sel_3 DA_RW_over_3 = yes } AND = { has_country_flag = DA_RW_sel_4 DA_RW_over_4 = yes } AND = { has_country_flag = DA_RW_sel_5 DA_RW_over_5 = yes } AND = { has_country_flag = DA_RW_sel_6 DA_RW_over_6 = yes } AND = { has_country_flag = DA_RW_sel_7 DA_RW_over_7 = yes } AND = { has_country_flag = DA_RW_sel_8 DA_RW_over_8 = yes } AND = { has_country_flag = DA_RW_sel_9 DA_RW_over_9 = yes } AND = { has_country_flag = DA_RW_sel_10 DA_RW_over_10 = yes } AND = { has_country_flag = DA_RW_sel_11 DA_RW_over_11 = yes } AND = { has_country_flag = DA_RW_sel_12 DA_RW_over_12 = yes } AND = { has_country_flag = DA_RW_sel_13 DA_RW_over_13 = yes } AND = { has_country_flag = DA_RW_sel_14 DA_RW_over_14 = yes } AND = { has_country_flag = DA_RW_sel_15 DA_RW_over_15 = yes } AND = { has_country_flag = DA_RW_sel_16 DA_RW_over_16 = yes } AND = { has_country_flag = DA_RW_sel_17 DA_RW_over_17 = yes } AND = { has_country_flag = DA_RW_sel_18 DA_RW_over_18 = yes } AND = { has_country_flag = DA_RW_sel_19 DA_RW_over_19 = yes } AND = { has_country_flag = DA_RW_sel_20 DA_RW_over_20 = yes } AND = { has_country_flag = DA_RW_sel_21 DA_RW_over_21 = yes } AND = { has_country_flag = DA_RW_sel_22 DA_RW_over_22 = yes } AND = { has_country_flag = DA_RW_sel_23 DA_RW_over_23 = yes } AND = { has_country_flag = DA_RW_sel_24 DA_RW_over_24 = yes } AND = { has_country_flag = DA_RW_sel_25 DA_RW_over_25 = yes } AND = { has_country_flag = DA_RW_sel_26 DA_RW_over_26 = yes } AND = { has_country_flag = DA_RW_sel_27 DA_RW_over_27 = yes } AND = { has_country_flag = DA_RW_sel_28 DA_RW_over_28 = yes } AND = { has_country_flag = DA_RW_sel_29 DA_RW_over_29 = yes } AND = { has_country_flag = DA_RW_sel_30 DA_RW_over_30 = yes } AND = { has_country_flag = DA_RW_sel_31 DA_RW_over_31 = yes } }
+}

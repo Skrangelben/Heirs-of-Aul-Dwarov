@@ -1,0 +1,21 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h30_home } h30_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4284 } anbexp_page_22_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h30_home } h30_sync = yes }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { area = ovdal_az_an_area }
+        if = { limit = { has_province_flag = anbexp_home_settled } clr_province_flag = anbexp_home_settled }
+        if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers }
+        if = { limit = { province_id = 4284 }
+            if = { limit = { has_province_modifier = h30_hall } remove_province_modifier = h30_hall }
+            FROM = { if = { limit = { mission_completed = h30_home } h30_withdraw = yes } }
+        }
+    }
+}

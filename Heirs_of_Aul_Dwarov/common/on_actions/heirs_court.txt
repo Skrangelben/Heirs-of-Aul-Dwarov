@@ -1,0 +1,20 @@
+
+on_startup = { h12_network = yes }
+on_monthly_pulse = { h12_month = yes }
+on_new_monarch = { h12_succession = yes }
+on_parliament_debate_succeeded = { h12_dismiss = yes }
+on_parliament_debate_failed = { h12_dismiss = yes }
+on_parliament_debate_reset = { h12_dismiss = yes }
+on_parliament_seat_given = { owner = { h12_seats_changed = yes } }
+on_parliament_seat_lost = { owner = { h12_seats_changed = yes } }
+on_province_owner_change = {
+    if = { limit = { province_group = hold_province } h14_station_clear = yes }
+    if = { limit = { has_terrain = dwarven_road } h12_strip = yes }
+    if = { limit = { OR = { province_id = 2931 province_id = 4147 province_id = 4130 } }
+        FROM = { h12_network = yes }
+        owner = { h12_network = yes }
+    }
+}
+on_great_project_constructed = {
+    if = { limit = { OR = { province_id = 2931 province_id = 4130 } } owner = { h12_network = yes } }
+}

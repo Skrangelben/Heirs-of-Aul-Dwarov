@@ -1,0 +1,77 @@
+# Province diversions use temporary markers so one hold cannot receive both hearings.
+h13_hear_one = {
+    if = { limit = { any_owned_province = { h13_eligible = yes has_province_modifier = anbexp_hold_restless } }
+        random_owned_province = { limit = { h13_eligible = yes has_province_modifier = anbexp_hold_restless } set_variable = { which = h13_heard value = 1 } anbexp_hold_mood_up = yes }
+    }
+    else = { random_owned_province = { limit = { h13_eligible = yes } set_variable = { which = h13_heard value = 1 } anbexp_hold_mood_up = yes } }
+}
+h13_hear_two = {
+    h13_hear_one = yes
+    h13_hear_one = yes
+    every_owned_province = { limit = { check_variable = { which = h13_heard value = 1 } } set_variable = { which = h13_heard value = 0 } }
+}
+h13_record = {
+    if = { limit = { h13_empire = yes } set_variable = { which = h13_wait value = 1 } }
+}
+h13_new_seat = {
+    if = {
+        limit = { anbexp_sund_seat = yes NOT = { has_province_flag = anbexp_seat_kept } owner = { heirs_vault_realm = yes h13_herald_signed = yes NOT = { check_variable = { which = h13_writ value = 1 } } } }
+        set_variable = { which = h13_letter_here value = 1 }
+        owner = { set_variable = { which = h13_writ value = 1 } h13_hear_cases = yes }
+    }
+}
+h13_lost_seat = {
+    if = {
+        limit = { check_variable = { which = h13_letter_here value = 1 } }
+        set_variable = { which = h13_letter_here value = 0 }
+        owner = { if = { limit = { is_variable_equal = { which = h13_writ value = 1 } } set_variable = { which = h13_writ value = 0 } } }
+    }
+}
+h13_lost_debate = {
+    if = {
+        limit = { heirs_vault_realm = yes h13_benches_signed = yes NOT = { check_variable = { which = h13_empty value = 1 } } }
+        set_variable = { which = h13_empty value = 1 }
+        h13_hear_cases = yes
+    }
+}
+# Case register: 0 not due, 1 queued, 2 in the reader's hands, 3 concluded.
+h13_hear_cases = {
+    if = {
+        limit = { h13_can_hear = yes }
+        if = {
+            limit = { h13_empire = yes NOT = { check_variable = { which = h13_wait value = 1 } } NOT = { check_variable = { which = h13_founders value = 2 } } check_variable = { which = h13_custom value = 1 } }
+            if = { limit = { h13_dispute = yes }
+                set_variable = { which = h13_founders value = 2 }
+                country_event = { id = heirs_throne.4 }
+            }
+            else = {
+                set_variable = { which = h13_founders value = 3 }
+                country_event = { id = heirs_throne.5 }
+            }
+        }
+        else_if = {
+            limit = { h13_benches_active = yes is_variable_equal = { which = h13_empty value = 1 } any_owned_province = { h12_petitioner = yes } }
+            set_variable = { which = h13_empty value = 2 }
+            if = { limit = { any_owned_province = { h12_petitioner = yes has_province_modifier = anbexp_hold_watchful } }
+                random_owned_province = { limit = { h12_petitioner = yes has_province_modifier = anbexp_hold_watchful } save_event_target_as = h13_delegate }
+            }
+            else = { random_owned_province = { limit = { h12_petitioner = yes } save_event_target_as = h13_delegate } }
+            country_event = { id = heirs_throne.1 }
+        }
+        else_if = {
+            limit = { h13_herald_active = yes h12_council = yes is_variable_equal = { which = h13_writ value = 1 } any_owned_province = { h13_letter = yes } }
+            set_variable = { which = h13_writ value = 2 }
+            random_owned_province = { limit = { h13_letter = yes } save_event_target_as = h13_delegate }
+            country_event = { id = heirs_throne.2 }
+        }
+    }
+}
+h13_proclaimed = {
+    if = { limit = { heirs_vault_realm = yes check_variable = { which = h13_custom value = 1 } } h13_hear_cases = yes }
+}
+h13_rail_done = {
+    if = { limit = { NOT = { check_variable = { which = h13_counted value = 1 } } owner = { h12_in_office = yes is_variable_equal = { which = h12_oath value = 2 } } }
+        set_variable = { which = h13_counted value = 1 }
+        owner = { h12_road_credit = yes }
+    }
+}

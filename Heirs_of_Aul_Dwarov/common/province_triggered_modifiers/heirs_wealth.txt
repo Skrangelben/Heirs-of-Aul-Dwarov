@@ -1,0 +1,50 @@
+hw87_metalworking_workshop = {
+    potential = { always = yes }
+    trigger = {
+        hw87_metalworking_workshop_operating = yes
+        owner = { hw87_metalworking_workshop_route = yes }
+    }
+    local_build_cost = -0.05
+}
+
+hw87_cannon_foundry = {
+    potential = { always = yes }
+    trigger = {
+        hw87_cannon_foundry_operating = yes
+        owner = { hw87_cannon_foundry_route = yes }
+    }
+    regiment_recruit_speed = -0.05
+}
+
+hw87_munition_factory = {
+    potential = { always = yes }
+    trigger = {
+        hw87_munition_factory_operating = yes
+        owner = { hw87_munition_factory_route = yes }
+    }
+    local_production_efficiency = 0.10
+}
+
+hw87_spectacle_factory = {
+    potential = { always = yes }
+    trigger = {
+        hw87_spectacle_factory_operating = yes
+        owner = { hw87_spectacle_factory_route = yes }
+    }
+    local_production_efficiency = 0.10
+}
+
+hw87_jewellery_workshop = {
+    potential = { always = yes }
+    trigger = {
+        hw87_jewellery_workshop_operating = yes
+        owner = { hw87_jewellery_workshop_route = yes }
+    }
+    province_trade_power_value = 1
+}
+
+hw87_joint_shift = {
+    potential = { always = yes }
+    trigger = { hw87_skilled = yes }
+    local_production_efficiency = 0.10
+}

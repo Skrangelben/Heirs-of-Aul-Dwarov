@@ -1,0 +1,45 @@
+country_decisions = {
+	anbexp_khu_manage = {
+		major = no
+		potential = { hl_access = yes }
+		allow = { hl_access = yes }
+		effect = { custom_tooltip = anbexp_khu_ledger_tt hidden_effect = { if = { limit = { hl_access = yes } hl_enter = yes } } }
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_khu_resume = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { is_variable_equal = { which = anbexp_khu_west value = 11 } is_variable_equal = { which = anbexp_khu_faith value = 11 } is_variable_equal = { which = anbexp_khu_charter value = 11 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_khu_safe_tt anbexp_khu_safe = yes } }
+		effect = {
+			hidden_effect = {
+				if = { limit = { is_variable_equal = { which = anbexp_khu_west value = 11 } }
+					set_variable = { which = anbexp_khu_west value = 10 }
+					country_event = { id = anbexp_khu.30 }
+				}
+				else_if = { limit = { is_variable_equal = { which = anbexp_khu_faith value = 11 } }
+					set_variable = { which = anbexp_khu_faith value = 10 }
+					country_event = { id = anbexp_khu.10 }
+				}
+				else_if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 11 } }
+					set_variable = { which = anbexp_khu_charter value = 10 }
+					country_event = { id = anbexp_khu.11 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_khu_cognita = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_khu_safe_tt anbexp_khu_safe = yes } NOT = { has_country_modifier = anbexp_khu_rest } }
+		effect = {
+			hidden_effect = {
+				if = { limit = { anbexp_khu_consult = yes }
+					country_event = { id = anbexp_khu.50 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

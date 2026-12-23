@@ -1,0 +1,168 @@
+h12_strip = {
+    h14_track_clear = yes
+    if = { limit = { has_province_modifier = h12_line1 } remove_province_modifier = h12_line1 }
+    if = { limit = { has_province_modifier = h12_line2 } remove_province_modifier = h12_line2 }
+    if = { limit = { has_province_modifier = h12_line3 } remove_province_modifier = h12_line3 }
+    if = { limit = { has_province_modifier = h12_relief } remove_province_modifier = h12_relief }
+}
+h12_track_update = {
+    if = { limit = { h12_track = yes owner = { h12_yard1 = yes } }
+        if = { limit = { owner = { h12_yard3 = yes } }
+            if = { limit = { has_province_modifier = h12_line1 } remove_province_modifier = h12_line1 }
+            if = { limit = { has_province_modifier = h12_line2 } remove_province_modifier = h12_line2 }
+            if = { limit = { NOT = { has_province_modifier = h12_line3 } } add_province_modifier = { name = h12_line3 duration = -1 } }
+        }
+        else_if = { limit = { owner = { h12_yard2 = yes } }
+            if = { limit = { has_province_modifier = h12_line1 } remove_province_modifier = h12_line1 }
+            if = { limit = { NOT = { has_province_modifier = h12_line2 } } add_province_modifier = { name = h12_line2 duration = -1 } }
+            if = { limit = { has_province_modifier = h12_line3 } remove_province_modifier = h12_line3 }
+        }
+        else_if = { limit = { owner = { h12_yard1 = yes } }
+            if = { limit = { NOT = { has_province_modifier = h12_line1 } } add_province_modifier = { name = h12_line1 duration = -1 } }
+            if = { limit = { has_province_modifier = h12_line2 } remove_province_modifier = h12_line2 }
+            if = { limit = { has_province_modifier = h12_line3 } remove_province_modifier = h12_line3 }
+        }
+        h14_track_apply = yes
+        if = { limit = { 2931 = { has_province_modifier = hw_grant_5 } } if = { limit = { NOT = { has_province_modifier = h12_relief } } add_province_modifier = { name = h12_relief duration = -1 } } }
+        else = { if = { limit = { has_province_modifier = h12_relief } remove_province_modifier = h12_relief } }
+    }
+    else = { h12_strip = yes }
+}
+
+h12_network = {
+    if = {
+        limit = { OR = { owns = 4130 has_country_modifier = h17_materials check_variable = { which = h17_grade value = 1 } } }
+        h17_supply = yes
+    }
+    if = {
+        limit = { OR = { h12_yard1 = yes has_country_flag = h12_trains AND = { heirs_vault_access = yes is_variable_equal = { which = h12_view value = 4 } } } }
+        h14_recount = yes
+        every_owned_province = { limit = { has_terrain = dwarven_road } h12_track_update = yes }
+        if = { limit = { h12_yard1 = yes NOT = { has_country_flag = h12_trains } } set_country_flag = h12_trains }
+        else_if = { limit = { NOT = { h12_yard1 = yes } } clr_country_flag = h12_trains }
+    }
+}
+
+h12_index = {
+    if = { limit = { has_active_debate = yes is_variable_equal = { which = h12_view value = 1 } } set_variable = { which = h12_seen value = 1 } }
+    set_variable = { which = h12_total value = 0 }
+    set_variable = { which = h12_slot value = 0 }
+    subtract_variable = { which = h12_slot which = h12_skip }
+    every_owned_province = {
+        limit = { has_seat_in_parliament = yes }
+        owner = {
+            change_variable = { which = h12_total value = 1 }
+            change_variable = { which = h12_slot value = 1 }
+        }
+        set_variable = { which = h12_slot which = PREV }
+    }
+    if = { limit = { check_variable = { which = h12_skip value = 1 } NOT = { check_variable = { which = h12_slot value = 1 } } }
+        set_variable = { which = h12_skip value = 0 }
+        set_variable = { which = h12_slot value = 0 }
+        every_owned_province = {
+            limit = { has_seat_in_parliament = yes }
+            owner = { change_variable = { which = h12_slot value = 1 } }
+            set_variable = { which = h12_slot which = PREV }
+        }
+    }
+}
+h12_open = {
+    set_variable = { which = anbexp_arc_page value = 0 }
+    set_variable = { which = h12_view value = 1 }
+    set_variable = { which = h12_skip value = 0 }
+    h12_index = yes
+}
+h12_dismiss = {
+    if = { limit = { check_variable = { which = h12_seen value = 1 } } set_variable = { which = h12_seen value = 0 } }
+}
+h12_seats_changed = {
+    if = { limit = { h12_council = yes is_variable_equal = { which = h12_view value = 1 } } h12_index = yes }
+}
+h12_to_archive = {
+    set_variable = { which = h12_view value = 0 }
+    anbexp_arc_index = yes
+    heirs_vault_record = yes
+    set_variable = { which = heirs_leaf value = 0 }
+    set_variable = { which = anbexp_arc_page value = 1 }
+}
+h12_hear_one = {
+    if = {
+        limit = { any_owned_province = { h12_petitioner = yes has_province_modifier = anbexp_hold_restless } }
+        random_owned_province = { limit = { h12_petitioner = yes has_province_modifier = anbexp_hold_restless } anbexp_hold_mood_up = yes }
+    }
+    else = { random_owned_province = { limit = { h12_petitioner = yes } anbexp_hold_mood_up = yes } }
+}
+h12_stop = {
+    if = { limit = { any_owned_province = { h12_guest = yes has_province_modifier = anbexp_hold_restless } }
+        random_owned_province = {
+            limit = { h12_guest = yes has_province_modifier = anbexp_hold_restless }
+            add_province_modifier = { name = h12_visited duration = 365 }
+            anbexp_hold_mood_up = yes
+        }
+    }
+    else = {
+        random_owned_province = {
+            limit = { h12_guest = yes }
+            add_province_modifier = { name = h12_visited duration = 365 }
+            anbexp_hold_mood_up = yes
+        }
+    }
+}
+
+h12_succession = {
+    if = {
+        limit = { check_variable = { which = h12_oath value = 1 } NOT = { has_ruler_flag = h12_sworn } }
+        if = { limit = { check_variable = { which = h12_oath value = 4 } h13_archive_signed = yes government = monarchy has_regency = no }
+            set_ruler_flag = h13_successor
+        }
+        if = { limit = { OR = { is_variable_equal = { which = h12_oath value = 2 } is_variable_equal = { which = h12_oath value = 5 } } }
+            every_owned_province = { limit = { check_variable = { which = h13_counted value = 1 } } set_variable = { which = h13_counted value = 0 } }
+        }
+        set_variable = { which = h12_last which = h12_oath }
+        set_variable = { which = h12_last_steps which = h12_steps }
+        set_variable = { which = h12_oath value = 0 }
+        set_variable = { which = h12_steps value = 0 }
+    }
+}
+h12_award = {
+    if = {
+        limit = { h12_in_office = yes is_variable_equal = { which = h12_oath value = 1 } check_variable = { which = h12_steps value = 36 } }
+        set_ruler_flag = h12_kept
+        set_variable = { which = h12_oath value = 4 }
+        add_ruler_modifier = { name = h12_reward1 duration = -1 }
+        country_event = { id = heirs_court.4 }
+    }
+    if = {
+        limit = { h12_in_office = yes is_variable_equal = { which = h12_oath value = 2 } check_variable = { which = h12_steps value = 3 } }
+        set_ruler_flag = h12_kept
+        set_variable = { which = h12_oath value = 5 }
+        add_ruler_modifier = { name = h12_reward2 duration = -1 }
+        country_event = { id = heirs_court.4 }
+    }
+    if = {
+        limit = { h12_in_office = yes is_variable_equal = { which = h12_oath value = 3 } check_variable = { which = h12_steps value = 2 } }
+        set_ruler_flag = h12_kept
+        set_variable = { which = h12_oath value = 6 }
+        add_ruler_modifier = { name = h12_reward3 duration = -1 }
+        country_event = { id = heirs_court.4 }
+    }
+}
+h12_peace_credit = { if = { limit = { is_variable_equal = { which = h12_oath value = 1 } h12_in_office = yes } if = { limit = { h12_peace = yes } change_variable = { which = h12_steps value = 1 } h12_award = yes } else = { set_variable = { which = h12_steps value = 0 } } } }
+h12_road_credit = { if = { limit = { is_variable_equal = { which = h12_oath value = 2 } h12_in_office = yes } change_variable = { which = h12_steps value = 1 } h12_award = yes } }
+h12_petition_credit = { if = { limit = { is_variable_equal = { which = h12_oath value = 3 } h12_in_office = yes } change_variable = { which = h12_steps value = 1 } h12_award = yes } }
+
+h12_month = {
+    if = { limit = { heirs_vault_realm = yes }
+        h12_succession = yes
+        h12_peace_credit = yes
+        if = { limit = { has_active_debate = no } h12_dismiss = yes }
+        if = { limit = { check_variable = { which = h12_view value = 1 } }
+            if = { limit = { OR = { is_variable_equal = { which = h12_view value = 4 } is_variable_equal = { which = h12_view value = 5 } is_variable_equal = { which = h12_view value = 6 } } }
+                if = { limit = { NOT = { heirs_vault_access = yes } } set_variable = { which = h12_view value = 0 } }
+            }
+            else_if = { limit = { h12_council = yes } h12_index = yes }
+            else_if = { limit = { NOT = { is_variable_equal = { which = h12_view value = 3 } } } set_variable = { which = h12_view value = 0 } }
+        }
+    }
+    h12_network = yes
+}

@@ -1,0 +1,11 @@
+h24_gallery = { trade_goods_size = 1 }
+h24_chisel = { local_production_efficiency = 0.15 }
+h24_road = { province_trade_power_modifier = 0.10 }
+h24_floor = { local_development_cost = -0.05 }
+h24_architects = { build_time = -0.05 }
+h24_royal = { local_tax_modifier = 0.10 }
+h24_academy = { local_institution_spread = 0.15 }
+h24_justice = { local_unrest = -1 }
+h24_elected = { legitimacy = 1 }
+h24_builders = { global_unrest = -1 }
+h24_order = { max_absolutism = 5 }

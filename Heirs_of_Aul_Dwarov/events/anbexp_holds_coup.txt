@@ -1,0 +1,29 @@
+namespace = anbexp_holds
+
+# ANBEXP 0.7.2 (2026-12-20, user decision): the forced republic. If the Coup of the Holds has lasted ten years and the
+# country is still a monarchy, the Holds abolish the crown. The coup itself goes on until the Holds are curtailed.
+country_event = {
+	id = anbexp_holds.1
+	title = anbexp_holds.1.t
+	desc = anbexp_holds.1.d
+	picture = NOBLE_ESTATE_TAKE_OVER_eventPicture
+	major = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_disaster = estate_holds_disaster
+		government = monarchy
+		had_country_flag = {
+			flag = estate_holds_in_power
+			days = 3650
+		}
+	}
+
+	option = {
+		name = anbexp_holds.1.a
+		change_government = republic
+		add_government_reform = amldihr_dutch_republic_reform
+		add_republican_tradition = 50
+		add_stability = -1
+	}
+}

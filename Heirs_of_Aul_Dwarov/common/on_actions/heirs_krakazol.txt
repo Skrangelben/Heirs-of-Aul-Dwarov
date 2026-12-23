@@ -1,0 +1,19 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h32_home } h32_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4266 } anbexp_page_24_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h32_home }
+            h32_sync = yes
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { area = hul_az_krakazol_area }
+        if = { limit = { has_province_flag = anbexp_home_settled } clr_province_flag = anbexp_home_settled }
+        if = { limit = { province_id = 4266 has_province_modifier = h32_brigades } remove_province_modifier = h32_brigades }
+    }
+}

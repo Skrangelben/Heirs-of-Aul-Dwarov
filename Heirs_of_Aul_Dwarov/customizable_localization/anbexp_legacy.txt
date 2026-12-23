@@ -1,0 +1,79 @@
+defined_text = {
+	name = anbexp_legacy_mith_note
+	random = no
+	text = { localisation_key = anbexp_legacy_mith_note_0 trigger = { DA_AT_any_regimen = yes } }
+	text = { localisation_key = anbexp_legacy_empty trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_mith_record
+	random = no
+	text = { localisation_key = desc_anbexp_legacy_mith_1 trigger = { is_variable_equal = { which = anbexp_legacy_mith value = 1 } } }
+	text = { localisation_key = desc_anbexp_legacy_mith_2 trigger = { is_variable_equal = { which = anbexp_legacy_mith value = 2 } } }
+	text = { localisation_key = anbexp_legacy_mith_original trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_vaz_note
+	random = no
+	text = { localisation_key = anbexp_legacy_vaz_note_0 trigger = { has_country_flag = DA_SZ_observed_moon } }
+	text = { localisation_key = anbexp_legacy_empty trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_vaz_record
+	random = no
+	text = { localisation_key = desc_anbexp_legacy_vaz_1 trigger = { is_variable_equal = { which = anbexp_legacy_vaz value = 1 } } }
+	text = { localisation_key = desc_anbexp_legacy_vaz_2 trigger = { is_variable_equal = { which = anbexp_legacy_vaz value = 2 } } }
+	text = { localisation_key = anbexp_legacy_vaz_original trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_orl_note
+	random = no
+	text = { localisation_key = anbexp_legacy_orl_note_0 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } }
+	text = { localisation_key = anbexp_legacy_orl_note_1 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } }
+	text = { localisation_key = anbexp_legacy_orl_note_2 trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } } }
+	text = { localisation_key = anbexp_legacy_empty trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_orl_record
+	random = no
+	text = { localisation_key = desc_anbexp_legacy_orl_1 trigger = { is_variable_equal = { which = anbexp_legacy_orl value = 1 } } }
+	text = { localisation_key = desc_anbexp_legacy_orl_2 trigger = { is_variable_equal = { which = anbexp_legacy_orl value = 2 } } }
+	text = { localisation_key = anbexp_legacy_orl_original trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_jor_note
+	random = no
+	text = { localisation_key = anbexp_legacy_jor_note_0 trigger = { DA_DL_lab_tier_2 = yes } }
+	text = { localisation_key = anbexp_legacy_empty trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_jor_record
+	random = no
+	text = { localisation_key = desc_anbexp_legacy_jor_1 trigger = { is_variable_equal = { which = anbexp_legacy_jor value = 1 } } }
+	text = { localisation_key = desc_anbexp_legacy_jor_2 trigger = { is_variable_equal = { which = anbexp_legacy_jor value = 2 } } }
+	text = { localisation_key = anbexp_legacy_jor_original trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_ram_note
+	random = no
+	text = { localisation_key = anbexp_legacy_ram_note_0 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 1 } } }
+	text = { localisation_key = anbexp_legacy_ram_note_1 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 2 } } }
+	text = { localisation_key = anbexp_legacy_ram_note_2 trigger = { is_variable_equal = { which = anbexp_ram_choice value = 4 } } }
+	text = { localisation_key = anbexp_legacy_empty trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_legacy_ram_record
+	random = no
+	text = { localisation_key = desc_anbexp_legacy_ram_1 trigger = { is_variable_equal = { which = anbexp_legacy_ram value = 1 } } }
+	text = { localisation_key = desc_anbexp_legacy_ram_2 trigger = { is_variable_equal = { which = anbexp_legacy_ram value = 2 } } }
+	text = { localisation_key = anbexp_legacy_ram_original trigger = { always = yes } }
+}
+

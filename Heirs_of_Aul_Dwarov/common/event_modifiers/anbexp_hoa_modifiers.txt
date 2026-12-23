@@ -1,0 +1,352 @@
+# ANBEXP 0.6.4 (2026-12-20): modifiers of Ancestral Guidance, unchanged from Hold of Amldihr (Workshop 3393503483,
+# common/event_modifiers/amld_modifiers.txt): one blessing per recordable ruler trait, and Paragon of Virtue.
+
+amld_ancestor_architectural_visionary = {
+	build_cost = -0.1
+}
+amld_ancestor_benevolent = {
+	reduced_liberty_desire = 5
+}
+amld_ancestor_bold_fighter = {
+	leader_land_shock = 1
+}
+amld_ancestor_calm = {
+	stability_cost_modifier = -0.1
+}
+amld_ancestor_careful = {
+	ae_impact = -0.1
+}
+amld_ancestor_charismatic_negotiator = {
+	diplomatic_reputation = 1
+}
+amld_ancestor_conqueror = {
+	years_of_nationalism = -5
+}
+amld_ancestor_entrepreneur = {
+	trade_efficiency = 0.1
+}
+amld_ancestor_expansionist = {
+	global_colonial_growth = 15
+}
+amld_ancestor_fierce_negotiator = {
+	merc_maintenance_modifier = -0.25
+}
+amld_ancestor_free_thinker = {
+	idea_cost = -0.05
+}
+amld_ancestor_humane = {
+	imperial_mandate = 0.05
+}
+amld_ancestor_incorruptible = {
+	yearly_corruption = -0.05
+}
+amld_ancestor_industrious = {
+	global_trade_goods_size_modifier = 0.1
+}
+amld_ancestor_inspiring_leader = {
+	land_morale = 0.05
+}
+amld_ancestor_intricate_web_weaver = {
+	spy_offence = 0.3
+}
+amld_ancestor_just = {
+	global_unrest = -2
+}
+amld_ancestor_kind_hearted = {
+	war_exhaustion = -0.05
+}
+amld_ancestor_lawgiver = {
+	global_autonomy = -0.05
+}
+amld_ancestor_martial_educator = {
+	army_tradition_decay = -0.01
+}
+amld_ancestor_midas_touched = {
+	global_tax_modifier = 0.1
+}
+amld_ancestor_navigator = {
+	ship_durability = 0.1
+}
+amld_ancestor_patron_of_arts = {
+	idea_cost = -0.05
+	technology_cost = -0.05
+}
+amld_ancestor_pious = {
+	devotion = 1
+}
+amld_ancestor_reformist = {
+	reform_progress_growth = 0.25
+}
+amld_ancestor_renowned_adventurer = {
+	may_recruit_female_generals = yes
+	mercenary_discipline = 0.05
+	adventurers_loyalty_modifier = 0.05
+}
+amld_ancestor_righteous = {
+	legitimacy = 1
+	republican_tradition = 0.25
+}
+amld_ancestor_scholar  = {
+	technology_cost = -0.05
+}
+amld_ancestor_secretive = {
+	global_spy_defence = 0.2
+}
+amld_ancestor_silver_tongue = {
+	improve_relation_modifier = 0.2
+}
+amld_ancestor_strict = {
+	discipline = 0.05
+}
+amld_ancestor_tactical_genius = {
+	leader_land_manuever = 1
+}
+amld_ancestor_well_advised  = {
+	advisor_pool = 1
+}
+amld_ancestor_well_connected = {
+	advisor_cost = -0.2
+}
+amld_ancestor_zealot = {
+	global_missionary_strength = 0.01
+}
+amld_paragon = {
+	global_missionary_strength = 0.02
+	global_tax_modifier = 0.2
+}
+
+# ANBEXP 0.6.5 (2026-12-20): the nine blessings of Ancestor Call, unchanged from Hold of Amldihr.
+amld_ancestor_dagrin = {
+	religious_unity = 0.2
+}
+amld_ancestor_gimron = {
+	global_prosperity_growth = 0.5
+}
+amld_ancestor_hehogrim = {
+	build_time = -0.15
+}
+amld_ancestor_mellegar = {
+	innovativeness_gain = 0.33
+}
+amld_ancestor_urist = {
+	colony_cost_modifier = -0.2
+}
+amld_ancestor_quila = {
+	land_attrition = -0.2
+}
+amld_ancestor_balgar = {
+	global_regiment_cost = -0.10
+}
+amld_ancestor_krummul = {
+	army_tradition_from_battle = 0.25
+}
+amld_ancestor_murri = {
+	hostile_attrition = 1
+}
+
+# ANBEXP 0.6.6: province bonus of the reform Advanced Use of Water, unchanged from Hold of Amldihr.
+amld_food_bonus_prod = {
+	local_production_efficiency = 0.5
+}
+
+# ANBEXP 0.6.7 (2026-12-20): modifiers given by HoA's missions and by the events above, unchanged from Hold of Amldihr.
+# Left out until the estate Holds exists: amld_holds_benefits, amld_holds_benefits_2
+amld_adm_relations = {
+	country_admin_power = 1
+	core_creation = -0.1
+}
+amld_balance_benefits = {
+	all_estate_loyalty_equilibrium = 0.05
+}
+amld_balance_benefits_2 = {
+	all_estate_loyalty_equilibrium = 0.1
+}
+amld_bank_connections = {
+	interest = -0.5
+	inflation_reduction = 0.1
+}
+amld_bid_for_aul_dwarov = {
+	diplomats = 1
+	diplomatic_reputation = 2
+}
+amld_blackbeard_legacy = {
+	mil_advisor_cost = -0.15
+	army_tradition_decay = -0.005
+}
+amld_citadel_hold_restored = {
+	manpower_recovery_speed = 0.15
+}
+amld_cornered_market = {
+	trade_goods_size = 0.25
+}
+amld_critical_assembly = {
+	country_diplomatic_power = 1
+	autonomy_change_time = -0.33
+	global_autonomy = -0.05
+}
+amld_dip_relations = {
+	country_diplomatic_power = 1
+	improve_relation_modifier = 0.3
+}
+amld_draining_the_swamp = {
+	local_development_cost = -0.4
+	local_state_maintenance_modifier = -0.2
+	trade_goods_size = 2.25
+}
+amld_dwarven_migrants_boost = {
+}
+amld_dwarven_migrants_colony = {
+	global_colonial_growth = 20
+}
+amld_dwarven_migrants_manpower = {
+	manpower_recovery_speed = 0.15
+}
+amld_empire_of_many_capitals = {
+	development_cost = -0.05
+	build_cost = -0.05
+}
+amld_endless_paperwork = {
+	free_adm_policy = 1
+}
+amld_feed_an_empire = {
+	development_cost = -0.1
+	global_colonial_growth = 40
+	manpower_recovery_speed = 0.33
+	sailors_recovery_speed = 0.33
+}
+amld_feed_the_wolrd = {
+	global_colonial_growth = 20
+	manpower_recovery_speed = 0.25
+}
+amld_king_of_under_an_above = {
+	province_warscore_cost = -0.15
+}
+amld_magical_hub = {
+	local_development_cost = -0.5
+}
+amld_mil_relations = {
+	country_military_power = 1
+	army_tradition = 1
+}
+amld_mining_operations = {
+	local_production_efficiency = -2
+}
+amld_mithril_crafts = {
+	trade_efficiency = 0.1
+}
+amld_mithril_supplies = {
+	shock_damage_received = -0.10
+	shock_damage = 0.10
+}
+amld_modern_imperial_army = {
+	fire_damage = 0.1
+}
+amld_monumental_effort = {
+	local_great_project_upgrade_cost = -0.1
+	local_build_cost = -0.1
+}
+amld_narrow_approaches = {
+	local_defensiveness = 0.25
+	local_defender_dice_roll_bonus = 1
+}
+amld_noble_benefits = {
+	nobles_loyalty_modifier = 0.1
+	army_tradition = 1
+	leader_cost = -0.10
+}
+amld_noble_benefits_2 = {
+	nobles_loyalty_modifier = 0.1
+	yearly_army_professionalism = 0.01
+}
+amld_reformation = {
+	missionary_maintenance_cost = -0.33
+	global_missionary_strength = 0.02
+	religious_unity = 0.25
+	enforce_religion_cost = -0.5
+}
+amld_resettling_the_vale = {
+	local_culture_conversion_cost = -0.5
+	local_culture_conversion_time = -0.5
+	local_missionary_strength = 0.05
+}
+amld_scouting_experts = {
+	native_uprising_chance = -0.5
+}
+amld_selfmade_dwarves = {
+	advisor_cost = -0.10
+	prestige_decay = -0.005
+}
+amld_surpass_castannor = {
+	improve_relation_modifier = 0.25
+	diplomatic_reputation = 2
+	diplomatic_annexation_cost = -0.15
+	unjustified_demands = -0.25
+}
+amld_trade_dominance_mod = {
+	trade_efficiency = 0.1
+}
+amld_unusual_state_of_matter = {
+	navy_tradition_decay = -0.01
+	naval_tradition_from_battle = 0.25
+	naval_tradition_from_trade = 0.25
+	heavy_ship_power = 0.1
+}
+amldihr_capital_reborn = {
+	free_concentrate_development = yes
+}
+amldihr_megalopolis = {
+	local_tax_modifier = 0.33
+	local_production_efficiency = 0.33
+	local_manpower_modifier = 0.33
+}
+
+# ANBEXP 0.6.8: the two mission modifiers that needed the estate Holds.
+amld_holds_benefits = {
+	holds_loyalty_modifier = 0.1
+	advisor_cost = -0.1
+}
+amld_holds_benefits_2 = {
+	holds_loyalty_modifier = 0.1
+	global_autonomy = -0.05
+	min_autonomy_in_territories = -0.1
+}
+# Given by the disaster Nobles vs Holds.
+amld_reorganizing = {
+	all_estate_loyalty_equilibrium = 0.1
+	loyalty_change_on_revoked = 0.05
+	global_autonomy = -0.1
+	allow_free_estate_privilege_revocation = yes
+}
+
+# ANBEXP 0.7.0: Restoring the Empire, five steps (raised by amld_add_part_of_empire), unchanged from Hold of Amldihr.
+amld_empire_1 = {
+	reduced_liberty_desire = 2
+	years_of_nationalism = -1
+	envoy_travel_time = -0.05
+}
+amld_empire_2 = {
+	reduced_liberty_desire = 4
+	years_of_nationalism = -2
+	envoy_travel_time = -0.1
+}
+amld_empire_3 = {
+	reduced_liberty_desire = 6
+	years_of_nationalism = -3
+	envoy_travel_time = -0.15
+}
+amld_empire_4 = {
+	reduced_liberty_desire = 8
+	years_of_nationalism = -4
+	envoy_travel_time = -0.2
+}
+amld_empire_5 = {
+	administrative_efficiency = 0.05
+	reduced_liberty_desire = 10
+	years_of_nationalism = -5
+	envoy_travel_time = -0.25
+}
+
+# ANBEXP 0.7.6: the province modifier of the privilege Cavern Exploration (HoA: common/event_modifiers/amld_modifiers.txt); missing in 0.7.2-0.7.5
+estate_adventurer_amld_cavern_exploration_mod = {
+	local_development_cost = -0.4
+}

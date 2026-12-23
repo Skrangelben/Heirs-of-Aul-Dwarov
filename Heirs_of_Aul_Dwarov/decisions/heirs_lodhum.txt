@@ -1,0 +1,25 @@
+country_decisions = {
+    h21_charter = {
+        major = no
+        potential = { h21_contact = yes }
+        allow = {
+            custom_trigger_tooltip = { tooltip = h21_friends_tt h21_ties = yes check_variable = { which = h21_months value = 60 } }
+            custom_trigger_tooltip = { tooltip = h21_frontier_tt h21_borders = yes }
+            custom_trigger_tooltip = { tooltip = h21_offer_tt h21_offerable = yes }
+        }
+        effect = { custom_tooltip = h21_terms_tt hidden_effect = { h21_embassy = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    h21_feast = {
+        major = no
+        potential = { heirs_vault_realm = yes owns = 2973 mission_completed = h21_vows }
+        allow = {
+            custom_trigger_tooltip = { tooltip = h21_safe_tt h21_safe = yes }
+            2973 = { has_siege = no }
+            treasury = 200
+            NOT = { has_country_modifier = h21_festival }
+        }
+        effect = { custom_tooltip = h21_festival_tt hidden_effect = { h21_celebrate = yes } }
+        ai_will_do = { factor = 0 }
+    }
+}

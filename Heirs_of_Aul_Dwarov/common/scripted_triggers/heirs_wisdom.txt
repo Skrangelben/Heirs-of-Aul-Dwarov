@@ -1,0 +1,49 @@
+# Country scope
+ha88_session = {
+    hp86_realm = yes
+    has_parliament = yes
+    NOT = { has_country_flag = anbexp_sund_king }
+    NOT = { has_disaster = anbexp_sundering }
+}
+ha88_drill = {
+    owns = 4236
+    4236 = { hw87_open = yes }
+    OR = { DA_AT_facility_at_tier_1 = yes DA_AT_facility_at_tier_2 = yes DA_AT_facility_at_tier_3 = yes }
+}
+ha88_workshop = {
+    any_owned_province = {
+        OR = {
+            hw87_metalworking_workshop_operating = yes
+            hw87_cannon_foundry_operating = yes
+            hw87_munition_factory_operating = yes
+            hw87_spectacle_factory_operating = yes
+            hw87_jewellery_workshop_operating = yes
+        }
+    }
+}
+ha88_delivery = {
+    OR = {
+        AND = { hw87_metalworking_workshop_route = yes any_owned_province = { hw87_metalworking_workshop_operating = yes } }
+        AND = { hw87_cannon_foundry_route = yes any_owned_province = { hw87_cannon_foundry_operating = yes } }
+        AND = { hw87_munition_factory_route = yes any_owned_province = { hw87_munition_factory_operating = yes } }
+        AND = { hw87_spectacle_factory_route = yes any_owned_province = { hw87_spectacle_factory_operating = yes } }
+        AND = { hw87_jewellery_workshop_route = yes any_owned_province = { hw87_jewellery_workshop_operating = yes } }
+    }
+}
+
+# Province scope. A silenced, occupied or ruined seat never gains a hearing here.
+ha88_up_seat = { anbexp_sund_can_petition = yes hw87_open = yes NOT = { has_province_modifier = anbexp_hold_content } }
+ha88_down_seat = { anbexp_sund_can_petition = yes hw87_open = yes NOT = { has_province_modifier = anbexp_hold_restless } }
+ha88_frontier = {
+    continent = serpentspine
+    province_group = hold_province
+    is_city = yes
+    OR = { is_claim = ROOT is_core = ROOT }
+    any_neighbor_province = { owned_by = ROOT controlled_by = ROOT is_city = yes continent = serpentspine }
+}
+ha88_home_gnomish = { hw87_site = yes hp86_invite_gnomish = yes has_gnomish_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }
+ha88_home_goblin = { hw87_site = yes hp86_invite_goblin = yes has_goblin_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }
+ha88_home_halfling = { hw87_site = yes hp86_invite_halfling = yes has_halfling_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }
+ha88_home_human = { hw87_site = yes hp86_invite_human = yes has_human_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }
+ha88_home_elven = { hw87_site = yes hp86_invite_elven = yes has_elven_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }
+ha88_home_kobold = { hw87_site = yes hp86_invite_kobold = yes has_kobold_minority_trigger = no OR = { province_group = hold_province has_production_building_trigger = yes } }

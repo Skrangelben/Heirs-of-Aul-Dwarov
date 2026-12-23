@@ -1,0 +1,244 @@
+defined_text = {
+	name = anbexp_koz_source
+	random = no
+	text = { localisation_key = anbexp_koz_source_0 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_kept } } }
+	text = { localisation_key = anbexp_koz_source_1 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_found } } }
+	text = { localisation_key = anbexp_koz_source_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_rail
+	random = no
+	text = { localisation_key = anbexp_koz_rail_0 trigger = { DA_RW_working_4 = yes } }
+	text = { localisation_key = anbexp_koz_rail_1 trigger = { 2931 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } } }
+	text = { localisation_key = anbexp_koz_rail_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_witness
+	random = no
+	text = { localisation_key = anbexp_koz_witness_0 trigger = { 2963 = { owned_by = ROOT has_great_project = { type = The_Dwarven_Laboratory tier = 2 } } } }
+	text = { localisation_key = anbexp_koz_witness_1 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_found } } }
+	text = { localisation_key = anbexp_koz_witness_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_jury
+	random = no
+	text = { localisation_key = anbexp_koz_jury_0 trigger = { 2931 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } } }
+	text = { localisation_key = anbexp_koz_jury_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_bones
+	random = no
+	text = { localisation_key = anbexp_koz_bones_0 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_king_entombed } } }
+	text = { localisation_key = anbexp_koz_bones_1 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_king_rendered } } }
+	text = { localisation_key = anbexp_koz_bones_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_evidence
+	random = no
+	text = { localisation_key = anbexp_koz_evidence_0 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_found } 4149 = { owned_by = ROOT OR = { has_province_flag = DA_Amlharaz_exp2 has_province_flag = DA_Amlharaz_rolls_kept } } } }
+	text = { localisation_key = anbexp_koz_evidence_1 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_found } } }
+	text = { localisation_key = anbexp_koz_evidence_2 trigger = { 4149 = { owned_by = ROOT OR = { has_province_flag = DA_Amlharaz_exp2 has_province_flag = DA_Amlharaz_rolls_kept } } } }
+	text = { localisation_key = anbexp_koz_evidence_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_risk
+	random = no
+	text = { localisation_key = anbexp_koz_risk_0 trigger = { 4056 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_koz_risk_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_success
+	random = no
+	text = { localisation_key = anbexp_koz_success_0 trigger = { is_variable_equal = { which = anbexp_koz_job value = 1 } } }
+	text = { localisation_key = anbexp_koz_success_1 trigger = { is_variable_equal = { which = anbexp_koz_job value = 2 } } }
+	text = { localisation_key = anbexp_koz_success_2 trigger = { is_variable_equal = { which = anbexp_koz_job value = 3 } } }
+	text = { localisation_key = anbexp_koz_success_3 trigger = { is_variable_equal = { which = anbexp_koz_job value = 4 } } }
+	text = { localisation_key = anbexp_koz_success_4 trigger = { is_variable_equal = { which = anbexp_koz_job value = 5 } } }
+	text = { localisation_key = anbexp_koz_success_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_standing
+	random = no
+	text = { localisation_key = anbexp_koz_standing_0 trigger = { NOT = { owns = 4056 } } }
+	text = { localisation_key = anbexp_koz_standing_1 trigger = { NOT = { anbexp_koz_safe = yes } } }
+	text = { localisation_key = anbexp_koz_standing_2 trigger = { 4056 = { has_province_modifier = anbexp_hold_restless } } }
+	text = { localisation_key = anbexp_koz_standing_3 trigger = { 4056 = { has_province_modifier = anbexp_hold_content } } }
+	text = { localisation_key = anbexp_koz_standing_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_history
+	random = no
+	text = { localisation_key = anbexp_koz_history_0 trigger = { NOT = { owns = 4056 } } }
+	text = { localisation_key = anbexp_koz_history_1 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_king_entombed } mission_completed = anbexp_koz_after } }
+	text = { localisation_key = anbexp_koz_history_2 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_king_rendered } mission_completed = anbexp_koz_after } }
+	text = { localisation_key = anbexp_koz_history_3 trigger = { anbexp_koz_settled = yes } }
+	text = { localisation_key = anbexp_koz_history_4 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_king_dead } } }
+	text = { localisation_key = anbexp_koz_history_5 trigger = { 4056 = { has_province_modifier = DA_LE_contained_lich } } }
+	text = { localisation_key = anbexp_koz_history_6 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_palace_found } } }
+	text = { localisation_key = anbexp_koz_history_7 trigger = { 4056 = { has_province_flag = DA_Verkal_koz_registry_kept } } }
+	text = { localisation_key = anbexp_koz_history_8 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_ruling_train
+	random = no
+	text = { localisation_key = anbexp_koz_ruling_train_0 trigger = { is_variable_equal = { which = anbexp_koz_train value = 1 } } }
+	text = { localisation_key = anbexp_koz_ruling_train_1 trigger = { is_variable_equal = { which = anbexp_koz_train value = 2 } } }
+	text = { localisation_key = anbexp_koz_ruling_train_2 trigger = { is_variable_equal = { which = anbexp_koz_train value = 3 } } }
+	text = { localisation_key = anbexp_koz_ruling_train_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_reward_train
+	random = no
+	text = { localisation_key = anbexp_koz_reward_train_0 trigger = { is_variable_equal = { which = anbexp_koz_train value = 1 } } }
+	text = { localisation_key = anbexp_koz_reward_train_1 trigger = { is_variable_equal = { which = anbexp_koz_train value = 2 } } }
+	text = { localisation_key = anbexp_koz_reward_train_2 trigger = { is_variable_equal = { which = anbexp_koz_train value = 3 } } }
+	text = { localisation_key = anbexp_koz_reward_train_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_ruling_king
+	random = no
+	text = { localisation_key = anbexp_koz_ruling_king_0 trigger = { is_variable_equal = { which = anbexp_koz_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_ruling_king_1 trigger = { is_variable_equal = { which = anbexp_koz_king value = 2 } } }
+	text = { localisation_key = anbexp_koz_ruling_king_2 trigger = { is_variable_equal = { which = anbexp_koz_king value = 3 } } }
+	text = { localisation_key = anbexp_koz_ruling_king_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_authority_king
+	random = no
+	text = { localisation_key = anbexp_koz_authority_king_0 trigger = { check_variable = { which = anbexp_koz_sent_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_authority_king_1 trigger = { check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } } }
+	text = { localisation_key = anbexp_koz_authority_king_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_reward_king
+	random = no
+	text = { localisation_key = anbexp_koz_reward_king_0 trigger = { is_variable_equal = { which = anbexp_koz_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_reward_king_1 trigger = { is_variable_equal = { which = anbexp_koz_king value = 2 } } }
+	text = { localisation_key = anbexp_koz_reward_king_2 trigger = { is_variable_equal = { which = anbexp_koz_king value = 3 } } }
+	text = { localisation_key = anbexp_koz_reward_king_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_ruling_ledger
+	random = no
+	text = { localisation_key = anbexp_koz_ruling_ledger_0 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_ruling_ledger_1 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 2 } } }
+	text = { localisation_key = anbexp_koz_ruling_ledger_2 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 3 } } }
+	text = { localisation_key = anbexp_koz_ruling_ledger_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_reward_ledger
+	random = no
+	text = { localisation_key = anbexp_koz_reward_ledger_0 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_reward_ledger_1 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 2 } } }
+	text = { localisation_key = anbexp_koz_reward_ledger_2 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 3 } } }
+	text = { localisation_key = anbexp_koz_reward_ledger_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_ruling_fate
+	random = no
+	text = { localisation_key = anbexp_koz_ruling_fate_0 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 1 } } }
+	text = { localisation_key = anbexp_koz_ruling_fate_1 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 2 } } }
+	text = { localisation_key = anbexp_koz_ruling_fate_2 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 3 } } }
+	text = { localisation_key = anbexp_koz_ruling_fate_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_reward_fate
+	random = no
+	text = { localisation_key = anbexp_koz_reward_fate_0 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 1 } } }
+	text = { localisation_key = anbexp_koz_reward_fate_1 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 2 } } }
+	text = { localisation_key = anbexp_koz_reward_fate_2 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 3 } } }
+	text = { localisation_key = anbexp_koz_reward_fate_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_road_record
+	random = no
+	text = { localisation_key = anbexp_koz_road_record_0 trigger = { is_variable_equal = { which = anbexp_koz_train value = 1 } check_variable = { which = anbexp_koz_sent_train value = 1 } } }
+	text = { localisation_key = anbexp_koz_road_record_1 trigger = { is_variable_equal = { which = anbexp_koz_train value = 1 } always = yes } }
+	text = { localisation_key = anbexp_koz_road_record_2 trigger = { is_variable_equal = { which = anbexp_koz_train value = 2 } check_variable = { which = anbexp_koz_sent_train value = 1 } } }
+	text = { localisation_key = anbexp_koz_road_record_3 trigger = { is_variable_equal = { which = anbexp_koz_train value = 2 } always = yes } }
+	text = { localisation_key = anbexp_koz_road_record_4 trigger = { is_variable_equal = { which = anbexp_koz_train value = 3 } check_variable = { which = anbexp_koz_sent_train value = 1 } } }
+	text = { localisation_key = anbexp_koz_road_record_5 trigger = { is_variable_equal = { which = anbexp_koz_train value = 3 } always = yes } }
+	text = { localisation_key = anbexp_koz_road_record_6 trigger = { mission_completed = anbexp_koz_chair } }
+	text = { localisation_key = anbexp_koz_road_record_7 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_ledger_record
+	random = no
+	text = { localisation_key = anbexp_koz_ledger_record_0 trigger = { check_variable = { which = anbexp_koz_spent value = 1 } check_variable = { which = anbexp_koz_sent_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_ledger_record_1 trigger = { check_variable = { which = anbexp_koz_spent value = 1 } } }
+	text = { localisation_key = anbexp_koz_ledger_record_2 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 1 } check_variable = { which = anbexp_koz_sent_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_ledger_record_3 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 1 } always = yes } }
+	text = { localisation_key = anbexp_koz_ledger_record_4 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 2 } check_variable = { which = anbexp_koz_sent_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_ledger_record_5 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 2 } always = yes } }
+	text = { localisation_key = anbexp_koz_ledger_record_6 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 3 } check_variable = { which = anbexp_koz_sent_ledger value = 1 } } }
+	text = { localisation_key = anbexp_koz_ledger_record_7 trigger = { is_variable_equal = { which = anbexp_koz_ledger value = 3 } always = yes } }
+	text = { localisation_key = anbexp_koz_ledger_record_8 trigger = { mission_completed = anbexp_koz_names } }
+	text = { localisation_key = anbexp_koz_ledger_record_9 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_king_record
+	random = no
+	text = { localisation_key = anbexp_koz_king_record_0 trigger = { is_variable_equal = { which = anbexp_koz_king value = 1 } check_variable = { which = anbexp_koz_sent_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_king_record_1 trigger = { is_variable_equal = { which = anbexp_koz_king value = 1 } always = yes } }
+	text = { localisation_key = anbexp_koz_king_record_2 trigger = { is_variable_equal = { which = anbexp_koz_king value = 2 } check_variable = { which = anbexp_koz_sent_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_king_record_3 trigger = { is_variable_equal = { which = anbexp_koz_king value = 2 } always = yes } }
+	text = { localisation_key = anbexp_koz_king_record_4 trigger = { is_variable_equal = { which = anbexp_koz_king value = 3 } check_variable = { which = anbexp_koz_sent_king value = 1 } } }
+	text = { localisation_key = anbexp_koz_king_record_5 trigger = { is_variable_equal = { which = anbexp_koz_king value = 3 } always = yes } }
+	text = { localisation_key = anbexp_koz_king_record_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_fate_record
+	random = no
+	text = { localisation_key = anbexp_koz_fate_record_0 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 1 } check_variable = { which = anbexp_koz_sent_fate value = 1 } } }
+	text = { localisation_key = anbexp_koz_fate_record_1 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 1 } always = yes } }
+	text = { localisation_key = anbexp_koz_fate_record_2 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 2 } check_variable = { which = anbexp_koz_sent_fate value = 1 } } }
+	text = { localisation_key = anbexp_koz_fate_record_3 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 2 } always = yes } }
+	text = { localisation_key = anbexp_koz_fate_record_4 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 3 } check_variable = { which = anbexp_koz_sent_fate value = 1 } } }
+	text = { localisation_key = anbexp_koz_fate_record_5 trigger = { is_variable_equal = { which = anbexp_koz_fate value = 3 } always = yes } }
+	text = { localisation_key = anbexp_koz_fate_record_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_case_label
+	random = no
+	text = { localisation_key = anbexp_koz_case_label_0 trigger = { OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } } }
+	text = { localisation_key = anbexp_koz_case_label_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_cast
+	random = no
+	text = { localisation_key = anbexp_koz_cast_0 trigger = { check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } } }
+	text = { localisation_key = anbexp_koz_cast_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_koz_case_state
+	random = no
+	text = { localisation_key = anbexp_koz_case_state_0 trigger = { anbexp_koz_safe = yes check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } } }
+	text = { localisation_key = anbexp_koz_case_state_1 trigger = { check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } } }
+	text = { localisation_key = anbexp_koz_case_state_2 trigger = { always = yes } }
+}
+

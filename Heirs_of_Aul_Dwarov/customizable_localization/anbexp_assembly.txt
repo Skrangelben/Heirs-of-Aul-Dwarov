@@ -1,0 +1,13 @@
+# The two normal title components remain dynamic outside the Amldihr lineage.
+defined_text = {
+    name = GetAnbexpAssemblyTitle
+    random = no
+    text = {
+        trigger = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+        localisation_key = anbexp_assembly_title
+    }
+    text = {
+        trigger = { NOT = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } }
+        localisation_key = anbexp_normal_parliament_title
+    }
+}

@@ -1,0 +1,13 @@
+h22_courts = { local_unrest = -1 }
+h22_memory = { local_unrest = 3 local_tax_modifier = -0.15 }
+h22_watch = { local_garrison_size = 0.15 }
+h22_licence = { local_production_efficiency = 0.10 local_tax_modifier = -0.10 }
+h22_inspectors = { province_trade_power_modifier = 0.10 }
+h22_work_quarry = { trade_goods_size = 1 }
+h22_work_greater = { local_production_efficiency = 0.15 }
+h22_work_lesser = { local_development_cost = -0.10 }
+h22_work_assay = { province_trade_power_modifier = 0.20 }
+h22_exchange = { province_trade_power_modifier = 0.15 }
+h22_refusal = {  }
+h22_liberties = { holds_loyalty_modifier = 0.05 global_unrest = -1 max_absolutism = -5 }
+h22_authority = { max_absolutism = 5 global_tax_modifier = 0.10 }

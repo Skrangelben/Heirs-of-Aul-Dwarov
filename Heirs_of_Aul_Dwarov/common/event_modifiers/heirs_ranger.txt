@@ -1,0 +1,6 @@
+h25_rangers = { leader_land_manuever = 1 }
+h25_shops = { local_production_efficiency = 0.15 }
+h25_tools = { local_build_time = -0.10 }
+h25_halls = { trade_goods_size = 1 }
+h25_ward = { local_defensiveness = 0.10 }
+h25_road = { province_trade_power_modifier = 0.10 }

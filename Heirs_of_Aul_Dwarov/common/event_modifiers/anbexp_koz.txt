@@ -1,0 +1,59 @@
+anbexp_koz_bridge = {
+	local_build_time = -0.15
+}
+
+anbexp_koz_cloth = {
+	trade_goods_size_modifier = 0.1
+}
+
+anbexp_koz_porters = {
+	global_spy_defence = 0.1
+}
+
+anbexp_koz_guards = {
+	trade_efficiency = 0.05
+}
+
+anbexp_koz_pardon = {
+	spy_offence = 0.1
+}
+
+anbexp_koz_passage = {
+	global_trade_power = 0.1
+}
+
+anbexp_koz_ward = {
+	local_defensiveness = 0.1
+}
+
+anbexp_koz_link = {
+	local_defensiveness = 0.05
+}
+
+anbexp_koz_law = {
+	local_tax_modifier = 0.15 local_unrest = -1
+}
+
+anbexp_koz_masters = {
+	spy_offence = 0.15
+}
+
+anbexp_koz_craft = {
+	local_development_cost = -0.1 local_production_efficiency = 0.1
+}
+
+anbexp_koz_wardens = {
+	local_defensiveness = 0.25 local_unrest = -2
+}
+
+anbexp_koz_busy = {
+}
+
+anbexp_koz_watch = {
+	local_unrest = -2
+}
+
+anbexp_koz_counter = {
+	global_spy_defence = 0.25
+}
+

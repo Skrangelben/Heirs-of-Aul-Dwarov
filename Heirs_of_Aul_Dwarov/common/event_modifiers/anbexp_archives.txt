@@ -1,0 +1,2 @@
+anbexp_arc_collection = { prestige = 0.25 }
+

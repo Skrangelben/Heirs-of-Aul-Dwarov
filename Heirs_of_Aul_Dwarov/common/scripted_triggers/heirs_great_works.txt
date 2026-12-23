@@ -1,0 +1,399 @@
+# Province scope. No project query is reachable through this gate.
+hw_sound = {
+    is_city = yes
+    NOT = { has_province_modifier = ruined_hold }
+    NOT = { has_province_modifier = infested_hold }
+}
+hw_working_site = {
+    hw_sound = yes
+    OR = { development = 15 has_dwarven_hold_2 = yes }
+    ace_province_is_or_accepts_culture = yes
+    OR = {
+        has_any_dwarven_pop_trigger = yes
+        has_any_goblin_pop_trigger = yes
+        has_any_kobold_pop_trigger = yes
+        has_any_orcish_pop_trigger = yes
+    }
+}
+hw_charted = {
+    has_province_flag = DA_looked_dig_adk_2
+    has_province_flag = DA_looked_dig_adk_3
+    has_province_flag = DA_looked_dig_adk_4
+    has_province_flag = DA_looked_dig_adk_5
+    has_province_flag = DA_looked_dig_adk_6
+    has_province_flag = DA_looked_dig_adk_7
+    has_province_flag = DA_looked_dig_adk_8
+    has_province_flag = DA_looked_dig_adk_9
+    has_province_flag = DA_looked_dig_adk_10
+}
+# Country scope. No archive or guild requirement on the two mission routes.
+hw_train_open = {
+    heirs_vault_realm = yes
+    mission_completed = anbexp_mith_yards
+    NOT = { mission_completed = anbexp_mith_shields }
+    NOT = { check_variable = { which = hw_thorin value = 1 } }
+    NOT = { DA_AT_facility_at_tier_3 = yes }
+    owns = 4236
+}
+hw_buried = {
+    4236 = { hw_charted = yes NOT = { has_province_flag = DA_Mithril_workshop_found } }
+}
+hw_train = {
+    hw_train_open = yes
+    4236 = { controlled_by = ROOT hw_sound = yes }
+    OR = { DA_AT_facility_at_tier_2 = yes hw_buried = yes }
+    treasury = 300
+    mil_power = 50
+}
+hw_lens = { check_variable = { which = hw_scope value = 1 } }
+hw_dark = { check_variable = { which = hw_sight_dark value = 1 } }
+hw_moon = { check_variable = { which = hw_sight_moon value = 1 } }
+hw_hill = {
+    heirs_vault_realm = yes
+    mission_completed = I01_reach_for_the_stars
+    owns = 4020
+    4020 = { controlled_by = ROOT hw_sound = yes }
+}
+hw_mount = {
+    hw_hill = yes
+    NOT = { hw_lens = yes }
+    NOT = { DA_SZ_observatory_at_tier_1 = yes }
+    4020 = { hw_charted = yes NOT = { has_province_flag = DA_dur_vaz_blueprints_found } }
+    treasury = 400
+    dip_power = 50
+}
+hw_sight = {
+    hw_hill = yes
+    hw_lens = yes
+    mission_completed = anbexp_vaz_setzunkhupa
+    treasury = 100
+    dip_power = 25
+}
+hw_scan_dark = {
+    hw_sight = yes
+    NOT = { has_country_flag = DA_SZ_observed_dark }
+    NOT = { hw_dark = yes }
+    NOT = { mission_completed = anbexp_vaz_dark_between }
+}
+hw_scan_moon = {
+    hw_sight = yes
+    NOT = { has_country_flag = DA_SZ_observed_moon }
+    NOT = { hw_moon = yes }
+    NOT = { mission_completed = anbexp_legacy_vaz_moon }
+}
+hw_observing = {
+    heirs_vault_realm = yes
+    owns = 4020
+    mission_completed = I01_reach_for_the_stars
+    OR = {
+        AND = {
+            NOT = { hw_lens = yes }
+            NOT = { DA_SZ_observatory_at_tier_1 = yes }
+            4020 = { NOT = { has_province_flag = DA_dur_vaz_blueprints_found } }
+        }
+        AND = {
+            hw_lens = yes
+            OR = {
+                AND = { NOT = { hw_dark = yes } NOT = { has_country_flag = DA_SZ_observed_dark } NOT = { mission_completed = anbexp_vaz_dark_between } }
+                AND = { NOT = { hw_moon = yes } NOT = { has_country_flag = DA_SZ_observed_moon } NOT = { mission_completed = anbexp_legacy_vaz_moon } }
+            }
+        }
+    }
+}
+
+hw_law = {
+    OR = {
+        is_variable_equal = { which = anbexp_orl_chains value = 1 }
+        is_variable_equal = { which = anbexp_orl_chains value = 2 }
+        is_variable_equal = { which = anbexp_orl_chains value = 3 }
+    }
+}
+
+hw_can_1 = {
+    h13_unsigned = yes
+    heirs_vault_access = yes
+    owns = 4119
+    4119 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = kronium_throne tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_5 = { h14_first = yes }
+
+hw_can_6 = {
+    heirs_vault_access = yes
+    owns = 4056
+    4056 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = kozenad_brothel tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_8 = {
+    heirs_vault_access = yes
+    owns = 2868 hw_law = yes
+    2868 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = orldhum_estates tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_10 = { h16_first = yes }
+
+h17_mine = {
+    heirs_vault_realm = yes owns = 4130 controls = 4130
+    4130 = { hw_working_site = yes has_great_project = { type = ramvault_mines tier = 1 } }
+}
+h17_route = {
+    h17_mine = yes h12_yard1 = yes h14_gate_4147 = yes
+    4130 = { has_siege = no } 4147 = { has_siege = no } 2931 = { has_siege = no }
+}
+h17_pair = {
+    heirs_vault_realm = yes owns = 4130
+    4130 = {
+        has_great_project = { type = ramvault_mines tier = 3 }
+        has_great_project = { type = DA_Ramsteel_Forges tier = 3 }
+    }
+}
+h17_alloy = { h17_pair = yes h17_mine = yes }
+h17_discovery = {
+    h17_pair = yes
+    NOT = { check_variable = { which = h17_spark value = 1 } }
+}
+
+h18_warden = {
+    heirs_vault_realm = yes owns = 4208 controls = 4208
+    4208 = { hw_working_site = yes has_great_project = { type = krakdhumvror_hold tier = 3 } }
+}
+h18_icebound = {
+    h18_warden = yes
+    mission_completed = anbexp_frost_smiths
+    mission_completed = anbexp_frost_stores
+    4208 = { has_great_project = { type = DA_Frozen_Forge tier = 3 } }
+}
+
+hw_can_14 = { h15_first = yes }
+
+hw_can_15 = {
+    heirs_vault_access = yes
+    owns = 4211
+    4211 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = sedadhum_mining_settlement tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_16 = {
+    heirs_vault_access = yes
+    owns = 4039
+    4039 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = gor_burad_fireglass_forge tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_17 = {
+    heirs_vault_access = yes
+    owns = 4100
+    4100 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = verkal_skomdihr_warding_gate tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_18 = {
+    heirs_vault_access = yes
+    owns = 2973
+    2973 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = ovdal_lodhum_tunnel_of_love tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_19 = {
+    heirs_vault_access = yes
+    owns = 4093
+    4093 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = arg_ordstun_great_clast_shafts tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_20 = {
+    heirs_vault_access = yes
+    owns = 4238
+    4238 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = orlghelovar_great_waterfall tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_21 = {
+    heirs_vault_access = yes
+    owns = 2942
+    2942 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = shaztundihr_marble_gate tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_22 = {
+    heirs_vault_access = yes
+    owns = 2914
+    2914 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = verkal_gulan_golden_delve tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_23 = {
+    heirs_vault_access = yes
+    owns = 4124
+    4124 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = seghdihr_home_of_the_seg_band tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_24 = {
+    heirs_vault_access = yes
+    owns = 4078
+    4078 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = hehodovar_school_of_architecture tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_25 = {
+    heirs_vault_access = yes
+    owns = 4217
+    4217 = {
+        controlled_by = ROOT is_core = ROOT hw_sound = yes
+        has_great_project = { type = DA_Titanium_Vault tier = 1 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_26 = {
+    heirs_vault_access = yes
+    owns = 4218
+    4218 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = gor_ozumbrog_the_topaz_throne tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_27 = {
+    heirs_vault_access = yes
+    owns = 4269
+    4269 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = earthseed tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_28 = {
+    heirs_vault_access = yes
+    owns = 4247
+    4247 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = ovdal_kanzad_cannon_foundry tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_29 = {
+    heirs_vault_access = yes
+    owns = 4265
+    4265 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = grozumdhir_green_gate tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_30 = {
+    heirs_vault_access = yes
+    owns = 4284
+    4284 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = ovdal_az_an_grand_lake_ballroom tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_31 = {
+    heirs_vault_access = yes
+    owns = 4266
+    4266 = {
+        controlled_by = ROOT is_core = ROOT hw_sound = yes
+        has_great_project = { type = DA_Stramolgiv tier = 1 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_32 = {
+    heirs_vault_access = yes
+    owns = 4350
+    4350 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = tuwad_dhumakon_gardens tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_33 = {
+    heirs_vault_access = yes
+    owns = 4311
+    4311 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = gronstunad_trade_halls tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_34 = {
+    heirs_vault_access = yes
+    owns = 4323
+    4323 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = verkal_dromak_mage_academy tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_35 = {
+    heirs_vault_access = yes
+    owns = 4313
+    4313 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = vurdriz_andriz_bastion tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}
+
+hw_can_36 = {
+    heirs_vault_access = yes
+    owns = 4338
+    4338 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = emerald_spire tier = 3 }
+        NOT = { check_variable = { which = hw_commission value = 1 } }
+    }
+}

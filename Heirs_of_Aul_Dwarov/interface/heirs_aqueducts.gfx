@@ -1,0 +1,3 @@
+spriteTypes = {
+    spriteType = { name = "GFX_h15_drop" texturefile = "gfx/interface/heirs_court/h15_drop.dds" noOfFrames = 2 }
+}

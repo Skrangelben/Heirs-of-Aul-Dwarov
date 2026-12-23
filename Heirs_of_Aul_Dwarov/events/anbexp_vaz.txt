@@ -1,0 +1,874 @@
+# ANBEXP 0.7.24, 0.7.26 (2026-12-20): own events, the Astral Terror in Dur-Vazhatun (claude/HOLD_DUR_VAZHATUN_FORSLAG.md, missions 6-8; user
+# decision 2026-12-19: a local crisis, dark). Texts by ChatGPT after the base's Flavour_DurVazhatun_I03 texts. The crisis touches only vazhatun_area.
+# .1 the first cases (mission The Dark Between): hush it up (province flag anbexp_vaz_hushed on 4020) or study it openly (300 ducats).
+# .10 the outbreak, two to four years later. Incidents every 150 days: five if hushed (.11-.15), three if studied openly (.11, .13, .15).
+# Each incident: a hard answer (devastation in the hold, counted in the country variable anbexp_vaz_harsh) or a humane one (it costs).
+# .19 the end: the modifiers go, province flag anbexp_vaz_crisis_over on 4020; three or more hard answers: the hold's mood one step down;
+# none or one: one step up. .20 the aftermath (mission Those Who Looked): care (flag anbexp_vaz_cared), closed galleries, sent away (flag
+# anbexp_vaz_sent_away). Four flag names in all.
+#
+# 0.7.26 (A1 of ChatGPT's review of v0.7.25): the crisis belongs to the country that started it and to the hold while that country owns it.
+# - country variable anbexp_vaz_step = the step that is next: 1 the first cases, 10 the outbreak, 11-15 the incidents, 19 the end,
+#   20 the crisis is over, 21 the aftermath, 22 all answered. anbexp_vaz_open: 0 the step waits for its day, 1 its box is out, 2 its day
+#   has come but the hold is not ours (the monthly check opens the box when the hold is ours again).
+# - an answer counts only while we own 4020, the step is the one the box belongs to and the box is out (occupation does not matter:
+#   'owns'). An answer given otherwise does nothing: no cost, no devastation, no count, no flag, nothing queued. A second copy of a box
+#   finds its step used up.
+# - one place uses a step up and queues the next: the scripted effect anbexp_vaz_advance. The next step is queued as one of the hidden
+#   events .110-.119 with the same days as before (730 + up to 730; 150); each of them only acts for its own step.
+# - the two crisis modifiers are taken off a province of the area whenever it changes owner, and off the whole area when 4020 does
+#   (common/on_actions/anbexp_hold_pages_on_actions.txt); the monthly check puts the right one back on our provinces of the area while
+#   the crisis runs and the hold is ours. Nothing is ever done to a province that is not ours.
+# - anbexp_vaz_after keeps the answer of .20 (1 care, 2 closed galleries, 3 sent away).
+namespace = anbexp_vaz
+
+country_event = {
+	id = anbexp_vaz.1
+	title = anbexp_vaz.1.t
+	desc = anbexp_vaz.1.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.1.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 1 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_hush_tt
+			hidden_effect = {
+				4020 = { set_province_flag = anbexp_vaz_hushed }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 1 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.1.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 1 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						3002 = { hp86_local_lenses = yes }
+						3003 = { hp86_local_lenses = yes }
+						4020 = { hp86_local_lenses = yes }
+					}
+				}
+				custom_tooltip = anbexp_gnome_lenses_tt
+				add_treasury = -200
+			}
+			else = { add_treasury = -300 }
+			custom_tooltip = anbexp_vaz_open_tt
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 1 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.10
+	title = anbexp_vaz.10.t
+	desc = anbexp_vaz.10.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.10.a
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 10 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			if = {
+				limit = { 4020 = { has_province_flag = anbexp_vaz_hushed } }
+				vazhatun_area = {
+					limit = { owned_by = ROOT }
+					add_province_modifier = {
+						name = anbexp_vaz_astral_terror_hushed
+						duration = -1
+					}
+				}
+			}
+			else = {
+				vazhatun_area = {
+					limit = { owned_by = ROOT }
+					add_province_modifier = {
+						name = anbexp_vaz_astral_terror
+						duration = -1
+					}
+				}
+			}
+			hidden_effect = {
+				set_variable = { which = anbexp_vaz_harsh value = 0 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 10 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.11
+	title = anbexp_vaz.11.t
+	desc = anbexp_vaz.11.d
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.11.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 11 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_harsh_tt
+			4020 = {
+				add_devastation = 5
+			}
+			hidden_effect = {
+				change_variable = { which = anbexp_vaz_harsh value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 11 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.11.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 11 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_adm_power = -20
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 11 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.12
+	title = anbexp_vaz.12.t
+	desc = anbexp_vaz.12.d
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.12.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 12 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_harsh_tt
+			4020 = {
+				add_devastation = 10
+			}
+			hidden_effect = {
+				change_variable = { which = anbexp_vaz_harsh value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 12 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.12.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 12 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = -100
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 12 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.13
+	title = anbexp_vaz.13.t
+	desc = anbexp_vaz.13.d
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.13.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 13 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_harsh_tt
+			4020 = {
+				add_devastation = 5
+			}
+			hidden_effect = {
+				change_variable = { which = anbexp_vaz_harsh value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 13 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.13.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 13 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = -75
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 13 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.14
+	title = anbexp_vaz.14.t
+	desc = anbexp_vaz.14.d
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.14.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 14 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_harsh_tt
+			4020 = {
+				add_devastation = 5
+			}
+			hidden_effect = {
+				change_variable = { which = anbexp_vaz_harsh value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 14 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.14.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 14 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = -100
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 14 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.15
+	title = anbexp_vaz.15.t
+	desc = anbexp_vaz.15.d
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.15.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 15 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_harsh_tt
+			4020 = {
+				add_devastation = 5
+			}
+			hidden_effect = {
+				change_variable = { which = anbexp_vaz_harsh value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 15 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.15.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 15 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = -50
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 15 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.19
+	title = anbexp_vaz.19.t
+	desc = anbexp_vaz.19.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.19.a
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 19 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			custom_tooltip = anbexp_vaz_over_tt
+			hidden_effect = {
+				vazhatun_area = { anbexp_vaz_clear_crisis = yes }
+				4020 = { set_province_flag = anbexp_vaz_crisis_over }
+			}
+			if = {
+				limit = {
+					check_variable = { which = anbexp_vaz_harsh value = 3 }
+				}
+				4020 = { anbexp_hold_mood_down = yes }
+			}
+			else_if = {
+				limit = {
+					NOT = { check_variable = { which = anbexp_vaz_harsh value = 2 } }
+				}
+				4020 = { anbexp_hold_mood_up = yes }
+			}
+			else = {
+				custom_tooltip = anbexp_vaz_mood_same_tt
+			}
+			hidden_effect = {
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 19 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.20
+	title = anbexp_vaz.20.t
+	desc = anbexp_vaz.20.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_vaz.20.a
+		ai_chance = { factor = 40 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 21 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = -300
+			4020 = { anbexp_hold_mood_up = yes }
+			hidden_effect = {
+				4020 = { set_province_flag = anbexp_vaz_cared }
+				set_variable = { which = anbexp_vaz_after value = 1 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 21 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.20.b
+		ai_chance = { factor = 40 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 21 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			4020 = {
+				add_province_modifier = {
+					name = anbexp_vaz_closed_galleries
+					duration = 5475
+				}
+			}
+			hidden_effect = {
+				set_variable = { which = anbexp_vaz_after value = 2 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 21 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_vaz.20.c
+		ai_chance = { factor = 20 }
+		if = {
+			limit = {
+				owns = 4020
+				is_variable_equal = { which = anbexp_vaz_step value = 21 }
+				is_variable_equal = { which = anbexp_vaz_open value = 1 }
+			}
+			add_treasury = 50
+			4020 = { anbexp_hold_mood_down = yes }
+			hidden_effect = {
+				4020 = { set_province_flag = anbexp_vaz_sent_away }
+				set_variable = { which = anbexp_vaz_after value = 3 }
+				anbexp_vaz_advance = yes
+			}
+		}
+		else = {
+			if = {
+				limit = { owns = 4020 }
+				custom_tooltip = anbexp_vaz_out_of_turn_tt
+			}
+			else = { custom_tooltip = anbexp_lapsed_tt }
+			hidden_effect = {
+				if = {
+					limit = {
+						is_variable_equal = { which = anbexp_vaz_step value = 21 }
+						is_variable_equal = { which = anbexp_vaz_open value = 1 }
+					}
+					set_variable = { which = anbexp_vaz_open value = 2 }
+				}
+			}
+		}
+	}
+}
+
+# ANBEXP 0.7.26: hidden. The day of a step has come. Each acts only for its own step and only while that step still waits for its day.
+country_event = {
+	id = anbexp_vaz.110
+	title = anbexp_vaz.10.t
+	desc = anbexp_vaz.10.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 10 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.10.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.111
+	title = anbexp_vaz.11.t
+	desc = anbexp_vaz.11.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 11 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.11.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.112
+	title = anbexp_vaz.12.t
+	desc = anbexp_vaz.12.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 12 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.12.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.113
+	title = anbexp_vaz.13.t
+	desc = anbexp_vaz.13.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 13 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.13.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.114
+	title = anbexp_vaz.14.t
+	desc = anbexp_vaz.14.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 14 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.14.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.115
+	title = anbexp_vaz.15.t
+	desc = anbexp_vaz.15.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 15 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.15.t
+	}
+}
+
+country_event = {
+	id = anbexp_vaz.119
+	title = anbexp_vaz.19.t
+	desc = anbexp_vaz.19.t
+	picture = COMET_SIGHTED_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				is_variable_equal = { which = anbexp_vaz_step value = 19 }
+				is_variable_equal = { which = anbexp_vaz_open value = 0 }
+			}
+			anbexp_vaz_step_due = yes
+		}
+	}
+
+	option = {
+		name = anbexp_vaz.19.t
+	}
+}

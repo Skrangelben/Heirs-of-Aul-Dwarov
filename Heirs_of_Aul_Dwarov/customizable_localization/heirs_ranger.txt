@@ -1,0 +1,46 @@
+defined_text = {
+    name = h25_watch_get
+    random = no
+    text = { localisation_key = h25_line_watch_0 trigger = { 4100 = { is_variable_equal = { which = hw_commission value = 2 } } } }
+    text = { localisation_key = h25_line_watch_1 trigger = { 4100 = { is_variable_equal = { which = hw_commission value = 1 } } } }
+    text = { localisation_key = h25_line_watch_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h25_letters_get
+    random = no
+    text = { localisation_key = h25_line_letters_0 trigger = { mission_completed = h21_woods } }
+    text = { localisation_key = h25_line_letters_1 trigger = { h21_woods_friend = yes } }
+    text = { localisation_key = h25_line_letters_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h25_evidence_get
+    random = no
+    text = { localisation_key = h25_line_evidence_0 trigger = { is_variable_equal = { which = h25_account_at_gate value = 4 } } }
+    text = { localisation_key = h25_line_evidence_1 trigger = { is_variable_equal = { which = h25_account_at_gate value = 3 } } }
+    text = { localisation_key = h25_line_evidence_2 trigger = { is_variable_equal = { which = h25_account_at_gate value = 2 } } }
+    text = { localisation_key = h25_line_evidence_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h25_end_get
+    random = no
+    text = { localisation_key = h25_line_end_0 trigger = { is_variable_equal = { which = h25_verdict value = 2 } } }
+    text = { localisation_key = h25_line_end_1 trigger = { is_variable_equal = { which = h25_verdict value = 3 } } }
+    text = { localisation_key = h25_line_end_2 trigger = { is_variable_equal = { which = h25_verdict value = 4 } } }
+    text = { localisation_key = h25_line_end_3 trigger = { is_variable_equal = { which = h25_verdict value = 5 } } }
+    text = { localisation_key = h25_line_end_4 trigger = { is_variable_equal = { which = h25_verdict value = 6 } } }
+    text = { localisation_key = h25_line_end_5 trigger = { always = yes } }
+}
+defined_text = {
+    name = h25_rifles_get
+    random = no
+    text = { localisation_key = h25_line_rifles_0 trigger = { has_country_modifier = DA_RH_skomdihr_rifles } }
+    text = { localisation_key = h25_line_rifles_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h25_receipt_get
+    random = no
+    text = { localisation_key = h25_line_receipt_0 trigger = { is_variable_equal = { which = h25_file value = 4 } } }
+    text = { localisation_key = h25_line_receipt_1 trigger = { is_variable_equal = { which = h25_file value = 3 } } }
+    text = { localisation_key = h25_line_receipt_2 trigger = { is_variable_equal = { which = h25_file value = 2 } } }
+    text = { localisation_key = h25_line_receipt_3 trigger = { always = yes } }
+}

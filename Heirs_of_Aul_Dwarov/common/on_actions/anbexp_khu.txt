@@ -1,0 +1,14 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { NOT = { owns = 2863 } anbexp_page_10_shown = yes }
+			anbexp_clear_pages = yes
+			swap_non_generic_missions = yes
+		}
+		if = { limit = { check_variable = { which = anbexp_khu_west value = 21 } }
+			change_variable = { which = anbexp_khu_timeout value = -1 }
+			if = { limit = { NOT = { check_variable = { which = anbexp_khu_timeout value = 1 } } }
+				anbexp_khu_factors = yes
+			}
+		}
+	}
+}

@@ -1,0 +1,20 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { is_variable_equal = { which = anbexp_legacy_mith value = 6 } owns = 4236 4236 = { is_core = ROOT } }
+			hidden_effect = { set_variable = { which = anbexp_legacy_mith value = 5 } } country_event = { id = anbexp_legacy.1 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_legacy_vaz value = 6 } owns = 4020 4020 = { is_core = ROOT } }
+			hidden_effect = { set_variable = { which = anbexp_legacy_vaz value = 5 } } country_event = { id = anbexp_legacy.2 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_legacy_orl value = 6 } owns = 2868 2868 = { is_core = ROOT } }
+			hidden_effect = { set_variable = { which = anbexp_legacy_orl value = 5 } } country_event = { id = anbexp_legacy.3 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_legacy_jor value = 6 } owns = 2963 2963 = { is_core = ROOT } }
+			hidden_effect = { set_variable = { which = anbexp_legacy_jor value = 5 } } country_event = { id = anbexp_legacy.4 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_legacy_ram value = 6 } owns = 4147 4147 = { is_core = ROOT } }
+			hidden_effect = { set_variable = { which = anbexp_legacy_ram value = 5 } } country_event = { id = anbexp_legacy.5 }
+		}
+	}
+}
+

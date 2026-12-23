@@ -1,0 +1,14 @@
+anbexp_stars_school = { local_development_cost = -0.10 local_institution_spread = 0.25 }
+
+anbexp_stars_study = { DA_fake_research_speed_gain_percentage = 0.05 }
+
+anbexp_stars_outposts = { global_colonial_growth = 15 }
+
+anbexp_stars_silence = { local_unrest = 2 local_production_efficiency = -0.15 }
+
+anbexp_stars_glass = { local_unrest = 1 local_production_efficiency = -0.05 }
+
+anbexp_stars_open = { DA_fake_research_speed_gain_percentage = 0.05 }
+
+anbexp_stars_uproar = { local_unrest = 2 }
+

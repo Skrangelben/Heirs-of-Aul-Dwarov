@@ -1,0 +1,6 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		anbexp_arc_index = yes
+	}
+}
+

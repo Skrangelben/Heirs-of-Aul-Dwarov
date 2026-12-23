@@ -1,0 +1,2311 @@
+custom_button = {
+    name = h43_from_archive
+    potential = { h43_company = yes is_variable_equal = { which = anbexp_arc_page value = 1 } mission_completed = I01_archivists_guild }
+    tooltip = h43_from_archive_tip
+    effect = { hidden_effect = { if = { limit = { h43_company = yes is_variable_equal = { which = anbexp_arc_page value = 1 } mission_completed = I01_archivists_guild  } h43_read = yes set_variable = { which = h43_back value = 1 } } } }
+}
+
+custom_text_box = {
+    name = h43_from_archive_label
+    potential = { h43_company = yes is_variable_equal = { which = anbexp_arc_page value = 1 } mission_completed = I01_archivists_guild }
+}
+
+custom_button = {
+    name = h44_notice
+    potential = { check_variable = { which = h44_pending value = 1 } NOT = { OR = { DA_AM_on_research = yes DA_AM_count_school = yes DA_AM_count_facility = yes DA_AM_on_capacity = yes DA_AM_count_works = yes DA_AM_on_el_exp = yes DA_AM_on_el_level = yes DA_AM_on_el_aside = yes DA_AM_on_el_marvel = yes h49_explore = yes h49_due_1 = yes h49_due_2 = yes h49_due_3 = yes h49_due_4 = yes h49_due_5 = yes } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_2
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 1 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_3
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_4
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_5
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_6
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_7
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_8
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_9
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_10
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_11
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 11 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_12
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 11 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 12 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_13
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 12 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 13 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_14
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 13 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 14 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_15
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 14 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } NOT = { calc_true_if = { amount = 15 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_button = {
+    name = h44_notice_16
+    potential = { check_variable = { which = h44_pending value = 1 } calc_true_if = { amount = 15 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } OR = { h49_due_1 = yes } OR = { h49_due_2 = yes } OR = { h49_due_3 = yes } OR = { h49_due_4 = yes } OR = { h49_due_5 = yes } } h49_due_6 = yes }
+    tooltip = h44_notice_tip
+    effect = { hidden_effect = { country_event = { id = heirs_batch.16 } } }
+}
+
+custom_window = {
+    name = h44_c_book
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } }
+}
+
+custom_icon = {
+    name = h44_c_start1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_start1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_start2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_start2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_start3_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_start3_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_start4_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 4 } }
+}
+
+custom_icon = {
+    name = h44_c_start4_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 4 } }
+}
+
+custom_icon = {
+    name = h44_c_start5_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 5 } }
+}
+
+custom_icon = {
+    name = h44_c_start5_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 5 } }
+}
+
+custom_icon = {
+    name = h44_c_start6_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 6 } }
+}
+
+custom_icon = {
+    name = h44_c_start6_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 6 } }
+}
+
+custom_icon = {
+    name = h44_c_start7_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 7 } }
+}
+
+custom_icon = {
+    name = h44_c_start7_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 7 } }
+}
+
+custom_icon = {
+    name = h44_c_start8_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 8 } }
+}
+
+custom_icon = {
+    name = h44_c_start8_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 8 } }
+}
+
+custom_icon = {
+    name = h44_c_start9_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 9 } }
+}
+
+custom_icon = {
+    name = h44_c_start9_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 9 } }
+}
+
+custom_icon = {
+    name = h44_c_start10_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 10 } }
+}
+
+custom_icon = {
+    name = h44_c_start10_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 10 } }
+}
+
+custom_icon = {
+    name = h44_c_start11_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 11 } }
+}
+
+custom_icon = {
+    name = h44_c_start11_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 11 } }
+}
+
+custom_icon = {
+    name = h44_c_start12_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 12 } }
+}
+
+custom_icon = {
+    name = h44_c_start12_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 12 } }
+}
+
+custom_icon = {
+    name = h44_c_boy1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_boy1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_boy2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_boy2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_apprentice1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_apprentice1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_apprentice2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_apprentice2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_captain1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_captain1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_captain2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_captain2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_ogres1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_ogres1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_ogres2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_ogres2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loss1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loss1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loss2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loss2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_ram1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_ram1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_ram2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_ram2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_stair1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_stair1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_stair2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_stair2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_gate1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_gate1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_gate2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_gate2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_away1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_away1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_away2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_away2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_back1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_back1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_back2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_back2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_repairs1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_repairs1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_repairs2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_repairs2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_rock1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_rock1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_rock2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_rock2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer3_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_hammer3_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_home1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_home1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_home2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_home2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_index_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+}
+
+custom_icon = {
+    name = h44_c_index_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+}
+
+custom_icon = {
+    name = h44_c_loose_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } }
+}
+
+custom_icon = {
+    name = h44_c_loose_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v0_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v0_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } NOT = { AND = { check_variable = { which = h43_choice value = 1 } } } }
+}
+
+custom_icon = {
+    name = h44_c_loose41v2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } NOT = { AND = { check_variable = { which = h43_choice value = 1 } } } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v0_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v0_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_loose42v2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v0_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v0_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v2_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_loose43v2_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 3 } }
+}
+
+custom_icon = {
+    name = h44_c_loose44v0_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose44v0_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_c_loose44v1_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose44v1_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_c_loose45v0_l
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 45 } tag = I24 always = yes }
+}
+
+custom_icon = {
+    name = h44_c_loose45v0_r
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 45 } tag = I24 always = yes }
+}
+
+custom_button = {
+    name = h44_c_start1
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start1_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start2
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start2_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 2 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start3
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start3_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 3 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start4
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start4_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 4 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start5
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start5_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 5 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start6
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start6_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 6 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start7
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start7_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 7 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start8
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start8_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 8 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start9
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start9_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 9 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start10
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start10_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 10 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start11
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start11_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 11 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_start12
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_start12_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 12 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_entry_13
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 } }
+    tooltip = h44_c_entry_13_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 13 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 13 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 13 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 13 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 13 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 13 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 13 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 13 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 13 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 13 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 13 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 13 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 13 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 13 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 }  } set_variable = { which = h43_leaf value = 13 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_13
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 } OR = { is_variable_equal = { which = h44_new_boy value = 13 } is_variable_equal = { which = h44_new_apprentice value = 13 } is_variable_equal = { which = h44_new_captain value = 13 } is_variable_equal = { which = h44_new_ogres value = 13 } is_variable_equal = { which = h44_new_loss value = 13 } is_variable_equal = { which = h44_new_ram value = 13 } is_variable_equal = { which = h44_new_stair value = 13 } is_variable_equal = { which = h44_new_gate value = 13 } is_variable_equal = { which = h44_new_away value = 13 } is_variable_equal = { which = h44_new_back value = 13 } is_variable_equal = { which = h44_new_repairs value = 13 } is_variable_equal = { which = h44_new_rock value = 13 } is_variable_equal = { which = h44_new_hammer value = 13 } is_variable_equal = { which = h44_new_home value = 13 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_14
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 } }
+    tooltip = h44_c_entry_14_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 14 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 14 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 14 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 14 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 14 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 14 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 14 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 14 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 14 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 14 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 14 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 14 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 14 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 14 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 }  } set_variable = { which = h43_leaf value = 14 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_14
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 } OR = { is_variable_equal = { which = h44_new_boy value = 14 } is_variable_equal = { which = h44_new_apprentice value = 14 } is_variable_equal = { which = h44_new_captain value = 14 } is_variable_equal = { which = h44_new_ogres value = 14 } is_variable_equal = { which = h44_new_loss value = 14 } is_variable_equal = { which = h44_new_ram value = 14 } is_variable_equal = { which = h44_new_stair value = 14 } is_variable_equal = { which = h44_new_gate value = 14 } is_variable_equal = { which = h44_new_away value = 14 } is_variable_equal = { which = h44_new_back value = 14 } is_variable_equal = { which = h44_new_repairs value = 14 } is_variable_equal = { which = h44_new_rock value = 14 } is_variable_equal = { which = h44_new_hammer value = 14 } is_variable_equal = { which = h44_new_home value = 14 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_15
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 } }
+    tooltip = h44_c_entry_15_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 15 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 15 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 15 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 15 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 15 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 15 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 15 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 15 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 15 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 15 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 15 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 15 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 15 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 15 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 }  } set_variable = { which = h43_leaf value = 15 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_15
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 } OR = { is_variable_equal = { which = h44_new_boy value = 15 } is_variable_equal = { which = h44_new_apprentice value = 15 } is_variable_equal = { which = h44_new_captain value = 15 } is_variable_equal = { which = h44_new_ogres value = 15 } is_variable_equal = { which = h44_new_loss value = 15 } is_variable_equal = { which = h44_new_ram value = 15 } is_variable_equal = { which = h44_new_stair value = 15 } is_variable_equal = { which = h44_new_gate value = 15 } is_variable_equal = { which = h44_new_away value = 15 } is_variable_equal = { which = h44_new_back value = 15 } is_variable_equal = { which = h44_new_repairs value = 15 } is_variable_equal = { which = h44_new_rock value = 15 } is_variable_equal = { which = h44_new_hammer value = 15 } is_variable_equal = { which = h44_new_home value = 15 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_16
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 } }
+    tooltip = h44_c_entry_16_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 16 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 16 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 16 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 16 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 16 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 16 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 16 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 16 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 16 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 16 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 16 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 16 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 16 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 16 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 }  } set_variable = { which = h43_leaf value = 16 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_16
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 } OR = { is_variable_equal = { which = h44_new_boy value = 16 } is_variable_equal = { which = h44_new_apprentice value = 16 } is_variable_equal = { which = h44_new_captain value = 16 } is_variable_equal = { which = h44_new_ogres value = 16 } is_variable_equal = { which = h44_new_loss value = 16 } is_variable_equal = { which = h44_new_ram value = 16 } is_variable_equal = { which = h44_new_stair value = 16 } is_variable_equal = { which = h44_new_gate value = 16 } is_variable_equal = { which = h44_new_away value = 16 } is_variable_equal = { which = h44_new_back value = 16 } is_variable_equal = { which = h44_new_repairs value = 16 } is_variable_equal = { which = h44_new_rock value = 16 } is_variable_equal = { which = h44_new_hammer value = 16 } is_variable_equal = { which = h44_new_home value = 16 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_17
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 } }
+    tooltip = h44_c_entry_17_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 17 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 17 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 17 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 17 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 17 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 17 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 17 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 17 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 17 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 17 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 17 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 17 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 17 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 17 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 }  } set_variable = { which = h43_leaf value = 17 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_17
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 } OR = { is_variable_equal = { which = h44_new_boy value = 17 } is_variable_equal = { which = h44_new_apprentice value = 17 } is_variable_equal = { which = h44_new_captain value = 17 } is_variable_equal = { which = h44_new_ogres value = 17 } is_variable_equal = { which = h44_new_loss value = 17 } is_variable_equal = { which = h44_new_ram value = 17 } is_variable_equal = { which = h44_new_stair value = 17 } is_variable_equal = { which = h44_new_gate value = 17 } is_variable_equal = { which = h44_new_away value = 17 } is_variable_equal = { which = h44_new_back value = 17 } is_variable_equal = { which = h44_new_repairs value = 17 } is_variable_equal = { which = h44_new_rock value = 17 } is_variable_equal = { which = h44_new_hammer value = 17 } is_variable_equal = { which = h44_new_home value = 17 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_18
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 } }
+    tooltip = h44_c_entry_18_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 18 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 18 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 18 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 18 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 18 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 18 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 18 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 18 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 18 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 18 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 18 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 18 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 18 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 18 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 }  } set_variable = { which = h43_leaf value = 18 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_18
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 } OR = { is_variable_equal = { which = h44_new_boy value = 18 } is_variable_equal = { which = h44_new_apprentice value = 18 } is_variable_equal = { which = h44_new_captain value = 18 } is_variable_equal = { which = h44_new_ogres value = 18 } is_variable_equal = { which = h44_new_loss value = 18 } is_variable_equal = { which = h44_new_ram value = 18 } is_variable_equal = { which = h44_new_stair value = 18 } is_variable_equal = { which = h44_new_gate value = 18 } is_variable_equal = { which = h44_new_away value = 18 } is_variable_equal = { which = h44_new_back value = 18 } is_variable_equal = { which = h44_new_repairs value = 18 } is_variable_equal = { which = h44_new_rock value = 18 } is_variable_equal = { which = h44_new_hammer value = 18 } is_variable_equal = { which = h44_new_home value = 18 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_19
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 } }
+    tooltip = h44_c_entry_19_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 19 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 19 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 19 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 19 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 19 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 19 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 19 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 19 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 19 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 19 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 19 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 19 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 19 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 19 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 }  } set_variable = { which = h43_leaf value = 19 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_19
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 } OR = { is_variable_equal = { which = h44_new_boy value = 19 } is_variable_equal = { which = h44_new_apprentice value = 19 } is_variable_equal = { which = h44_new_captain value = 19 } is_variable_equal = { which = h44_new_ogres value = 19 } is_variable_equal = { which = h44_new_loss value = 19 } is_variable_equal = { which = h44_new_ram value = 19 } is_variable_equal = { which = h44_new_stair value = 19 } is_variable_equal = { which = h44_new_gate value = 19 } is_variable_equal = { which = h44_new_away value = 19 } is_variable_equal = { which = h44_new_back value = 19 } is_variable_equal = { which = h44_new_repairs value = 19 } is_variable_equal = { which = h44_new_rock value = 19 } is_variable_equal = { which = h44_new_hammer value = 19 } is_variable_equal = { which = h44_new_home value = 19 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_20
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 } }
+    tooltip = h44_c_entry_20_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 20 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 20 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 20 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 20 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 20 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 20 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 20 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 20 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 20 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 20 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 20 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 20 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 20 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 20 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 }  } set_variable = { which = h43_leaf value = 20 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_20
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 } OR = { is_variable_equal = { which = h44_new_boy value = 20 } is_variable_equal = { which = h44_new_apprentice value = 20 } is_variable_equal = { which = h44_new_captain value = 20 } is_variable_equal = { which = h44_new_ogres value = 20 } is_variable_equal = { which = h44_new_loss value = 20 } is_variable_equal = { which = h44_new_ram value = 20 } is_variable_equal = { which = h44_new_stair value = 20 } is_variable_equal = { which = h44_new_gate value = 20 } is_variable_equal = { which = h44_new_away value = 20 } is_variable_equal = { which = h44_new_back value = 20 } is_variable_equal = { which = h44_new_repairs value = 20 } is_variable_equal = { which = h44_new_rock value = 20 } is_variable_equal = { which = h44_new_hammer value = 20 } is_variable_equal = { which = h44_new_home value = 20 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_21
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 } }
+    tooltip = h44_c_entry_21_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 21 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 21 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 21 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 21 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 21 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 21 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 21 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 21 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 21 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 21 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 21 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 21 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 21 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 21 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 }  } set_variable = { which = h43_leaf value = 21 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_21
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 } OR = { is_variable_equal = { which = h44_new_boy value = 21 } is_variable_equal = { which = h44_new_apprentice value = 21 } is_variable_equal = { which = h44_new_captain value = 21 } is_variable_equal = { which = h44_new_ogres value = 21 } is_variable_equal = { which = h44_new_loss value = 21 } is_variable_equal = { which = h44_new_ram value = 21 } is_variable_equal = { which = h44_new_stair value = 21 } is_variable_equal = { which = h44_new_gate value = 21 } is_variable_equal = { which = h44_new_away value = 21 } is_variable_equal = { which = h44_new_back value = 21 } is_variable_equal = { which = h44_new_repairs value = 21 } is_variable_equal = { which = h44_new_rock value = 21 } is_variable_equal = { which = h44_new_hammer value = 21 } is_variable_equal = { which = h44_new_home value = 21 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_22
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 } }
+    tooltip = h44_c_entry_22_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 22 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 22 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 22 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 22 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 22 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 22 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 22 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 22 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 22 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 22 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 22 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 22 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 22 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 22 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 }  } set_variable = { which = h43_leaf value = 22 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_22
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 } OR = { is_variable_equal = { which = h44_new_boy value = 22 } is_variable_equal = { which = h44_new_apprentice value = 22 } is_variable_equal = { which = h44_new_captain value = 22 } is_variable_equal = { which = h44_new_ogres value = 22 } is_variable_equal = { which = h44_new_loss value = 22 } is_variable_equal = { which = h44_new_ram value = 22 } is_variable_equal = { which = h44_new_stair value = 22 } is_variable_equal = { which = h44_new_gate value = 22 } is_variable_equal = { which = h44_new_away value = 22 } is_variable_equal = { which = h44_new_back value = 22 } is_variable_equal = { which = h44_new_repairs value = 22 } is_variable_equal = { which = h44_new_rock value = 22 } is_variable_equal = { which = h44_new_hammer value = 22 } is_variable_equal = { which = h44_new_home value = 22 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_23
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 } }
+    tooltip = h44_c_entry_23_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 23 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 23 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 23 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 23 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 23 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 23 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 23 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 23 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 23 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 23 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 23 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 23 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 23 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 23 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 }  } set_variable = { which = h43_leaf value = 23 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_23
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 } OR = { is_variable_equal = { which = h44_new_boy value = 23 } is_variable_equal = { which = h44_new_apprentice value = 23 } is_variable_equal = { which = h44_new_captain value = 23 } is_variable_equal = { which = h44_new_ogres value = 23 } is_variable_equal = { which = h44_new_loss value = 23 } is_variable_equal = { which = h44_new_ram value = 23 } is_variable_equal = { which = h44_new_stair value = 23 } is_variable_equal = { which = h44_new_gate value = 23 } is_variable_equal = { which = h44_new_away value = 23 } is_variable_equal = { which = h44_new_back value = 23 } is_variable_equal = { which = h44_new_repairs value = 23 } is_variable_equal = { which = h44_new_rock value = 23 } is_variable_equal = { which = h44_new_hammer value = 23 } is_variable_equal = { which = h44_new_home value = 23 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_24
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 } }
+    tooltip = h44_c_entry_24_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 24 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 24 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 24 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 24 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 24 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 24 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 24 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 24 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 24 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 24 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 24 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 24 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 24 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 24 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 }  } set_variable = { which = h43_leaf value = 24 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_24
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 } OR = { is_variable_equal = { which = h44_new_boy value = 24 } is_variable_equal = { which = h44_new_apprentice value = 24 } is_variable_equal = { which = h44_new_captain value = 24 } is_variable_equal = { which = h44_new_ogres value = 24 } is_variable_equal = { which = h44_new_loss value = 24 } is_variable_equal = { which = h44_new_ram value = 24 } is_variable_equal = { which = h44_new_stair value = 24 } is_variable_equal = { which = h44_new_gate value = 24 } is_variable_equal = { which = h44_new_away value = 24 } is_variable_equal = { which = h44_new_back value = 24 } is_variable_equal = { which = h44_new_repairs value = 24 } is_variable_equal = { which = h44_new_rock value = 24 } is_variable_equal = { which = h44_new_hammer value = 24 } is_variable_equal = { which = h44_new_home value = 24 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_25
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 } }
+    tooltip = h44_c_entry_25_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 25 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 25 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 25 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 25 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 25 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 25 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 25 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 25 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 25 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 25 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 25 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 25 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 25 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 25 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 }  } set_variable = { which = h43_leaf value = 25 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_25
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 } OR = { is_variable_equal = { which = h44_new_boy value = 25 } is_variable_equal = { which = h44_new_apprentice value = 25 } is_variable_equal = { which = h44_new_captain value = 25 } is_variable_equal = { which = h44_new_ogres value = 25 } is_variable_equal = { which = h44_new_loss value = 25 } is_variable_equal = { which = h44_new_ram value = 25 } is_variable_equal = { which = h44_new_stair value = 25 } is_variable_equal = { which = h44_new_gate value = 25 } is_variable_equal = { which = h44_new_away value = 25 } is_variable_equal = { which = h44_new_back value = 25 } is_variable_equal = { which = h44_new_repairs value = 25 } is_variable_equal = { which = h44_new_rock value = 25 } is_variable_equal = { which = h44_new_hammer value = 25 } is_variable_equal = { which = h44_new_home value = 25 } } }
+}
+
+custom_button = {
+    name = h44_c_entry_26
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 } }
+    tooltip = h44_c_entry_26_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 26 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 26 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 26 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 26 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 26 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 26 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 26 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 26 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 26 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 26 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 26 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 26 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 26 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 26 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 }  } set_variable = { which = h43_leaf value = 26 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_c_new_26
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 } OR = { is_variable_equal = { which = h44_new_boy value = 26 } is_variable_equal = { which = h44_new_apprentice value = 26 } is_variable_equal = { which = h44_new_captain value = 26 } is_variable_equal = { which = h44_new_ogres value = 26 } is_variable_equal = { which = h44_new_loss value = 26 } is_variable_equal = { which = h44_new_ram value = 26 } is_variable_equal = { which = h44_new_stair value = 26 } is_variable_equal = { which = h44_new_gate value = 26 } is_variable_equal = { which = h44_new_away value = 26 } is_variable_equal = { which = h44_new_back value = 26 } is_variable_equal = { which = h44_new_repairs value = 26 } is_variable_equal = { which = h44_new_rock value = 26 } is_variable_equal = { which = h44_new_hammer value = 26 } is_variable_equal = { which = h44_new_home value = 26 } } }
+}
+
+custom_button = {
+    name = h44_c_papers
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } OR = { AND = { OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } } AND = { check_variable = { which = h43_first value = 1 } } AND = { is_variable_equal = { which = h43_book value = 2 } } AND = { check_variable = { which = h43_shelf value = 1 } } AND = { tag = I24 } } }
+    tooltip = h44_c_papers_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } OR = { AND = { OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } } AND = { check_variable = { which = h43_first value = 1 } } AND = { is_variable_equal = { which = h43_book value = 2 } } AND = { check_variable = { which = h43_shelf value = 1 } } AND = { tag = I24 } }  } set_variable = { which = h43_leaf value = 40 } } } }
+}
+
+custom_button = {
+    name = h44_c_paper41
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } }
+    tooltip = h44_c_paper41_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } }  } set_variable = { which = h43_leaf value = 41 } } } }
+}
+
+custom_button = {
+    name = h44_c_paper42
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_first value = 1 } }
+    tooltip = h44_c_paper42_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_first value = 1 }  } set_variable = { which = h43_leaf value = 42 } } } }
+}
+
+custom_button = {
+    name = h44_c_paper43
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } is_variable_equal = { which = h43_book value = 2 } }
+    tooltip = h44_c_paper43_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } is_variable_equal = { which = h43_book value = 2 }  } set_variable = { which = h43_leaf value = 43 } } } }
+}
+
+custom_button = {
+    name = h44_c_paper44
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_shelf value = 1 } }
+    tooltip = h44_c_paper44_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_shelf value = 1 }  } set_variable = { which = h43_leaf value = 44 } } } }
+}
+
+custom_button = {
+    name = h44_c_paper45
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } tag = I24 }
+    tooltip = h44_c_paper45_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 40 } tag = I24  } set_variable = { which = h43_leaf value = 45 } } } }
+}
+
+custom_button = {
+    name = h44_c_prev
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } check_variable = { which = h43_leaf value = 2 } }
+    tooltip = h44_c_prev_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } check_variable = { which = h43_leaf value = 2 }  } subtract_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_next
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } NOT = { is_variable_equal = { which = h43_leaf which = h44_count } } }
+    tooltip = h44_c_next_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } NOT = { is_variable_equal = { which = h43_leaf which = h44_count } }  } change_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_contents
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } OR = { AND = { check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } } is_variable_equal = { which = h43_leaf value = 40 } } }
+    tooltip = h44_c_contents_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } OR = { AND = { check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } } is_variable_equal = { which = h43_leaf value = 40 } }  } set_variable = { which = h43_leaf value = 0 } } } }
+}
+
+custom_button = {
+    name = h44_c_resume
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_c_resume_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf which = h44_mark } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_c_return
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 41 } }
+    tooltip = h44_c_return_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } check_variable = { which = h43_leaf value = 41 }  } set_variable = { which = h43_leaf value = 40 } } } }
+}
+
+custom_button = {
+    name = h44_c_resize
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } always = yes }
+    tooltip = h44_c_resize_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } always = yes  } set_variable = { which = h44_big value = 1 } } } }
+}
+
+custom_button = {
+    name = h44_c_close
+    potential = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } always = yes }
+    tooltip = h44_c_close_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes NOT = { check_variable = { which = h44_big value = 1 } } always = yes  } set_variable = { which = h12_view value = 0 } if = { limit = { is_variable_equal = { which = h43_back value = 1 } } set_variable = { which = anbexp_arc_page value = 1 } } set_variable = { which = h43_back value = 0 } } } }
+}
+
+custom_window = {
+    name = h44_l_book
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_start1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_start1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_start2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_start2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_start3_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_start3_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_start4_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 4 } }
+}
+
+custom_icon = {
+    name = h44_l_start4_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 4 } }
+}
+
+custom_icon = {
+    name = h44_l_start5_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 5 } }
+}
+
+custom_icon = {
+    name = h44_l_start5_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 5 } }
+}
+
+custom_icon = {
+    name = h44_l_start6_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 6 } }
+}
+
+custom_icon = {
+    name = h44_l_start6_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 6 } }
+}
+
+custom_icon = {
+    name = h44_l_start7_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 7 } }
+}
+
+custom_icon = {
+    name = h44_l_start7_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 7 } }
+}
+
+custom_icon = {
+    name = h44_l_start8_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 8 } }
+}
+
+custom_icon = {
+    name = h44_l_start8_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 8 } }
+}
+
+custom_icon = {
+    name = h44_l_start9_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 9 } }
+}
+
+custom_icon = {
+    name = h44_l_start9_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 9 } }
+}
+
+custom_icon = {
+    name = h44_l_start10_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 10 } }
+}
+
+custom_icon = {
+    name = h44_l_start10_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 10 } }
+}
+
+custom_icon = {
+    name = h44_l_start11_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 11 } }
+}
+
+custom_icon = {
+    name = h44_l_start11_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 11 } }
+}
+
+custom_icon = {
+    name = h44_l_start12_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 12 } }
+}
+
+custom_icon = {
+    name = h44_l_start12_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 12 } }
+}
+
+custom_icon = {
+    name = h44_l_boy1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_boy1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_boy2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_boy2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_boy value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_boy } is_variable_equal = { which = h44_hand_boy value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_apprentice1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_apprentice1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_apprentice2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_apprentice2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_apprentice value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_apprentice } is_variable_equal = { which = h44_hand_apprentice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_captain1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_captain1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_captain2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_captain2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_captain value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_captain } is_variable_equal = { which = h44_hand_captain value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_ogres1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_ogres1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_ogres2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_ogres2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ogres value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ogres } is_variable_equal = { which = h44_hand_ogres value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loss1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loss1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loss2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loss2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_loss value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_loss } is_variable_equal = { which = h44_hand_loss value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_ram1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_ram1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_ram2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_ram2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_ram value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_ram } is_variable_equal = { which = h44_hand_ram value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_stair1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_stair1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_stair2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_stair2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_stair value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_stair } is_variable_equal = { which = h44_hand_stair value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_gate1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_gate1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_gate2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_gate2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_gate value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_gate } is_variable_equal = { which = h44_hand_gate value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_away1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_away1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_away2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_away2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_away value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_away } is_variable_equal = { which = h44_hand_away value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_back1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_back1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_back2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_back2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_back value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_back } is_variable_equal = { which = h44_hand_back value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_repairs1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_repairs1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_repairs2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_repairs2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_repairs value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_repairs } is_variable_equal = { which = h44_hand_repairs value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_rock1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_rock1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_rock2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_rock2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_rock value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_rock } is_variable_equal = { which = h44_hand_rock value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer3_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_hammer3_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_hammer value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_hammer } is_variable_equal = { which = h44_hand_hammer value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_home1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_home1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_home2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_home2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h44_pos_home value = 1 } is_variable_equal = { which = h43_leaf which = h44_pos_home } is_variable_equal = { which = h44_hand_home value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_index_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+}
+
+custom_icon = {
+    name = h44_l_index_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+}
+
+custom_icon = {
+    name = h44_l_loose_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } }
+}
+
+custom_icon = {
+    name = h44_l_loose_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v0_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v0_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } is_variable_equal = { which = h43_choice value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } NOT = { AND = { check_variable = { which = h43_choice value = 1 } } } }
+}
+
+custom_icon = {
+    name = h44_l_loose41v2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 41 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } NOT = { AND = { check_variable = { which = h43_choice value = 1 } } } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v0_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v0_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_loose42v2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 42 } check_variable = { which = h43_first value = 1 } is_variable_equal = { which = h43_first value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v0_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v0_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v2_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_loose43v2_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 43 } is_variable_equal = { which = h43_book value = 2 } is_variable_equal = { which = h43_second value = 3 } }
+}
+
+custom_icon = {
+    name = h44_l_loose44v0_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose44v0_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 1 } }
+}
+
+custom_icon = {
+    name = h44_l_loose44v1_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose44v1_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 44 } check_variable = { which = h43_shelf value = 1 } is_variable_equal = { which = h43_shelf value = 2 } }
+}
+
+custom_icon = {
+    name = h44_l_loose45v0_l
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 45 } tag = I24 always = yes }
+}
+
+custom_icon = {
+    name = h44_l_loose45v0_r
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 45 } tag = I24 always = yes }
+}
+
+custom_button = {
+    name = h44_l_start1
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start1_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start2
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start2_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 2 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start3
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start3_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 3 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start4
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start4_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 4 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start5
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start5_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 5 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start6
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start6_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 6 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start7
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start7_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 7 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start8
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start8_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 8 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start9
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start9_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 9 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start10
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start10_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 10 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start11
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start11_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 11 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_start12
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_start12_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf value = 12 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_entry_13
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 } }
+    tooltip = h44_l_entry_13_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 13 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 13 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 13 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 13 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 13 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 13 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 13 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 13 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 13 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 13 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 13 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 13 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 13 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 13 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 }  } set_variable = { which = h43_leaf value = 13 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_13
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 13 } OR = { is_variable_equal = { which = h44_new_boy value = 13 } is_variable_equal = { which = h44_new_apprentice value = 13 } is_variable_equal = { which = h44_new_captain value = 13 } is_variable_equal = { which = h44_new_ogres value = 13 } is_variable_equal = { which = h44_new_loss value = 13 } is_variable_equal = { which = h44_new_ram value = 13 } is_variable_equal = { which = h44_new_stair value = 13 } is_variable_equal = { which = h44_new_gate value = 13 } is_variable_equal = { which = h44_new_away value = 13 } is_variable_equal = { which = h44_new_back value = 13 } is_variable_equal = { which = h44_new_repairs value = 13 } is_variable_equal = { which = h44_new_rock value = 13 } is_variable_equal = { which = h44_new_hammer value = 13 } is_variable_equal = { which = h44_new_home value = 13 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_14
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 } }
+    tooltip = h44_l_entry_14_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 14 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 14 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 14 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 14 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 14 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 14 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 14 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 14 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 14 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 14 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 14 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 14 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 14 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 14 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 }  } set_variable = { which = h43_leaf value = 14 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_14
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 14 } OR = { is_variable_equal = { which = h44_new_boy value = 14 } is_variable_equal = { which = h44_new_apprentice value = 14 } is_variable_equal = { which = h44_new_captain value = 14 } is_variable_equal = { which = h44_new_ogres value = 14 } is_variable_equal = { which = h44_new_loss value = 14 } is_variable_equal = { which = h44_new_ram value = 14 } is_variable_equal = { which = h44_new_stair value = 14 } is_variable_equal = { which = h44_new_gate value = 14 } is_variable_equal = { which = h44_new_away value = 14 } is_variable_equal = { which = h44_new_back value = 14 } is_variable_equal = { which = h44_new_repairs value = 14 } is_variable_equal = { which = h44_new_rock value = 14 } is_variable_equal = { which = h44_new_hammer value = 14 } is_variable_equal = { which = h44_new_home value = 14 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_15
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 } }
+    tooltip = h44_l_entry_15_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 15 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 15 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 15 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 15 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 15 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 15 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 15 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 15 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 15 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 15 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 15 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 15 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 15 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 15 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 }  } set_variable = { which = h43_leaf value = 15 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_15
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 15 } OR = { is_variable_equal = { which = h44_new_boy value = 15 } is_variable_equal = { which = h44_new_apprentice value = 15 } is_variable_equal = { which = h44_new_captain value = 15 } is_variable_equal = { which = h44_new_ogres value = 15 } is_variable_equal = { which = h44_new_loss value = 15 } is_variable_equal = { which = h44_new_ram value = 15 } is_variable_equal = { which = h44_new_stair value = 15 } is_variable_equal = { which = h44_new_gate value = 15 } is_variable_equal = { which = h44_new_away value = 15 } is_variable_equal = { which = h44_new_back value = 15 } is_variable_equal = { which = h44_new_repairs value = 15 } is_variable_equal = { which = h44_new_rock value = 15 } is_variable_equal = { which = h44_new_hammer value = 15 } is_variable_equal = { which = h44_new_home value = 15 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_16
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 } }
+    tooltip = h44_l_entry_16_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 16 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 16 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 16 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 16 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 16 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 16 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 16 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 16 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 16 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 16 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 16 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 16 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 16 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 16 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 }  } set_variable = { which = h43_leaf value = 16 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_16
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 16 } OR = { is_variable_equal = { which = h44_new_boy value = 16 } is_variable_equal = { which = h44_new_apprentice value = 16 } is_variable_equal = { which = h44_new_captain value = 16 } is_variable_equal = { which = h44_new_ogres value = 16 } is_variable_equal = { which = h44_new_loss value = 16 } is_variable_equal = { which = h44_new_ram value = 16 } is_variable_equal = { which = h44_new_stair value = 16 } is_variable_equal = { which = h44_new_gate value = 16 } is_variable_equal = { which = h44_new_away value = 16 } is_variable_equal = { which = h44_new_back value = 16 } is_variable_equal = { which = h44_new_repairs value = 16 } is_variable_equal = { which = h44_new_rock value = 16 } is_variable_equal = { which = h44_new_hammer value = 16 } is_variable_equal = { which = h44_new_home value = 16 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_17
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 } }
+    tooltip = h44_l_entry_17_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 17 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 17 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 17 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 17 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 17 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 17 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 17 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 17 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 17 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 17 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 17 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 17 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 17 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 17 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 }  } set_variable = { which = h43_leaf value = 17 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_17
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 17 } OR = { is_variable_equal = { which = h44_new_boy value = 17 } is_variable_equal = { which = h44_new_apprentice value = 17 } is_variable_equal = { which = h44_new_captain value = 17 } is_variable_equal = { which = h44_new_ogres value = 17 } is_variable_equal = { which = h44_new_loss value = 17 } is_variable_equal = { which = h44_new_ram value = 17 } is_variable_equal = { which = h44_new_stair value = 17 } is_variable_equal = { which = h44_new_gate value = 17 } is_variable_equal = { which = h44_new_away value = 17 } is_variable_equal = { which = h44_new_back value = 17 } is_variable_equal = { which = h44_new_repairs value = 17 } is_variable_equal = { which = h44_new_rock value = 17 } is_variable_equal = { which = h44_new_hammer value = 17 } is_variable_equal = { which = h44_new_home value = 17 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_18
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 } }
+    tooltip = h44_l_entry_18_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 18 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 18 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 18 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 18 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 18 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 18 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 18 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 18 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 18 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 18 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 18 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 18 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 18 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 18 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 }  } set_variable = { which = h43_leaf value = 18 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_18
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 18 } OR = { is_variable_equal = { which = h44_new_boy value = 18 } is_variable_equal = { which = h44_new_apprentice value = 18 } is_variable_equal = { which = h44_new_captain value = 18 } is_variable_equal = { which = h44_new_ogres value = 18 } is_variable_equal = { which = h44_new_loss value = 18 } is_variable_equal = { which = h44_new_ram value = 18 } is_variable_equal = { which = h44_new_stair value = 18 } is_variable_equal = { which = h44_new_gate value = 18 } is_variable_equal = { which = h44_new_away value = 18 } is_variable_equal = { which = h44_new_back value = 18 } is_variable_equal = { which = h44_new_repairs value = 18 } is_variable_equal = { which = h44_new_rock value = 18 } is_variable_equal = { which = h44_new_hammer value = 18 } is_variable_equal = { which = h44_new_home value = 18 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_19
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 } }
+    tooltip = h44_l_entry_19_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 19 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 19 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 19 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 19 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 19 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 19 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 19 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 19 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 19 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 19 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 19 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 19 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 19 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 19 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 }  } set_variable = { which = h43_leaf value = 19 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_19
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 19 } OR = { is_variable_equal = { which = h44_new_boy value = 19 } is_variable_equal = { which = h44_new_apprentice value = 19 } is_variable_equal = { which = h44_new_captain value = 19 } is_variable_equal = { which = h44_new_ogres value = 19 } is_variable_equal = { which = h44_new_loss value = 19 } is_variable_equal = { which = h44_new_ram value = 19 } is_variable_equal = { which = h44_new_stair value = 19 } is_variable_equal = { which = h44_new_gate value = 19 } is_variable_equal = { which = h44_new_away value = 19 } is_variable_equal = { which = h44_new_back value = 19 } is_variable_equal = { which = h44_new_repairs value = 19 } is_variable_equal = { which = h44_new_rock value = 19 } is_variable_equal = { which = h44_new_hammer value = 19 } is_variable_equal = { which = h44_new_home value = 19 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_20
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 } }
+    tooltip = h44_l_entry_20_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 20 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 20 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 20 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 20 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 20 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 20 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 20 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 20 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 20 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 20 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 20 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 20 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 20 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 20 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 }  } set_variable = { which = h43_leaf value = 20 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_20
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 20 } OR = { is_variable_equal = { which = h44_new_boy value = 20 } is_variable_equal = { which = h44_new_apprentice value = 20 } is_variable_equal = { which = h44_new_captain value = 20 } is_variable_equal = { which = h44_new_ogres value = 20 } is_variable_equal = { which = h44_new_loss value = 20 } is_variable_equal = { which = h44_new_ram value = 20 } is_variable_equal = { which = h44_new_stair value = 20 } is_variable_equal = { which = h44_new_gate value = 20 } is_variable_equal = { which = h44_new_away value = 20 } is_variable_equal = { which = h44_new_back value = 20 } is_variable_equal = { which = h44_new_repairs value = 20 } is_variable_equal = { which = h44_new_rock value = 20 } is_variable_equal = { which = h44_new_hammer value = 20 } is_variable_equal = { which = h44_new_home value = 20 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_21
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 } }
+    tooltip = h44_l_entry_21_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 21 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 21 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 21 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 21 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 21 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 21 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 21 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 21 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 21 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 21 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 21 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 21 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 21 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 21 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 }  } set_variable = { which = h43_leaf value = 21 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_21
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 21 } OR = { is_variable_equal = { which = h44_new_boy value = 21 } is_variable_equal = { which = h44_new_apprentice value = 21 } is_variable_equal = { which = h44_new_captain value = 21 } is_variable_equal = { which = h44_new_ogres value = 21 } is_variable_equal = { which = h44_new_loss value = 21 } is_variable_equal = { which = h44_new_ram value = 21 } is_variable_equal = { which = h44_new_stair value = 21 } is_variable_equal = { which = h44_new_gate value = 21 } is_variable_equal = { which = h44_new_away value = 21 } is_variable_equal = { which = h44_new_back value = 21 } is_variable_equal = { which = h44_new_repairs value = 21 } is_variable_equal = { which = h44_new_rock value = 21 } is_variable_equal = { which = h44_new_hammer value = 21 } is_variable_equal = { which = h44_new_home value = 21 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_22
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 } }
+    tooltip = h44_l_entry_22_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 22 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 22 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 22 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 22 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 22 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 22 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 22 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 22 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 22 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 22 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 22 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 22 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 22 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 22 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 }  } set_variable = { which = h43_leaf value = 22 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_22
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 22 } OR = { is_variable_equal = { which = h44_new_boy value = 22 } is_variable_equal = { which = h44_new_apprentice value = 22 } is_variable_equal = { which = h44_new_captain value = 22 } is_variable_equal = { which = h44_new_ogres value = 22 } is_variable_equal = { which = h44_new_loss value = 22 } is_variable_equal = { which = h44_new_ram value = 22 } is_variable_equal = { which = h44_new_stair value = 22 } is_variable_equal = { which = h44_new_gate value = 22 } is_variable_equal = { which = h44_new_away value = 22 } is_variable_equal = { which = h44_new_back value = 22 } is_variable_equal = { which = h44_new_repairs value = 22 } is_variable_equal = { which = h44_new_rock value = 22 } is_variable_equal = { which = h44_new_hammer value = 22 } is_variable_equal = { which = h44_new_home value = 22 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_23
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 } }
+    tooltip = h44_l_entry_23_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 23 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 23 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 23 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 23 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 23 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 23 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 23 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 23 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 23 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 23 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 23 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 23 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 23 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 23 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 }  } set_variable = { which = h43_leaf value = 23 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_23
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 23 } OR = { is_variable_equal = { which = h44_new_boy value = 23 } is_variable_equal = { which = h44_new_apprentice value = 23 } is_variable_equal = { which = h44_new_captain value = 23 } is_variable_equal = { which = h44_new_ogres value = 23 } is_variable_equal = { which = h44_new_loss value = 23 } is_variable_equal = { which = h44_new_ram value = 23 } is_variable_equal = { which = h44_new_stair value = 23 } is_variable_equal = { which = h44_new_gate value = 23 } is_variable_equal = { which = h44_new_away value = 23 } is_variable_equal = { which = h44_new_back value = 23 } is_variable_equal = { which = h44_new_repairs value = 23 } is_variable_equal = { which = h44_new_rock value = 23 } is_variable_equal = { which = h44_new_hammer value = 23 } is_variable_equal = { which = h44_new_home value = 23 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_24
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 } }
+    tooltip = h44_l_entry_24_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 24 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 24 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 24 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 24 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 24 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 24 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 24 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 24 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 24 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 24 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 24 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 24 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 24 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 24 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 }  } set_variable = { which = h43_leaf value = 24 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_24
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 24 } OR = { is_variable_equal = { which = h44_new_boy value = 24 } is_variable_equal = { which = h44_new_apprentice value = 24 } is_variable_equal = { which = h44_new_captain value = 24 } is_variable_equal = { which = h44_new_ogres value = 24 } is_variable_equal = { which = h44_new_loss value = 24 } is_variable_equal = { which = h44_new_ram value = 24 } is_variable_equal = { which = h44_new_stair value = 24 } is_variable_equal = { which = h44_new_gate value = 24 } is_variable_equal = { which = h44_new_away value = 24 } is_variable_equal = { which = h44_new_back value = 24 } is_variable_equal = { which = h44_new_repairs value = 24 } is_variable_equal = { which = h44_new_rock value = 24 } is_variable_equal = { which = h44_new_hammer value = 24 } is_variable_equal = { which = h44_new_home value = 24 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_25
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 } }
+    tooltip = h44_l_entry_25_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 25 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 25 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 25 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 25 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 25 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 25 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 25 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 25 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 25 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 25 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 25 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 25 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 25 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 25 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 }  } set_variable = { which = h43_leaf value = 25 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_25
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 25 } OR = { is_variable_equal = { which = h44_new_boy value = 25 } is_variable_equal = { which = h44_new_apprentice value = 25 } is_variable_equal = { which = h44_new_captain value = 25 } is_variable_equal = { which = h44_new_ogres value = 25 } is_variable_equal = { which = h44_new_loss value = 25 } is_variable_equal = { which = h44_new_ram value = 25 } is_variable_equal = { which = h44_new_stair value = 25 } is_variable_equal = { which = h44_new_gate value = 25 } is_variable_equal = { which = h44_new_away value = 25 } is_variable_equal = { which = h44_new_back value = 25 } is_variable_equal = { which = h44_new_repairs value = 25 } is_variable_equal = { which = h44_new_rock value = 25 } is_variable_equal = { which = h44_new_hammer value = 25 } is_variable_equal = { which = h44_new_home value = 25 } } }
+}
+
+custom_button = {
+    name = h44_l_entry_26
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 } }
+    tooltip = h44_l_entry_26_tip
+    frame = { number = 1 trigger = { is_variable_equal = { which = h44_pos_boy value = 26 } } }
+    frame = { number = 2 trigger = { is_variable_equal = { which = h44_pos_apprentice value = 26 } } }
+    frame = { number = 3 trigger = { is_variable_equal = { which = h44_pos_captain value = 26 } } }
+    frame = { number = 4 trigger = { is_variable_equal = { which = h44_pos_ogres value = 26 } } }
+    frame = { number = 5 trigger = { is_variable_equal = { which = h44_pos_loss value = 26 } } }
+    frame = { number = 6 trigger = { is_variable_equal = { which = h44_pos_ram value = 26 } } }
+    frame = { number = 7 trigger = { is_variable_equal = { which = h44_pos_stair value = 26 } } }
+    frame = { number = 8 trigger = { is_variable_equal = { which = h44_pos_gate value = 26 } } }
+    frame = { number = 9 trigger = { is_variable_equal = { which = h44_pos_away value = 26 } } }
+    frame = { number = 10 trigger = { is_variable_equal = { which = h44_pos_back value = 26 } } }
+    frame = { number = 11 trigger = { is_variable_equal = { which = h44_pos_repairs value = 26 } } }
+    frame = { number = 12 trigger = { is_variable_equal = { which = h44_pos_rock value = 26 } } }
+    frame = { number = 13 trigger = { is_variable_equal = { which = h44_pos_hammer value = 26 } } }
+    frame = { number = 14 trigger = { is_variable_equal = { which = h44_pos_home value = 26 } } }
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 }  } set_variable = { which = h43_leaf value = 26 } h44_seen = yes } } }
+}
+
+custom_icon = {
+    name = h44_l_new_26
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } check_variable = { which = h44_count value = 26 } OR = { is_variable_equal = { which = h44_new_boy value = 26 } is_variable_equal = { which = h44_new_apprentice value = 26 } is_variable_equal = { which = h44_new_captain value = 26 } is_variable_equal = { which = h44_new_ogres value = 26 } is_variable_equal = { which = h44_new_loss value = 26 } is_variable_equal = { which = h44_new_ram value = 26 } is_variable_equal = { which = h44_new_stair value = 26 } is_variable_equal = { which = h44_new_gate value = 26 } is_variable_equal = { which = h44_new_away value = 26 } is_variable_equal = { which = h44_new_back value = 26 } is_variable_equal = { which = h44_new_repairs value = 26 } is_variable_equal = { which = h44_new_rock value = 26 } is_variable_equal = { which = h44_new_hammer value = 26 } is_variable_equal = { which = h44_new_home value = 26 } } }
+}
+
+custom_button = {
+    name = h44_l_papers
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } OR = { AND = { OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } } AND = { check_variable = { which = h43_first value = 1 } } AND = { is_variable_equal = { which = h43_book value = 2 } } AND = { check_variable = { which = h43_shelf value = 1 } } AND = { tag = I24 } } }
+    tooltip = h44_l_papers_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } OR = { AND = { OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } } AND = { check_variable = { which = h43_first value = 1 } } AND = { is_variable_equal = { which = h43_book value = 2 } } AND = { check_variable = { which = h43_shelf value = 1 } } AND = { tag = I24 } }  } set_variable = { which = h43_leaf value = 40 } } } }
+}
+
+custom_button = {
+    name = h44_l_paper41
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } } }
+    tooltip = h44_l_paper41_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } OR = { check_variable = { which = h43_choice value = 1 } AND = { NOT = { tag = H70 } NOT = { check_variable = { which = h43_book value = 1 } } } }  } set_variable = { which = h43_leaf value = 41 } } } }
+}
+
+custom_button = {
+    name = h44_l_paper42
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_first value = 1 } }
+    tooltip = h44_l_paper42_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_first value = 1 }  } set_variable = { which = h43_leaf value = 42 } } } }
+}
+
+custom_button = {
+    name = h44_l_paper43
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } is_variable_equal = { which = h43_book value = 2 } }
+    tooltip = h44_l_paper43_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } is_variable_equal = { which = h43_book value = 2 }  } set_variable = { which = h43_leaf value = 43 } } } }
+}
+
+custom_button = {
+    name = h44_l_paper44
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_shelf value = 1 } }
+    tooltip = h44_l_paper44_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } check_variable = { which = h43_shelf value = 1 }  } set_variable = { which = h43_leaf value = 44 } } } }
+}
+
+custom_button = {
+    name = h44_l_paper45
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } tag = I24 }
+    tooltip = h44_l_paper45_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 40 } tag = I24  } set_variable = { which = h43_leaf value = 45 } } } }
+}
+
+custom_button = {
+    name = h44_l_prev
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } check_variable = { which = h43_leaf value = 2 } }
+    tooltip = h44_l_prev_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } check_variable = { which = h43_leaf value = 2 }  } subtract_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_next
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } NOT = { is_variable_equal = { which = h43_leaf which = h44_count } } }
+    tooltip = h44_l_next_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } NOT = { is_variable_equal = { which = h43_leaf which = h44_count } }  } change_variable = { which = h43_leaf value = 1 } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_contents
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } OR = { AND = { check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } } is_variable_equal = { which = h43_leaf value = 40 } } }
+    tooltip = h44_l_contents_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } OR = { AND = { check_variable = { which = h43_leaf value = 1 } check_variable = { which = h44_count which = h43_leaf } } is_variable_equal = { which = h43_leaf value = 40 } }  } set_variable = { which = h43_leaf value = 0 } } } }
+}
+
+custom_button = {
+    name = h44_l_resume
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 } }
+    tooltip = h44_l_resume_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } is_variable_equal = { which = h43_leaf value = 0 }  } set_variable = { which = h43_leaf which = h44_mark } h44_seen = yes } } }
+}
+
+custom_button = {
+    name = h44_l_return
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 41 } }
+    tooltip = h44_l_return_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } check_variable = { which = h43_leaf value = 41 }  } set_variable = { which = h43_leaf value = 40 } } } }
+}
+
+custom_button = {
+    name = h44_l_resize
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } always = yes }
+    tooltip = h44_l_resize_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } always = yes  } set_variable = { which = h44_big value = 0 } } } }
+}
+
+custom_button = {
+    name = h44_l_close
+    potential = { h43_reading = yes check_variable = { which = h44_big value = 1 } always = yes }
+    tooltip = h44_l_close_tip
+    effect = { hidden_effect = { if = { limit = { h43_reading = yes check_variable = { which = h44_big value = 1 } always = yes  } set_variable = { which = h12_view value = 0 } if = { limit = { is_variable_equal = { which = h43_back value = 1 } } set_variable = { which = anbexp_arc_page value = 1 } } set_variable = { which = h43_back value = 0 } } } }
+}

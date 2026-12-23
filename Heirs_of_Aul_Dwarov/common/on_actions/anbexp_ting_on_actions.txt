@@ -1,0 +1,7 @@
+# ANBEXP 0.7.9 (2026-12-20): own hook. Every month: the seats of Amldihr's ting follow its holds (events/anbexp_ting.txt).
+# The base lists its own monthly events in the same way (common/on_actions/00_on_actions.txt, on_monthly_pulse).
+on_monthly_pulse = {
+	events = {
+		anbexp_ting.1
+	}
+}

@@ -1,0 +1,781 @@
+# ANBEXP 0.6.8 (2026-12-20): privileges of the estate Holds.
+# From Hold of Amldihr (Workshop 3393503483), common/estate_privileges/110_holds_privileges.txt
+estate_holds_land_rights = {
+	icon = privilege_grant_autonomy
+	land_share = 5
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.05
+	influence = 0.05
+	is_valid = {
+		NOT = { OR = { religion = gods_of_the_taychend religion = oren_nayiru } } 
+		NOT = { has_country_flag = active_tree }
+	}
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+
+	benefits = {
+		governing_capacity = 100
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	ai_will_do = {
+		factor = 5
+		modifier = {
+			factor = 1.4
+			num_of_territories = 5
+		}
+		modifier = {
+			factor = 1.5
+			num_of_territories = 10
+		}
+		modifier = {
+			factor = 1.5
+			num_of_territories = 15
+		}
+		modifier = {
+			factor = 0
+			OR = {
+				NOT = { crown_land_share = 25 }
+				estate_influence = {
+					estate = estate_nobles
+					influence = 75
+				}
+			}
+			NOT = { has_estate_privilege = estate_holds_land_rights }
+		}
+		modifier = {
+			factor = 3
+			OR = {
+				AND = {
+					governing_capacity_percentage = 0.9
+					NOT = { has_estate_privilege = estate_holds_land_rights }
+				}
+				#The trigger below should make sure that the AI actually keeps this privilege when enacting it early game
+				AND = {
+					governing_capacity_percentage = 0.6
+					has_estate_privilege = estate_holds_land_rights
+				}
+			}
+		}
+		modifier = {
+			factor = 0
+			NOT = { governing_capacity_percentage = 0.5 }
+		}
+		modifier = {
+			factor = 0.8
+			OR = {
+				NOT = { crown_land_share = 40 }
+				AND = {
+					is_absolutism_active = yes
+					NOT = { crown_land_share = 60 }
+				}
+			}
+			NOT = { has_estate_privilege = estate_holds_land_rights }
+		}
+		modifier = {
+			factor = 0.8
+			OR = {
+				NOT = { crown_land_share = 30 }
+				AND = {
+					is_absolutism_active = yes
+					NOT = { crown_land_share = 50 }
+				}
+			}
+			NOT = { has_estate_privilege = estate_holds_land_rights }
+		}
+		modifier = {
+			factor = 0.8
+			is_absolutism_active = yes
+		}
+		modifier = {
+			factor = 2
+			governing_capacity_percentage = 0.9
+		}
+		modifier = {
+			factor = 3
+			governing_capacity_percentage = 1
+		}
+		modifier = {
+			factor = 10
+			governing_capacity_percentage = 1.2
+		}
+		modifier = {
+			factor = 8
+			NOT = { adm_tech = 12 }
+			governing_capacity_percentage = 0.8
+		}
+		modifier = {
+			factor = 5
+			NOT = { adm_tech = 12 }
+			NOT = { government_rank = 1 }
+			governing_capacity_percentage = 0.65
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_nobles_land_rights
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_church_land_rights
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_burghers_land_rights
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_cossacks_land_rights
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_nomadic_tribes_land_rights
+		}
+		#Anbennar ones
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_adventurers_ennoblement_of_adventurers
+		}
+		modifier = {
+			factor = 0.75
+			has_estate_privilege = estate_monstrous_tribes_land_rights
+		}
+	}
+}
+
+estate_holds_right_of_counsel = {
+	icon = privilege_royal_authority
+	max_absolutism = -10
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		NOT = { has_country_flag = active_chain }
+	}
+	penalties = {
+	}
+	benefits = {
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 10
+		modifier = {
+			factor = 0
+			is_absolutism_active = yes
+		}
+	}
+}
+
+# ANBEXP 0.7.2: Enlarge Representation, rewritten for directly owned holds (user decision 2026-12-20). HoA's version needs
+# dwarven vassals and frees diplomatic slots; ours needs the ting and makes it back the crown more often. Costs as in HoA.
+estate_holds_enlarge_representation = {
+	icon = privilege_government
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	influence = 0.05
+	loyalty = 0.05
+	check_valid_when_tag_switching = no
+	is_valid = {
+		has_parliament = yes
+	}
+	can_select = {
+		has_parliament = yes
+	}
+	penalties = {
+	}
+	benefits = {
+		parliament_backing_chance = 0.05
+	}
+	ai_will_do = {
+		factor = 5
+	}
+}
+
+estate_holds_statutory_rights = {
+	icon = privilege_grant_autonomy
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	influence = 0.1
+	is_valid = {
+		has_estate_privilege = estate_holds_statutory_rights
+	}
+	on_granted = {
+		change_estate_land_share = {
+			estate = all
+			share = -30
+		}
+	}
+	penalties = {
+		min_autonomy = 25
+	}
+	benefits = {
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 0
+	}
+
+	cooldown_years = 20
+}
+
+# ANBEXP: estate_holds_better_integration is left out - it works only through subject kingdoms (HoA's dwarven vassals)
+
+
+
+#Domination generic Estate Privileges
+estate_holds_development_of_holds = {
+	icon = privilege_development_efficiency
+	loyalty = 0.1
+	influence = 0.05
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	is_valid = {
+		has_dlc = "Domination"
+	}
+	on_granted = {
+		custom_tooltip = estate_holds_development_of_holds_gt
+		tooltip = {
+			add_province_modifier = {
+				name = estate_holds_development_of_holds_mod ### ANBEXP: HoA writes _castles_mod here, a name it does not define
+				duration = -1
+			}
+		}
+	}
+	on_revoked = {
+		custom_tooltip = estate_holds_development_of_holds_rt
+	}
+	on_granted_province = {
+		if = {
+			limit = {
+				or = {
+					has_terrain = dwarven_hold
+					has_terrain = dwarven_hold_surface
+				}
+			}
+			add_province_modifier = {
+				name = estate_holds_development_of_holds_mod
+				duration = -1
+			}
+		}
+	}
+	on_invalid_province = {
+		if = {
+			limit = { has_province_modifier = estate_holds_development_of_holds_mod }
+			remove_province_modifier = estate_holds_development_of_holds_mod
+		}
+	}
+	on_revoked_province = {
+		if = {
+			limit = { has_province_modifier = estate_holds_development_of_holds_mod }
+			remove_province_modifier = estate_holds_development_of_holds_mod
+		}
+	}
+
+	mechanics = {
+		no_estate_crownland_loss_from_developing
+	}
+	# ANBEXP: a bonus tied to one of HoA's amld_<hold>_restored flags (subject mechanic) is left out here
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 0
+	}
+}
+estate_holds_statesman_servitude = {
+	icon = privilege_diplomat
+	loyalty = 0.0
+	influence = 0.05
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	is_valid = {
+		has_dlc = "Domination"
+		#anbennar
+		NOT = {
+			has_country_flag = g27_sus_statesmen
+		}
+	}
+	can_select = {
+	}
+	on_granted = {
+		enable_estate_action = {
+			estate_action = RECRUIT_MINISTER_HOLDS
+		}
+	}
+	on_revoked = {
+		disable_estate_action = {
+			estate_action = RECRUIT_MINISTER_HOLDS
+		}
+	}
+	on_invalid = {
+		disable_estate_action = {
+			estate_action = RECRUIT_MINISTER_HOLDS
+		}
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 0
+	}
+}
+estate_holds_diet_right = {
+	icon = privilege_government
+	loyalty = 0.0
+	influence = 0.05
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	is_valid = {
+		has_dlc = "Domination"
+	}
+	on_granted = {
+		enable_estate_action = {
+			estate_action = CALL_DIET_HOLDS
+		}
+	}
+	on_invalid = {
+		disable_estate_action = {
+			estate_action = CALL_DIET_HOLDS
+		}
+	}
+	on_revoked = {
+		disable_estate_action = {
+			estate_action = CALL_DIET_HOLDS
+		}
+	}
+	mechanics = {
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 10
+		modifier = {
+			factor = 0.1
+			is_absolutism_active = yes
+		}
+	}
+}
+estate_holds_protected_rights = {
+	icon = privilege_land_rights
+	land_share = 5
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		NOT = { has_country_flag = estate_holds_protected_rights_disabled }							
+	}
+	can_select = {
+	}
+	can_revoke = {
+	}
+	on_granted = {
+	}
+	modifier_by_land_ownership = {
+		liberty_desire_from_subject_development = -0.5
+	}
+	penalties = {
+	}
+	benefits = {
+		
+	}
+	mechanics = {
+		exempt_from_seize_land
+	}
+	cooldown_years = 25
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.03 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 0
+	}
+}
+estate_holds_promote_local_administration = {
+	icon = privilege_autonomy
+	loyalty = 0.0
+	influence = 0.1
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	is_valid = {
+		has_dlc = "Domination"
+		NOT = { has_country_flag = estate_holds_promote_local_administration_disabled }
+	}
+	loyalty_scaled_conditional_modifier = {
+		trigger = { always = yes }
+		modifier = {
+			global_autonomy = -0.05
+			state_maintenance_modifier = -0.25
+		}
+	}
+	on_granted = {
+		scaling_with_loyalty_privilege_tooltip = {
+			estate_privilege = estate_holds_promote_local_administration
+		}
+	}
+	on_revoked = {
+		scaling_with_loyalty_privilege_tooltip = {
+			estate_privilege = estate_holds_promote_local_administration
+		}
+	}
+	on_invalid = {
+		scaling_with_loyalty_privilege_tooltip = {
+			estate_privilege = estate_holds_promote_local_administration
+		}
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.03 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 10
+	}
+}
+estate_holds_enlarge_administation = {
+	icon = privilege_recruit_minister
+	loyalty = 0.0
+	influence = 0.05
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	is_valid = {
+		has_dlc = "Domination"
+		NOT = { has_country_flag = estate_burghers_enlarge_administation_disabled }
+	}
+	can_select = {
+	}
+	on_granted = {
+		scaling_with_influence_privilege_tooltip = {
+			estate_privilege = estate_holds_enlarge_administation
+		}
+	}
+	on_revoked = {
+		scaling_with_influence_privilege_tooltip = {
+			estate_privilege = estate_holds_enlarge_administation
+		}
+	}
+	influence_scaled_conditional_modifier = {	#Modifier that are applied if the specified conditions are true. At 100% Influence you gain 100% of the modifier.
+		trigger = {
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 30
+				}
+			}
+		}
+		modifier = {
+			expand_administration_cost = 0.25
+		}
+	}
+	influence_scaled_conditional_modifier = {	#Modifier that are applied if the specified conditions are true. At 100% Influence you gain 100% of the modifier.
+		trigger = {
+			estate_loyalty = {
+				estate = estate_holds
+				loyalty = 30
+			}
+			NOT = {
+				estate_loyalty = {
+					estate = estate_holds
+					loyalty = 60
+				}
+			}
+		}
+		modifier = {
+			expand_administration_cost = -0.25
+		}
+	}
+	influence_scaled_conditional_modifier = {	#Modifier that are applied if the specified conditions are true. At 100% Influence you gain 100% of the modifier.
+		trigger = {
+			estate_loyalty = {
+				estate = estate_holds
+				loyalty = 60
+			}
+		}
+		modifier = {
+			expand_administration_cost = -0.5
+		}
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.03 }
+	}
+	#conditional_modifier = {
+	#	trigger = { has_government_mechanic = ottoman_decadence_mechanic }
+	#	modifier = { monthly_ottoman_decadence = 0.02 }
+	#}
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+estate_holds_many_capitals = {
+	icon = privilege_coup_detat
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }	
+	# ANBEXP: a bonus tied to one of HoA's amld_<hold>_restored flags (subject mechanic) is left out here																								 
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		NOT = { has_country_flag = estate_holds_many_capitals_disabled }
+	}
+	on_granted = {
+		custom_tooltip = estate_holds_many_capitals_gt
+		tooltip = {
+			add_province_modifier = {
+				name = estate_holds_many_capitals_mod
+				duration = -1
+			}
+		}
+	}
+	on_granted_province = {
+		if = {
+			limit = {
+				or = {
+					has_terrain = dwarven_hold
+					has_terrain = dwarven_hold_surface
+				}
+			}
+			add_province_modifier = {
+				name = estate_holds_many_capitals_mod
+				duration = -1
+			}
+		}
+	}
+	on_invalid_province = {
+		if = {
+			limit = { has_province_modifier = estate_holds_many_capitals_mod }
+			remove_province_modifier = estate_holds_many_capitals_mod
+		}
+	}
+	on_revoked_province = {
+		if = {
+			limit = { has_province_modifier = estate_holds_many_capitals_mod }
+			remove_province_modifier = estate_holds_many_capitals_mod
+		}
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+estate_holds_local_taxation = {
+	icon = privilege_ducats
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }																										 
+	loyalty = 0.05
+	influence = 0.05
+	is_valid = {
+		NOT = { has_country_flag = estate_holds_local_taxation_disabled }
+	}
+	on_granted = {
+		# ANBEXP: HoA's tooltip about subjects' liberty desire removed
+	}
+	on_revoked = {
+		# ANBEXP: HoA's tooltip about subjects' liberty desire removed
+	}
+	penalties = {
+		global_autonomy = 0.05 ### ANBEXP 0.7.2: the cost for directly owned holds (user decision); in HoA the cost falls on the subjects
+	}
+	benefits = {
+		global_tax_modifier = 0.1
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}
+estate_holds_racial_diversity = {
+	icon = GFX_bestiary_cave_troll
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }																										 
+	influence = 0.05
+	loyalty = 0.05
+	is_valid = {
+		NOT = { has_estate_privilege = estate_holds_racial_homogeny }
+		culture_group = dwarven
+	}
+	can_select = {
+		NOT = { has_estate_privilege = estate_holds_racial_homogeny }
+		culture_group = dwarven
+	}
+	on_granted = {
+	}
+	on_revoked = {
+	}
+	penalties = {
+	}
+	benefits = {
+		promote_culture_cost = -0.5
+		num_accepted_cultures = 1
+	}
+	ai_will_do = {
+	}
+}
+estate_holds_racial_homogeny = {
+	icon = privilege_bloody_gauntlet
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }																										 
+	influence = 0.05
+	loyalty = 0.05
+	is_valid = {
+		NOT = { has_estate_privilege = estate_holds_racial_diversity }
+		culture_group = dwarven
+	}
+	can_select = {
+		NOT = { has_estate_privilege = estate_holds_racial_diversity }
+		custom_trigger_tooltip = {
+			tooltip = amld_is_purging_or_expelling_2_monster_races_tt
+			calc_true_if = {
+				has_country_modifier = racial_pop_centaur_expulsion
+				has_country_modifier = racial_pop_dwarven_expulsion
+				has_country_modifier = racial_pop_elven_expulsion
+				has_country_modifier = racial_pop_half_elven_expulsion
+				has_country_modifier = racial_pop_half_orcish_expulsion
+				has_country_modifier = racial_pop_halfling_expulsion
+				has_country_modifier = racial_pop_lizardfolk_expulsion
+				has_country_modifier = racial_pop_orcish_expulsion
+				has_country_modifier = racial_pop_ruinborn_expulsion
+				has_country_modifier = racial_pop_gnomish_expulsion
+				has_country_modifier = racial_pop_gnollish_expulsion
+				has_country_modifier = racial_pop_kobold_expulsion
+				has_country_modifier = racial_pop_goblin_expulsion
+				has_country_modifier = racial_pop_hobgoblin_expulsion
+				has_country_modifier = racial_pop_harimari_expulsion
+				has_country_modifier = racial_pop_harpy_expulsion
+				has_country_modifier = racial_pop_troll_expulsion
+				has_country_modifier = racial_pop_ogre_expulsion
+				has_country_modifier = racial_pop_centaur_purge
+				has_country_modifier = racial_pop_dwarven_purge
+				has_country_modifier = racial_pop_elven_purge
+				has_country_modifier = racial_pop_half_elven_purge
+				has_country_modifier = racial_pop_half_orcish_purge
+				has_country_modifier = racial_pop_halfling_purge
+				has_country_modifier = racial_pop_lizardfolk_purge
+				has_country_modifier = racial_pop_orcish_purge
+				has_country_modifier = racial_pop_ruinborn_purge
+				has_country_modifier = racial_pop_gnomish_purge
+				has_country_modifier = racial_pop_gnollish_purge
+				has_country_modifier = racial_pop_kobold_purge
+				has_country_modifier = racial_pop_goblin_purge
+				has_country_modifier = racial_pop_hobgoblin_purge
+				has_country_modifier = racial_pop_harimari_purge
+				has_country_modifier = racial_pop_harpy_purge
+				has_country_modifier = racial_pop_troll_purge
+				has_country_modifier = racial_pop_ogre_purge
+				amount = 2
+			}
+		}
+	}
+	on_granted = {
+	}
+	on_revoked = {
+	}
+	penalties = {
+	}
+	benefits = {
+		diplomats = 1
+	}
+	ai_will_do = {
+	}
+}
+estate_holds_holds_primacy = {
+	icon = privilege_military_power
+	land_share = 10
+	loyalty = 0.05
+	is_valid = {
+		has_country_flag = had_nobles_vs_holds 
+		has_country_flag = amld_commited_to_holds
+	}
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		country_military_power = 1
+	}
+	conditional_modifier = {
+		trigger = { has_government_mechanic = russian_modernization_mechanic }
+		modifier = { monthly_russian_modernization = -0.05 }
+	}
+	conditional_modifier = {
+		trigger = { has_country_flag = farranean_mana_privileges }
+		modifier = { nobles_loyalty_modifier = 0.1 }
+	}
+	ai_will_do = {
+		factor = 100
+		modifier = {
+			factor = 0
+			OR = {
+				NOT = { crown_land_share = 30 }
+				estate_influence = {
+					estate = estate_holds
+					influence = 95
+				}
+			}
+			NOT = { has_estate_privilege = estate_holds_holds_primacy }
+		}
+		modifier = {
+			factor = 0.8
+			OR = {
+				NOT = { crown_land_share = 35 }
+				AND = {
+					is_absolutism_active = yes
+					NOT = { crown_land_share = 55 }
+				}
+			}
+			NOT = { has_estate_privilege = estate_holds_holds_primacy }
+		}
+		modifier = {
+			factor = 0.8
+			is_absolutism_active = yes
+		}
+		modifier = {
+			factor = 1.25
+			NOT = { mil = 2 }
+		}
+	}
+}

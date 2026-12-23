@@ -1,0 +1,846 @@
+anbexp_khu_bounds = {
+	if = { limit = { check_variable = { which = anbexp_khu_trust value = 101 } }
+		set_variable = { which = anbexp_khu_trust value = 100 }
+	}
+	if = { limit = { NOT = { check_variable = { which = anbexp_khu_trust value = 0 } } }
+		set_variable = { which = anbexp_khu_trust value = 0 }
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_power value = 101 } }
+		set_variable = { which = anbexp_khu_power value = 100 }
+	}
+	if = { limit = { NOT = { check_variable = { which = anbexp_khu_power value = 0 } } }
+		set_variable = { which = anbexp_khu_power value = 0 }
+	}
+}
+
+anbexp_khu_sync = {
+	set_variable = { which = anbexp_khu_running value = 0 }
+	set_variable = { which = anbexp_khu_yield_now value = 0 }
+	set_variable = { which = anbexp_khu_count value = 0 }
+	set_variable = { which = anbexp_khu_loans value = 0 }
+	if = { limit = { check_variable = { which = anbexp_khu_work4236 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes NOT = { 4236 = { has_province_modifier = anbexp_khu_office4236 } } }
+		4236 = { add_province_modifier = { name = anbexp_khu_office4236 duration = -1 } }
+	}
+	if = { limit = { owns = 4236 4236 = { has_province_modifier = anbexp_khu_office4236 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes } } }
+		4236 = { remove_province_modifier = anbexp_khu_office4236 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 4236 = { has_province_modifier = anbexp_khu_relief } } }
+		4236 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 4236 4236 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		4236 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 4236 = { has_province_modifier = anbexp_khu_levy } } }
+		4236 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 4236 4236 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		4236 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4236 value = 37 } anbexp_khu_firm4236 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2868 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes NOT = { 2868 = { has_province_modifier = anbexp_khu_office2868 } } }
+		2868 = { add_province_modifier = { name = anbexp_khu_office2868 duration = -1 } }
+	}
+	if = { limit = { owns = 2868 2868 = { has_province_modifier = anbexp_khu_office2868 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes } } }
+		2868 = { remove_province_modifier = anbexp_khu_office2868 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 2868 = { has_province_modifier = anbexp_khu_relief } } }
+		2868 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 2868 2868 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		2868 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 2868 = { has_province_modifier = anbexp_khu_levy } } }
+		2868 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 2868 2868 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		2868 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2868 value = 37 } anbexp_khu_firm2868 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4020 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes NOT = { 4020 = { has_province_modifier = anbexp_khu_office4020 } } }
+		4020 = { add_province_modifier = { name = anbexp_khu_office4020 duration = -1 } }
+	}
+	if = { limit = { owns = 4020 4020 = { has_province_modifier = anbexp_khu_office4020 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes } } }
+		4020 = { remove_province_modifier = anbexp_khu_office4020 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 4020 = { has_province_modifier = anbexp_khu_relief } } }
+		4020 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 4020 4020 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		4020 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 4020 = { has_province_modifier = anbexp_khu_levy } } }
+		4020 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 4020 4020 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		4020 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4020 value = 37 } anbexp_khu_firm4020 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2963 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes NOT = { 2963 = { has_province_modifier = anbexp_khu_office2963 } } }
+		2963 = { add_province_modifier = { name = anbexp_khu_office2963 duration = -1 } }
+	}
+	if = { limit = { owns = 2963 2963 = { has_province_modifier = anbexp_khu_office2963 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes } } }
+		2963 = { remove_province_modifier = anbexp_khu_office2963 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 2963 = { has_province_modifier = anbexp_khu_relief } } }
+		2963 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 2963 2963 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		2963 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 2963 = { has_province_modifier = anbexp_khu_levy } } }
+		2963 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 2963 2963 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		2963 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2963 value = 37 } anbexp_khu_firm2963 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4147 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes NOT = { 4147 = { has_province_modifier = anbexp_khu_office4147 } } }
+		4147 = { add_province_modifier = { name = anbexp_khu_office4147 duration = -1 } }
+	}
+	if = { limit = { owns = 4147 4147 = { has_province_modifier = anbexp_khu_office4147 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes } } }
+		4147 = { remove_province_modifier = anbexp_khu_office4147 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 4147 = { has_province_modifier = anbexp_khu_relief } } }
+		4147 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 4147 4147 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		4147 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 4147 = { has_province_modifier = anbexp_khu_levy } } }
+		4147 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 4147 4147 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		4147 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4147 value = 37 } anbexp_khu_firm4147 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2931 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes NOT = { 2931 = { has_province_modifier = anbexp_khu_office2931 } } }
+		2931 = { add_province_modifier = { name = anbexp_khu_office2931 duration = -1 } }
+	}
+	if = { limit = { owns = 2931 2931 = { has_province_modifier = anbexp_khu_office2931 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes } } }
+		2931 = { remove_province_modifier = anbexp_khu_office2931 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 2931 = { has_province_modifier = anbexp_khu_relief } } }
+		2931 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 2931 2931 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		2931 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 2931 = { has_province_modifier = anbexp_khu_levy } } }
+		2931 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 2931 2931 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		2931 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2931 value = 37 } anbexp_khu_firm2931 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			if = { limit = { NOT = { AND = { check_variable = { which = hl_nleft value = 1 } } } } change_variable = { which = anbexp_khu_yield_now value = 6 } }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			if = { limit = { NOT = { AND = { check_variable = { which = hl_nleft value = 1 } } } } change_variable = { which = anbexp_khu_yield_now value = 12 } }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			if = { limit = { NOT = { AND = { check_variable = { which = hl_nleft value = 1 } } } } change_variable = { which = anbexp_khu_yield_now value = 18 } }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			if = { limit = { NOT = { AND = { check_variable = { which = hl_nleft value = 1 } } } } change_variable = { which = anbexp_khu_yield_now value = 3 } }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4056 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes NOT = { 4056 = { has_province_modifier = anbexp_khu_office4056 } } }
+		4056 = { add_province_modifier = { name = anbexp_khu_office4056 duration = -1 } }
+	}
+	if = { limit = { owns = 4056 4056 = { has_province_modifier = anbexp_khu_office4056 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes } } }
+		4056 = { remove_province_modifier = anbexp_khu_office4056 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 4056 = { has_province_modifier = anbexp_khu_relief } } }
+		4056 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 4056 4056 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		4056 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 4056 = { has_province_modifier = anbexp_khu_levy } } }
+		4056 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 4056 4056 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		4056 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work4056 value = 37 } anbexp_khu_firm4056 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2863 value = 1 } }
+		change_variable = { which = anbexp_khu_count value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes NOT = { 2863 = { has_province_modifier = anbexp_khu_office2863 } } }
+		2863 = { add_province_modifier = { name = anbexp_khu_office2863 duration = -1 } }
+	}
+	if = { limit = { owns = 2863 2863 = { has_province_modifier = anbexp_khu_office2863 } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes } } }
+		2863 = { remove_province_modifier = anbexp_khu_office2863 }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } NOT = { 2863 = { has_province_modifier = anbexp_khu_relief } } }
+		2863 = { add_province_modifier = { name = anbexp_khu_relief duration = -1 } }
+	}
+	if = { limit = { owns = 2863 2863 = { has_province_modifier = anbexp_khu_relief } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes is_variable_equal = { which = anbexp_khu_policy value = 1 } } } }
+		2863 = { remove_province_modifier = anbexp_khu_relief }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } NOT = { 2863 = { has_province_modifier = anbexp_khu_levy } } }
+		2863 = { add_province_modifier = { name = anbexp_khu_levy duration = -1 } }
+	}
+	if = { limit = { owns = 2863 2863 = { has_province_modifier = anbexp_khu_levy } NOT = { AND = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes is_variable_equal = { which = anbexp_khu_policy value = 3 } } } }
+		2863 = { remove_province_modifier = anbexp_khu_levy }
+	}
+	if = { limit = { anbexp_khu_open = yes check_variable = { which = anbexp_khu_work2863 value = 37 } anbexp_khu_firm2863 = yes }
+		change_variable = { which = anbexp_khu_running value = 1 }
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+			change_variable = { which = anbexp_khu_yield_now value = 6 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 12 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+			change_variable = { which = anbexp_khu_yield_now value = 18 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_yield_now value = 3 }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } }
+		change_variable = { which = anbexp_khu_loans value = 1 }
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_rateA73 value = 1 } }
+		change_variable = { which = anbexp_khu_loans value = 1 }
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_rateA20 value = 1 } }
+		change_variable = { which = anbexp_khu_loans value = 1 }
+	}
+	if = { limit = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 1 } NOT = { has_country_modifier = anbexp_khu_crown } }
+		add_country_modifier = { name = anbexp_khu_crown duration = -1 }
+	}
+	if = { limit = { has_country_modifier = anbexp_khu_crown NOT = { AND = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 1 } } } }
+		remove_country_modifier = anbexp_khu_crown
+	}
+	if = { limit = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 2 } NOT = { has_country_modifier = anbexp_khu_clans } }
+		add_country_modifier = { name = anbexp_khu_clans duration = -1 }
+	}
+	if = { limit = { has_country_modifier = anbexp_khu_clans NOT = { AND = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 2 } } } }
+		remove_country_modifier = anbexp_khu_clans
+	}
+	if = { limit = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 3 } NOT = { has_country_modifier = anbexp_khu_common } }
+		add_country_modifier = { name = anbexp_khu_common duration = -1 }
+	}
+	if = { limit = { has_country_modifier = anbexp_khu_common NOT = { AND = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_charter value = 3 } } } }
+		remove_country_modifier = anbexp_khu_common
+	}
+	if = { limit = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_west value = 1 } exists = Z36 NOT = { war_with = Z36 } NOT = { has_country_modifier = anbexp_khu_trade } }
+		add_country_modifier = { name = anbexp_khu_trade duration = -1 }
+	}
+	if = { limit = { has_country_modifier = anbexp_khu_trade NOT = { AND = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_west value = 1 } exists = Z36 NOT = { war_with = Z36 } } } }
+		remove_country_modifier = anbexp_khu_trade
+	}
+	if = { limit = { exists = Z36 Z36 = { has_country_modifier = anbexp_khu_trade } NOT = { AND = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_west value = 1 } exists = Z36 NOT = { war_with = Z36 } } } }
+		Z36 = { remove_country_modifier = anbexp_khu_trade }
+	}
+	if = { limit = { anbexp_khu_open = yes is_variable_equal = { which = anbexp_khu_west value = 1 } exists = Z36 NOT = { war_with = Z36 } Z36 = { NOT = { has_country_modifier = anbexp_khu_trade } } }
+		Z36 = { add_country_modifier = { name = anbexp_khu_trade duration = -1 } }
+	}
+}
+
+anbexp_khu_months = {
+	if = { limit = { check_variable = { which = anbexp_khu_work4236 value = 1 } anbexp_khu_firm4236 = yes }
+		change_variable = { which = anbexp_khu_work4236 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work4236 value = 49 } }
+			set_variable = { which = anbexp_khu_work4236 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4236 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4236 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2868 value = 1 } anbexp_khu_firm2868 = yes }
+		change_variable = { which = anbexp_khu_work2868 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work2868 value = 49 } }
+			set_variable = { which = anbexp_khu_work2868 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2868 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2868 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4020 value = 1 } anbexp_khu_firm4020 = yes }
+		change_variable = { which = anbexp_khu_work4020 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work4020 value = 49 } }
+			set_variable = { which = anbexp_khu_work4020 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4020 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4020 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2963 value = 1 } anbexp_khu_firm2963 = yes }
+		change_variable = { which = anbexp_khu_work2963 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work2963 value = 49 } }
+			set_variable = { which = anbexp_khu_work2963 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2963 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2963 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4147 value = 1 } anbexp_khu_firm4147 = yes }
+		change_variable = { which = anbexp_khu_work4147 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work4147 value = 49 } }
+			set_variable = { which = anbexp_khu_work4147 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4147 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4147 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2931 value = 1 } anbexp_khu_firm2931 = yes }
+		change_variable = { which = anbexp_khu_work2931 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work2931 value = 49 } }
+			set_variable = { which = anbexp_khu_work2931 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				if = { limit = { check_variable = { which = hl_nleft value = 1 } } change_variable = { which = hl_nducats value = 6 } } else = { add_treasury = 6 }
+				if = { limit = { 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2931 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				if = { limit = { check_variable = { which = hl_nleft value = 1 } } change_variable = { which = hl_nducats value = 12 } } else = { add_treasury = 12 }
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				if = { limit = { check_variable = { which = hl_nleft value = 1 } } change_variable = { which = hl_nducats value = 18 } } else = { add_treasury = 18 }
+				if = { limit = { 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2931 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				if = { limit = { check_variable = { which = hl_nleft value = 1 } } change_variable = { which = hl_nducats value = 3 } } else = { add_treasury = 3 }
+			}
+			if = { limit = { check_variable = { which = hl_nleft value = 1 } } change_variable = { which = hl_nleft value = -1 } change_variable = { which = hl_npaid value = 1 } }
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work4056 value = 1 } anbexp_khu_firm4056 = yes }
+		change_variable = { which = anbexp_khu_work4056 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work4056 value = 49 } }
+			set_variable = { which = anbexp_khu_work4056 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4056 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					4056 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	if = { limit = { check_variable = { which = anbexp_khu_work2863 value = 1 } anbexp_khu_firm2863 = yes }
+		change_variable = { which = anbexp_khu_work2863 value = 1 }
+		if = { limit = { check_variable = { which = anbexp_khu_work2863 value = 49 } }
+			set_variable = { which = anbexp_khu_work2863 value = 37 }
+			change_variable = { which = anbexp_khu_total value = 1 }
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 1 } }
+				add_treasury = 6
+				if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2863 = { anbexp_hold_mood_up = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = 2 }
+				anbexp_khu_bounds = yes
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 2 } }
+				add_treasury = 12
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_policy value = 3 } }
+				add_treasury = 18
+				if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+					2863 = { anbexp_hold_mood_down = yes }
+				}
+				change_variable = { which = anbexp_khu_trust value = -4 }
+				anbexp_khu_bounds = yes
+				change_variable = { which = anbexp_khu_power value = 3 }
+				anbexp_khu_bounds = yes
+				add_corruption = 0.1
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+				add_treasury = 3
+			}
+		}
+	}
+	change_variable = { which = anbexp_khu_year value = 1 }
+	change_variable = { which = anbexp_khu_age value = 1 }
+	if = { limit = { check_variable = { which = anbexp_khu_year value = 12 } }
+		set_variable = { which = anbexp_khu_year value = 0 }
+		if = { limit = { check_variable = { which = anbexp_khu_capital value = 200 } }
+			change_variable = { which = anbexp_khu_trust value = 2 }
+			anbexp_khu_bounds = yes
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 1 } }
+			change_variable = { which = anbexp_khu_power value = -2 }
+			anbexp_khu_bounds = yes
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 2 } }
+			change_variable = { which = anbexp_khu_power value = 5 }
+			anbexp_khu_bounds = yes
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_khu_charter value = 3 } }
+			change_variable = { which = anbexp_khu_trust value = 3 }
+			anbexp_khu_bounds = yes
+		}
+	}
+}
+
+anbexp_khu_rule_faith1 = {
+	set_variable = { which = anbexp_khu_faith value = 1 }
+	add_country_modifier = { name = anbexp_khu_ancestor duration = 3650 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		2863 = { anbexp_hold_mood_up = yes }
+	}
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_rule_faith2 = {
+	set_variable = { which = anbexp_khu_faith value = 2 }
+	add_country_modifier = { name = anbexp_khu_divine duration = 3650 }
+	change_variable = { which = anbexp_khu_trust value = 5 }
+	anbexp_khu_bounds = yes
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_rule_faith3 = {
+	set_variable = { which = anbexp_khu_faith value = 3 }
+	add_country_modifier = { name = anbexp_khu_stone duration = 3650 }
+	DA_gain_adk_effect = { add = 2 }
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_vote_faith = {
+	set_variable = { which = anbexp_khu_faith_votes1 value = 0 }
+	set_variable = { which = anbexp_khu_faith_votes2 value = 0 }
+	set_variable = { which = anbexp_khu_faith_votes3 value = 0 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		if = { limit = { 2863 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		}
+	}
+	if = { limit = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		if = { limit = { 4056 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		}
+	}
+	if = { limit = { 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		if = { limit = { 2931 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		}
+	}
+	if = { limit = { 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		if = { limit = { 2963 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		}
+	}
+	if = { limit = { 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		if = { limit = { 4236 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes3 value = 1 }
+		}
+	}
+	if = { limit = { 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes2 value = 1 }
+		if = { limit = { 2868 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes2 value = 1 }
+		}
+	}
+	if = { limit = { 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes2 value = 1 }
+		if = { limit = { 4020 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes2 value = 1 }
+		}
+	}
+	if = { limit = { 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		if = { limit = { 4147 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_faith_votes1 value = 1 }
+		}
+	}
+	set_variable = { which = anbexp_khu_sent_faith value = 1 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } check_variable = { which = anbexp_khu_faith_votes1 which = anbexp_khu_faith_votes2 } check_variable = { which = anbexp_khu_faith_votes1 which = anbexp_khu_faith_votes3 } }
+		anbexp_khu_rule_faith1 = yes
+	}
+	else = {
+		if = { limit = { check_variable = { which = anbexp_khu_faith_votes1 which = anbexp_khu_faith_votes2 } check_variable = { which = anbexp_khu_faith_votes1 which = anbexp_khu_faith_votes3 } }
+			anbexp_khu_rule_faith1 = yes
+		}
+		else = {
+			if = { limit = { check_variable = { which = anbexp_khu_faith_votes2 which = anbexp_khu_faith_votes1 } check_variable = { which = anbexp_khu_faith_votes2 which = anbexp_khu_faith_votes3 } }
+				anbexp_khu_rule_faith2 = yes
+			}
+			else = {
+				anbexp_khu_rule_faith3 = yes
+			}
+		}
+	}
+	country_event = { id = anbexp_khu.20 }
+}
+
+anbexp_khu_rule_charter1 = {
+	set_variable = { which = anbexp_khu_charter value = 1 }
+	change_variable = { which = anbexp_khu_power value = -15 }
+	anbexp_khu_bounds = yes
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_rule_charter2 = {
+	set_variable = { which = anbexp_khu_charter value = 2 }
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_rule_charter3 = {
+	set_variable = { which = anbexp_khu_charter value = 3 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		2863 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		4056 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		2931 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		2963 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		4236 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		2868 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		4020 = { anbexp_hold_mood_up = yes }
+	}
+	if = { limit = { 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes } }
+		4147 = { anbexp_hold_mood_up = yes }
+	}
+	anbexp_khu_sync = yes
+}
+
+anbexp_khu_vote_charter = {
+	set_variable = { which = anbexp_khu_charter_votes1 value = 0 }
+	set_variable = { which = anbexp_khu_charter_votes2 value = 0 }
+	set_variable = { which = anbexp_khu_charter_votes3 value = 0 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes2 value = 1 }
+		if = { limit = { 2863 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes2 value = 1 }
+		}
+	}
+	if = { limit = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		if = { limit = { 4056 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		}
+	}
+	if = { limit = { 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		if = { limit = { 2931 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		}
+	}
+	if = { limit = { 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		if = { limit = { 2963 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		}
+	}
+	if = { limit = { 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes2 value = 1 }
+		if = { limit = { 4236 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes2 value = 1 }
+		}
+	}
+	if = { limit = { 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		if = { limit = { 2868 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		}
+	}
+	if = { limit = { 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		if = { limit = { 4020 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes1 value = 1 }
+		}
+	}
+	if = { limit = { 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+		change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		if = { limit = { 4147 = { has_province_modifier = anbexp_hold_content } }
+			change_variable = { which = anbexp_khu_charter_votes3 value = 1 }
+		}
+	}
+	set_variable = { which = anbexp_khu_sent_charter value = 1 }
+	if = { limit = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } check_variable = { which = anbexp_khu_charter_votes2 which = anbexp_khu_charter_votes1 } check_variable = { which = anbexp_khu_charter_votes2 which = anbexp_khu_charter_votes3 } }
+		anbexp_khu_rule_charter2 = yes
+	}
+	else = {
+		if = { limit = { check_variable = { which = anbexp_khu_charter_votes1 which = anbexp_khu_charter_votes2 } check_variable = { which = anbexp_khu_charter_votes1 which = anbexp_khu_charter_votes3 } }
+			anbexp_khu_rule_charter1 = yes
+		}
+		else = {
+			if = { limit = { check_variable = { which = anbexp_khu_charter_votes2 which = anbexp_khu_charter_votes1 } check_variable = { which = anbexp_khu_charter_votes2 which = anbexp_khu_charter_votes3 } }
+				anbexp_khu_rule_charter2 = yes
+			}
+			else = {
+				anbexp_khu_rule_charter3 = yes
+			}
+		}
+	}
+	country_event = { id = anbexp_khu.21 }
+}
+
+anbexp_khu_factors = {
+	set_variable = { which = anbexp_khu_west value = 5 }
+	set_variable = { which = anbexp_khu_timeout value = 0 }
+	add_country_modifier = { name = anbexp_khu_caravan duration = 3650 }
+	country_event = { id = anbexp_khu.39 }
+}
+

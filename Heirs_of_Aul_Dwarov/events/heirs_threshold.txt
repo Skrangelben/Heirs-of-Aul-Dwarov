@@ -1,0 +1,282 @@
+namespace = heirs_threshold
+
+country_event = {
+    id = heirs_threshold.1
+    title = heirs_threshold.1.t
+    desc = heirs_threshold.1.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.1.option_a
+        hidden_effect = { set_variable = { which = h30_read_heard value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.2
+    title = heirs_threshold.2.t
+    desc = heirs_threshold.2.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.2.option_a
+        hidden_effect = { set_variable = { which = h30_read_roll value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.3
+    title = heirs_threshold.3.t
+    desc = heirs_threshold.3.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.3.option_a
+        hidden_effect = { set_variable = { which = h30_read_tale value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.4
+    title = heirs_threshold.4.t
+    desc = heirs_threshold.4.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.4.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.5
+    title = heirs_threshold.5.t
+    desc = heirs_threshold.5.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.5.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.6
+    title = heirs_threshold.6.t
+    desc = heirs_threshold.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.7
+    title = heirs_threshold.7.t
+    desc = heirs_threshold.7.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.7.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.8
+    title = heirs_threshold.8.t
+    desc = heirs_threshold.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.8.option_a
+        hidden_effect = { set_variable = { which = h30_read_rubbing value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.9
+    title = heirs_threshold.9.t
+    desc = heirs_threshold.9.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.9.option_a
+        hidden_effect = { set_variable = { which = h30_read_doorway value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.10
+    title = heirs_threshold.10.t
+    desc = heirs_threshold.10.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.10.option_a
+        hidden_effect = { set_variable = { which = h30_read_receipt value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.11
+    title = heirs_threshold.11.t
+    desc = heirs_threshold.11.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.11.option_a
+        hidden_effect = { set_variable = { which = h30_read_registered value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.12
+    title = heirs_threshold.12.t
+    desc = heirs_threshold.12.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.13
+    title = heirs_threshold.13.t
+    desc = heirs_threshold.13.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.13.option_a
+        hidden_effect = { set_variable = { which = h30_read_envoys value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.14
+    title = heirs_threshold.14.t
+    desc = heirs_threshold.14.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.15
+    title = heirs_threshold.15.t
+    desc = heirs_threshold.15.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.16
+    title = heirs_threshold.16.t
+    desc = heirs_threshold.16.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.16.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.17
+    title = heirs_threshold.17.t
+    desc = heirs_threshold.17.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.18
+    title = heirs_threshold.18.t
+    desc = heirs_threshold.18.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.19
+    title = heirs_threshold.19.t
+    desc = heirs_threshold.19.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.19.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.20
+    title = heirs_threshold.20.t
+    desc = heirs_threshold.20.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.20.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_threshold.21
+    title = heirs_threshold.21.t
+    desc = heirs_threshold.21.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4284
+    option = {
+        name = heirs_threshold.21.option_a
+        ai_chance = { factor = 1 }
+    }
+}

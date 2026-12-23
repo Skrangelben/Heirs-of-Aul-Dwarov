@@ -1,0 +1,2 @@
+h30_hall = { local_institution_spread = 0.25 }
+h30_teachers = { local_development_cost = -0.05 }

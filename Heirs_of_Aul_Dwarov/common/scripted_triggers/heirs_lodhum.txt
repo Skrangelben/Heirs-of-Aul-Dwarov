@@ -1,0 +1,55 @@
+# Province predicates used from the Amldihr mission page.
+h21_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h21_cellar = { OR = { has_province_modifier = h21_vines has_province_modifier = lodhum_vineyards_complete } }
+h21_ordinary = { OR = { trade_goods = grain trade_goods = wool trade_goods = fish trade_goods = livestock trade_goods = fungi } }
+h21_accept_harpy = {
+    hp86_site = yes hp86_lease = no has_harpy_majority_trigger = no
+    owner = {
+        hp86_realm = yes
+        NOT = { has_country_modifier = racial_pop_harpy_expulsion }
+        NOT = { has_country_modifier = racial_pop_harpy_purge }
+        OR = { medium_tolerance_harpy_race_trigger = yes high_tolerance_harpy_race_trigger = yes }
+    }
+}
+# Country predicates
+h21_safe = { heirs_vault_realm = yes owns = 2973 controls = 2973 2973 = { is_core = ROOT hw_sound = yes } }
+h21_farms = { 2971 = { h21_town = yes } 2972 = { h21_town = yes } 2976 = { h21_town = yes } }
+h21_wine_ready = { h21_farms = yes 2971 = { h21_cellar = yes } 2972 = { h21_cellar = yes } 2976 = { h21_cellar = yes } }
+h21_elven_partner = { NOT = { tag = ROOT } primary_culture = wood_elf has_opinion = { who = ROOT value = 100 } NOT = { war_with = ROOT } }
+h21_woods_friend = { any_known_country = { h21_elven_partner = yes } }
+h21_gelkalis_friend = { exists = F26 F26 = { has_opinion = { who = ROOT value = 100 } NOT = { war_with = ROOT } } }
+h21_wings_friend = { exists = F27 F27 = { has_opinion = { who = ROOT value = 100 } NOT = { war_with = ROOT } } }
+# An offer is possible before the mission tab is accessible.
+h21_contact = {
+    heirs_vault_realm = yes NOT = { mission_completed = h21_home }
+    exists = H77 H77 = { owns = 2973 is_subject = no }
+}
+h21_ties = {
+    h21_contact = yes alliance_with = H77
+    H77 = { has_opinion = { who = PREV value = 100 } }
+}
+h21_borders = {
+    H77 = {
+        controls = 2973 NOT = { num_of_subjects = 1 }
+        NOT = { any_owned_province = { NOT = { continent = serpentspine } } }
+        NOT = { any_owned_province = { province_group = hold_province NOT = { province_id = 2973 } } }
+    }
+    2973 = { hw_sound = yes has_siege = no }
+}
+h21_ready = {
+    h21_ties = yes check_variable = { which = h21_months value = 60 }
+    is_subject = no is_at_war = no h12_order = yes treasury = 300
+    H77 = { is_at_war = no has_opinion = { who = PREV value = 150 } }
+    h21_borders = yes
+    NOT = { has_country_modifier = h21_respite }
+}
+h21_offerable = { h21_ready = yes NOT = { check_variable = { which = h21_answer value = 1 } } }
+h21_ratify = { h21_ready = yes is_variable_equal = { which = h21_answer value = 2 } }
+h21_restless = { province_group = hold_province has_province_modifier = anbexp_hold_restless }
+h21_host = {
+    mission_completed = h21_vows h21_safe = yes 2973 = { has_siege = no }
+    NOT = { has_country_modifier = h21_festival } treasury = 200
+}
+h21_greet_gelkalis = { h21_safe = yes 2971 = { h21_town = yes hp86_invite_human = yes } }
+h21_greet_woods = { h21_safe = yes 2972 = { h21_town = yes hp86_invite_elven = yes } }
+h21_greet_wings = { h21_safe = yes 2976 = { h21_town = yes h21_accept_harpy = yes } }

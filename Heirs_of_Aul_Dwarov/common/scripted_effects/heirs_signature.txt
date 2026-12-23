@@ -1,0 +1,75 @@
+h27_settle = {
+    change_culture = citrine_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h27_late = {
+    seghdihr_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h27_settle = yes
+    }
+}
+h27_return = {
+    seghdihr_area = { limit = { owned_by = ROOT is_city = yes } h27_settle = yes }
+    if = { limit = { has_parliament = yes } 4124 = { set_seat_in_parliament = yes } }
+}
+h27_host = {
+    if = { limit = { h27_safe = yes h27_can_host = yes h27_residents = no } if = { limit = { 4124 = { h27_town = yes h27_household = yes has_province_modifier = hp86_family_human } } set_variable = { which = h27_pier value = 1 } } else_if = { limit = { 4082 = { h27_town = yes h27_household = yes has_province_modifier = hp86_family_human } } set_variable = { which = h27_pier value = 2 } } else_if = { limit = { 4216 = { h27_town = yes h27_household = yes has_province_modifier = hp86_family_human } } set_variable = { which = h27_pier value = 3 } } else_if = { limit = { 4230 = { h27_town = yes h27_household = yes has_province_modifier = hp86_family_human } } set_variable = { which = h27_pier value = 4 } } else_if = { limit = { 4124 = { h27_spare = yes } } set_variable = { which = h27_pier value = 1 } 4124 = { hp86_settle_human = yes hw87_register = yes } } else_if = { limit = { 4082 = { h27_spare = yes } } set_variable = { which = h27_pier value = 2 } 4082 = { hp86_settle_human = yes hw87_register = yes } } else_if = { limit = { 4216 = { h27_spare = yes } } set_variable = { which = h27_pier value = 3 } 4216 = { hp86_settle_human = yes hw87_register = yes } } else_if = { limit = { 4230 = { h27_spare = yes } } set_variable = { which = h27_pier value = 4 } 4230 = { hp86_settle_human = yes hw87_register = yes } } else = { set_variable = { which = h27_pier value = 1 } 4124 = { if = { limit = { has_human_minority_trigger = no } add_human_minority_size_effect = yes } hw87_register = yes } } }
+}
+h27_port_up = {
+    4124 = { if = { limit = { NOT = { has_province_modifier = h27_port } } add_province_modifier = { name = h27_port duration = -1 } } }
+}
+h27_pilots_up = {
+    if = { limit = { h27_working = yes } 4124 = { if = { limit = { NOT = { has_province_modifier = h27_pilots } } add_province_modifier = { name = h27_pilots duration = -1 } } } } else = { 4124 = { if = { limit = { has_province_modifier = h27_pilots } remove_province_modifier = h27_pilots } } }
+}
+h27_supply_up = {
+    4124 = { if = { limit = { h27_town = yes } if = { limit = { NOT = { has_province_modifier = h27_supply } } add_province_modifier = { name = h27_supply duration = -1 } } } else = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } } }
+    4082 = { if = { limit = { h27_town = yes } if = { limit = { NOT = { has_province_modifier = h27_supply } } add_province_modifier = { name = h27_supply duration = -1 } } } else = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } } }
+    4216 = { if = { limit = { h27_town = yes } if = { limit = { NOT = { has_province_modifier = h27_supply } } add_province_modifier = { name = h27_supply duration = -1 } } } else = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } } }
+    4230 = { if = { limit = { h27_town = yes } if = { limit = { NOT = { has_province_modifier = h27_supply } } add_province_modifier = { name = h27_supply duration = -1 } } } else = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } } }
+}
+h27_supply_down = {
+    4124 = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } }
+    4082 = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } }
+    4216 = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } }
+    4230 = { if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply } }
+}
+h27_clear_local = {
+    if = { limit = { has_province_modifier = h27_port } remove_province_modifier = h27_port }
+    if = { limit = { has_province_modifier = h27_pilots } remove_province_modifier = h27_pilots }
+    if = { limit = { has_province_modifier = h27_families } remove_province_modifier = h27_families }
+}
+h27_close = {
+    4124 = { h27_clear_local = yes } h27_supply_down = yes
+}
+h27_sync = {
+    if = { limit = { h27_safe = yes } 
+    h27_late = yes
+    if = { limit = { mission_completed = h27_port } h27_port_up = yes }
+    if = { limit = { mission_completed = h27_pilots } h27_pilots_up = yes }
+    if = { limit = { mission_completed = h27_gate } h27_supply_up = yes }
+    if = { limit = { is_variable_equal = { which = h27_verdict value = 3 } } 4124 = { if = { limit = { NOT = { has_province_modifier = h27_families } } add_province_modifier = { name = h27_families duration = -1 } } } }
+ } else = { h27_close = yes }
+}
+h27_summon = {
+    set_variable = { which = h27_verdict value = 1 } country_event = { id = heirs_signature.16 }
+}
+h27_call = {
+    if = { limit = { h27_ready = yes h27_safe = yes } h27_summon = yes }
+}
+h27_wait = {
+    if = { limit = { is_variable_equal = { which = h27_verdict value = 1 } } set_variable = { which = h27_verdict value = 5 } }
+}
+h27_guarantee = {
+    if = { limit = { h27_open = yes treasury = 200 } set_variable = { which = h27_verdict value = 2 } add_treasury = -200 if = { limit = { has_estate = estate_holds } add_estate_loyalty = { estate = estate_holds loyalty = 10 } } add_country_modifier = { name = h27_bond duration = 7300 } country_event = { id = heirs_signature.17 } } else = { h27_wait = yes }
+}
+h27_descendants = {
+    if = { limit = { h27_open = yes  } set_variable = { which = h27_verdict value = 3 } 4124 = { add_base_manpower = 1 add_base_production = 1 if = { limit = { NOT = { has_province_modifier = h27_families } } add_province_modifier = { name = h27_families duration = -1 } } } country_event = { id = heirs_signature.17 } } else = { h27_wait = yes }
+}
+h27_delegates = {
+    if = { limit = { h27_open = yes  } set_variable = { which = h27_verdict value = 4 } add_country_modifier = { name = h27_council duration = 7300 } country_event = { id = heirs_signature.17 } } else = { h27_wait = yes }
+}
+h27_delivery = {
+    if = { limit = { h27_signed = yes NOT = { check_variable = { which = h27_delivered value = 1 } } 4218 = { h27_town = yes is_core = ROOT } } set_variable = { which = h27_delivered value = 1 } country_event = { id = heirs_signature.18 } }
+}

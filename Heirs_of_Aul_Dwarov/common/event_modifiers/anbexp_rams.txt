@@ -1,0 +1,16 @@
+anbexp_ram_wait = {  }
+
+anbexp_ram_charge = { cavalry_cost = -0.10 }
+
+anbexp_ram_riders = { cavalry_cost = -0.10 }
+
+anbexp_ram_call = { cavalry_power = 0.05 }
+
+anbexp_ram_echo = {  }
+
+anbexp_ram_iron = { production_efficiency = 0.025 }
+
+anbexp_ram_patrol = { land_attrition = -0.05 }
+
+anbexp_ram_guard = { defensiveness = 0.05 }
+

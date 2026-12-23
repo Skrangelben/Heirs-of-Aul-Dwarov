@@ -1,0 +1,312 @@
+ha88_crown_ideas = {
+    category = ADM
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+        NOT = { has_idea_group = ha88_charters_ideas }
+    }
+    bonus = { governing_capacity_modifier = 0.10 }
+    ha88_crown_1 = {
+        global_autonomy = -0.025
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_2 = {
+        global_tax_modifier = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_3 = {
+        state_maintenance_modifier = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_4 = {
+        centralize_state_cost = -0.15
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_5 = {
+        yearly_corruption = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_6 = {
+        advisor_cost = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_crown_7 = {
+        reform_progress_growth = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_charters_ideas = {
+    category = ADM
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+        NOT = { has_idea_group = ha88_crown_ideas }
+    }
+    bonus = { all_estate_loyalty_equilibrium = 0.05 }
+    ha88_charters_1 = {
+        global_unrest = -1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_2 = {
+        build_cost = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_3 = {
+        stability_cost_modifier = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_4 = {
+        expand_infrastructure_cost_modifier = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_5 = {
+        advisor_pool = 1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_6 = {
+        build_time = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_charters_7 = {
+        global_tax_modifier = -0.05 development_cost = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_industry_ideas = {
+    category = ADM
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+        adm_tech = 6
+    }
+    bonus = { production_efficiency = 0.10 }
+    ha88_industry_1 = {
+        trade_efficiency = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_2 = {
+        build_time = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_3 = {
+        movement_speed = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_4 = {
+        interest = -0.25
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_5 = {
+        global_trade_goods_size_modifier = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_6 = {
+        build_cost = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_industry_7 = {
+        global_prov_trade_power_modifier = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_peoples_ideas = {
+    category = DIP
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+    }
+    bonus = { num_accepted_cultures = 1 }
+    ha88_peoples_1 = {
+        global_unrest = -1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_2 = {
+        improve_relation_modifier = 0.15
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_3 = {
+        global_institution_spread = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_4 = {
+        diplomatic_reputation = 1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_5 = {
+        global_colonial_growth = 10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_6 = {
+        advisor_cost = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_peoples_7 = {
+        tolerance_heretic = 1 tolerance_heathen = 1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_spine_ideas = {
+    category = MIL
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+    }
+    bonus = { defensiveness = 0.10 }
+    ha88_spine_1 = {
+        garrison_size = 0.15
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_2 = {
+        siege_ability = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_3 = {
+        infantry_power = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_4 = {
+        fort_maintenance_modifier = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_5 = {
+        shock_damage_received = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_6 = {
+        backrow_artillery_damage = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_spine_7 = {
+        army_tradition = 0.25
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_army_ideas = {
+    category = MIL
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+        mil_tech = 6
+    }
+    bonus = { discipline = 0.025 }
+    ha88_army_1 = {
+        drill_gain_modifier = 0.25
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_2 = {
+        reinforce_speed = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_3 = {
+        leader_land_manuever = 1
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_4 = {
+        army_tradition_decay = -0.005
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_5 = {
+        land_maintenance_modifier = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_6 = {
+        leader_cost = -0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_army_7 = {
+        land_morale = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_arsenal_ideas = {
+    category = MIL
+    trigger = {
+        custom_trigger_tooltip = { tooltip = ha88_realm_tt hp86_realm = yes }
+        mil_tech = 10 OR = { has_estate = estate_artificers has_estate = estate_da_runesmiths }
+    }
+    bonus = { DA_fake_research_speed_gain_percentage = 0.05 }
+    ha88_arsenal_1 = {
+        innovativeness_gain = 0.10
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_2 = {
+        DA_fake_Metallurgy_exp_modifier = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_3 = {
+        reinforce_cost_modifier = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_4 = {
+        DA_fake_Mechanics_exp_modifier = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_5 = {
+        artillery_cost = -0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_6 = {
+        artillery_power = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ha88_arsenal_7 = {
+        siege_ability = 0.05
+        effect = { on_idea_taken_effect = yes }
+        removed_effect = { on_idea_removed_effect = yes }
+    }
+    ai_will_do = { factor = 0 }
+}

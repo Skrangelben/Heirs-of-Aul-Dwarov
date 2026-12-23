@@ -1,0 +1,16 @@
+on_monthly_pulse = {
+    if = {
+        limit = { h46_keeper = yes }
+        # The AKT ten-year event sets no persistent marker. Count only uninterrupted
+        # monthly observations at tier III. No reader action advances this clock.
+        if = {
+            limit = { NOT = { check_variable = { which = h46_course value = 3 } } }
+            if = {
+                limit = { owns = 4236 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 3 } } }
+                change_variable = { which = h46_months value = 1 }
+            }
+            else_if = { limit = { check_variable = { which = h46_months value = 1 } } set_variable = { which = h46_months value = 0 } }
+        }
+        h46_scan = yes
+    }
+}

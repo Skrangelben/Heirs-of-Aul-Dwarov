@@ -1,0 +1,79 @@
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { is_variable_equal = { which = anbexp_water_survey value = 2 } }
+			anbexp_water_land = yes
+		}
+		if = { limit = { OR = { is_variable_equal = { which = anbexp_ghul_stage value = 2 } is_variable_equal = { which = anbexp_ghul_stage value = 12 } } }
+			anbexp_ghul_land = yes
+		}
+		if = { limit = { check_variable = { which = anbexp_ghul_law value = 1 } }
+			if = { limit = { is_variable_equal = { which = anbexp_ghul_roots value = 2 } anbexp_water_sound = yes }
+				set_variable = { which = anbexp_ghul_roots value = 3 }
+				country_event = { id = anbexp_ghul.7 }
+			}
+			if = { limit = { check_variable = { which = anbexp_ghul_silt value = 1 } }
+				change_variable = { which = anbexp_ghul_silt value = -1 }
+			}
+			if = { limit = { check_variable = { which = anbexp_water_works value = 1 } anbexp_ghul_hostile = yes is_variable_equal = { which = anbexp_ghul_broken value = 0 } }
+				set_variable = { which = anbexp_ghul_broken value = 1 }
+				set_variable = { which = anbexp_ghul_silt value = 3 }
+				country_event = { id = anbexp_ghul.10 }
+			}
+			if = { limit = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } }
+				anbexp_ghul_sync = yes
+			}
+		}
+		if = { limit = { check_variable = { which = anbexp_water_works value = 1 } }
+			if = { limit = { check_variable = { which = anbexp_water_reserve value = 1 } }
+				change_variable = { which = anbexp_water_reserve value = -1 }
+			}
+			h15_month = yes
+			anbexp_water_refresh = yes
+			if = { limit = { is_variable_equal = { which = anbexp_water_state value = 2 } NOT = { check_variable = { which = anbexp_water_watch value = 3 } } }
+				change_variable = { which = anbexp_water_watch value = 1 }
+				if = { limit = { is_variable_equal = { which = anbexp_water_watch value = 3 } }
+					country_event = { id = anbexp_water.3 }
+				}
+			}
+		}
+    }
+    else_if = { limit = { OR = { check_variable = { which = h15_capacity value = 1 } check_variable = { which = h15_rate value = 1 } } }
+        h15_stop = yes
+        set_variable = { which = h15_capacity value = 0 }
+        set_variable = { which = h15_store value = 0 }
+        set_variable = { which = h15_cover value = 0 }
+    }
+}
+
+on_province_owner_change = {
+	if = { limit = { province_group = hold_province continent = serpentspine }
+		anbexp_water_clear = yes
+	}
+	if = { limit = { province_id = 2963 }
+        remove_province_modifier = anbexp_ghul_surveyors
+        FROM = {
+            if = { limit = { check_variable = { which = anbexp_water_works value = 1 } }
+                h15_stop = yes
+                set_variable = { which = h15_store value = 0 }
+                set_variable = { which = h15_cover value = 0 }
+                set_variable = { which = h15_capacity value = 0 }
+                set_variable = { which = anbexp_water_state value = 1 }
+                set_variable = { which = anbexp_water_watch value = 0 }
+                if = { limit = { check_variable = { which = anbexp_water_works value = 3 } }
+                    every_owned_province = { limit = { province_group = hold_province continent = serpentspine NOT = { has_province_modifier = anbexp_water_stone } }
+                        add_province_modifier = { name = anbexp_water_stone duration = -1 }
+                    }
+                }
+            }
+        }
+    }
+    if = { limit = { OR = { province_id = 676 province_id = 2931 } }
+        FROM = {
+            if = { limit = { check_variable = { which = h15_rate value = 1 } }
+                h15_stop = yes
+                set_variable = { which = anbexp_water_state value = 3 }
+            }
+        }
+    }
+}
+

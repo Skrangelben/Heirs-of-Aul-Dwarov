@@ -1,0 +1,34 @@
+h26_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h26_safe = { heirs_vault_realm = yes 4217 = { h26_town = yes is_core = ROOT hw_sound = yes } }
+h26_fort = { 2884 = { h26_town = yes is_core = ROOT has_fort_building_trigger = yes } }
+h26_resolved = {
+    4217 = {
+        has_province_flag = DA_Hunter_gone
+        OR = { has_province_flag = DA_Nadir_open has_province_flag = DA_Nadir_lost }
+    }
+}
+h26_open = { h26_safe = yes is_variable_equal = { which = h26_verdict value = 1 } }
+h26_upper = {
+    4217 = { has_province_flag = DA_Titanium_Vault_found NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h26_lower = {
+    4217 = { has_province_flag = DA_Titanium_Vault_found_deep NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h26_bottom = {
+    4217 = { has_province_flag = DA_Titanium_Vault_found_abyss NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h26_sighting = {
+    4217 = { has_province_flag = DA_Titanium_Vault_found_Hunter_of_the_deeps NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h26_read_1 = {
+    check_variable = { which = h26_chapter value = 1 }
+}
+h26_read_2 = {
+    check_variable = { which = h26_chapter value = 2 }
+}
+h26_read_3 = {
+    check_variable = { which = h26_chapter value = 3 }
+}
+h26_read_4 = {
+    check_variable = { which = h26_chapter value = 4 }
+}

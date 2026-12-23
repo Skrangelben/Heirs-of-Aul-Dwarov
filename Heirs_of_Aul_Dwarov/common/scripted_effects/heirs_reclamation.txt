@@ -1,0 +1,415 @@
+h47_log_victory = {
+    if = {
+        limit = { owner = { h47_recorder = yes } }
+        if = { limit = { DA_LE_is_dragon = yes } owner = {
+            set_variable = { which = h47_log10_3_yr which = h47_log10_2_yr }
+            set_variable = { which = h47_log10_3_result which = h47_log10_2_result }
+            set_variable = { which = h47_log10_3_loss which = h47_log10_2_loss }
+            set_variable = { which = h47_log10_3_turn which = h47_log10_2_turn }
+            set_variable = { which = h47_log10_2_yr which = h47_log10_1_yr }
+            set_variable = { which = h47_log10_2_result which = h47_log10_1_result }
+            set_variable = { which = h47_log10_2_loss which = h47_log10_1_loss }
+            set_variable = { which = h47_log10_2_turn which = h47_log10_1_turn }
+            export_to_variable = { which = h47_log10_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log10_1_result value = 1 }
+            set_variable = { which = h47_log10_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log10_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries10 value = 1 }
+            change_variable = { which = h47_losses10 which = DA_LE_last_lost }
+            set_variable = { which = h47_win10 value = 1 }
+        } }
+    else_if = { limit = { DA_LE_is_gatewarden = yes } owner = {
+            set_variable = { which = h47_log11_3_yr which = h47_log11_2_yr }
+            set_variable = { which = h47_log11_3_result which = h47_log11_2_result }
+            set_variable = { which = h47_log11_3_loss which = h47_log11_2_loss }
+            set_variable = { which = h47_log11_3_turn which = h47_log11_2_turn }
+            set_variable = { which = h47_log11_2_yr which = h47_log11_1_yr }
+            set_variable = { which = h47_log11_2_result which = h47_log11_1_result }
+            set_variable = { which = h47_log11_2_loss which = h47_log11_1_loss }
+            set_variable = { which = h47_log11_2_turn which = h47_log11_1_turn }
+            export_to_variable = { which = h47_log11_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log11_1_result value = 1 }
+            set_variable = { which = h47_log11_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log11_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries11 value = 1 }
+            change_variable = { which = h47_losses11 which = DA_LE_last_lost }
+            set_variable = { which = h47_win11 value = 1 }
+        } }
+    else_if = { limit = { DA_LE_is_lich = yes } owner = {
+            set_variable = { which = h47_log12_3_yr which = h47_log12_2_yr }
+            set_variable = { which = h47_log12_3_result which = h47_log12_2_result }
+            set_variable = { which = h47_log12_3_loss which = h47_log12_2_loss }
+            set_variable = { which = h47_log12_3_turn which = h47_log12_2_turn }
+            set_variable = { which = h47_log12_2_yr which = h47_log12_1_yr }
+            set_variable = { which = h47_log12_2_result which = h47_log12_1_result }
+            set_variable = { which = h47_log12_2_loss which = h47_log12_1_loss }
+            set_variable = { which = h47_log12_2_turn which = h47_log12_1_turn }
+            export_to_variable = { which = h47_log12_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log12_1_result value = 1 }
+            set_variable = { which = h47_log12_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log12_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries12 value = 1 }
+            change_variable = { which = h47_losses12 which = DA_LE_last_lost }
+            set_variable = { which = h47_win12 value = 1 }
+        } }
+    else_if = { limit = { DA_LE_is_ombrindal = yes } owner = {
+            set_variable = { which = h47_log13_3_yr which = h47_log13_2_yr }
+            set_variable = { which = h47_log13_3_result which = h47_log13_2_result }
+            set_variable = { which = h47_log13_3_loss which = h47_log13_2_loss }
+            set_variable = { which = h47_log13_3_turn which = h47_log13_2_turn }
+            set_variable = { which = h47_log13_2_yr which = h47_log13_1_yr }
+            set_variable = { which = h47_log13_2_result which = h47_log13_1_result }
+            set_variable = { which = h47_log13_2_loss which = h47_log13_1_loss }
+            set_variable = { which = h47_log13_2_turn which = h47_log13_1_turn }
+            export_to_variable = { which = h47_log13_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log13_1_result value = 1 }
+            set_variable = { which = h47_log13_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log13_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries13 value = 1 }
+            change_variable = { which = h47_losses13 which = DA_LE_last_lost }
+            set_variable = { which = h47_win13 value = 1 }
+        } }
+    else_if = { limit = { DA_LE_is_hunter = yes } owner = {
+            set_variable = { which = h47_log14_3_yr which = h47_log14_2_yr }
+            set_variable = { which = h47_log14_3_result which = h47_log14_2_result }
+            set_variable = { which = h47_log14_3_loss which = h47_log14_2_loss }
+            set_variable = { which = h47_log14_3_turn which = h47_log14_2_turn }
+            set_variable = { which = h47_log14_2_yr which = h47_log14_1_yr }
+            set_variable = { which = h47_log14_2_result which = h47_log14_1_result }
+            set_variable = { which = h47_log14_2_loss which = h47_log14_1_loss }
+            set_variable = { which = h47_log14_2_turn which = h47_log14_1_turn }
+            export_to_variable = { which = h47_log14_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log14_1_result value = 1 }
+            set_variable = { which = h47_log14_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log14_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries14 value = 1 }
+            change_variable = { which = h47_losses14 which = DA_LE_last_lost }
+            set_variable = { which = h47_win14 value = 1 }
+        } }
+    }
+}
+h47_log_defeat = {
+    if = {
+        limit = { owner = { h47_recorder = yes } }
+        if = { limit = { DA_LE_is_dragon = yes } owner = {
+            set_variable = { which = h47_log10_3_yr which = h47_log10_2_yr }
+            set_variable = { which = h47_log10_3_result which = h47_log10_2_result }
+            set_variable = { which = h47_log10_3_loss which = h47_log10_2_loss }
+            set_variable = { which = h47_log10_3_turn which = h47_log10_2_turn }
+            set_variable = { which = h47_log10_2_yr which = h47_log10_1_yr }
+            set_variable = { which = h47_log10_2_result which = h47_log10_1_result }
+            set_variable = { which = h47_log10_2_loss which = h47_log10_1_loss }
+            set_variable = { which = h47_log10_2_turn which = h47_log10_1_turn }
+            export_to_variable = { which = h47_log10_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log10_1_result value = 2 }
+            set_variable = { which = h47_log10_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log10_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries10 value = 1 }
+            change_variable = { which = h47_losses10 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_gatewarden = yes } owner = {
+            set_variable = { which = h47_log11_3_yr which = h47_log11_2_yr }
+            set_variable = { which = h47_log11_3_result which = h47_log11_2_result }
+            set_variable = { which = h47_log11_3_loss which = h47_log11_2_loss }
+            set_variable = { which = h47_log11_3_turn which = h47_log11_2_turn }
+            set_variable = { which = h47_log11_2_yr which = h47_log11_1_yr }
+            set_variable = { which = h47_log11_2_result which = h47_log11_1_result }
+            set_variable = { which = h47_log11_2_loss which = h47_log11_1_loss }
+            set_variable = { which = h47_log11_2_turn which = h47_log11_1_turn }
+            export_to_variable = { which = h47_log11_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log11_1_result value = 2 }
+            set_variable = { which = h47_log11_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log11_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries11 value = 1 }
+            change_variable = { which = h47_losses11 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_lich = yes } owner = {
+            set_variable = { which = h47_log12_3_yr which = h47_log12_2_yr }
+            set_variable = { which = h47_log12_3_result which = h47_log12_2_result }
+            set_variable = { which = h47_log12_3_loss which = h47_log12_2_loss }
+            set_variable = { which = h47_log12_3_turn which = h47_log12_2_turn }
+            set_variable = { which = h47_log12_2_yr which = h47_log12_1_yr }
+            set_variable = { which = h47_log12_2_result which = h47_log12_1_result }
+            set_variable = { which = h47_log12_2_loss which = h47_log12_1_loss }
+            set_variable = { which = h47_log12_2_turn which = h47_log12_1_turn }
+            export_to_variable = { which = h47_log12_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log12_1_result value = 2 }
+            set_variable = { which = h47_log12_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log12_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries12 value = 1 }
+            change_variable = { which = h47_losses12 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_ombrindal = yes } owner = {
+            set_variable = { which = h47_log13_3_yr which = h47_log13_2_yr }
+            set_variable = { which = h47_log13_3_result which = h47_log13_2_result }
+            set_variable = { which = h47_log13_3_loss which = h47_log13_2_loss }
+            set_variable = { which = h47_log13_3_turn which = h47_log13_2_turn }
+            set_variable = { which = h47_log13_2_yr which = h47_log13_1_yr }
+            set_variable = { which = h47_log13_2_result which = h47_log13_1_result }
+            set_variable = { which = h47_log13_2_loss which = h47_log13_1_loss }
+            set_variable = { which = h47_log13_2_turn which = h47_log13_1_turn }
+            export_to_variable = { which = h47_log13_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log13_1_result value = 2 }
+            set_variable = { which = h47_log13_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log13_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries13 value = 1 }
+            change_variable = { which = h47_losses13 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_hunter = yes } owner = {
+            set_variable = { which = h47_log14_3_yr which = h47_log14_2_yr }
+            set_variable = { which = h47_log14_3_result which = h47_log14_2_result }
+            set_variable = { which = h47_log14_3_loss which = h47_log14_2_loss }
+            set_variable = { which = h47_log14_3_turn which = h47_log14_2_turn }
+            set_variable = { which = h47_log14_2_yr which = h47_log14_1_yr }
+            set_variable = { which = h47_log14_2_result which = h47_log14_1_result }
+            set_variable = { which = h47_log14_2_loss which = h47_log14_1_loss }
+            set_variable = { which = h47_log14_2_turn which = h47_log14_1_turn }
+            export_to_variable = { which = h47_log14_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log14_1_result value = 2 }
+            set_variable = { which = h47_log14_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log14_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries14 value = 1 }
+            change_variable = { which = h47_losses14 which = DA_LE_last_lost }
+        } }
+    }
+}
+h47_log_withdraw = {
+    if = {
+        limit = { owner = { h47_recorder = yes } }
+        if = { limit = { DA_LE_is_dragon = yes } owner = {
+            set_variable = { which = h47_log10_3_yr which = h47_log10_2_yr }
+            set_variable = { which = h47_log10_3_result which = h47_log10_2_result }
+            set_variable = { which = h47_log10_3_loss which = h47_log10_2_loss }
+            set_variable = { which = h47_log10_3_turn which = h47_log10_2_turn }
+            set_variable = { which = h47_log10_2_yr which = h47_log10_1_yr }
+            set_variable = { which = h47_log10_2_result which = h47_log10_1_result }
+            set_variable = { which = h47_log10_2_loss which = h47_log10_1_loss }
+            set_variable = { which = h47_log10_2_turn which = h47_log10_1_turn }
+            export_to_variable = { which = h47_log10_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log10_1_result value = 3 }
+            set_variable = { which = h47_log10_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log10_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries10 value = 1 }
+            change_variable = { which = h47_losses10 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_gatewarden = yes } owner = {
+            set_variable = { which = h47_log11_3_yr which = h47_log11_2_yr }
+            set_variable = { which = h47_log11_3_result which = h47_log11_2_result }
+            set_variable = { which = h47_log11_3_loss which = h47_log11_2_loss }
+            set_variable = { which = h47_log11_3_turn which = h47_log11_2_turn }
+            set_variable = { which = h47_log11_2_yr which = h47_log11_1_yr }
+            set_variable = { which = h47_log11_2_result which = h47_log11_1_result }
+            set_variable = { which = h47_log11_2_loss which = h47_log11_1_loss }
+            set_variable = { which = h47_log11_2_turn which = h47_log11_1_turn }
+            export_to_variable = { which = h47_log11_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log11_1_result value = 3 }
+            set_variable = { which = h47_log11_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log11_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries11 value = 1 }
+            change_variable = { which = h47_losses11 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_lich = yes } owner = {
+            set_variable = { which = h47_log12_3_yr which = h47_log12_2_yr }
+            set_variable = { which = h47_log12_3_result which = h47_log12_2_result }
+            set_variable = { which = h47_log12_3_loss which = h47_log12_2_loss }
+            set_variable = { which = h47_log12_3_turn which = h47_log12_2_turn }
+            set_variable = { which = h47_log12_2_yr which = h47_log12_1_yr }
+            set_variable = { which = h47_log12_2_result which = h47_log12_1_result }
+            set_variable = { which = h47_log12_2_loss which = h47_log12_1_loss }
+            set_variable = { which = h47_log12_2_turn which = h47_log12_1_turn }
+            export_to_variable = { which = h47_log12_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log12_1_result value = 3 }
+            set_variable = { which = h47_log12_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log12_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries12 value = 1 }
+            change_variable = { which = h47_losses12 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_ombrindal = yes } owner = {
+            set_variable = { which = h47_log13_3_yr which = h47_log13_2_yr }
+            set_variable = { which = h47_log13_3_result which = h47_log13_2_result }
+            set_variable = { which = h47_log13_3_loss which = h47_log13_2_loss }
+            set_variable = { which = h47_log13_3_turn which = h47_log13_2_turn }
+            set_variable = { which = h47_log13_2_yr which = h47_log13_1_yr }
+            set_variable = { which = h47_log13_2_result which = h47_log13_1_result }
+            set_variable = { which = h47_log13_2_loss which = h47_log13_1_loss }
+            set_variable = { which = h47_log13_2_turn which = h47_log13_1_turn }
+            export_to_variable = { which = h47_log13_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log13_1_result value = 3 }
+            set_variable = { which = h47_log13_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log13_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries13 value = 1 }
+            change_variable = { which = h47_losses13 which = DA_LE_last_lost }
+        } }
+    else_if = { limit = { DA_LE_is_hunter = yes } owner = {
+            set_variable = { which = h47_log14_3_yr which = h47_log14_2_yr }
+            set_variable = { which = h47_log14_3_result which = h47_log14_2_result }
+            set_variable = { which = h47_log14_3_loss which = h47_log14_2_loss }
+            set_variable = { which = h47_log14_3_turn which = h47_log14_2_turn }
+            set_variable = { which = h47_log14_2_yr which = h47_log14_1_yr }
+            set_variable = { which = h47_log14_2_result which = h47_log14_1_result }
+            set_variable = { which = h47_log14_2_loss which = h47_log14_1_loss }
+            set_variable = { which = h47_log14_2_turn which = h47_log14_1_turn }
+            export_to_variable = { which = h47_log14_1_yr value = trigger_value:is_year }
+            set_variable = { which = h47_log14_1_result value = 3 }
+            set_variable = { which = h47_log14_1_loss which = DA_LE_last_lost }
+            set_variable = { which = h47_log14_1_turn which = DA_LE_last_rounds }
+            change_variable = { which = h47_tries14 value = 1 }
+            change_variable = { which = h47_losses14 which = DA_LE_last_lost }
+        } }
+    }
+}
+h47_memorials = {
+    if = { limit = { h47_source10 = yes } set_variable = { which = h47_got10 value = 1 }  }
+    if = { limit = { check_variable = { which = h47_win10 value = 1 } } set_variable = { which = h47_got10 value = 1 } }
+    if = { limit = { h47_source11 = yes } set_variable = { which = h47_got11 value = 1 } if = { limit = { 4122 = { has_province_modifier = DA_RH_gatewarden_post } } set_variable = { which = h47_mode11 value = 1 } } }
+    if = { limit = { check_variable = { which = h47_win11 value = 1 } } set_variable = { which = h47_got11 value = 1 } }
+    if = { limit = { h47_source12 = yes } set_variable = { which = h47_got12 value = 1 } if = { limit = { 4056 = { has_province_flag = DA_Verkal_koz_king_entombed } } set_variable = { which = h47_mode12 value = 1 } }
+    else_if = { limit = { 4056 = { has_province_flag = DA_Verkal_koz_king_rendered } } set_variable = { which = h47_mode12 value = 2 } } }
+    if = { limit = { check_variable = { which = h47_win12 value = 1 } } set_variable = { which = h47_got12 value = 1 } }
+    if = { limit = { h47_source13 = yes } set_variable = { which = h47_got13 value = 1 } if = { limit = { 4218 = { has_province_modifier = DA_RH_gate_relieved } } set_variable = { which = h47_mode13 value = 1 } } }
+    if = { limit = { check_variable = { which = h47_win13 value = 1 } } set_variable = { which = h47_got13 value = 1 } }
+    if = { limit = { h47_source14 = yes } set_variable = { which = h47_got14 value = 1 } if = { limit = { 4217 = { has_province_flag = DA_Hunter_sane } } set_variable = { which = h47_mode14 value = 1 } } }
+    if = { limit = { check_variable = { which = h47_win14 value = 1 } } set_variable = { which = h47_got14 value = 1 } }
+}
+h47_enter_1 = {
+    h47_index = yes
+    if = { limit = { check_variable = { which = h47_got1 value = 1 } } set_variable = { which = h47_room value = 1 } set_variable = { which = h47_case value = 1 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got2 value = 1 } } set_variable = { which = h47_room value = 1 } set_variable = { which = h47_case value = 2 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got3 value = 1 } } set_variable = { which = h47_room value = 1 } set_variable = { which = h47_case value = 3 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got4 value = 1 } } set_variable = { which = h47_room value = 1 } set_variable = { which = h47_case value = 4 } set_variable = { which = h47_roll value = 0 } }
+    else = { set_variable = { which = h47_room value = 1 } set_variable = { which = h47_case value = 1 } set_variable = { which = h47_roll value = 0 } }
+}
+h47_enter_2 = {
+    h47_index = yes
+    if = { limit = { check_variable = { which = h47_got5 value = 1 } } set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 5 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got6 value = 1 } } set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 6 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got7 value = 1 } } set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 7 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got8 value = 1 } } set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 8 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got9 value = 1 } } set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 9 } set_variable = { which = h47_roll value = 0 } }
+    else = { set_variable = { which = h47_room value = 2 } set_variable = { which = h47_case value = 5 } set_variable = { which = h47_roll value = 0 } }
+}
+h47_enter_3 = {
+    h47_index = yes
+    if = { limit = { check_variable = { which = h47_got10 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 10 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got11 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 11 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got12 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 12 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got13 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 13 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got14 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 14 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_tries10 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 10 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_tries11 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 11 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_tries12 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 12 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_tries13 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 13 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_tries14 value = 1 } } set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 14 } set_variable = { which = h47_roll value = 0 } }
+    else = { set_variable = { which = h47_room value = 3 } set_variable = { which = h47_case value = 10 } set_variable = { which = h47_roll value = 0 } }
+}
+h47_enter_4 = {
+    h47_index = yes
+    if = { limit = { check_variable = { which = h47_got15 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 15 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got16 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 16 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got17 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 17 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got18 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 18 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got19 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 19 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got20 value = 1 } } set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 20 } set_variable = { which = h47_roll value = 0 } }
+    else = { set_variable = { which = h47_room value = 4 } set_variable = { which = h47_case value = 15 } set_variable = { which = h47_roll value = 0 } }
+}
+h47_enter_5 = {
+    h47_index = yes
+    if = { limit = { check_variable = { which = h47_got21 value = 1 } } set_variable = { which = h47_room value = 5 } set_variable = { which = h47_case value = 21 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got22 value = 1 } } set_variable = { which = h47_room value = 5 } set_variable = { which = h47_case value = 22 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got23 value = 1 } } set_variable = { which = h47_room value = 5 } set_variable = { which = h47_case value = 23 } set_variable = { which = h47_roll value = 0 } }
+    else_if = { limit = { check_variable = { which = h47_got24 value = 1 } } set_variable = { which = h47_room value = 5 } set_variable = { which = h47_case value = 24 } set_variable = { which = h47_roll value = 0 } }
+    else = { set_variable = { which = h47_room value = 5 } set_variable = { which = h47_case value = 21 } set_variable = { which = h47_roll value = 0 } }
+}
+h47_index = {
+    h48_succession = yes
+    h48_register = yes
+    h47_memorials = yes
+    set_variable = { which = h47_count value = 0 }
+    set_variable = { which = h47_total1 value = 0 }
+    if = { limit = { h47_source1 = yes } set_variable = { which = h47_got1 value = 1 } } else = { set_variable = { which = h47_got1 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 1 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 1 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 1 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got1 value = 1 } } set_variable = { which = h47_seen1 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total1 value = 1 } }
+    if = { limit = { h47_source2 = yes } set_variable = { which = h47_got2 value = 1 } } else = { set_variable = { which = h47_got2 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 2 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 2 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 2 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got2 value = 1 } } set_variable = { which = h47_seen2 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total1 value = 1 } }
+    if = { limit = { h47_source3 = yes } set_variable = { which = h47_got3 value = 1 } } else = { set_variable = { which = h47_got3 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 3 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 3 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 3 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got3 value = 1 } } set_variable = { which = h47_seen3 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total1 value = 1 } }
+    if = { limit = { h47_source4 = yes } set_variable = { which = h47_got4 value = 1 } } else = { set_variable = { which = h47_got4 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 4 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 4 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 4 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got4 value = 1 } } set_variable = { which = h47_seen4 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total1 value = 1 } }
+    set_variable = { which = h47_total2 value = 0 }
+    if = { limit = { h47_source5 = yes } set_variable = { which = h47_got5 value = 1 } } else = { set_variable = { which = h47_got5 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 5 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 5 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 5 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got5 value = 1 } } set_variable = { which = h47_seen5 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total2 value = 1 } }
+    if = { limit = { h47_source6 = yes } set_variable = { which = h47_got6 value = 1 } } else = { set_variable = { which = h47_got6 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 6 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 6 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 6 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got6 value = 1 } } set_variable = { which = h47_seen6 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total2 value = 1 } }
+    if = { limit = { h47_source7 = yes } set_variable = { which = h47_got7 value = 1 } } else = { set_variable = { which = h47_got7 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 7 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 7 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 7 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got7 value = 1 } } set_variable = { which = h47_seen7 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total2 value = 1 } }
+    if = { limit = { h47_source8 = yes } set_variable = { which = h47_got8 value = 1 } } else = { set_variable = { which = h47_got8 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 8 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 8 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 8 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got8 value = 1 } } set_variable = { which = h47_seen8 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total2 value = 1 } }
+    if = { limit = { h47_source9 = yes } set_variable = { which = h47_got9 value = 1 } } else = { set_variable = { which = h47_got9 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 9 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 9 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 9 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got9 value = 1 } } set_variable = { which = h47_seen9 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total2 value = 1 } }
+    set_variable = { which = h47_total3 value = 0 }
+    if = { limit = { check_variable = { which = h47_got10 value = 1 } } set_variable = { which = h47_seen10 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total3 value = 1 } }
+    if = { limit = { check_variable = { which = h47_got11 value = 1 } } set_variable = { which = h47_seen11 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total3 value = 1 } }
+    if = { limit = { check_variable = { which = h47_got12 value = 1 } } set_variable = { which = h47_seen12 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total3 value = 1 } }
+    if = { limit = { check_variable = { which = h47_got13 value = 1 } } set_variable = { which = h47_seen13 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total3 value = 1 } }
+    if = { limit = { check_variable = { which = h47_got14 value = 1 } } set_variable = { which = h47_seen14 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total3 value = 1 } }
+    set_variable = { which = h47_total4 value = 0 }
+    if = { limit = { h47_source15 = yes } set_variable = { which = h47_got15 value = 1 } } else = { set_variable = { which = h47_got15 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 15 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 15 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 15 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got15 value = 1 } } set_variable = { which = h47_seen15 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    if = { limit = { h47_source16 = yes } set_variable = { which = h47_got16 value = 1 } } else = { set_variable = { which = h47_got16 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 16 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 16 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 16 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got16 value = 1 } } set_variable = { which = h47_seen16 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    if = { limit = { h47_source17 = yes } set_variable = { which = h47_got17 value = 1 } } else = { set_variable = { which = h47_got17 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 17 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 17 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 17 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got17 value = 1 } } set_variable = { which = h47_seen17 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    if = { limit = { h47_source18 = yes } set_variable = { which = h47_got18 value = 1 } } else = { set_variable = { which = h47_got18 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 18 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 18 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 18 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got18 value = 1 } } set_variable = { which = h47_seen18 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    if = { limit = { h47_source19 = yes } set_variable = { which = h47_got19 value = 1 } } else = { set_variable = { which = h47_got19 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 19 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 19 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 19 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got19 value = 1 } } set_variable = { which = h47_seen19 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    if = { limit = { h47_source20 = yes } set_variable = { which = h47_got20 value = 1 } } else = { set_variable = { which = h47_got20 value = 0 } if = { limit = { is_variable_equal = { which = h47_place1 value = 20 } } set_variable = { which = h47_place1 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place2 value = 20 } } set_variable = { which = h47_place2 value = 0 } } if = { limit = { is_variable_equal = { which = h47_place3 value = 20 } } set_variable = { which = h47_place3 value = 0 } } }
+    if = { limit = { check_variable = { which = h47_got20 value = 1 } } set_variable = { which = h47_seen20 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total4 value = 1 } }
+    set_variable = { which = h47_total5 value = 0 }
+    if = { limit = { h47_source21 = yes } set_variable = { which = h47_got21 value = 1 } } else = { set_variable = { which = h47_got21 value = 0 } }
+    if = { limit = { check_variable = { which = h47_got21 value = 1 } } set_variable = { which = h47_seen21 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total5 value = 1 } }
+    if = { limit = { h47_source22 = yes } set_variable = { which = h47_got22 value = 1 } } else = { set_variable = { which = h47_got22 value = 0 } }
+    if = { limit = { check_variable = { which = h47_got22 value = 1 } } set_variable = { which = h47_seen22 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total5 value = 1 } }
+    if = { limit = { h47_source23 = yes } set_variable = { which = h47_got23 value = 1 } } else = { set_variable = { which = h47_got23 value = 0 } }
+    if = { limit = { check_variable = { which = h47_got23 value = 1 } } set_variable = { which = h47_seen23 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total5 value = 1 } }
+    if = { limit = { h47_source24 = yes } set_variable = { which = h47_got24 value = 1 } } else = { set_variable = { which = h47_got24 value = 0 } }
+    if = { limit = { check_variable = { which = h47_got24 value = 1 } } set_variable = { which = h47_seen24 value = 1 } change_variable = { which = h47_count value = 1 } change_variable = { which = h47_total5 value = 1 } }
+    h48_sync = yes
+}
+h47_open = {
+    if = { limit = { heirs_vault_access = yes } if = { limit = { is_variable_equal = { which = anbexp_arc_page value = 1 } } set_variable = { which = h49_shelf value = 1 } } else = { set_variable = { which = h49_shelf value = 0 } } set_variable = { which = anbexp_arc_page value = 0 } set_variable = { which = h12_view value = -47 } set_variable = { which = h47_offer value = 0 } set_variable = { which = h47_room value = 0 } set_variable = { which = h47_case value = 0 } set_variable = { which = h47_roll value = 0 } h47_index = yes }
+}
+h48_sync = {
+    if = { limit = { check_variable = { which = h47_place1 value = 1 } NOT = { OR = { AND = { is_variable_equal = { which = h47_place1 value = 1 } check_variable = { which = h47_got1 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 2 } check_variable = { which = h47_got2 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 3 } check_variable = { which = h47_got3 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 4 } check_variable = { which = h47_got4 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 5 } check_variable = { which = h47_got5 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 6 } check_variable = { which = h47_got6 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 7 } check_variable = { which = h47_got7 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 8 } check_variable = { which = h47_got8 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 9 } check_variable = { which = h47_got9 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 10 } check_variable = { which = h47_got10 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 11 } check_variable = { which = h47_got11 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 12 } check_variable = { which = h47_got12 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 13 } check_variable = { which = h47_got13 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 14 } check_variable = { which = h47_got14 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 15 } check_variable = { which = h47_got15 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 16 } check_variable = { which = h47_got16 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 17 } check_variable = { which = h47_got17 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 18 } check_variable = { which = h47_got18 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 19 } check_variable = { which = h47_got19 value = 1 }  } AND = { is_variable_equal = { which = h47_place1 value = 20 } check_variable = { which = h47_got20 value = 1 }  } } } } set_variable = { which = h47_place1 value = 0 } }
+    if = { limit = { NOT = { check_variable = { which = h47_place1 value = 1 } } check_variable = { which = h47_bound1 value = 1 } } set_variable = { which = h47_bound1 value = 0 } }
+    if = { limit = { check_variable = { which = h47_place2 value = 1 } NOT = { OR = { AND = { is_variable_equal = { which = h47_place2 value = 1 } check_variable = { which = h47_got1 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 1 } } } AND = { is_variable_equal = { which = h47_place2 value = 2 } check_variable = { which = h47_got2 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 2 } } } AND = { is_variable_equal = { which = h47_place2 value = 3 } check_variable = { which = h47_got3 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 3 } } } AND = { is_variable_equal = { which = h47_place2 value = 4 } check_variable = { which = h47_got4 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 4 } } } AND = { is_variable_equal = { which = h47_place2 value = 5 } check_variable = { which = h47_got5 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 5 } } } AND = { is_variable_equal = { which = h47_place2 value = 6 } check_variable = { which = h47_got6 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 6 } } } AND = { is_variable_equal = { which = h47_place2 value = 7 } check_variable = { which = h47_got7 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 7 } } } AND = { is_variable_equal = { which = h47_place2 value = 8 } check_variable = { which = h47_got8 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 8 } } } AND = { is_variable_equal = { which = h47_place2 value = 9 } check_variable = { which = h47_got9 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 9 } } } AND = { is_variable_equal = { which = h47_place2 value = 10 } check_variable = { which = h47_got10 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 10 } } } AND = { is_variable_equal = { which = h47_place2 value = 11 } check_variable = { which = h47_got11 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 11 } } } AND = { is_variable_equal = { which = h47_place2 value = 12 } check_variable = { which = h47_got12 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 12 } } } AND = { is_variable_equal = { which = h47_place2 value = 13 } check_variable = { which = h47_got13 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 13 } } } AND = { is_variable_equal = { which = h47_place2 value = 14 } check_variable = { which = h47_got14 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 14 } } } AND = { is_variable_equal = { which = h47_place2 value = 15 } check_variable = { which = h47_got15 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 15 } } } AND = { is_variable_equal = { which = h47_place2 value = 16 } check_variable = { which = h47_got16 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 16 } } } AND = { is_variable_equal = { which = h47_place2 value = 17 } check_variable = { which = h47_got17 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 17 } } } AND = { is_variable_equal = { which = h47_place2 value = 18 } check_variable = { which = h47_got18 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 18 } } } AND = { is_variable_equal = { which = h47_place2 value = 19 } check_variable = { which = h47_got19 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 19 } } } AND = { is_variable_equal = { which = h47_place2 value = 20 } check_variable = { which = h47_got20 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 20 } } } } } } set_variable = { which = h47_place2 value = 0 } }
+    if = { limit = { NOT = { check_variable = { which = h47_place2 value = 1 } } check_variable = { which = h47_bound2 value = 1 } } set_variable = { which = h47_bound2 value = 0 } }
+    if = { limit = { check_variable = { which = h47_place3 value = 1 } NOT = { OR = { AND = { is_variable_equal = { which = h47_place3 value = 1 } check_variable = { which = h47_got1 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 1 } } NOT = { is_variable_equal = { which = h47_place2 value = 1 } } } AND = { is_variable_equal = { which = h47_place3 value = 2 } check_variable = { which = h47_got2 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 2 } } NOT = { is_variable_equal = { which = h47_place2 value = 2 } } } AND = { is_variable_equal = { which = h47_place3 value = 3 } check_variable = { which = h47_got3 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 3 } } NOT = { is_variable_equal = { which = h47_place2 value = 3 } } } AND = { is_variable_equal = { which = h47_place3 value = 4 } check_variable = { which = h47_got4 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 4 } } NOT = { is_variable_equal = { which = h47_place2 value = 4 } } } AND = { is_variable_equal = { which = h47_place3 value = 5 } check_variable = { which = h47_got5 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 5 } } NOT = { is_variable_equal = { which = h47_place2 value = 5 } } } AND = { is_variable_equal = { which = h47_place3 value = 6 } check_variable = { which = h47_got6 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 6 } } NOT = { is_variable_equal = { which = h47_place2 value = 6 } } } AND = { is_variable_equal = { which = h47_place3 value = 7 } check_variable = { which = h47_got7 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 7 } } NOT = { is_variable_equal = { which = h47_place2 value = 7 } } } AND = { is_variable_equal = { which = h47_place3 value = 8 } check_variable = { which = h47_got8 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 8 } } NOT = { is_variable_equal = { which = h47_place2 value = 8 } } } AND = { is_variable_equal = { which = h47_place3 value = 9 } check_variable = { which = h47_got9 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 9 } } NOT = { is_variable_equal = { which = h47_place2 value = 9 } } } AND = { is_variable_equal = { which = h47_place3 value = 10 } check_variable = { which = h47_got10 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 10 } } NOT = { is_variable_equal = { which = h47_place2 value = 10 } } } AND = { is_variable_equal = { which = h47_place3 value = 11 } check_variable = { which = h47_got11 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 11 } } NOT = { is_variable_equal = { which = h47_place2 value = 11 } } } AND = { is_variable_equal = { which = h47_place3 value = 12 } check_variable = { which = h47_got12 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 12 } } NOT = { is_variable_equal = { which = h47_place2 value = 12 } } } AND = { is_variable_equal = { which = h47_place3 value = 13 } check_variable = { which = h47_got13 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 13 } } NOT = { is_variable_equal = { which = h47_place2 value = 13 } } } AND = { is_variable_equal = { which = h47_place3 value = 14 } check_variable = { which = h47_got14 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 14 } } NOT = { is_variable_equal = { which = h47_place2 value = 14 } } } AND = { is_variable_equal = { which = h47_place3 value = 15 } check_variable = { which = h47_got15 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 15 } } NOT = { is_variable_equal = { which = h47_place2 value = 15 } } } AND = { is_variable_equal = { which = h47_place3 value = 16 } check_variable = { which = h47_got16 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 16 } } NOT = { is_variable_equal = { which = h47_place2 value = 16 } } } AND = { is_variable_equal = { which = h47_place3 value = 17 } check_variable = { which = h47_got17 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 17 } } NOT = { is_variable_equal = { which = h47_place2 value = 17 } } } AND = { is_variable_equal = { which = h47_place3 value = 18 } check_variable = { which = h47_got18 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 18 } } NOT = { is_variable_equal = { which = h47_place2 value = 18 } } } AND = { is_variable_equal = { which = h47_place3 value = 19 } check_variable = { which = h47_got19 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 19 } } NOT = { is_variable_equal = { which = h47_place2 value = 19 } } } AND = { is_variable_equal = { which = h47_place3 value = 20 } check_variable = { which = h47_got20 value = 1 } NOT = { is_variable_equal = { which = h47_place1 value = 20 } } NOT = { is_variable_equal = { which = h47_place2 value = 20 } } } } } } set_variable = { which = h47_place3 value = 0 } }
+    if = { limit = { NOT = { check_variable = { which = h47_place3 value = 1 } } check_variable = { which = h47_bound3 value = 1 } } set_variable = { which = h47_bound3 value = 0 } }
+    if = { limit = { check_variable = { which = h47_offer value = 1 } OR = { h47_reading = no NOT = { is_variable_equal = { which = h47_room value = 6 } } h48_valid = no } } set_variable = { which = h47_offer value = 0 } }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got2 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 2 } is_variable_equal = { which = h47_place2 value = 2 } is_variable_equal = { which = h47_place3 value = 2 } } } } if = { limit = { NOT = { has_country_modifier = h48_map } } add_country_modifier = { name = h48_map duration = -1 } } } else_if = { limit = { has_country_modifier = h48_map } remove_country_modifier = h48_map }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got3 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 3 } is_variable_equal = { which = h47_place2 value = 3 } is_variable_equal = { which = h47_place3 value = 3 } } } } if = { limit = { NOT = { has_country_modifier = h48_seal } } add_country_modifier = { name = h48_seal duration = -1 } } } else_if = { limit = { has_country_modifier = h48_seal } remove_country_modifier = h48_seal }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got6 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 6 } is_variable_equal = { which = h47_place2 value = 6 } is_variable_equal = { which = h47_place3 value = 6 } } } } if = { limit = { NOT = { has_country_modifier = h48_ingot } } add_country_modifier = { name = h48_ingot duration = -1 } } } else_if = { limit = { has_country_modifier = h48_ingot } remove_country_modifier = h48_ingot }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got7 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 7 } is_variable_equal = { which = h47_place2 value = 7 } is_variable_equal = { which = h47_place3 value = 7 } } } } if = { limit = { NOT = { has_country_modifier = h48_chart } } add_country_modifier = { name = h48_chart duration = -1 } } } else_if = { limit = { has_country_modifier = h48_chart } remove_country_modifier = h48_chart }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got9 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 9 } is_variable_equal = { which = h47_place2 value = 9 } is_variable_equal = { which = h47_place3 value = 9 } } } } if = { limit = { NOT = { has_country_modifier = h48_drawings } } add_country_modifier = { name = h48_drawings duration = -1 } } } else_if = { limit = { has_country_modifier = h48_drawings } remove_country_modifier = h48_drawings }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got10 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 10 } is_variable_equal = { which = h47_place2 value = 10 } is_variable_equal = { which = h47_place3 value = 10 } } } } if = { limit = { NOT = { has_country_modifier = h48_fang } } add_country_modifier = { name = h48_fang duration = -1 } } } else_if = { limit = { has_country_modifier = h48_fang } remove_country_modifier = h48_fang }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got11 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 11 } is_variable_equal = { which = h47_place2 value = 11 } is_variable_equal = { which = h47_place3 value = 11 } } } } if = { limit = { NOT = { has_country_modifier = h48_guardian } } add_country_modifier = { name = h48_guardian duration = -1 } } } else_if = { limit = { has_country_modifier = h48_guardian } remove_country_modifier = h48_guardian }
+    if = { limit = { AND = { heirs_vault_access = yes check_variable = { which = h47_got13 value = 1 } OR = { is_variable_equal = { which = h47_place1 value = 13 } is_variable_equal = { which = h47_place2 value = 13 } is_variable_equal = { which = h47_place3 value = 13 } } } } if = { limit = { NOT = { has_country_modifier = h48_helm } } add_country_modifier = { name = h48_helm duration = -1 } } } else_if = { limit = { has_country_modifier = h48_helm } remove_country_modifier = h48_helm }
+}
+h48_succession = {
+    if = { limit = { has_regency = no NOT = { has_ruler_flag = h48_keeper } check_variable = { which = h47_witness value = 1 } } set_variable = { which = h47_place1 value = 0 } set_variable = { which = h47_bound1 value = 0 } set_variable = { which = h47_place2 value = 0 } set_variable = { which = h47_bound2 value = 0 } set_variable = { which = h47_place3 value = 0 } set_variable = { which = h47_bound3 value = 0 } set_variable = { which = h47_offer value = 0 } set_variable = { which = h47_slot value = 1 } set_variable = { which = h47_witness value = 0 } h48_sync = yes }
+}
+h48_register = {
+    if = { limit = { heirs_vault_access = yes } if = { limit = { NOT = { check_variable = { which = h47_witness value = 1 } } } set_variable = { which = h47_witness value = 1 } } if = { limit = { has_regency = no NOT = { has_ruler_flag = h48_keeper } } set_ruler_flag = h48_keeper } }
+}
+h48_free = {
+    h47_index = yes
+    if = { limit = { h48_review = yes h48_due = no } if = { limit = { is_variable_equal = { which = h47_slot value = 1 } } set_variable = { which = h47_place1 which = h47_offer } set_variable = { which = h47_bound1 value = 1 } set_variable = { which = h47_offer value = 0 } h48_sync = yes }
+    else_if = { limit = { is_variable_equal = { which = h47_slot value = 2 } } set_variable = { which = h47_place2 which = h47_offer } set_variable = { which = h47_bound2 value = 1 } set_variable = { which = h47_offer value = 0 } h48_sync = yes }
+    else_if = { limit = { is_variable_equal = { which = h47_slot value = 3 } } set_variable = { which = h47_place3 which = h47_offer } set_variable = { which = h47_bound3 value = 1 } set_variable = { which = h47_offer value = 0 } h48_sync = yes } }
+}
+h48_exchange = {
+    h47_index = yes
+    if = { limit = { h48_review = yes h48_due = yes prestige = 50 } if = { limit = { is_variable_equal = { which = h47_slot value = 1 } } set_variable = { which = h47_place1 which = h47_offer } set_variable = { which = h47_bound1 value = 1 } add_prestige = -50 set_variable = { which = h47_offer value = 0 } h48_sync = yes }
+    else_if = { limit = { is_variable_equal = { which = h47_slot value = 2 } } set_variable = { which = h47_place2 which = h47_offer } set_variable = { which = h47_bound2 value = 1 } add_prestige = -50 set_variable = { which = h47_offer value = 0 } h48_sync = yes }
+    else_if = { limit = { is_variable_equal = { which = h47_slot value = 3 } } set_variable = { which = h47_place3 which = h47_offer } set_variable = { which = h47_bound3 value = 1 } add_prestige = -50 set_variable = { which = h47_offer value = 0 } h48_sync = yes } }
+}

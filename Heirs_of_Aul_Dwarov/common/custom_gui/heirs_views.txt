@@ -1,0 +1,11 @@
+# A hidden parent suppresses the AKT tab closer while exploration is shown.
+custom_window = {
+    name = heirs_state_tab_other_panels
+    potential = { owned_by = FROM NOT = { DA_HX_window_shown = yes } }
+}
+
+# The native parliament header substitutes literal parameters only.
+custom_text_box = {
+    name = heirs_assembly_heading
+    potential = { always = yes }
+}

@@ -1,0 +1,127 @@
+# ANBEXP 0.6.4 (2026-12-20): Ancestral Guidance, unchanged from Hold of Amldihr (Workshop 3393503483,
+# common/government_mechanics/ancestors_guidance.txt). Carried by the reform amld_hall_of_the_ancestors_clergy.
+ancestor_guidance_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 8
+	available = {
+		has_dlc = "Domination"
+	}
+	
+	interactions = {
+		amld_record_personality = {
+			icon = GFX_amld_record_personality_button
+			trigger = {
+				custom_trigger_tooltip = {
+						tooltip = amld_has_recordable_trait
+					or = {
+						and = { ruler_has_personality = just_personality not = { has_country_flag = amld_recorded_just }}
+						and = { ruler_has_personality = righteous_personality not = { has_country_flag = amld_recorded_righteous }}
+						and = { ruler_has_personality = kind_hearted_personality not = { has_country_flag = amld_recorded_kind_hearted }}
+						and = { ruler_has_personality = free_thinker_personality not = { has_country_flag = amld_recorded_free_thinker }}
+						and = { ruler_has_personality = well_connected_personality not = { has_country_flag = amld_recorded_well_connected }}
+						and = { ruler_has_personality = calm_personality not = { has_country_flag = amld_recorded_calm }}
+						and = { ruler_has_personality = careful_personality not = { has_country_flag = amld_recorded_careful }}
+						and = { ruler_has_personality = secretive_personality not = { has_country_flag = amld_recorded_secretive }}
+						and = { ruler_has_personality = intricate_web_weaver_personality not = { has_country_flag = amld_recorded_intricate_web_weaver }}
+						and = { ruler_has_personality = well_advised_personality not = { has_country_flag = amld_recorded_well_advised }}
+						and = { ruler_has_personality = benevolent_personality not = { has_country_flag = amld_recorded_benevolent }}
+						and = { ruler_has_personality = zealot_personality not = { has_country_flag = amld_recorded_zealot }}
+						and = { ruler_has_personality = pious_personality not = { has_country_flag = amld_recorded_pious }}
+						and = { ruler_has_personality = lawgiver_personality not = { has_country_flag = amld_recorded_lawgiver }}
+						and = { ruler_has_personality = midas_touched_personality not = { has_country_flag = amld_recorded_midas_touched }}
+						and = { ruler_has_personality = incorruptible_personality not = { has_country_flag = amld_recorded_incorruptible }}
+						and = { ruler_has_personality = architectural_visionary_personality not = { has_country_flag = amld_recorded_architectural_visionary }}
+						and = { ruler_has_personality = scholar_personality not = { has_country_flag = amld_recorded_scholar }}
+						and = { ruler_has_personality = entrepreneur_personality not = { has_country_flag = amld_recorded_entrepreneur }}
+						and = { ruler_has_personality = industrious_personality not = { has_country_flag = amld_recorded_industrious }}
+						and = { ruler_has_personality = expansionist_personality not = { has_country_flag = amld_recorded_expansionist }}
+						and = { ruler_has_personality = charismatic_negotiator_personality not = { has_country_flag = amld_recorded_charismatic_negotiator }}
+						and = { ruler_has_personality = silver_tongue_personality not = { has_country_flag = amld_recorded_silver_tongue }}
+						and = { ruler_has_personality = conqueror_personality not = { has_country_flag = amld_recorded_conqueror }}
+						and = { ruler_has_personality = tactical_genius_personality not = { has_country_flag = amld_recorded_tactical_genius }}
+						and = { ruler_has_personality = bold_fighter_personality not = { has_country_flag = amld_recorded_bold_fighter }}
+						and = { ruler_has_personality = strict_personality not = { has_country_flag = amld_recorded_strict }}
+						and = { ruler_has_personality = inspiring_leader_personality not = { has_country_flag = amld_recorded_inspiring_leader }}
+						and = { ruler_has_personality = martial_educator_personality not = { has_country_flag = amld_recorded_martial_educator }}
+						and = { ruler_has_personality = navigator_personality not = { has_country_flag = amld_recorded_navigator }}
+						and = { ruler_has_personality = fierce_negotiator_personality not = { has_country_flag = amld_recorded_fierce_negotiator }}
+						and = { ruler_has_personality = reformist_personality not = { has_country_flag = amld_recorded_reformist }}
+						and = { ruler_has_personality = patron_of_arts_personality not = { has_country_flag = amld_recorded_patron_of_arts }}
+						and = { ruler_has_personality = humane_personality not = { has_country_flag = amld_recorded_humane }}
+						and = { ruler_has_personality = renowned_adventurer_personality not = { has_country_flag = amld_recorded_renowned_adventurer }}
+					}
+				}
+				hidden_trigger = {
+					OR = {
+						NOT = { has_country_flag = amld_ancestor_gove_mech }
+						had_country_flag = {
+							flag = amld_ancestor_gove_mech
+							days = 7300
+						}
+					}
+				}
+			}
+			effect = {
+				clr_country_flag = amld_ancestor_gove_mech
+				set_country_flag = amld_ancestor_gove_mech
+				country_event = { id = amld.2 }
+			}
+			cooldown_years = 20
+			cooldown_token = amld_ancestor_guidance_mechanic
+			cooldown_desc = amld_hall_interaction
+			ai_chance = {
+				factor = 0
+			}
+		}
+		amld_pick_blessings = {
+			icon = GFX_amld_pick_blessings_button
+			trigger = { 
+				hidden_trigger = {
+					OR = {
+						NOT = { has_country_flag = amld_ancestor_gove_mech }
+						had_country_flag = {
+							flag = amld_ancestor_gove_mech
+							days = 7300
+						}
+					}
+				}
+			}
+			effect = { 
+				country_event = { id = amld.3 }
+				clr_country_flag = amld_ancestor_gove_mech
+				set_country_flag = amld_ancestor_gove_mech
+			}
+			cooldown_years = 20
+			cooldown_token = amld_ancestor_guidance_mechanic
+			cooldown_desc = amld_hall_interaction
+			ai_chance = {
+				factor = 0
+			}
+		}
+		amld_emulate_greatness = {
+			icon = GFX_amld_emulate_greatness_button
+			trigger = {
+				hidden_trigger = {
+					OR = {
+						NOT = { has_country_flag = amld_ancestor_gove_mech }
+						had_country_flag = {
+							flag = amld_ancestor_gove_mech
+							days = 7300
+						}
+					}
+				}
+			}
+			effect = {
+				country_event = { id = amld.6 }
+				clr_country_flag = amld_ancestor_gove_mech
+				set_country_flag = amld_ancestor_gove_mech
+			}
+			cooldown_years = 20
+			cooldown_token = amld_ancestor_guidance_mechanic
+			cooldown_desc = amld_hall_interaction
+			ai_chance = {
+				factor = 0
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+country_decisions = {
+    hw_thorin_school = {
+        major = no
+        potential = { hw_train_open = yes }
+        allow = { hw_train = yes }
+        effect = { country_event = { id = heirs_work.1 } }
+        ai_will_do = { factor = 0 }
+    }
+    hw_field_glass = {
+        major = no
+        potential = { hw_observing = yes }
+        allow = { OR = { hw_mount = yes hw_scan_dark = yes hw_scan_moon = yes } }
+        effect = { country_event = { id = heirs_work.2 } }
+        ai_will_do = { factor = 0 }
+    }
+}

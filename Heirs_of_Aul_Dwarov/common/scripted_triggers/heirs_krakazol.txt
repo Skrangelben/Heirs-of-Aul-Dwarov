@@ -1,0 +1,97 @@
+h32_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h32_safe = { heirs_vault_realm = yes 4266 = { h32_town = yes is_core = ROOT } }
+h32_prior = {
+    OR = {
+        mission_completed = h31_home
+        exists = I18
+        4265 = { is_core = I18 }
+        AND = { exists = I20 I20 = { mission_completed = krakazol_fulfill_oath } }
+        AND = { exists = I19 I19 = { has_country_flag = az_an_no_more_refugees } }
+    }
+}
+h32_keg = {
+    OR = {
+        4266 = { base_production = 8 }
+        any_owned_province = {
+            controlled_by = ROOT has_siege = no hw_sound = yes
+            OR = { trade_goods = fungi trade_goods = serpentbloom trade_goods = beer }
+        }
+    }
+}
+h32_bearers = { 4266 = { OR = { has_manpower_building_trigger = yes base_manpower = 7 } } }
+h32_guard = { 4266 = { num_of_units_in_province = { who = ROOT type = infantry amount = 2 } } }
+h32_prepared = {
+    OR = {
+        AND = { h32_keg = yes h32_bearers = yes }
+        AND = { h32_guard = yes OR = { h32_keg = yes h32_bearers = yes } }
+    }
+}
+h32_known = { owns = 4266 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } }
+h32_tapped = { 4266 = { has_province_flag = DA_ST_kegs_tapped } }
+h32_mother = { 4266 = { has_province_flag = DA_ST_mother_culture } }
+h32_paid = {
+    check_variable = { which = h32_awarded value = 1 }
+}
+h32_departable = {
+    h32_safe = yes h32_prepared = yes h32_paid = no NOT = { check_variable = { which = h32_outfit value = 1 } }
+}
+h32_finish = {
+    h32_safe = yes h32_paid = no check_variable = { which = h32_outfit value = 1 } check_variable = { which = h32_rescued value = 1 }
+}
+h32_open = {
+    check_variable = { which = h32_read_open value = 1 }
+}
+h32_tasted = {
+    check_variable = { which = h32_read_tasted value = 1 }
+}
+h32_pint = {
+    check_variable = { which = h32_read_pint value = 1 }
+}
+h32_seed = {
+    check_variable = { which = h32_read_seed value = 1 }
+}
+h32_sack = {
+    check_variable = { which = h32_read_sack value = 1 }
+}
+h32_song = {
+    check_variable = { which = h32_read_song value = 1 }
+}
+h32_bet = {
+    check_variable = { which = h32_read_bet value = 1 }
+}
+h32_signal = {
+    check_variable = { which = h32_read_signal value = 1 }
+}
+h32_receipt = {
+    check_variable = { which = h32_read_receipt value = 1 }
+}
+h32_guest = {
+    check_variable = { which = h32_read_guest value = 1 }
+}
+h32_letter = {
+    check_variable = { which = h32_read_letter value = 1 }
+}
+h32_table = {
+    check_variable = { which = h32_read_table value = 1 }
+}
+h32_five = {
+    check_variable = { which = h32_read_five value = 1 }
+}
+h32_erig = {
+    check_variable = { which = h32_read_erig value = 1 }
+}
+h32_watch = {
+    check_variable = { which = h32_read_watch value = 1 }
+}
+h32_casks = {
+    check_variable = { which = h32_read_casks value = 1 }
+}
+h32_found_1 = {
+    4266 = { has_province_flag = DA_Krakazol_exp1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h32_found_2 = {
+    4266 = { has_province_flag = DA_Krakazol_exp2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h32_found_3 = {
+    4266 = { has_province_flag = DA_Krakazol_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+}

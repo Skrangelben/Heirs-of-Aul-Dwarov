@@ -1,0 +1,288 @@
+hw_drill = {
+    add_treasury = -300
+    add_mil_power = -50
+    hidden_effect = { set_variable = { which = hw_thorin value = 1 } }
+    custom_tooltip = hw_thorin_done_tt
+}
+
+hw_survey_5229 = {
+    if = {
+        limit = { has_great_project = { type = amber_palace tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_amber_palace_tier2 } } set_province_flag = sorge_gp_cache_amber_palace_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_amber_palace_tier2 } clr_province_flag = sorge_gp_cache_amber_palace_tier2 }
+}
+
+hw_survey_5271 = {
+    if = {
+        limit = { has_great_project = { type = black_embassy tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_black_embassy_tier2 } } set_province_flag = sorge_gp_cache_black_embassy_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_black_embassy_tier2 } clr_province_flag = sorge_gp_cache_black_embassy_tier2 }
+}
+
+hw_survey_466 = {
+    if = {
+        limit = { has_great_project = { type = bronze_dragon_academy tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_bronze_dragon_academy_present } } set_province_flag = sorge_gp_cache_bronze_dragon_academy_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_bronze_dragon_academy_present } clr_province_flag = sorge_gp_cache_bronze_dragon_academy_present }
+}
+
+hw_survey_dimlherd = {
+    if = {
+        limit = { has_great_project = { type = dd_dimlherd tier = 3 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_dd_dimlherd_tier3 } } set_province_flag = sorge_gp_cache_dd_dimlherd_tier3 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_dd_dimlherd_tier3 } clr_province_flag = sorge_gp_cache_dd_dimlherd_tier3 }
+}
+
+hw_survey_5481 = {
+    if = {
+        limit = { has_great_project = { type = decadence_statues tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_decadence_statues_present } } set_province_flag = sorge_gp_cache_decadence_statues_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_decadence_statues_present } clr_province_flag = sorge_gp_cache_decadence_statues_present }
+}
+
+hw_survey_4065 = {
+    if = {
+        limit = { has_great_project = { type = dwarovar_marrhold_tunnel tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_dwarovar_marrhold_tunnel_present } } set_province_flag = sorge_gp_cache_dwarovar_marrhold_tunnel_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_dwarovar_marrhold_tunnel_present } clr_province_flag = sorge_gp_cache_dwarovar_marrhold_tunnel_present }
+}
+
+hw_survey_4285 = {
+    if = {
+        limit = { has_great_project = { type = dwarovar_valley_tunnel tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_dwarovar_valley_tunnel_present } } set_province_flag = sorge_gp_cache_dwarovar_valley_tunnel_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_dwarovar_valley_tunnel_present } clr_province_flag = sorge_gp_cache_dwarovar_valley_tunnel_present }
+}
+
+hw_survey_475 = {
+    if = {
+        limit = { has_great_project = { type = elikhet_pyramid tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_elikhet_pyramid_present } } set_province_flag = sorge_gp_cache_elikhet_pyramid_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_elikhet_pyramid_present } clr_province_flag = sorge_gp_cache_elikhet_pyramid_present }
+}
+
+hw_survey_4533 = {
+    if = {
+        limit = { has_great_project = { type = godswall tier = 3 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_godswall_tier3 } } set_province_flag = sorge_gp_cache_godswall_tier3 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_godswall_tier3 } clr_province_flag = sorge_gp_cache_godswall_tier3 }
+}
+
+hw_survey_5256 = {
+    if = {
+        limit = { has_great_project = { type = grand_archives tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_grand_archives_tier2 } } set_province_flag = sorge_gp_cache_grand_archives_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_grand_archives_tier2 } clr_province_flag = sorge_gp_cache_grand_archives_tier2 }
+}
+
+hw_survey_676 = {
+    if = {
+        limit = { has_great_project = { type = jorkad_dam tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_jorkad_dam_present } } set_province_flag = sorge_gp_cache_jorkad_dam_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_jorkad_dam_present } clr_province_flag = sorge_gp_cache_jorkad_dam_present }
+    if = {
+        limit = { has_great_project = { type = jorkad_dam tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_jorkad_dam_tier1 } } set_province_flag = sorge_gp_cache_jorkad_dam_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_jorkad_dam_tier1 } clr_province_flag = sorge_gp_cache_jorkad_dam_tier1 }
+    if = {
+        limit = { has_great_project = { type = jorkad_dam tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_jorkad_dam_tier2 } } set_province_flag = sorge_gp_cache_jorkad_dam_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_jorkad_dam_tier2 } clr_province_flag = sorge_gp_cache_jorkad_dam_tier2 }
+}
+
+hw_survey_3675 = {
+    if = {
+        limit = { has_great_project = { type = kakunor_cloud_city tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_kakunor_cloud_city_tier1 } } set_province_flag = sorge_gp_cache_kakunor_cloud_city_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_kakunor_cloud_city_tier1 } clr_province_flag = sorge_gp_cache_kakunor_cloud_city_tier1 }
+    if = {
+        limit = { has_great_project = { type = kakunor_cloud_city tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_kakunor_cloud_city_tier2 } } set_province_flag = sorge_gp_cache_kakunor_cloud_city_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_kakunor_cloud_city_tier2 } clr_province_flag = sorge_gp_cache_kakunor_cloud_city_tier2 }
+}
+
+hw_survey_5477 = {
+    if = {
+        limit = { has_great_project = { type = krahgradir tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_krahgradir_tier1 } } set_province_flag = sorge_gp_cache_krahgradir_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_krahgradir_tier1 } clr_province_flag = sorge_gp_cache_krahgradir_tier1 }
+    if = {
+        limit = { has_great_project = { type = krahgradir tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_krahgradir_tier2 } } set_province_flag = sorge_gp_cache_krahgradir_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_krahgradir_tier2 } clr_province_flag = sorge_gp_cache_krahgradir_tier2 }
+}
+
+hw_survey_6632 = {
+    if = {
+        limit = { has_great_project = { type = lizardfolk_port_karassk tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_lizardfolk_port_karassk_present } } set_province_flag = sorge_gp_cache_lizardfolk_port_karassk_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_lizardfolk_port_karassk_present } clr_province_flag = sorge_gp_cache_lizardfolk_port_karassk_present }
+}
+
+hw_survey_4097 = {
+    if = {
+        limit = { has_great_project = { type = marrhold_dwarovar_tunnel tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_marrhold_dwarovar_tunnel_present } } set_province_flag = sorge_gp_cache_marrhold_dwarovar_tunnel_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_marrhold_dwarovar_tunnel_present } clr_province_flag = sorge_gp_cache_marrhold_dwarovar_tunnel_present }
+}
+
+hw_survey_945 = {
+    if = {
+        limit = { has_great_project = { type = old_soara tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_old_soara_tier1 } } set_province_flag = sorge_gp_cache_old_soara_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_old_soara_tier1 } clr_province_flag = sorge_gp_cache_old_soara_tier1 }
+    if = {
+        limit = { has_great_project = { type = old_soara tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_old_soara_tier2 } } set_province_flag = sorge_gp_cache_old_soara_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_old_soara_tier2 } clr_province_flag = sorge_gp_cache_old_soara_tier2 }
+}
+
+hw_survey_1016 = {
+    if = {
+        limit = { has_great_project = { type = sacred_grove tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_sacred_grove_tier1 } } set_province_flag = sorge_gp_cache_sacred_grove_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_sacred_grove_tier1 } clr_province_flag = sorge_gp_cache_sacred_grove_tier1 }
+    if = {
+        limit = { has_great_project = { type = sacred_grove tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_sacred_grove_tier2 } } set_province_flag = sorge_gp_cache_sacred_grove_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_sacred_grove_tier2 } clr_province_flag = sorge_gp_cache_sacred_grove_tier2 }
+    if = {
+        limit = { has_great_project = { type = sacred_grove tier = 3 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_sacred_grove_tier3 } } set_province_flag = sorge_gp_cache_sacred_grove_tier3 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_sacred_grove_tier3 } clr_province_flag = sorge_gp_cache_sacred_grove_tier3 }
+}
+
+hw_survey_4710 = {
+    if = {
+        limit = { has_great_project = { type = takta_lupulan tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_takta_lupulan_tier1 } } set_province_flag = sorge_gp_cache_takta_lupulan_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_takta_lupulan_tier1 } clr_province_flag = sorge_gp_cache_takta_lupulan_tier1 }
+    if = {
+        limit = { has_great_project = { type = takta_lupulan tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_takta_lupulan_tier2 } } set_province_flag = sorge_gp_cache_takta_lupulan_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_takta_lupulan_tier2 } clr_province_flag = sorge_gp_cache_takta_lupulan_tier2 }
+}
+
+hw_survey_5290 = {
+    if = {
+        limit = { has_great_project = { type = temple_kodave tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_temple_kodave_tier2 } } set_province_flag = sorge_gp_cache_temple_kodave_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_temple_kodave_tier2 } clr_province_flag = sorge_gp_cache_temple_kodave_tier2 }
+}
+
+hw_survey_1081 = {
+    if = {
+        limit = { has_great_project = { type = the_driftcourt tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_the_driftcourt_tier1 } } set_province_flag = sorge_gp_cache_the_driftcourt_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_the_driftcourt_tier1 } clr_province_flag = sorge_gp_cache_the_driftcourt_tier1 }
+    if = {
+        limit = { has_great_project = { type = the_driftcourt tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_the_driftcourt_tier2 } } set_province_flag = sorge_gp_cache_the_driftcourt_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_the_driftcourt_tier2 } clr_province_flag = sorge_gp_cache_the_driftcourt_tier2 }
+}
+
+hw_survey_4844 = {
+    if = {
+        limit = { has_great_project = { type = the_red_citadel tier = 1 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_the_red_citadel_tier1 } } set_province_flag = sorge_gp_cache_the_red_citadel_tier1 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_the_red_citadel_tier1 } clr_province_flag = sorge_gp_cache_the_red_citadel_tier1 }
+    if = {
+        limit = { has_great_project = { type = the_red_citadel tier = 2 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_the_red_citadel_tier2 } } set_province_flag = sorge_gp_cache_the_red_citadel_tier2 }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_the_red_citadel_tier2 } clr_province_flag = sorge_gp_cache_the_red_citadel_tier2 }
+}
+
+hw_survey_6830 = {
+    if = {
+        limit = { has_great_project = { type = valley_dwarovar_tunnel tier = 0 } }
+        if = { limit = { NOT = { has_province_flag = sorge_gp_cache_valley_dwarovar_tunnel_present } } set_province_flag = sorge_gp_cache_valley_dwarovar_tunnel_present }
+    }
+    else_if = { limit = { has_province_flag = sorge_gp_cache_valley_dwarovar_tunnel_present } clr_province_flag = sorge_gp_cache_valley_dwarovar_tunnel_present }
+}
+
+hw_survey_817 = {
+    if = { limit = { has_great_project = { type = bladeskeep_shaded_monument tier = 2 } } set_variable = { which = hw_bladeskeep value = 2 } }
+    else_if = { limit = { has_great_project = { type = bladeskeep_shaded_monument tier = 1 } } set_variable = { which = hw_bladeskeep value = 1 } }
+    else_if = { limit = { check_variable = { which = hw_bladeskeep value = 1 } } set_variable = { which = hw_bladeskeep value = 0 } }
+}
+hw_refresh_here = {
+    if = { limit = { province_id = 5229 } hw_survey_5229 = yes }
+    if = { limit = { province_id = 5271 } hw_survey_5271 = yes }
+    if = { limit = { province_id = 466 } hw_survey_466 = yes }
+    if = { limit = { has_global_flag = dd_dimlherd } hw_survey_dimlherd = yes }
+    if = { limit = { province_id = 5481 } hw_survey_5481 = yes }
+    if = { limit = { province_id = 4065 } hw_survey_4065 = yes }
+    if = { limit = { province_id = 4285 } hw_survey_4285 = yes }
+    if = { limit = { province_id = 475 } hw_survey_475 = yes }
+    if = { limit = { province_id = 4533 } hw_survey_4533 = yes }
+    if = { limit = { province_id = 5256 } hw_survey_5256 = yes }
+    if = { limit = { province_id = 676 } hw_survey_676 = yes }
+    if = { limit = { province_id = 3675 } hw_survey_3675 = yes }
+    if = { limit = { province_id = 5477 } hw_survey_5477 = yes }
+    if = { limit = { province_id = 6632 } hw_survey_6632 = yes }
+    if = { limit = { province_id = 4097 } hw_survey_4097 = yes }
+    if = { limit = { province_id = 945 } hw_survey_945 = yes }
+    if = { limit = { province_id = 1016 } hw_survey_1016 = yes }
+    if = { limit = { province_id = 4710 } hw_survey_4710 = yes }
+    if = { limit = { province_id = 5290 } hw_survey_5290 = yes }
+    if = { limit = { province_id = 1081 } hw_survey_1081 = yes }
+    if = { limit = { province_id = 4844 } hw_survey_4844 = yes }
+    if = { limit = { province_id = 6830 } hw_survey_6830 = yes }
+    if = { limit = { province_id = 817 } hw_survey_817 = yes }
+}
+hw_refresh_country = {
+    if = { limit = { owns = 5229 } 5229 = { hw_survey_5229 = yes } }
+    if = { limit = { owns = 5271 } 5271 = { hw_survey_5271 = yes } }
+    if = { limit = { owns = 466 } 466 = { hw_survey_466 = yes } }
+    if = { limit = { has_global_flag = dd_dimlherd } every_owned_province = { limit = { OR = { has_province_flag = sorge_gp_cache_dd_dimlherd_tier3 has_great_project = { type = dd_dimlherd tier = 3 } } } hw_survey_dimlherd = yes } }
+    if = { limit = { owns = 5481 } 5481 = { hw_survey_5481 = yes } }
+    if = { limit = { owns = 4065 } 4065 = { hw_survey_4065 = yes } }
+    if = { limit = { owns = 4285 } 4285 = { hw_survey_4285 = yes } }
+    if = { limit = { owns = 475 } 475 = { hw_survey_475 = yes } }
+    if = { limit = { owns = 4533 } 4533 = { hw_survey_4533 = yes } }
+    if = { limit = { owns = 5256 } 5256 = { hw_survey_5256 = yes } }
+    if = { limit = { owns = 676 } 676 = { hw_survey_676 = yes } }
+    if = { limit = { owns = 3675 } 3675 = { hw_survey_3675 = yes } }
+    if = { limit = { owns = 5477 } 5477 = { hw_survey_5477 = yes } }
+    if = { limit = { owns = 6632 } 6632 = { hw_survey_6632 = yes } }
+    if = { limit = { owns = 4097 } 4097 = { hw_survey_4097 = yes } }
+    if = { limit = { owns = 945 } 945 = { hw_survey_945 = yes } }
+    if = { limit = { owns = 1016 } 1016 = { hw_survey_1016 = yes } }
+    if = { limit = { owns = 4710 } 4710 = { hw_survey_4710 = yes } }
+    if = { limit = { owns = 5290 } 5290 = { hw_survey_5290 = yes } }
+    if = { limit = { owns = 1081 } 1081 = { hw_survey_1081 = yes } }
+    if = { limit = { owns = 4844 } 4844 = { hw_survey_4844 = yes } }
+    if = { limit = { owns = 6830 } 6830 = { hw_survey_6830 = yes } }
+    if = { limit = { owns = 817 } 817 = { hw_survey_817 = yes } }
+}

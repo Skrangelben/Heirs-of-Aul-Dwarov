@@ -1,0 +1,1423 @@
+h34_window = {
+    AND = { heirs_vault_realm = yes OR = { is_variable_equal = { which = h12_view value = -1 } is_variable_equal = { which = h12_view value = -2 } } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } }
+}
+
+h34_constitution = {
+    h12_council = yes
+    mission_completed = amld_the_assembly
+}
+
+h34_free = {
+    h12_free = yes has_any_disaster = no
+}
+
+
+h34_stone_agate = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_agate }
+    always = yes
+}
+
+h34_stone_ruby = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_ruby }
+    NOT = { has_global_flag = dwarovkron_ruby_destroyed }
+}
+
+h34_stone_diamond = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_diamond }
+    always = yes
+}
+
+h34_stone_sapphire = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_sapphire }
+    always = yes
+}
+
+h34_stone_citrine = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_citrine }
+    always = yes
+}
+
+h34_stone_amethyst = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_amethyst }
+    always = yes
+}
+
+h34_stone_jade = {
+    OR = { has_country_modifier = dwarovkron_full has_country_modifier = dwarovkron_jade }
+    always = yes
+}
+
+h34_seated1 = {
+    mission_completed = I01_day_of_infamy
+    2963 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_living = {
+    h34_constitution = yes
+    h34_seated3 = yes
+    check_variable = { which = h34_count value = 3 }
+}
+
+h34_reserve = {
+    OR = { is_variable_equal = { which = h34_oath value = 1 } is_variable_equal = { which = h34_oath value = 2 } }
+}
+
+h34_filed = {
+    mission_completed = h33_final h33_paid = yes h33_payday = yes
+    OR = { h33_royal = yes h33_houses = yes }
+}
+
+h34_bar = {
+    h34_seated6 = yes
+    OR = { is_at_war = yes mission_completed = anbexp_mith_foundry check_variable = { which = h34_summoned value = 1 } }
+}
+
+h34_eligible1 = {
+    h34_seated4 = yes
+    is_variable_equal = { which = h34_seed value = 0 }
+}
+
+h34_eligible2 = {
+    h34_seated4 = yes
+    h34_reserve = yes
+    is_variable_equal = { which = h34_wait value = 0 }
+}
+
+h34_eligible3 = {
+    h34_bar = yes
+    is_variable_equal = { which = h34_thirdform value = 0 }
+}
+
+h34_eligible4 = {
+    h34_seated6 = yes
+    check_variable = { which = h34_thirdform value = 1 }
+    is_variable_equal = { which = h34_fourthform value = 0 }
+}
+
+h34_due = {
+    OR = { AND = { h34_seated1 = yes check_variable = { which = h34_bond1 value = 1 } is_variable_equal = { which = h34_time1 value = 0 } } AND = { h34_seated2 = yes check_variable = { which = h34_bond2 value = 1 } is_variable_equal = { which = h34_time2 value = 0 } } AND = { h34_seated3 = yes check_variable = { which = h34_bond3 value = 1 } is_variable_equal = { which = h34_time3 value = 0 } } AND = { h34_seated4 = yes check_variable = { which = h34_bond4 value = 1 } is_variable_equal = { which = h34_time4 value = 0 } } AND = { h34_seated5 = yes check_variable = { which = h34_bond5 value = 1 } is_variable_equal = { which = h34_time5 value = 0 } } AND = { h34_seated6 = yes check_variable = { which = h34_bond6 value = 1 } is_variable_equal = { which = h34_time6 value = 0 } } AND = { h34_seated7 = yes check_variable = { which = h34_bond7 value = 1 } is_variable_equal = { which = h34_time7 value = 0 } } AND = { h34_seated8 = yes check_variable = { which = h34_bond8 value = 1 } is_variable_equal = { which = h34_time8 value = 0 } } AND = { h34_seated9 = yes check_variable = { which = h34_bond9 value = 1 } is_variable_equal = { which = h34_time9 value = 0 } } AND = { h34_seated10 = yes check_variable = { which = h34_bond10 value = 1 } is_variable_equal = { which = h34_time10 value = 0 } } AND = { h34_seated11 = yes check_variable = { which = h34_bond11 value = 1 } is_variable_equal = { which = h34_time11 value = 0 } } AND = { h34_seated12 = yes check_variable = { which = h34_bond12 value = 1 } is_variable_equal = { which = h34_time12 value = 0 } } AND = { h34_seated13 = yes check_variable = { which = h34_bond13 value = 1 } is_variable_equal = { which = h34_time13 value = 0 } } AND = { h34_seated14 = yes check_variable = { which = h34_bond14 value = 1 } is_variable_equal = { which = h34_time14 value = 0 } } AND = { h34_seated15 = yes check_variable = { which = h34_bond15 value = 1 } is_variable_equal = { which = h34_time15 value = 0 } } AND = { h34_seated16 = yes check_variable = { which = h34_bond16 value = 1 } is_variable_equal = { which = h34_time16 value = 0 } } AND = { h34_seated17 = yes check_variable = { which = h34_bond17 value = 1 } is_variable_equal = { which = h34_time17 value = 0 } } AND = { h34_seated18 = yes check_variable = { which = h34_bond18 value = 1 } is_variable_equal = { which = h34_time18 value = 0 } } AND = { h34_seated19 = yes check_variable = { which = h34_bond19 value = 1 } is_variable_equal = { which = h34_time19 value = 0 } } AND = { h34_seated20 = yes check_variable = { which = h34_bond20 value = 1 } is_variable_equal = { which = h34_time20 value = 0 } } AND = { h34_seated21 = yes check_variable = { which = h34_bond21 value = 1 } is_variable_equal = { which = h34_time21 value = 0 } } AND = { h34_seated22 = yes check_variable = { which = h34_bond22 value = 1 } is_variable_equal = { which = h34_time22 value = 0 } } AND = { h34_seated23 = yes check_variable = { which = h34_bond23 value = 1 } is_variable_equal = { which = h34_time23 value = 0 } } AND = { h34_seated24 = yes check_variable = { which = h34_bond24 value = 1 } is_variable_equal = { which = h34_time24 value = 0 } } AND = { h34_seated25 = yes check_variable = { which = h34_bond25 value = 1 } is_variable_equal = { which = h34_time25 value = 0 } } AND = { h34_seated26 = yes check_variable = { which = h34_bond26 value = 1 } is_variable_equal = { which = h34_time26 value = 0 } } AND = { h34_seated27 = yes check_variable = { which = h34_bond27 value = 1 } is_variable_equal = { which = h34_time27 value = 0 } } AND = { h34_seated28 = yes check_variable = { which = h34_bond28 value = 1 } is_variable_equal = { which = h34_time28 value = 0 } } }
+}
+
+h34_calendar = {
+    OR = { AND = { h34_seated1 = yes check_variable = { which = h34_bond1 value = 1 } } AND = { h34_seated2 = yes check_variable = { which = h34_bond2 value = 1 } } AND = { h34_seated3 = yes check_variable = { which = h34_bond3 value = 1 } } AND = { h34_seated4 = yes check_variable = { which = h34_bond4 value = 1 } } AND = { h34_seated5 = yes check_variable = { which = h34_bond5 value = 1 } } AND = { h34_seated6 = yes check_variable = { which = h34_bond6 value = 1 } } AND = { h34_seated7 = yes check_variable = { which = h34_bond7 value = 1 } } AND = { h34_seated8 = yes check_variable = { which = h34_bond8 value = 1 } } AND = { h34_seated9 = yes check_variable = { which = h34_bond9 value = 1 } } AND = { h34_seated10 = yes check_variable = { which = h34_bond10 value = 1 } } AND = { h34_seated11 = yes check_variable = { which = h34_bond11 value = 1 } } AND = { h34_seated12 = yes check_variable = { which = h34_bond12 value = 1 } } AND = { h34_seated13 = yes check_variable = { which = h34_bond13 value = 1 } } AND = { h34_seated14 = yes check_variable = { which = h34_bond14 value = 1 } } AND = { h34_seated15 = yes check_variable = { which = h34_bond15 value = 1 } } AND = { h34_seated16 = yes check_variable = { which = h34_bond16 value = 1 } } AND = { h34_seated17 = yes check_variable = { which = h34_bond17 value = 1 } } AND = { h34_seated18 = yes check_variable = { which = h34_bond18 value = 1 } } AND = { h34_seated19 = yes check_variable = { which = h34_bond19 value = 1 } } AND = { h34_seated20 = yes check_variable = { which = h34_bond20 value = 1 } } AND = { h34_seated21 = yes check_variable = { which = h34_bond21 value = 1 } } AND = { h34_seated22 = yes check_variable = { which = h34_bond22 value = 1 } } AND = { h34_seated23 = yes check_variable = { which = h34_bond23 value = 1 } } AND = { h34_seated24 = yes check_variable = { which = h34_bond24 value = 1 } } AND = { h34_seated25 = yes check_variable = { which = h34_bond25 value = 1 } } AND = { h34_seated26 = yes check_variable = { which = h34_bond26 value = 1 } } AND = { h34_seated27 = yes check_variable = { which = h34_bond27 value = 1 } } AND = { h34_seated28 = yes check_variable = { which = h34_bond28 value = 1 } } }
+}
+
+h34_business = {
+    h34_living = yes
+    h34_free = yes
+}
+
+h34_roll = {
+    h34_business = yes
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+    NOT = { h34_due = yes }
+}
+
+h34_high = {
+    h34_business = yes
+    check_variable = { which = h34_count value = 16 }
+}
+
+h34_vacancy = {
+    is_variable_equal = { which = h34_case value = 0 }
+    is_variable_equal = { which = h34_highcase value = 0 }
+    NOT = { h34_due = yes }
+    is_variable_equal = { which = h34_report value = 0 }
+}
+
+h34_propose = {
+    h34_high = yes
+    h34_vacancy = yes
+    is_variable_equal = { which = h34_law value = 0 }
+    is_variable_equal = { which = h34_lawwait value = 0 }
+}
+
+h34_object = {
+    h34_high = yes
+    h34_vacancy = yes
+    is_variable_equal = { which = h34_trialwait value = 0 }
+    check_variable = { which = h34_inspect value = 1 }
+    OR = { AND = { is_variable_equal = { which = h34_inspect value = 1 } h34_stone_agate = yes always = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed1 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 2 } h34_stone_ruby = yes always = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed2 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 3 } h34_stone_diamond = yes h34_seated12 = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed3 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 4 } h34_stone_sapphire = yes h34_seated7 = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed4 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 5 } h34_stone_citrine = yes h34_seated27 = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed5 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 6 } h34_stone_amethyst = yes h34_seated21 = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed6 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } AND = { is_variable_equal = { which = h34_inspect value = 7 } h34_stone_jade = yes h34_seated19 = yes OR = { check_variable = { which = h34_eligible value = 5 } AND = { check_variable = { which = h34_removed7 value = 1 } check_variable = { which = h34_eligible value = 4 } } } } }
+}
+
+h34_eligible5 = {
+    check_variable = { which = h34_count value = 16 }
+    is_variable_equal = { which = h34_highcase value = 5 }
+    is_variable_equal = { which = h34_law value = 0 }
+}
+
+h34_eligible6 = {
+    check_variable = { which = h34_count value = 16 }
+    is_variable_equal = { which = h34_highcase value = 6 }
+    check_variable = { which = h34_eligible value = 4 }
+    OR = { AND = { is_variable_equal = { which = h34_trial value = 1 } h34_stone_agate = yes always = yes } AND = { is_variable_equal = { which = h34_trial value = 2 } h34_stone_ruby = yes always = yes } AND = { is_variable_equal = { which = h34_trial value = 3 } h34_stone_diamond = yes h34_seated12 = yes } AND = { is_variable_equal = { which = h34_trial value = 4 } h34_stone_sapphire = yes h34_seated7 = yes } AND = { is_variable_equal = { which = h34_trial value = 5 } h34_stone_citrine = yes h34_seated27 = yes } AND = { is_variable_equal = { which = h34_trial value = 6 } h34_stone_amethyst = yes h34_seated21 = yes } AND = { is_variable_equal = { which = h34_trial value = 7 } h34_stone_jade = yes h34_seated19 = yes } }
+}
+
+h34_eligible7 = {
+    is_variable_equal = { which = h34_law value = 14 }
+    is_variable_equal = { which = h34_highcase value = 7 }
+    is_variable_equal = { which = h34_cool value = 0 }
+    is_at_war = yes
+    OR = { AND = { is_variable_equal = { which = h34_gate1 value = 1 } AND = { h34_seated1 = yes NOT = { 2963 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 2 } AND = { h34_seated2 = yes NOT = { 2931 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 3 } AND = { h34_seated3 = yes NOT = { 4119 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 4 } AND = { h34_seated4 = yes NOT = { 4147 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 5 } AND = { h34_seated5 = yes NOT = { 2868 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 6 } AND = { h34_seated6 = yes NOT = { 4236 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 7 } AND = { h34_seated7 = yes NOT = { 4020 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 8 } AND = { h34_seated8 = yes NOT = { 4056 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 9 } AND = { h34_seated9 = yes NOT = { 4208 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 10 } AND = { h34_seated10 = yes NOT = { 4039 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 11 } AND = { h34_seated11 = yes NOT = { 2973 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 12 } AND = { h34_seated12 = yes NOT = { 4093 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 13 } AND = { h34_seated13 = yes NOT = { 4217 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 14 } AND = { h34_seated14 = yes NOT = { 4218 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 15 } AND = { h34_seated15 = yes NOT = { 4078 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 16 } AND = { h34_seated16 = yes NOT = { 4247 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 17 } AND = { h34_seated17 = yes NOT = { 4284 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 18 } AND = { h34_seated18 = yes NOT = { 4350 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 19 } AND = { h34_seated19 = yes NOT = { 4311 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 20 } AND = { h34_seated20 = yes NOT = { 4265 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 21 } AND = { h34_seated21 = yes NOT = { 4266 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 22 } AND = { h34_seated22 = yes NOT = { 4323 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 23 } AND = { h34_seated23 = yes NOT = { 2863 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 24 } AND = { h34_seated24 = yes NOT = { 4100 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 25 } AND = { h34_seated25 = yes NOT = { 2942 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 26 } AND = { h34_seated26 = yes NOT = { 4238 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 27 } AND = { h34_seated27 = yes NOT = { 4124 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 28 } AND = { h34_seated28 = yes NOT = { 2914 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } }
+}
+
+h34_ready36 = {
+    h34_business = yes
+    is_at_war = yes
+    check_variable = { which = h34_law value = 1 }
+    is_variable_equal = { which = h34_cool value = 0 }
+    is_variable_equal = { which = h34_report value = 0 }
+    NOT = { h34_due = yes }
+    OR = { NOT = { is_variable_equal = { which = h34_law value = 14 } } h34_vacancy = yes }
+}
+
+h34_firstgate = {
+    h34_ready36 = yes
+    OR = { AND = { is_variable_equal = { which = h34_seat value = 1 } AND = { h34_seated1 = yes NOT = { 2963 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 2 } AND = { h34_seated2 = yes NOT = { 2931 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 3 } AND = { h34_seated3 = yes NOT = { 4119 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 4 } AND = { h34_seated4 = yes NOT = { 4147 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 5 } AND = { h34_seated5 = yes NOT = { 2868 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 6 } AND = { h34_seated6 = yes NOT = { 4236 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 7 } AND = { h34_seated7 = yes NOT = { 4020 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 8 } AND = { h34_seated8 = yes NOT = { 4056 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 9 } AND = { h34_seated9 = yes NOT = { 4208 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 10 } AND = { h34_seated10 = yes NOT = { 4039 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 11 } AND = { h34_seated11 = yes NOT = { 2973 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 12 } AND = { h34_seated12 = yes NOT = { 4093 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 13 } AND = { h34_seated13 = yes NOT = { 4217 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 14 } AND = { h34_seated14 = yes NOT = { 4218 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 15 } AND = { h34_seated15 = yes NOT = { 4078 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 16 } AND = { h34_seated16 = yes NOT = { 4247 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 17 } AND = { h34_seated17 = yes NOT = { 4284 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 18 } AND = { h34_seated18 = yes NOT = { 4350 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 19 } AND = { h34_seated19 = yes NOT = { 4311 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 20 } AND = { h34_seated20 = yes NOT = { 4265 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 21 } AND = { h34_seated21 = yes NOT = { 4266 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 22 } AND = { h34_seated22 = yes NOT = { 4323 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 23 } AND = { h34_seated23 = yes NOT = { 2863 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 24 } AND = { h34_seated24 = yes NOT = { 4100 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 25 } AND = { h34_seated25 = yes NOT = { 2942 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 26 } AND = { h34_seated26 = yes NOT = { 4238 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 27 } AND = { h34_seated27 = yes NOT = { 4124 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_seat value = 28 } AND = { h34_seated28 = yes NOT = { 2914 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } }
+}
+
+h34_deploy = {
+    h34_ready36 = yes
+    AND = { check_variable = { which = h34_requestlaw which = h34_law } check_variable = { which = h34_law which = h34_requestlaw } }
+    OR = { AND = { is_variable_equal = { which = h34_gate1 value = 1 } AND = { h34_seated1 = yes NOT = { 2963 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 2 } AND = { h34_seated2 = yes NOT = { 2931 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 3 } AND = { h34_seated3 = yes NOT = { 4119 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 4 } AND = { h34_seated4 = yes NOT = { 4147 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 5 } AND = { h34_seated5 = yes NOT = { 2868 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 6 } AND = { h34_seated6 = yes NOT = { 4236 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 7 } AND = { h34_seated7 = yes NOT = { 4020 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 8 } AND = { h34_seated8 = yes NOT = { 4056 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 9 } AND = { h34_seated9 = yes NOT = { 4208 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 10 } AND = { h34_seated10 = yes NOT = { 4039 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 11 } AND = { h34_seated11 = yes NOT = { 2973 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 12 } AND = { h34_seated12 = yes NOT = { 4093 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 13 } AND = { h34_seated13 = yes NOT = { 4217 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 14 } AND = { h34_seated14 = yes NOT = { 4218 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 15 } AND = { h34_seated15 = yes NOT = { 4078 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 16 } AND = { h34_seated16 = yes NOT = { 4247 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 17 } AND = { h34_seated17 = yes NOT = { 4284 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 18 } AND = { h34_seated18 = yes NOT = { 4350 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 19 } AND = { h34_seated19 = yes NOT = { 4311 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 20 } AND = { h34_seated20 = yes NOT = { 4265 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 21 } AND = { h34_seated21 = yes NOT = { 4266 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 22 } AND = { h34_seated22 = yes NOT = { 4323 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 23 } AND = { h34_seated23 = yes NOT = { 2863 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 24 } AND = { h34_seated24 = yes NOT = { 4100 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 25 } AND = { h34_seated25 = yes NOT = { 2942 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 26 } AND = { h34_seated26 = yes NOT = { 4238 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 27 } AND = { h34_seated27 = yes NOT = { 4124 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate1 value = 28 } AND = { h34_seated28 = yes NOT = { 2914 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } }
+    OR = { AND = { is_variable_equal = { which = h34_law value = 13 } mil_power = 25 } is_variable_equal = { which = h34_law value = 14 } AND = { is_variable_equal = { which = h34_law value = 15 } OR = { AND = { is_variable_equal = { which = h34_gate2 value = 1 } AND = { h34_seated1 = yes NOT = { 2963 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 2 } AND = { h34_seated2 = yes NOT = { 2931 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 3 } AND = { h34_seated3 = yes NOT = { 4119 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 4 } AND = { h34_seated4 = yes NOT = { 4147 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 5 } AND = { h34_seated5 = yes NOT = { 2868 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 6 } AND = { h34_seated6 = yes NOT = { 4236 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 7 } AND = { h34_seated7 = yes NOT = { 4020 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 8 } AND = { h34_seated8 = yes NOT = { 4056 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 9 } AND = { h34_seated9 = yes NOT = { 4208 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 10 } AND = { h34_seated10 = yes NOT = { 4039 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 11 } AND = { h34_seated11 = yes NOT = { 2973 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 12 } AND = { h34_seated12 = yes NOT = { 4093 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 13 } AND = { h34_seated13 = yes NOT = { 4217 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 14 } AND = { h34_seated14 = yes NOT = { 4218 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 15 } AND = { h34_seated15 = yes NOT = { 4078 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 16 } AND = { h34_seated16 = yes NOT = { 4247 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 17 } AND = { h34_seated17 = yes NOT = { 4284 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 18 } AND = { h34_seated18 = yes NOT = { 4350 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 19 } AND = { h34_seated19 = yes NOT = { 4311 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 20 } AND = { h34_seated20 = yes NOT = { 4265 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 21 } AND = { h34_seated21 = yes NOT = { 4266 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 22 } AND = { h34_seated22 = yes NOT = { 4323 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 23 } AND = { h34_seated23 = yes NOT = { 2863 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 24 } AND = { h34_seated24 = yes NOT = { 4100 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 25 } AND = { h34_seated25 = yes NOT = { 2942 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 26 } AND = { h34_seated26 = yes NOT = { 4238 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 27 } AND = { h34_seated27 = yes NOT = { 4124 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } AND = { is_variable_equal = { which = h34_gate2 value = 28 } AND = { h34_seated28 = yes NOT = { 2914 = { OR = { has_province_modifier = h36_wall13 has_province_modifier = h36_wall14 has_province_modifier = h36_wall15 } } } } } } NOT = { AND = { check_variable = { which = h34_gate1 which = h34_gate2 } check_variable = { which = h34_gate2 which = h34_gate1 } } } } }
+}
+
+h34_witness1 = {
+    AND = { h34_stone_agate = yes NOT = { AND = { check_variable = { which = hl_erift value = 2 } } } NOT = { check_variable = { which = h34_removed1 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 1 } } } always = yes }
+}
+
+h34_attest1 = {
+    h34_witness1 = yes
+    NOT = { OR = { check_variable = { which = h34_gr23 value = 1 } AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } check_variable = { which = h34_purses value = 1 } } }
+}
+
+h34_witness2 = {
+    AND = { h34_stone_ruby = yes NOT = { check_variable = { which = h34_removed2 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 2 } } } always = yes }
+}
+
+h34_attest2 = {
+    h34_witness2 = yes
+    NOT = { OR = { always = no AND = { AND = { is_variable_equal = { which = h34_form value = 13 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 3 } h34_stone_diamond = yes } } } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 2 } h34_stone_ruby = yes } } } } }
+}
+
+h34_witness3 = {
+    AND = { h34_stone_diamond = yes NOT = { check_variable = { which = h34_removed3 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 3 } } } h34_seated12 = yes }
+}
+
+h34_attest3 = {
+    h34_witness3 = yes
+    NOT = { OR = { check_variable = { which = h34_gr12 value = 1 } AND = { is_variable_equal = { which = h34_form value = 13 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 3 } h34_stone_diamond = yes } } } } }
+}
+
+h34_witness4 = {
+    AND = { h34_stone_sapphire = yes NOT = { check_variable = { which = h34_removed4 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 4 } } } h34_seated7 = yes }
+}
+
+h34_attest4 = {
+    h34_witness4 = yes
+    NOT = { OR = { check_variable = { which = h34_gr7 value = 1 } AND = { AND = { is_variable_equal = { which = h34_form value = 13 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 3 } h34_stone_diamond = yes } } } is_variable_equal = { which = h34_recorded value = 0 } is_variable_equal = { which = h34_custom value = 0 } is_variable_equal = { which = h34_session value = 0 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 4 } h34_stone_sapphire = yes } } } } }
+}
+
+h34_witness5 = {
+    AND = { h34_stone_citrine = yes NOT = { check_variable = { which = h34_removed5 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 5 } } } h34_seated27 = yes }
+}
+
+h34_attest5 = {
+    h34_witness5 = yes
+    NOT = { OR = { check_variable = { which = h34_gr27 value = 1 } AND = { is_variable_equal = { which = h34_case value = 5 } check_variable = { which = h34_awaycount value = 1 } is_variable_equal = { which = h34_courier value = 0 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 5 } h34_stone_citrine = yes } } AND = { is_variable_equal = { which = h34_form value = 13 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 3 } h34_stone_diamond = yes } } } } } }
+}
+
+h34_witness6 = {
+    AND = { h34_stone_amethyst = yes NOT = { check_variable = { which = h34_removed6 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 6 } } } h34_seated21 = yes }
+}
+
+h34_attest6 = {
+    h34_witness6 = yes
+    NOT = { OR = { check_variable = { which = h34_gr21 value = 1 } OR = { check_variable = { which = h34_purses value = 1 } check_variable = { which = h34_coercion value = 1 } } } }
+}
+
+h34_witness7 = {
+    AND = { h34_stone_jade = yes NOT = { check_variable = { which = h34_removed7 value = 1 } } NOT = { AND = { is_variable_equal = { which = h34_case value = 6 } is_variable_equal = { which = h34_trial value = 7 } } } h34_seated19 = yes }
+}
+
+h34_attest7 = {
+    h34_witness7 = yes
+    NOT = { OR = { check_variable = { which = h34_gr19 value = 1 } AND = { is_variable_equal = { which = h34_form value = 13 } NOT = { AND = { is_variable_equal = { which = h34_invoke value = 3 } h34_stone_diamond = yes } } } } }
+}
+
+h34_caninvoke = {
+    h34_business = yes
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_case value = 6 } }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+    is_variable_equal = { which = h34_invoke value = 0 }
+    is_variable_equal = { which = h34_report value = 0 }
+    OR = { NOT = { h34_due = yes } is_variable_equal = { which = h34_inspect value = 1 } }
+}
+
+h34_power1 = {
+    h49_lending = yes
+    NOT = { AND = { check_variable = { which = hl_balance value = 1 } } } NOT = { AND = { check_variable = { which = anbexp_khu_royal_term value = 1 } } }
+    is_variable_equal = { which = h34_debt value = 0 }
+    OR = { AND = { is_variable_equal = { which = h34_seat value = 1 } AND = { h34_seated1 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr1 value = 8 } is_variable_equal = { which = h34_gr1 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr1 value = 0 } OR = { is_variable_equal = { which = h34_bond1 value = 8 } is_variable_equal = { which = h34_bond1 value = 9 } } h34_owe1 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 2 } AND = { h34_seated2 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr2 value = 8 } is_variable_equal = { which = h34_gr2 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr2 value = 0 } OR = { is_variable_equal = { which = h34_bond2 value = 8 } is_variable_equal = { which = h34_bond2 value = 9 } } h34_owe2 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 3 } AND = { h34_seated3 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr3 value = 8 } is_variable_equal = { which = h34_gr3 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr3 value = 0 } OR = { is_variable_equal = { which = h34_bond3 value = 8 } is_variable_equal = { which = h34_bond3 value = 9 } } h34_owe3 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 4 } AND = { h34_seated4 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr4 value = 8 } is_variable_equal = { which = h34_gr4 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr4 value = 0 } OR = { is_variable_equal = { which = h34_bond4 value = 8 } is_variable_equal = { which = h34_bond4 value = 9 } } h34_owe4 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 5 } AND = { h34_seated5 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr5 value = 8 } is_variable_equal = { which = h34_gr5 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr5 value = 0 } OR = { is_variable_equal = { which = h34_bond5 value = 8 } is_variable_equal = { which = h34_bond5 value = 9 } } h34_owe5 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 6 } AND = { h34_seated6 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr6 value = 8 } is_variable_equal = { which = h34_gr6 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr6 value = 0 } OR = { is_variable_equal = { which = h34_bond6 value = 8 } is_variable_equal = { which = h34_bond6 value = 9 } } h34_owe6 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 7 } AND = { h34_seated7 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr7 value = 8 } is_variable_equal = { which = h34_gr7 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr7 value = 0 } OR = { is_variable_equal = { which = h34_bond7 value = 8 } is_variable_equal = { which = h34_bond7 value = 9 } } h34_owe7 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 8 } AND = { h34_seated8 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr8 value = 8 } is_variable_equal = { which = h34_gr8 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr8 value = 0 } OR = { is_variable_equal = { which = h34_bond8 value = 8 } is_variable_equal = { which = h34_bond8 value = 9 } } h34_owe8 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 9 } AND = { h34_seated9 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr9 value = 8 } is_variable_equal = { which = h34_gr9 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr9 value = 0 } OR = { is_variable_equal = { which = h34_bond9 value = 8 } is_variable_equal = { which = h34_bond9 value = 9 } } h34_owe9 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 10 } AND = { h34_seated10 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr10 value = 8 } is_variable_equal = { which = h34_gr10 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr10 value = 0 } OR = { is_variable_equal = { which = h34_bond10 value = 8 } is_variable_equal = { which = h34_bond10 value = 9 } } h34_owe10 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 11 } AND = { h34_seated11 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr11 value = 8 } is_variable_equal = { which = h34_gr11 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr11 value = 0 } OR = { is_variable_equal = { which = h34_bond11 value = 8 } is_variable_equal = { which = h34_bond11 value = 9 } } h34_owe11 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 12 } AND = { h34_seated12 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr12 value = 8 } is_variable_equal = { which = h34_gr12 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr12 value = 0 } OR = { is_variable_equal = { which = h34_bond12 value = 8 } is_variable_equal = { which = h34_bond12 value = 9 } } h34_owe12 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 13 } AND = { h34_seated13 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr13 value = 8 } is_variable_equal = { which = h34_gr13 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr13 value = 0 } OR = { is_variable_equal = { which = h34_bond13 value = 8 } is_variable_equal = { which = h34_bond13 value = 9 } } h34_owe13 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 14 } AND = { h34_seated14 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr14 value = 8 } is_variable_equal = { which = h34_gr14 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr14 value = 0 } OR = { is_variable_equal = { which = h34_bond14 value = 8 } is_variable_equal = { which = h34_bond14 value = 9 } } h34_owe14 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 15 } AND = { h34_seated15 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr15 value = 8 } is_variable_equal = { which = h34_gr15 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr15 value = 0 } OR = { is_variable_equal = { which = h34_bond15 value = 8 } is_variable_equal = { which = h34_bond15 value = 9 } } h34_owe15 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 16 } AND = { h34_seated16 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr16 value = 8 } is_variable_equal = { which = h34_gr16 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr16 value = 0 } OR = { is_variable_equal = { which = h34_bond16 value = 8 } is_variable_equal = { which = h34_bond16 value = 9 } } h34_owe16 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 17 } AND = { h34_seated17 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr17 value = 8 } is_variable_equal = { which = h34_gr17 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr17 value = 0 } OR = { is_variable_equal = { which = h34_bond17 value = 8 } is_variable_equal = { which = h34_bond17 value = 9 } } h34_owe17 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 18 } AND = { h34_seated18 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr18 value = 8 } is_variable_equal = { which = h34_gr18 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr18 value = 0 } OR = { is_variable_equal = { which = h34_bond18 value = 8 } is_variable_equal = { which = h34_bond18 value = 9 } } h34_owe18 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 19 } AND = { h34_seated19 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr19 value = 8 } is_variable_equal = { which = h34_gr19 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr19 value = 0 } OR = { is_variable_equal = { which = h34_bond19 value = 8 } is_variable_equal = { which = h34_bond19 value = 9 } } h34_owe19 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 20 } AND = { h34_seated20 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr20 value = 8 } is_variable_equal = { which = h34_gr20 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr20 value = 0 } OR = { is_variable_equal = { which = h34_bond20 value = 8 } is_variable_equal = { which = h34_bond20 value = 9 } } h34_owe20 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 21 } AND = { h34_seated21 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr21 value = 8 } is_variable_equal = { which = h34_gr21 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr21 value = 0 } OR = { is_variable_equal = { which = h34_bond21 value = 8 } is_variable_equal = { which = h34_bond21 value = 9 } } h34_owe21 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 22 } AND = { h34_seated22 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr22 value = 8 } is_variable_equal = { which = h34_gr22 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr22 value = 0 } OR = { is_variable_equal = { which = h34_bond22 value = 8 } is_variable_equal = { which = h34_bond22 value = 9 } } h34_owe22 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 23 } AND = { h34_seated23 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr23 value = 8 } is_variable_equal = { which = h34_gr23 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr23 value = 0 } OR = { is_variable_equal = { which = h34_bond23 value = 8 } is_variable_equal = { which = h34_bond23 value = 9 } } h34_owe23 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 24 } AND = { h34_seated24 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr24 value = 8 } is_variable_equal = { which = h34_gr24 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr24 value = 0 } OR = { is_variable_equal = { which = h34_bond24 value = 8 } is_variable_equal = { which = h34_bond24 value = 9 } } h34_owe24 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 25 } AND = { h34_seated25 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr25 value = 8 } is_variable_equal = { which = h34_gr25 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr25 value = 0 } OR = { is_variable_equal = { which = h34_bond25 value = 8 } is_variable_equal = { which = h34_bond25 value = 9 } } h34_owe25 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 26 } AND = { h34_seated26 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr26 value = 8 } is_variable_equal = { which = h34_gr26 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr26 value = 0 } OR = { is_variable_equal = { which = h34_bond26 value = 8 } is_variable_equal = { which = h34_bond26 value = 9 } } h34_owe26 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 27 } AND = { h34_seated27 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr27 value = 8 } is_variable_equal = { which = h34_gr27 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr27 value = 0 } OR = { is_variable_equal = { which = h34_bond27 value = 8 } is_variable_equal = { which = h34_bond27 value = 9 } } h34_owe27 = yes } } } } AND = { is_variable_equal = { which = h34_seat value = 28 } AND = { h34_seated28 = yes OR = { AND = { OR = { is_variable_equal = { which = h34_gr28 value = 8 } is_variable_equal = { which = h34_gr28 value = 9 } } adm_power = 25 } AND = { is_variable_equal = { which = h34_gr28 value = 0 } OR = { is_variable_equal = { which = h34_bond28 value = 8 } is_variable_equal = { which = h34_bond28 value = 9 } } h34_owe28 = yes } } } } }
+}
+
+h34_power2 = {
+    always = yes
+}
+
+h34_power3 = {
+    adm_power = 30
+}
+
+h34_power4 = {
+    always = yes
+}
+
+h34_power5 = {
+    check_variable = { which = h34_missing value = 1 }
+    is_variable_equal = { which = h34_courier value = 0 }
+}
+
+h34_power6 = {
+    OR = { AND = { is_variable_equal = { which = h34_seat value = 1 } h34_accept1 = yes h34_accept16 = yes OR = { check_variable = { which = h34_rate1 value = 2 } check_variable = { which = h34_rate16 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 2 } h34_accept2 = yes h34_accept8 = yes OR = { check_variable = { which = h34_rate2 value = 2 } check_variable = { which = h34_rate8 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 4 } h34_accept4 = yes h34_accept6 = yes OR = { check_variable = { which = h34_rate4 value = 2 } check_variable = { which = h34_rate6 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 5 } h34_accept5 = yes h34_accept11 = yes OR = { check_variable = { which = h34_rate5 value = 2 } check_variable = { which = h34_rate11 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 6 } h34_accept6 = yes h34_accept4 = yes OR = { check_variable = { which = h34_rate6 value = 2 } check_variable = { which = h34_rate4 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 7 } h34_accept7 = yes h34_accept22 = yes OR = { check_variable = { which = h34_rate7 value = 2 } check_variable = { which = h34_rate22 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 8 } h34_accept8 = yes h34_accept2 = yes OR = { check_variable = { which = h34_rate8 value = 2 } check_variable = { which = h34_rate2 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 9 } h34_accept9 = yes h34_accept20 = yes OR = { check_variable = { which = h34_rate9 value = 2 } check_variable = { which = h34_rate20 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 10 } h34_accept10 = yes h34_accept15 = yes OR = { check_variable = { which = h34_rate10 value = 2 } check_variable = { which = h34_rate15 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 11 } h34_accept11 = yes h34_accept5 = yes OR = { check_variable = { which = h34_rate11 value = 2 } check_variable = { which = h34_rate5 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 12 } h34_accept12 = yes h34_accept23 = yes OR = { check_variable = { which = h34_rate12 value = 2 } check_variable = { which = h34_rate23 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 13 } h34_accept13 = yes h34_accept14 = yes OR = { check_variable = { which = h34_rate13 value = 2 } check_variable = { which = h34_rate14 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 14 } h34_accept14 = yes h34_accept13 = yes OR = { check_variable = { which = h34_rate14 value = 2 } check_variable = { which = h34_rate13 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 15 } h34_accept15 = yes h34_accept10 = yes OR = { check_variable = { which = h34_rate15 value = 2 } check_variable = { which = h34_rate10 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 16 } h34_accept16 = yes h34_accept1 = yes OR = { check_variable = { which = h34_rate16 value = 2 } check_variable = { which = h34_rate1 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 17 } h34_accept17 = yes h34_accept18 = yes OR = { check_variable = { which = h34_rate17 value = 2 } check_variable = { which = h34_rate18 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 18 } h34_accept18 = yes h34_accept17 = yes OR = { check_variable = { which = h34_rate18 value = 2 } check_variable = { which = h34_rate17 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 19 } h34_accept19 = yes h34_accept16 = yes OR = { check_variable = { which = h34_rate19 value = 2 } check_variable = { which = h34_rate16 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 20 } h34_accept20 = yes h34_accept9 = yes OR = { check_variable = { which = h34_rate20 value = 2 } check_variable = { which = h34_rate9 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 21 } h34_accept21 = yes h34_accept28 = yes OR = { check_variable = { which = h34_rate21 value = 2 } check_variable = { which = h34_rate28 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 22 } h34_accept22 = yes h34_accept7 = yes OR = { check_variable = { which = h34_rate22 value = 2 } check_variable = { which = h34_rate7 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 23 } h34_accept23 = yes h34_accept12 = yes OR = { check_variable = { which = h34_rate23 value = 2 } check_variable = { which = h34_rate12 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 24 } h34_accept24 = yes h34_accept25 = yes OR = { check_variable = { which = h34_rate24 value = 2 } check_variable = { which = h34_rate25 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 25 } h34_accept25 = yes h34_accept24 = yes OR = { check_variable = { which = h34_rate25 value = 2 } check_variable = { which = h34_rate24 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 26 } h34_accept26 = yes h34_accept27 = yes OR = { check_variable = { which = h34_rate26 value = 2 } check_variable = { which = h34_rate27 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 27 } h34_accept27 = yes h34_accept26 = yes OR = { check_variable = { which = h34_rate27 value = 2 } check_variable = { which = h34_rate26 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 28 } h34_accept28 = yes h34_accept21 = yes OR = { check_variable = { which = h34_rate28 value = 2 } check_variable = { which = h34_rate21 value = 2 } } } }
+}
+
+h34_power7 = {
+    dip_power = 20
+    OR = { AND = { is_variable_equal = { which = h34_seat value = 1 } AND = { h34_accept1 = yes is_variable_equal = { which = h34_heard1 value = 0 } check_variable = { which = h34_rate1 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 2 } AND = { h34_accept2 = yes is_variable_equal = { which = h34_heard2 value = 0 } check_variable = { which = h34_rate2 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 3 } AND = { h34_accept3 = yes is_variable_equal = { which = h34_heard3 value = 0 } check_variable = { which = h34_rate3 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 4 } AND = { h34_accept4 = yes is_variable_equal = { which = h34_heard4 value = 0 } check_variable = { which = h34_rate4 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 5 } AND = { h34_accept5 = yes is_variable_equal = { which = h34_heard5 value = 0 } check_variable = { which = h34_rate5 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 6 } AND = { h34_accept6 = yes is_variable_equal = { which = h34_heard6 value = 0 } check_variable = { which = h34_rate6 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 7 } AND = { h34_accept7 = yes is_variable_equal = { which = h34_heard7 value = 0 } check_variable = { which = h34_rate7 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 8 } AND = { h34_accept8 = yes is_variable_equal = { which = h34_heard8 value = 0 } check_variable = { which = h34_rate8 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 9 } AND = { h34_accept9 = yes is_variable_equal = { which = h34_heard9 value = 0 } check_variable = { which = h34_rate9 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 10 } AND = { h34_accept10 = yes is_variable_equal = { which = h34_heard10 value = 0 } check_variable = { which = h34_rate10 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 11 } AND = { h34_accept11 = yes is_variable_equal = { which = h34_heard11 value = 0 } check_variable = { which = h34_rate11 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 12 } AND = { h34_accept12 = yes is_variable_equal = { which = h34_heard12 value = 0 } check_variable = { which = h34_rate12 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 13 } AND = { h34_accept13 = yes is_variable_equal = { which = h34_heard13 value = 0 } check_variable = { which = h34_rate13 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 14 } AND = { h34_accept14 = yes is_variable_equal = { which = h34_heard14 value = 0 } check_variable = { which = h34_rate14 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 15 } AND = { h34_accept15 = yes is_variable_equal = { which = h34_heard15 value = 0 } check_variable = { which = h34_rate15 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 16 } AND = { h34_accept16 = yes is_variable_equal = { which = h34_heard16 value = 0 } check_variable = { which = h34_rate16 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 17 } AND = { h34_accept17 = yes is_variable_equal = { which = h34_heard17 value = 0 } check_variable = { which = h34_rate17 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 18 } AND = { h34_accept18 = yes is_variable_equal = { which = h34_heard18 value = 0 } check_variable = { which = h34_rate18 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 19 } AND = { h34_accept19 = yes is_variable_equal = { which = h34_heard19 value = 0 } check_variable = { which = h34_rate19 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 20 } AND = { h34_accept20 = yes is_variable_equal = { which = h34_heard20 value = 0 } check_variable = { which = h34_rate20 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 21 } AND = { h34_accept21 = yes is_variable_equal = { which = h34_heard21 value = 0 } check_variable = { which = h34_rate21 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 22 } AND = { h34_accept22 = yes is_variable_equal = { which = h34_heard22 value = 0 } check_variable = { which = h34_rate22 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 23 } AND = { h34_accept23 = yes is_variable_equal = { which = h34_heard23 value = 0 } check_variable = { which = h34_rate23 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 24 } AND = { h34_accept24 = yes is_variable_equal = { which = h34_heard24 value = 0 } check_variable = { which = h34_rate24 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 25 } AND = { h34_accept25 = yes is_variable_equal = { which = h34_heard25 value = 0 } check_variable = { which = h34_rate25 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 26 } AND = { h34_accept26 = yes is_variable_equal = { which = h34_heard26 value = 0 } check_variable = { which = h34_rate26 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 27 } AND = { h34_accept27 = yes is_variable_equal = { which = h34_heard27 value = 0 } check_variable = { which = h34_rate27 value = 2 } } } AND = { is_variable_equal = { which = h34_seat value = 28 } AND = { h34_accept28 = yes is_variable_equal = { which = h34_heard28 value = 0 } check_variable = { which = h34_rate28 value = 2 } } } }
+}
+
+h34_permit1 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 1 }
+    h34_stone_agate = yes NOT = { AND = { check_variable = { which = hl_erift value = 2 } } }
+    NOT = { check_variable = { which = h34_removed1 value = 1 } }
+    h34_power1 = yes
+}
+
+h34_permit2 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 2 }
+    h34_stone_ruby = yes
+    NOT = { check_variable = { which = h34_removed2 value = 1 } }
+    h34_power2 = yes
+}
+
+h34_permit3 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 3 }
+    h34_stone_diamond = yes
+    NOT = { check_variable = { which = h34_removed3 value = 1 } }
+    h34_power3 = yes
+}
+
+h34_permit4 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 4 }
+    h34_stone_sapphire = yes
+    NOT = { check_variable = { which = h34_removed4 value = 1 } }
+    h34_power4 = yes
+}
+
+h34_permit5 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 5 }
+    h34_stone_citrine = yes
+    NOT = { check_variable = { which = h34_removed5 value = 1 } }
+    h34_power5 = yes
+}
+
+h34_permit6 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 6 }
+    h34_stone_amethyst = yes
+    NOT = { check_variable = { which = h34_removed6 value = 1 } }
+    h34_power6 = yes
+}
+
+h34_permit7 = {
+    h34_caninvoke = yes
+    is_variable_equal = { which = h34_inspect value = 7 }
+    h34_stone_jade = yes
+    NOT = { check_variable = { which = h34_removed7 value = 1 } }
+    h34_power7 = yes
+}
+
+h34_repay = {
+    check_variable = { which = h34_debt value = 1 }
+    treasury = 110
+    OR = { is_variable_equal = { which = h34_debt value = 110 } AND = { is_variable_equal = { which = h34_debt value = 165 } treasury = 165 } }
+}
+
+h34_letters = {
+    h34_business = yes
+    OR = { AND = { is_variable_equal = { which = h34_courier value = 1 } AND = { h34_seated1 = yes NOT = { 2963 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 2 } AND = { h34_seated2 = yes NOT = { 2931 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 3 } AND = { h34_seated3 = yes NOT = { 4119 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 4 } AND = { h34_seated4 = yes NOT = { 4147 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 5 } AND = { h34_seated5 = yes NOT = { 2868 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 6 } AND = { h34_seated6 = yes NOT = { 4236 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 7 } AND = { h34_seated7 = yes NOT = { 4020 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 8 } AND = { h34_seated8 = yes NOT = { 4056 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 9 } AND = { h34_seated9 = yes NOT = { 4208 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 10 } AND = { h34_seated10 = yes NOT = { 4039 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 11 } AND = { h34_seated11 = yes NOT = { 2973 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 12 } AND = { h34_seated12 = yes NOT = { 4093 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 13 } AND = { h34_seated13 = yes NOT = { 4217 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 14 } AND = { h34_seated14 = yes NOT = { 4218 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 15 } AND = { h34_seated15 = yes NOT = { 4078 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 16 } AND = { h34_seated16 = yes NOT = { 4247 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 17 } AND = { h34_seated17 = yes NOT = { 4284 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 18 } AND = { h34_seated18 = yes NOT = { 4350 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 19 } AND = { h34_seated19 = yes NOT = { 4311 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 20 } AND = { h34_seated20 = yes NOT = { 4265 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 21 } AND = { h34_seated21 = yes NOT = { 4266 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 22 } AND = { h34_seated22 = yes NOT = { 4323 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 23 } AND = { h34_seated23 = yes NOT = { 2863 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 24 } AND = { h34_seated24 = yes NOT = { 4100 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 25 } AND = { h34_seated25 = yes NOT = { 2942 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 26 } AND = { h34_seated26 = yes NOT = { 4238 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 27 } AND = { h34_seated27 = yes NOT = { 4124 = { has_province_modifier = h36_dispatch } } } } AND = { is_variable_equal = { which = h34_courier value = 28 } AND = { h34_seated28 = yes NOT = { 2914 = { has_province_modifier = h36_dispatch } } } } }
+    treasury = 150
+}
+
+h34_crownalert = {
+    OR = { AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } check_variable = { which = h34_report value = 1 } AND = { h34_vacancy = yes h34_high = yes is_variable_equal = { which = h34_law value = 0 } is_variable_equal = { which = h34_lawwait value = 0 } } OR = { AND = { is_variable_equal = { which = h34_courier value = 1 } h34_seated1 = yes } AND = { is_variable_equal = { which = h34_courier value = 2 } h34_seated2 = yes } AND = { is_variable_equal = { which = h34_courier value = 3 } h34_seated3 = yes } AND = { is_variable_equal = { which = h34_courier value = 4 } h34_seated4 = yes } AND = { is_variable_equal = { which = h34_courier value = 5 } h34_seated5 = yes } AND = { is_variable_equal = { which = h34_courier value = 6 } h34_seated6 = yes } AND = { is_variable_equal = { which = h34_courier value = 7 } h34_seated7 = yes } AND = { is_variable_equal = { which = h34_courier value = 8 } h34_seated8 = yes } AND = { is_variable_equal = { which = h34_courier value = 9 } h34_seated9 = yes } AND = { is_variable_equal = { which = h34_courier value = 10 } h34_seated10 = yes } AND = { is_variable_equal = { which = h34_courier value = 11 } h34_seated11 = yes } AND = { is_variable_equal = { which = h34_courier value = 12 } h34_seated12 = yes } AND = { is_variable_equal = { which = h34_courier value = 13 } h34_seated13 = yes } AND = { is_variable_equal = { which = h34_courier value = 14 } h34_seated14 = yes } AND = { is_variable_equal = { which = h34_courier value = 15 } h34_seated15 = yes } AND = { is_variable_equal = { which = h34_courier value = 16 } h34_seated16 = yes } AND = { is_variable_equal = { which = h34_courier value = 17 } h34_seated17 = yes } AND = { is_variable_equal = { which = h34_courier value = 18 } h34_seated18 = yes } AND = { is_variable_equal = { which = h34_courier value = 19 } h34_seated19 = yes } AND = { is_variable_equal = { which = h34_courier value = 20 } h34_seated20 = yes } AND = { is_variable_equal = { which = h34_courier value = 21 } h34_seated21 = yes } AND = { is_variable_equal = { which = h34_courier value = 22 } h34_seated22 = yes } AND = { is_variable_equal = { which = h34_courier value = 23 } h34_seated23 = yes } AND = { is_variable_equal = { which = h34_courier value = 24 } h34_seated24 = yes } AND = { is_variable_equal = { which = h34_courier value = 25 } h34_seated25 = yes } AND = { is_variable_equal = { which = h34_courier value = 26 } h34_seated26 = yes } AND = { is_variable_equal = { which = h34_courier value = 27 } h34_seated27 = yes } AND = { is_variable_equal = { which = h34_courier value = 28 } h34_seated28 = yes } } }
+}
+
+h34_assembled37 = {
+    h34_business = yes
+    check_variable = { which = h34_count value = 8 }
+}
+
+h34_ballot37 = {
+    h34_assembled37 = yes
+    h34_vacancy = yes
+    is_variable_equal = { which = h34_pending37 value = 0 }
+    is_variable_equal = { which = h34_months37 value = 0 }
+    NOT = { h34_reserve = yes }
+    is_variable_equal = { which = h34_firsts value = 0 }
+    NOT = { AND = { check_variable = { which = h34_debt value = 1 } is_variable_equal = { which = h34_term value = 0 } } }
+}
+
+h34_onroll37 = {
+    OR = { AND = { is_variable_equal = { which = h34_nom37_1 value = 1 } h34_seated1 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 2 } h34_seated2 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 3 } h34_seated3 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 4 } h34_seated4 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 5 } h34_seated5 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 6 } h34_seated6 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 7 } h34_seated7 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 8 } h34_seated8 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 9 } h34_seated9 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 10 } h34_seated10 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 11 } h34_seated11 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 12 } h34_seated12 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 13 } h34_seated13 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 14 } h34_seated14 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 15 } h34_seated15 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 16 } h34_seated16 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 17 } h34_seated17 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 18 } h34_seated18 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 19 } h34_seated19 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 20 } h34_seated20 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 21 } h34_seated21 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 22 } h34_seated22 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 23 } h34_seated23 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 24 } h34_seated24 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 25 } h34_seated25 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 26 } h34_seated26 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 27 } h34_seated27 = yes } AND = { is_variable_equal = { which = h34_nom37_1 value = 28 } h34_seated28 = yes } }
+    OR = { AND = { is_variable_equal = { which = h34_nom37_2 value = 1 } h34_seated1 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 2 } h34_seated2 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 3 } h34_seated3 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 4 } h34_seated4 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 5 } h34_seated5 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 6 } h34_seated6 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 7 } h34_seated7 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 8 } h34_seated8 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 9 } h34_seated9 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 10 } h34_seated10 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 11 } h34_seated11 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 12 } h34_seated12 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 13 } h34_seated13 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 14 } h34_seated14 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 15 } h34_seated15 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 16 } h34_seated16 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 17 } h34_seated17 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 18 } h34_seated18 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 19 } h34_seated19 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 20 } h34_seated20 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 21 } h34_seated21 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 22 } h34_seated22 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 23 } h34_seated23 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 24 } h34_seated24 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 25 } h34_seated25 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 26 } h34_seated26 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 27 } h34_seated27 = yes } AND = { is_variable_equal = { which = h34_nom37_2 value = 28 } h34_seated28 = yes } }
+    OR = { AND = { is_variable_equal = { which = h34_nom37_3 value = 1 } h34_seated1 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 2 } h34_seated2 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 3 } h34_seated3 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 4 } h34_seated4 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 5 } h34_seated5 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 6 } h34_seated6 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 7 } h34_seated7 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 8 } h34_seated8 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 9 } h34_seated9 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 10 } h34_seated10 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 11 } h34_seated11 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 12 } h34_seated12 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 13 } h34_seated13 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 14 } h34_seated14 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 15 } h34_seated15 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 16 } h34_seated16 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 17 } h34_seated17 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 18 } h34_seated18 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 19 } h34_seated19 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 20 } h34_seated20 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 21 } h34_seated21 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 22 } h34_seated22 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 23 } h34_seated23 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 24 } h34_seated24 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 25 } h34_seated25 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 26 } h34_seated26 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 27 } h34_seated27 = yes } AND = { is_variable_equal = { which = h34_nom37_3 value = 28 } h34_seated28 = yes } }
+}
+
+h34_eligible8 = {
+    check_variable = { which = h34_pending37 value = 1 }
+    check_variable = { which = h34_count value = 8 }
+    h34_onroll37 = yes
+    is_variable_equal = { which = h34_highcase value = 0 }
+}
+
+h34_hear37 = {
+    AND = { is_variable_equal = { which = h34_case value = 8 } check_variable = { which = h34_pending37 value = 1 } }
+    h34_eligible8 = yes
+    h34_business = yes
+    NOT = { h34_due = yes }
+    is_variable_equal = { which = h34_report value = 0 }
+}
+
+h34_asra37 = {
+    h49_lending = yes
+    NOT = { AND = { check_variable = { which = hl_balance value = 1 } } }
+    h34_stone_agate = yes NOT = { AND = { check_variable = { which = hl_erift value = 2 } } }
+    NOT = { check_variable = { which = h34_removed1 value = 1 } }
+    NOT = { check_variable = { which = h34_gr23 value = 1 } }
+    is_variable_equal = { which = h34_debt value = 0 }
+    is_variable_equal = { which = h34_purses value = 0 }
+    NOT = { check_variable = { which = anbexp_khu_royal_term value = 1 } }
+}
+
+h34_invite37 = {
+    h34_ballot37 = yes
+    is_variable_equal = { which = h34_panel value = 17 }
+    check_variable = { which = h34_pick37 value = 1 }
+    OR = { AND = { is_variable_equal = { which = h34_seat value = 1 } AND = { h34_seated1 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 1 } is_variable_equal = { which = h34_nom37_2 value = 1 } is_variable_equal = { which = h34_nom37_3 value = 1 } } } is_variable_equal = { which = h34_gr1 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 1 } } } NOT = { AND = { check_variable = { which = h34_ballot37_1 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_1 } } } } AND = { is_variable_equal = { which = h34_seat value = 2 } AND = { h34_seated2 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 2 } is_variable_equal = { which = h34_nom37_2 value = 2 } is_variable_equal = { which = h34_nom37_3 value = 2 } } } is_variable_equal = { which = h34_gr2 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 2 } } } NOT = { AND = { check_variable = { which = h34_ballot37_2 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_2 } } } } AND = { is_variable_equal = { which = h34_seat value = 4 } AND = { h34_seated4 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 4 } is_variable_equal = { which = h34_nom37_2 value = 4 } is_variable_equal = { which = h34_nom37_3 value = 4 } } } is_variable_equal = { which = h34_gr4 value = 0 } NOT = { is_variable_equal = { which = h34_oath value = 2 } } NOT = { is_variable_equal = { which = h34_denied37 value = 4 } } } NOT = { AND = { check_variable = { which = h34_ballot37_4 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_4 } } } } AND = { is_variable_equal = { which = h34_seat value = 5 } AND = { h34_seated5 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 5 } is_variable_equal = { which = h34_nom37_2 value = 5 } is_variable_equal = { which = h34_nom37_3 value = 5 } } } is_variable_equal = { which = h34_gr5 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 5 } } } NOT = { AND = { check_variable = { which = h34_ballot37_5 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_5 } } } } AND = { is_variable_equal = { which = h34_seat value = 6 } AND = { h34_seated6 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 6 } is_variable_equal = { which = h34_nom37_2 value = 6 } is_variable_equal = { which = h34_nom37_3 value = 6 } } } is_variable_equal = { which = h34_gr6 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 6 } } } NOT = { AND = { check_variable = { which = h34_ballot37_6 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_6 } } } } AND = { is_variable_equal = { which = h34_seat value = 7 } AND = { h34_seated7 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 7 } is_variable_equal = { which = h34_nom37_2 value = 7 } is_variable_equal = { which = h34_nom37_3 value = 7 } } } is_variable_equal = { which = h34_gr7 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 7 } } } NOT = { AND = { check_variable = { which = h34_ballot37_7 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_7 } } } } AND = { is_variable_equal = { which = h34_seat value = 8 } AND = { h34_seated8 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 8 } is_variable_equal = { which = h34_nom37_2 value = 8 } is_variable_equal = { which = h34_nom37_3 value = 8 } } } is_variable_equal = { which = h34_gr8 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 8 } } } NOT = { AND = { check_variable = { which = h34_ballot37_8 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_8 } } } } AND = { is_variable_equal = { which = h34_seat value = 9 } AND = { h34_seated9 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 9 } is_variable_equal = { which = h34_nom37_2 value = 9 } is_variable_equal = { which = h34_nom37_3 value = 9 } } } is_variable_equal = { which = h34_gr9 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 9 } } } NOT = { AND = { check_variable = { which = h34_ballot37_9 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_9 } } } } AND = { is_variable_equal = { which = h34_seat value = 10 } AND = { h34_seated10 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 10 } is_variable_equal = { which = h34_nom37_2 value = 10 } is_variable_equal = { which = h34_nom37_3 value = 10 } } } is_variable_equal = { which = h34_gr10 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 10 } } } NOT = { AND = { check_variable = { which = h34_ballot37_10 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_10 } } } } AND = { is_variable_equal = { which = h34_seat value = 11 } AND = { h34_seated11 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 11 } is_variable_equal = { which = h34_nom37_2 value = 11 } is_variable_equal = { which = h34_nom37_3 value = 11 } } } is_variable_equal = { which = h34_gr11 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 11 } } } NOT = { AND = { check_variable = { which = h34_ballot37_11 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_11 } } } } AND = { is_variable_equal = { which = h34_seat value = 12 } AND = { h34_seated12 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 12 } is_variable_equal = { which = h34_nom37_2 value = 12 } is_variable_equal = { which = h34_nom37_3 value = 12 } } } is_variable_equal = { which = h34_gr12 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 12 } } } NOT = { AND = { check_variable = { which = h34_ballot37_12 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_12 } } } } AND = { is_variable_equal = { which = h34_seat value = 13 } AND = { h34_seated13 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 13 } is_variable_equal = { which = h34_nom37_2 value = 13 } is_variable_equal = { which = h34_nom37_3 value = 13 } } } is_variable_equal = { which = h34_gr13 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 13 } } } NOT = { AND = { check_variable = { which = h34_ballot37_13 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_13 } } } } AND = { is_variable_equal = { which = h34_seat value = 14 } AND = { h34_seated14 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 14 } is_variable_equal = { which = h34_nom37_2 value = 14 } is_variable_equal = { which = h34_nom37_3 value = 14 } } } is_variable_equal = { which = h34_gr14 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 14 } } } NOT = { AND = { check_variable = { which = h34_ballot37_14 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_14 } } } } AND = { is_variable_equal = { which = h34_seat value = 15 } AND = { h34_seated15 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 15 } is_variable_equal = { which = h34_nom37_2 value = 15 } is_variable_equal = { which = h34_nom37_3 value = 15 } } } is_variable_equal = { which = h34_gr15 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 15 } } } NOT = { AND = { check_variable = { which = h34_ballot37_15 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_15 } } } } AND = { is_variable_equal = { which = h34_seat value = 16 } AND = { h34_seated16 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 16 } is_variable_equal = { which = h34_nom37_2 value = 16 } is_variable_equal = { which = h34_nom37_3 value = 16 } } } is_variable_equal = { which = h34_gr16 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 16 } } } NOT = { AND = { check_variable = { which = h34_ballot37_16 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_16 } } } } AND = { is_variable_equal = { which = h34_seat value = 17 } AND = { h34_seated17 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 17 } is_variable_equal = { which = h34_nom37_2 value = 17 } is_variable_equal = { which = h34_nom37_3 value = 17 } } } is_variable_equal = { which = h34_gr17 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 17 } } } NOT = { AND = { check_variable = { which = h34_ballot37_17 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_17 } } } } AND = { is_variable_equal = { which = h34_seat value = 18 } AND = { h34_seated18 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 18 } is_variable_equal = { which = h34_nom37_2 value = 18 } is_variable_equal = { which = h34_nom37_3 value = 18 } } } is_variable_equal = { which = h34_gr18 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 18 } } } NOT = { AND = { check_variable = { which = h34_ballot37_18 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_18 } } } } AND = { is_variable_equal = { which = h34_seat value = 19 } AND = { h34_seated19 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 19 } is_variable_equal = { which = h34_nom37_2 value = 19 } is_variable_equal = { which = h34_nom37_3 value = 19 } } } is_variable_equal = { which = h34_gr19 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 19 } } } NOT = { AND = { check_variable = { which = h34_ballot37_19 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_19 } } } } AND = { is_variable_equal = { which = h34_seat value = 20 } AND = { h34_seated20 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 20 } is_variable_equal = { which = h34_nom37_2 value = 20 } is_variable_equal = { which = h34_nom37_3 value = 20 } } } is_variable_equal = { which = h34_gr20 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 20 } } } NOT = { AND = { check_variable = { which = h34_ballot37_20 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_20 } } } } AND = { is_variable_equal = { which = h34_seat value = 21 } AND = { h34_seated21 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 21 } is_variable_equal = { which = h34_nom37_2 value = 21 } is_variable_equal = { which = h34_nom37_3 value = 21 } } } is_variable_equal = { which = h34_gr21 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 21 } } } NOT = { AND = { check_variable = { which = h34_ballot37_21 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_21 } } } } AND = { is_variable_equal = { which = h34_seat value = 22 } AND = { h34_seated22 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 22 } is_variable_equal = { which = h34_nom37_2 value = 22 } is_variable_equal = { which = h34_nom37_3 value = 22 } } } is_variable_equal = { which = h34_gr22 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 22 } } } NOT = { AND = { check_variable = { which = h34_ballot37_22 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_22 } } } } AND = { is_variable_equal = { which = h34_seat value = 23 } AND = { h34_seated23 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 23 } is_variable_equal = { which = h34_nom37_2 value = 23 } is_variable_equal = { which = h34_nom37_3 value = 23 } } } is_variable_equal = { which = h34_gr23 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 23 } } } NOT = { AND = { check_variable = { which = h34_ballot37_23 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_23 } } } } AND = { is_variable_equal = { which = h34_seat value = 24 } AND = { h34_seated24 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 24 } is_variable_equal = { which = h34_nom37_2 value = 24 } is_variable_equal = { which = h34_nom37_3 value = 24 } } } is_variable_equal = { which = h34_gr24 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 24 } } } NOT = { AND = { check_variable = { which = h34_ballot37_24 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_24 } } } } AND = { is_variable_equal = { which = h34_seat value = 25 } AND = { h34_seated25 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 25 } is_variable_equal = { which = h34_nom37_2 value = 25 } is_variable_equal = { which = h34_nom37_3 value = 25 } } } is_variable_equal = { which = h34_gr25 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 25 } } } NOT = { AND = { check_variable = { which = h34_ballot37_25 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_25 } } } } AND = { is_variable_equal = { which = h34_seat value = 26 } AND = { h34_seated26 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 26 } is_variable_equal = { which = h34_nom37_2 value = 26 } is_variable_equal = { which = h34_nom37_3 value = 26 } } } is_variable_equal = { which = h34_gr26 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 26 } } } NOT = { AND = { check_variable = { which = h34_ballot37_26 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_26 } } } } AND = { is_variable_equal = { which = h34_seat value = 27 } AND = { h34_seated27 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 27 } is_variable_equal = { which = h34_nom37_2 value = 27 } is_variable_equal = { which = h34_nom37_3 value = 27 } } } is_variable_equal = { which = h34_gr27 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 27 } } } NOT = { AND = { check_variable = { which = h34_ballot37_27 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_27 } } } } AND = { is_variable_equal = { which = h34_seat value = 28 } AND = { h34_seated28 = yes NOT = { OR = { is_variable_equal = { which = h34_nom37_1 value = 28 } is_variable_equal = { which = h34_nom37_2 value = 28 } is_variable_equal = { which = h34_nom37_3 value = 28 } } } is_variable_equal = { which = h34_gr28 value = 0 } always = yes NOT = { is_variable_equal = { which = h34_denied37 value = 28 } } } NOT = { AND = { check_variable = { which = h34_ballot37_28 which = h34_pick37 } check_variable = { which = h34_pick37 which = h34_ballot37_28 } } } } }
+}
+
+h34_seal37 = {
+    h34_ballot37 = yes
+    h34_onroll37 = yes
+    check_variable = { which = h34_leader37 value = 1 }
+    OR = { is_variable_equal = { which = h34_fee37 value = 0 } AND = { is_variable_equal = { which = h34_fee37 value = 10 } dip_power = 10 } AND = { is_variable_equal = { which = h34_fee37 value = 20 } dip_power = 20 } AND = { is_variable_equal = { which = h34_fee37 value = 30 } dip_power = 30 } }
+}
+
+h34_call37 = {
+    OR = { h34_ballot37 = yes AND = { check_variable = { which = h34_pending37 value = 1 } is_variable_equal = { which = h34_case value = 8 } } }
+}
+
+h34_carries = {
+    AND = { check_variable = { which = h34_aye which = h34_need } check_variable = { which = h34_seals which = h34_quorum } }
+}
+
+h34_funds = {
+    OR = { is_variable_equal = { which = h34_cash value = 0 } AND = { is_variable_equal = { which = h34_cash value = 50 } treasury = 50 } AND = { is_variable_equal = { which = h34_cash value = 100 } treasury = 100 } AND = { is_variable_equal = { which = h34_cash value = 150 } treasury = 150 } AND = { is_variable_equal = { which = h34_cash value = 200 } treasury = 200 } AND = { is_variable_equal = { which = h34_cash value = 250 } treasury = 250 } AND = { is_variable_equal = { which = h34_cash value = 300 } treasury = 300 } AND = { is_variable_equal = { which = h34_cash value = 350 } treasury = 350 } AND = { is_variable_equal = { which = h34_cash value = 400 } treasury = 400 } AND = { is_variable_equal = { which = h34_cash value = 450 } treasury = 450 } AND = { is_variable_equal = { which = h34_cash value = 500 } treasury = 500 } AND = { is_variable_equal = { which = h34_cash value = 550 } treasury = 550 } AND = { is_variable_equal = { which = h34_cash value = 600 } treasury = 600 } AND = { is_variable_equal = { which = h34_cash value = 650 } treasury = 650 } AND = { is_variable_equal = { which = h34_cash value = 700 } treasury = 700 } AND = { is_variable_equal = { which = h34_cash value = 750 } treasury = 750 } AND = { is_variable_equal = { which = h34_cash value = 800 } treasury = 800 } AND = { is_variable_equal = { which = h34_cash value = 850 } treasury = 850 } AND = { is_variable_equal = { which = h34_cash value = 900 } treasury = 900 } AND = { is_variable_equal = { which = h34_cash value = 950 } treasury = 950 } AND = { is_variable_equal = { which = h34_cash value = 1000 } treasury = 1000 } AND = { is_variable_equal = { which = h34_cash value = 1050 } treasury = 1050 } AND = { is_variable_equal = { which = h34_cash value = 1100 } treasury = 1100 } AND = { is_variable_equal = { which = h34_cash value = 1150 } treasury = 1150 } AND = { is_variable_equal = { which = h34_cash value = 1200 } treasury = 1200 } AND = { is_variable_equal = { which = h34_cash value = 1250 } treasury = 1250 } AND = { is_variable_equal = { which = h34_cash value = 1300 } treasury = 1300 } AND = { is_variable_equal = { which = h34_cash value = 1350 } treasury = 1350 } AND = { is_variable_equal = { which = h34_cash value = 1400 } treasury = 1400 } AND = { is_variable_equal = { which = h34_cash value = 1450 } treasury = 1450 } AND = { is_variable_equal = { which = h34_cash value = 1500 } treasury = 1500 } AND = { is_variable_equal = { which = h34_cash value = 1550 } treasury = 1550 } AND = { is_variable_equal = { which = h34_cash value = 1600 } treasury = 1600 } AND = { is_variable_equal = { which = h34_cash value = 1650 } treasury = 1650 } AND = { is_variable_equal = { which = h34_cash value = 1700 } treasury = 1700 } AND = { is_variable_equal = { which = h34_cash value = 1750 } treasury = 1750 } AND = { is_variable_equal = { which = h34_cash value = 1800 } treasury = 1800 } AND = { is_variable_equal = { which = h34_cash value = 1850 } treasury = 1850 } AND = { is_variable_equal = { which = h34_cash value = 1900 } treasury = 1900 } AND = { is_variable_equal = { which = h34_cash value = 1950 } treasury = 1950 } AND = { is_variable_equal = { which = h34_cash value = 2000 } treasury = 2000 } AND = { is_variable_equal = { which = h34_cash value = 2050 } treasury = 2050 } AND = { is_variable_equal = { which = h34_cash value = 2100 } treasury = 2100 } AND = { is_variable_equal = { which = h34_cash value = 2150 } treasury = 2150 } AND = { is_variable_equal = { which = h34_cash value = 2200 } treasury = 2200 } AND = { is_variable_equal = { which = h34_cash value = 2250 } treasury = 2250 } AND = { is_variable_equal = { which = h34_cash value = 2300 } treasury = 2300 } AND = { is_variable_equal = { which = h34_cash value = 2350 } treasury = 2350 } AND = { is_variable_equal = { which = h34_cash value = 2400 } treasury = 2400 } AND = { is_variable_equal = { which = h34_cash value = 2450 } treasury = 2450 } AND = { is_variable_equal = { which = h34_cash value = 2500 } treasury = 2500 } AND = { is_variable_equal = { which = h34_cash value = 2550 } treasury = 2550 } AND = { is_variable_equal = { which = h34_cash value = 2600 } treasury = 2600 } AND = { is_variable_equal = { which = h34_cash value = 2650 } treasury = 2650 } AND = { is_variable_equal = { which = h34_cash value = 2700 } treasury = 2700 } AND = { is_variable_equal = { which = h34_cash value = 2750 } treasury = 2750 } AND = { is_variable_equal = { which = h34_cash value = 2800 } treasury = 2800 } AND = { is_variable_equal = { which = h34_cash value = 2850 } treasury = 2850 } AND = { is_variable_equal = { which = h34_cash value = 2900 } treasury = 2900 } AND = { is_variable_equal = { which = h34_cash value = 2950 } treasury = 2950 } AND = { is_variable_equal = { which = h34_cash value = 3000 } treasury = 3000 } AND = { is_variable_equal = { which = h34_cash value = 3050 } treasury = 3050 } AND = { is_variable_equal = { which = h34_cash value = 3100 } treasury = 3100 } AND = { is_variable_equal = { which = h34_cash value = 3150 } treasury = 3150 } AND = { is_variable_equal = { which = h34_cash value = 3200 } treasury = 3200 } AND = { is_variable_equal = { which = h34_cash value = 3250 } treasury = 3250 } AND = { is_variable_equal = { which = h34_cash value = 3300 } treasury = 3300 } AND = { is_variable_equal = { which = h34_cash value = 3350 } treasury = 3350 } AND = { is_variable_equal = { which = h34_cash value = 3400 } treasury = 3400 } AND = { is_variable_equal = { which = h34_cash value = 3450 } treasury = 3450 } AND = { is_variable_equal = { which = h34_cash value = 3500 } treasury = 3500 } AND = { is_variable_equal = { which = h34_cash value = 3550 } treasury = 3550 } AND = { is_variable_equal = { which = h34_cash value = 3600 } treasury = 3600 } AND = { is_variable_equal = { which = h34_cash value = 3650 } treasury = 3650 } AND = { is_variable_equal = { which = h34_cash value = 3700 } treasury = 3700 } AND = { is_variable_equal = { which = h34_cash value = 3750 } treasury = 3750 } AND = { is_variable_equal = { which = h34_cash value = 3800 } treasury = 3800 } AND = { is_variable_equal = { which = h34_cash value = 3850 } treasury = 3850 } AND = { is_variable_equal = { which = h34_cash value = 3900 } treasury = 3900 } AND = { is_variable_equal = { which = h34_cash value = 3950 } treasury = 3950 } AND = { is_variable_equal = { which = h34_cash value = 4000 } treasury = 4000 } AND = { is_variable_equal = { which = h34_cash value = 4050 } treasury = 4050 } AND = { is_variable_equal = { which = h34_cash value = 4100 } treasury = 4100 } AND = { is_variable_equal = { which = h34_cash value = 4150 } treasury = 4150 } AND = { is_variable_equal = { which = h34_cash value = 4200 } treasury = 4200 } AND = { is_variable_equal = { which = h34_cash value = 4250 } treasury = 4250 } AND = { is_variable_equal = { which = h34_cash value = 4300 } treasury = 4300 } AND = { is_variable_equal = { which = h34_cash value = 4350 } treasury = 4350 } AND = { is_variable_equal = { which = h34_cash value = 4400 } treasury = 4400 } AND = { is_variable_equal = { which = h34_cash value = 4450 } treasury = 4450 } AND = { is_variable_equal = { which = h34_cash value = 4500 } treasury = 4500 } AND = { is_variable_equal = { which = h34_cash value = 4550 } treasury = 4550 } AND = { is_variable_equal = { which = h34_cash value = 4600 } treasury = 4600 } AND = { is_variable_equal = { which = h34_cash value = 4650 } treasury = 4650 } AND = { is_variable_equal = { which = h34_cash value = 4700 } treasury = 4700 } AND = { is_variable_equal = { which = h34_cash value = 4750 } treasury = 4750 } AND = { is_variable_equal = { which = h34_cash value = 4800 } treasury = 4800 } AND = { is_variable_equal = { which = h34_cash value = 4850 } treasury = 4850 } AND = { is_variable_equal = { which = h34_cash value = 4900 } treasury = 4900 } AND = { is_variable_equal = { which = h34_cash value = 4950 } treasury = 4950 } AND = { is_variable_equal = { which = h34_cash value = 5000 } treasury = 5000 } AND = { is_variable_equal = { which = h34_cash value = 5050 } treasury = 5050 } AND = { is_variable_equal = { which = h34_cash value = 5100 } treasury = 5100 } AND = { is_variable_equal = { which = h34_cash value = 5150 } treasury = 5150 } AND = { is_variable_equal = { which = h34_cash value = 5200 } treasury = 5200 } AND = { is_variable_equal = { which = h34_cash value = 5250 } treasury = 5250 } AND = { is_variable_equal = { which = h34_cash value = 5300 } treasury = 5300 } AND = { is_variable_equal = { which = h34_cash value = 5350 } treasury = 5350 } AND = { is_variable_equal = { which = h34_cash value = 5400 } treasury = 5400 } AND = { is_variable_equal = { which = h34_cash value = 5450 } treasury = 5450 } AND = { is_variable_equal = { which = h34_cash value = 5500 } treasury = 5500 } AND = { is_variable_equal = { which = h34_cash value = 5550 } treasury = 5550 } AND = { is_variable_equal = { which = h34_cash value = 5600 } treasury = 5600 } AND = { is_variable_equal = { which = h34_cash value = 5650 } treasury = 5650 } AND = { is_variable_equal = { which = h34_cash value = 5700 } treasury = 5700 } AND = { is_variable_equal = { which = h34_cash value = 5750 } treasury = 5750 } AND = { is_variable_equal = { which = h34_cash value = 5800 } treasury = 5800 } AND = { is_variable_equal = { which = h34_cash value = 5850 } treasury = 5850 } AND = { is_variable_equal = { which = h34_cash value = 5900 } treasury = 5900 } AND = { is_variable_equal = { which = h34_cash value = 5950 } treasury = 5950 } AND = { is_variable_equal = { which = h34_cash value = 6000 } treasury = 6000 } AND = { is_variable_equal = { which = h34_cash value = 6050 } treasury = 6050 } AND = { is_variable_equal = { which = h34_cash value = 6100 } treasury = 6100 } AND = { is_variable_equal = { which = h34_cash value = 6150 } treasury = 6150 } AND = { is_variable_equal = { which = h34_cash value = 6200 } treasury = 6200 } AND = { is_variable_equal = { which = h34_cash value = 6250 } treasury = 6250 } AND = { is_variable_equal = { which = h34_cash value = 6300 } treasury = 6300 } AND = { is_variable_equal = { which = h34_cash value = 6350 } treasury = 6350 } AND = { is_variable_equal = { which = h34_cash value = 6400 } treasury = 6400 } AND = { is_variable_equal = { which = h34_cash value = 6450 } treasury = 6450 } AND = { is_variable_equal = { which = h34_cash value = 6500 } treasury = 6500 } AND = { is_variable_equal = { which = h34_cash value = 6550 } treasury = 6550 } AND = { is_variable_equal = { which = h34_cash value = 6600 } treasury = 6600 } AND = { is_variable_equal = { which = h34_cash value = 6650 } treasury = 6650 } AND = { is_variable_equal = { which = h34_cash value = 6700 } treasury = 6700 } AND = { is_variable_equal = { which = h34_cash value = 6750 } treasury = 6750 } AND = { is_variable_equal = { which = h34_cash value = 6800 } treasury = 6800 } AND = { is_variable_equal = { which = h34_cash value = 6850 } treasury = 6850 } AND = { is_variable_equal = { which = h34_cash value = 6900 } treasury = 6900 } AND = { is_variable_equal = { which = h34_cash value = 6950 } treasury = 6950 } AND = { is_variable_equal = { which = h34_cash value = 7000 } treasury = 7000 } AND = { is_variable_equal = { which = h34_cash value = 7050 } treasury = 7050 } AND = { is_variable_equal = { which = h34_cash value = 7100 } treasury = 7100 } AND = { is_variable_equal = { which = h34_cash value = 7150 } treasury = 7150 } AND = { is_variable_equal = { which = h34_cash value = 7200 } treasury = 7200 } AND = { is_variable_equal = { which = h34_cash value = 7250 } treasury = 7250 } AND = { is_variable_equal = { which = h34_cash value = 7300 } treasury = 7300 } AND = { is_variable_equal = { which = h34_cash value = 7350 } treasury = 7350 } AND = { is_variable_equal = { which = h34_cash value = 7400 } treasury = 7400 } AND = { is_variable_equal = { which = h34_cash value = 7450 } treasury = 7450 } AND = { is_variable_equal = { which = h34_cash value = 7500 } treasury = 7500 } AND = { is_variable_equal = { which = h34_cash value = 7550 } treasury = 7550 } AND = { is_variable_equal = { which = h34_cash value = 7600 } treasury = 7600 } AND = { is_variable_equal = { which = h34_cash value = 7650 } treasury = 7650 } AND = { is_variable_equal = { which = h34_cash value = 7700 } treasury = 7700 } AND = { is_variable_equal = { which = h34_cash value = 7750 } treasury = 7750 } AND = { is_variable_equal = { which = h34_cash value = 7800 } treasury = 7800 } AND = { is_variable_equal = { which = h34_cash value = 7850 } treasury = 7850 } AND = { is_variable_equal = { which = h34_cash value = 7900 } treasury = 7900 } AND = { is_variable_equal = { which = h34_cash value = 7950 } treasury = 7950 } AND = { is_variable_equal = { which = h34_cash value = 8000 } treasury = 8000 } AND = { is_variable_equal = { which = h34_cash value = 8050 } treasury = 8050 } AND = { is_variable_equal = { which = h34_cash value = 8100 } treasury = 8100 } AND = { is_variable_equal = { which = h34_cash value = 8150 } treasury = 8150 } AND = { is_variable_equal = { which = h34_cash value = 8200 } treasury = 8200 } AND = { is_variable_equal = { which = h34_cash value = 8250 } treasury = 8250 } AND = { is_variable_equal = { which = h34_cash value = 8300 } treasury = 8300 } AND = { is_variable_equal = { which = h34_cash value = 8350 } treasury = 8350 } }
+    OR = { is_variable_equal = { which = h34_mil value = 0 } AND = { is_variable_equal = { which = h34_mil value = 10 } mil_power = 10 } AND = { is_variable_equal = { which = h34_mil value = 20 } mil_power = 20 } AND = { is_variable_equal = { which = h34_mil value = 30 } mil_power = 30 } AND = { is_variable_equal = { which = h34_mil value = 40 } mil_power = 40 } AND = { is_variable_equal = { which = h34_mil value = 50 } mil_power = 50 } AND = { is_variable_equal = { which = h34_mil value = 60 } mil_power = 60 } AND = { is_variable_equal = { which = h34_mil value = 70 } mil_power = 70 } AND = { is_variable_equal = { which = h34_mil value = 80 } mil_power = 80 } AND = { is_variable_equal = { which = h34_mil value = 90 } mil_power = 90 } AND = { is_variable_equal = { which = h34_mil value = 100 } mil_power = 100 } AND = { is_variable_equal = { which = h34_mil value = 110 } mil_power = 110 } AND = { is_variable_equal = { which = h34_mil value = 120 } mil_power = 120 } AND = { is_variable_equal = { which = h34_mil value = 130 } mil_power = 130 } AND = { is_variable_equal = { which = h34_mil value = 140 } mil_power = 140 } AND = { is_variable_equal = { which = h34_mil value = 150 } mil_power = 150 } AND = { is_variable_equal = { which = h34_mil value = 160 } mil_power = 160 } AND = { is_variable_equal = { which = h34_mil value = 170 } mil_power = 170 } AND = { is_variable_equal = { which = h34_mil value = 180 } mil_power = 180 } AND = { is_variable_equal = { which = h34_mil value = 190 } mil_power = 190 } AND = { is_variable_equal = { which = h34_mil value = 200 } mil_power = 200 } AND = { is_variable_equal = { which = h34_mil value = 210 } mil_power = 210 } AND = { is_variable_equal = { which = h34_mil value = 220 } mil_power = 220 } AND = { is_variable_equal = { which = h34_mil value = 230 } mil_power = 230 } AND = { is_variable_equal = { which = h34_mil value = 240 } mil_power = 240 } }
+    OR = { is_variable_equal = { which = h34_adm value = 0 } AND = { is_variable_equal = { which = h34_adm value = 10 } adm_power = 10 } AND = { is_variable_equal = { which = h34_adm value = 20 } adm_power = 20 } AND = { is_variable_equal = { which = h34_adm value = 30 } adm_power = 30 } AND = { is_variable_equal = { which = h34_adm value = 40 } adm_power = 40 } AND = { is_variable_equal = { which = h34_adm value = 50 } adm_power = 50 } AND = { is_variable_equal = { which = h34_adm value = 60 } adm_power = 60 } AND = { is_variable_equal = { which = h34_adm value = 70 } adm_power = 70 } AND = { is_variable_equal = { which = h34_adm value = 80 } adm_power = 80 } AND = { is_variable_equal = { which = h34_adm value = 90 } adm_power = 90 } AND = { is_variable_equal = { which = h34_adm value = 100 } adm_power = 100 } AND = { is_variable_equal = { which = h34_adm value = 110 } adm_power = 110 } AND = { is_variable_equal = { which = h34_adm value = 120 } adm_power = 120 } AND = { is_variable_equal = { which = h34_adm value = 130 } adm_power = 130 } AND = { is_variable_equal = { which = h34_adm value = 140 } adm_power = 140 } AND = { is_variable_equal = { which = h34_adm value = 150 } adm_power = 150 } AND = { is_variable_equal = { which = h34_adm value = 160 } adm_power = 160 } AND = { is_variable_equal = { which = h34_adm value = 170 } adm_power = 170 } AND = { is_variable_equal = { which = h34_adm value = 180 } adm_power = 180 } AND = { is_variable_equal = { which = h34_adm value = 190 } adm_power = 190 } AND = { is_variable_equal = { which = h34_adm value = 200 } adm_power = 200 } AND = { is_variable_equal = { which = h34_adm value = 210 } adm_power = 210 } AND = { is_variable_equal = { which = h34_adm value = 220 } adm_power = 220 } AND = { is_variable_equal = { which = h34_adm value = 230 } adm_power = 230 } AND = { is_variable_equal = { which = h34_adm value = 240 } adm_power = 240 } AND = { is_variable_equal = { which = h34_adm value = 250 } adm_power = 250 } AND = { is_variable_equal = { which = h34_adm value = 260 } adm_power = 260 } AND = { is_variable_equal = { which = h34_adm value = 270 } adm_power = 270 } AND = { is_variable_equal = { which = h34_adm value = 280 } adm_power = 280 } AND = { is_variable_equal = { which = h34_adm value = 290 } adm_power = 290 } AND = { is_variable_equal = { which = h34_adm value = 300 } adm_power = 300 } AND = { is_variable_equal = { which = h34_adm value = 310 } adm_power = 310 } AND = { is_variable_equal = { which = h34_adm value = 320 } adm_power = 320 } AND = { is_variable_equal = { which = h34_adm value = 330 } adm_power = 330 } AND = { is_variable_equal = { which = h34_adm value = 340 } adm_power = 340 } AND = { is_variable_equal = { which = h34_adm value = 350 } adm_power = 350 } AND = { is_variable_equal = { which = h34_adm value = 360 } adm_power = 360 } AND = { is_variable_equal = { which = h34_adm value = 370 } adm_power = 370 } AND = { is_variable_equal = { which = h34_adm value = 380 } adm_power = 380 } AND = { is_variable_equal = { which = h34_adm value = 390 } adm_power = 390 } AND = { is_variable_equal = { which = h34_adm value = 400 } adm_power = 400 } AND = { is_variable_equal = { which = h34_adm value = 410 } adm_power = 410 } AND = { is_variable_equal = { which = h34_adm value = 420 } adm_power = 420 } AND = { is_variable_equal = { which = h34_adm value = 430 } adm_power = 430 } AND = { is_variable_equal = { which = h34_adm value = 440 } adm_power = 440 } AND = { is_variable_equal = { which = h34_adm value = 450 } adm_power = 450 } AND = { is_variable_equal = { which = h34_adm value = 460 } adm_power = 460 } AND = { is_variable_equal = { which = h34_adm value = 470 } adm_power = 470 } AND = { is_variable_equal = { which = h34_adm value = 480 } adm_power = 480 } AND = { is_variable_equal = { which = h34_adm value = 490 } adm_power = 490 } AND = { is_variable_equal = { which = h34_adm value = 500 } adm_power = 500 } AND = { is_variable_equal = { which = h34_adm value = 510 } adm_power = 510 } AND = { is_variable_equal = { which = h34_adm value = 520 } adm_power = 520 } }
+    OR = { is_variable_equal = { which = h34_dip value = 0 } AND = { is_variable_equal = { which = h34_dip value = 10 } dip_power = 10 } AND = { is_variable_equal = { which = h34_dip value = 20 } dip_power = 20 } AND = { is_variable_equal = { which = h34_dip value = 30 } dip_power = 30 } AND = { is_variable_equal = { which = h34_dip value = 40 } dip_power = 40 } AND = { is_variable_equal = { which = h34_dip value = 50 } dip_power = 50 } AND = { is_variable_equal = { which = h34_dip value = 60 } dip_power = 60 } AND = { is_variable_equal = { which = h34_dip value = 70 } dip_power = 70 } AND = { is_variable_equal = { which = h34_dip value = 80 } dip_power = 80 } AND = { is_variable_equal = { which = h34_dip value = 90 } dip_power = 90 } AND = { is_variable_equal = { which = h34_dip value = 100 } dip_power = 100 } AND = { is_variable_equal = { which = h34_dip value = 110 } dip_power = 110 } AND = { is_variable_equal = { which = h34_dip value = 120 } dip_power = 120 } AND = { is_variable_equal = { which = h34_dip value = 130 } dip_power = 130 } AND = { is_variable_equal = { which = h34_dip value = 140 } dip_power = 140 } AND = { is_variable_equal = { which = h34_dip value = 150 } dip_power = 150 } AND = { is_variable_equal = { which = h34_dip value = 160 } dip_power = 160 } AND = { is_variable_equal = { which = h34_dip value = 170 } dip_power = 170 } AND = { is_variable_equal = { which = h34_dip value = 180 } dip_power = 180 } AND = { is_variable_equal = { which = h34_dip value = 190 } dip_power = 190 } AND = { is_variable_equal = { which = h34_dip value = 200 } dip_power = 200 } AND = { is_variable_equal = { which = h34_dip value = 210 } dip_power = 210 } AND = { is_variable_equal = { which = h34_dip value = 220 } dip_power = 220 } AND = { is_variable_equal = { which = h34_dip value = 230 } dip_power = 230 } AND = { is_variable_equal = { which = h34_dip value = 240 } dip_power = 240 } AND = { is_variable_equal = { which = h34_dip value = 250 } dip_power = 250 } AND = { is_variable_equal = { which = h34_dip value = 260 } dip_power = 260 } AND = { is_variable_equal = { which = h34_dip value = 270 } dip_power = 270 } AND = { is_variable_equal = { which = h34_dip value = 280 } dip_power = 280 } AND = { is_variable_equal = { which = h34_dip value = 290 } dip_power = 290 } AND = { is_variable_equal = { which = h34_dip value = 300 } dip_power = 300 } AND = { is_variable_equal = { which = h34_dip value = 310 } dip_power = 310 } AND = { is_variable_equal = { which = h34_dip value = 320 } dip_power = 320 } AND = { is_variable_equal = { which = h34_dip value = 330 } dip_power = 330 } AND = { is_variable_equal = { which = h34_dip value = 340 } dip_power = 340 } AND = { is_variable_equal = { which = h34_dip value = 350 } dip_power = 350 } AND = { is_variable_equal = { which = h34_dip value = 360 } dip_power = 360 } AND = { is_variable_equal = { which = h34_dip value = 370 } dip_power = 370 } AND = { is_variable_equal = { which = h34_dip value = 380 } dip_power = 380 } AND = { is_variable_equal = { which = h34_dip value = 390 } dip_power = 390 } AND = { is_variable_equal = { which = h34_dip value = 400 } dip_power = 400 } AND = { is_variable_equal = { which = h34_dip value = 410 } dip_power = 410 } AND = { is_variable_equal = { which = h34_dip value = 420 } dip_power = 420 } AND = { is_variable_equal = { which = h34_dip value = 430 } dip_power = 430 } AND = { is_variable_equal = { which = h34_dip value = 440 } dip_power = 440 } AND = { is_variable_equal = { which = h34_dip value = 450 } dip_power = 450 } AND = { is_variable_equal = { which = h34_dip value = 460 } dip_power = 460 } AND = { is_variable_equal = { which = h34_dip value = 470 } dip_power = 470 } AND = { is_variable_equal = { which = h34_dip value = 480 } dip_power = 480 } AND = { is_variable_equal = { which = h34_dip value = 490 } dip_power = 490 } AND = { is_variable_equal = { which = h34_dip value = 500 } dip_power = 500 } AND = { is_variable_equal = { which = h34_dip value = 510 } dip_power = 510 } AND = { is_variable_equal = { which = h34_dip value = 520 } dip_power = 520 } AND = { is_variable_equal = { which = h34_dip value = 530 } dip_power = 530 } }
+    OR = { is_variable_equal = { which = h34_honour value = 0 } AND = { is_variable_equal = { which = h34_honour value = 5 } prestige = 5 } AND = { is_variable_equal = { which = h34_honour value = 10 } prestige = 10 } AND = { is_variable_equal = { which = h34_honour value = 15 } prestige = 15 } AND = { is_variable_equal = { which = h34_honour value = 20 } prestige = 20 } }
+    OR = { is_variable_equal = { which = h34_men value = 0 } AND = { is_variable_equal = { which = h34_men value = 1 } manpower = 1 } AND = { is_variable_equal = { which = h34_men value = 2 } manpower = 2 } AND = { is_variable_equal = { which = h34_men value = 3 } manpower = 3 } AND = { is_variable_equal = { which = h34_men value = 4 } manpower = 4 } AND = { is_variable_equal = { which = h34_men value = 5 } manpower = 5 } AND = { is_variable_equal = { which = h34_men value = 6 } manpower = 6 } AND = { is_variable_equal = { which = h34_men value = 7 } manpower = 7 } AND = { is_variable_equal = { which = h34_men value = 8 } manpower = 8 } AND = { is_variable_equal = { which = h34_men value = 9 } manpower = 9 } AND = { is_variable_equal = { which = h34_men value = 10 } manpower = 10 } AND = { is_variable_equal = { which = h34_men value = 11 } manpower = 11 } AND = { is_variable_equal = { which = h34_men value = 12 } manpower = 12 } AND = { is_variable_equal = { which = h34_men value = 13 } manpower = 13 } AND = { is_variable_equal = { which = h34_men value = 14 } manpower = 14 } AND = { is_variable_equal = { which = h34_men value = 15 } manpower = 15 } AND = { is_variable_equal = { which = h34_men value = 16 } manpower = 16 } AND = { is_variable_equal = { which = h34_men value = 17 } manpower = 17 } AND = { is_variable_equal = { which = h34_men value = 18 } manpower = 18 } AND = { is_variable_equal = { which = h34_men value = 19 } manpower = 19 } AND = { is_variable_equal = { which = h34_men value = 20 } manpower = 20 } AND = { is_variable_equal = { which = h34_men value = 21 } manpower = 21 } }
+}
+
+h34_valid = {
+    OR = { AND = { is_variable_equal = { which = h34_case value = 1 } h34_eligible1 = yes OR = { is_variable_equal = { which = h34_form value = 1 } is_variable_equal = { which = h34_form value = 2 } is_variable_equal = { which = h34_form value = 3 } } } AND = { is_variable_equal = { which = h34_case value = 2 } h34_eligible2 = yes OR = { is_variable_equal = { which = h34_form value = 4 } is_variable_equal = { which = h34_form value = 5 } is_variable_equal = { which = h34_form value = 6 } } } AND = { is_variable_equal = { which = h34_case value = 3 } h34_eligible3 = yes OR = { is_variable_equal = { which = h34_form value = 7 } is_variable_equal = { which = h34_form value = 8 } is_variable_equal = { which = h34_form value = 9 } } } AND = { is_variable_equal = { which = h34_case value = 4 } h34_eligible4 = yes OR = { is_variable_equal = { which = h34_form value = 10 } is_variable_equal = { which = h34_form value = 11 } is_variable_equal = { which = h34_form value = 12 } } } AND = { is_variable_equal = { which = h34_case value = 5 } h34_eligible5 = yes OR = { is_variable_equal = { which = h34_form value = 13 } is_variable_equal = { which = h34_form value = 14 } is_variable_equal = { which = h34_form value = 15 } } } AND = { is_variable_equal = { which = h34_case value = 6 } h34_eligible6 = yes is_variable_equal = { which = h34_form value = 16 } } AND = { is_variable_equal = { which = h34_case value = 7 } h34_eligible7 = yes is_variable_equal = { which = h34_form value = 17 } } AND = { is_variable_equal = { which = h34_case value = 8 } h34_eligible8 = yes OR = { AND = { is_variable_equal = { which = h34_mandate37 value = 1 } OR = { is_variable_equal = { which = h34_form value = 18 } is_variable_equal = { which = h34_form value = 19 } is_variable_equal = { which = h34_form value = 20 } } } AND = { is_variable_equal = { which = h34_mandate37 value = 2 } OR = { is_variable_equal = { which = h34_form value = 21 } is_variable_equal = { which = h34_form value = 22 } is_variable_equal = { which = h34_form value = 23 } } } AND = { is_variable_equal = { which = h34_mandate37 value = 3 } OR = { is_variable_equal = { which = h34_form value = 24 } is_variable_equal = { which = h34_form value = 25 } is_variable_equal = { which = h34_form value = 26 } } } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_form value = 6 } } is_variable_equal = { which = h34_oath value = 1 } }
+}
+
+h34_capacity = {
+    NOT = { check_variable = { which = h34_pledges value = 3 } }
+    NOT = { check_variable = { which = h34_firsts value = 2 } }
+    NOT = { check_variable = { which = h34_limits value = 2 } }
+    NOT = { AND = { is_variable_equal = { which = h34_form value = 3 } check_variable = { which = h34_bond4 value = 1 } } }
+}
+
+h34_can_sign = {
+    h34_business = yes
+    NOT = { h34_due = yes }
+    is_variable_equal = { which = h34_report value = 0 }
+    h34_valid = yes
+    h34_funds = yes
+    h34_capacity = yes
+    OR = { NOT = { is_variable_equal = { which = h34_form value = 20 } } h34_asra37 = yes }
+}
+
+h34_alert = {
+    h34_business = yes
+    OR = { check_variable = { which = h34_case value = 1 } h34_due = yes h34_crownalert = yes h34_call37 = yes }
+    NOT = { h34_window = yes }
+    is_variable_equal = { which = h34_read value = 0 }
+    NOT = { h12_notice = yes }
+}
+
+h34_protected = {
+    OR = { is_variable_equal = { which = h34_iron value = 7 } AND = { is_variable_equal = { which = h34_iron value = 9 } is_at_war = no } }
+    OR = { is_variable_equal = { which = h34_sun value = 0 } check_variable = { which = h34_span value = 1 } }
+}
+
+h34_accept1 = {
+    check_variable = { which = h34_rate1 value = 1 }
+    NOT = { check_variable = { which = h34_rate1 value = 4 } }
+    check_variable = { which = h34_mind1 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes1 = {
+    OR = { is_variable_equal = { which = h34_vote1 value = 1 } check_variable = { which = h34_deal1 value = 1 } }
+}
+
+h34_owe1 = {
+    AND = { h34_seated1 = yes check_variable = { which = h34_bond1 value = 1 } is_variable_equal = { which = h34_time1 value = 0 } }
+}
+
+h34_standard1 = {
+    h34_accept1 = yes
+    NOT = { OR = { AND = { is_variable_equal = { which = h34_rate1 value = 1 } 2963 = { local_autonomy = 96 } } AND = { is_variable_equal = { which = h34_rate1 value = 2 } 2963 = { local_autonomy = 91 } } AND = { is_variable_equal = { which = h34_rate1 value = 3 } 2963 = { local_autonomy = 81 } } } }
+}
+
+h34_special1 = {
+    h34_accept1 = yes
+    check_variable = { which = h34_ask1 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask1 value = 8 } is_variable_equal = { which = h34_ask1 value = 9 } is_variable_equal = { which = h34_ask1 value = 10 } is_variable_equal = { which = h34_ask1 value = 11 } is_variable_equal = { which = h34_ask1 value = 14 } is_variable_equal = { which = h34_ask1 value = 16 } } } AND = { is_variable_equal = { which = h34_bond1 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask1 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask1 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated2 = {
+    mission_completed = anbexp_rail_home
+    2931 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept2 = {
+    check_variable = { which = h34_rate2 value = 1 }
+    NOT = { check_variable = { which = h34_rate2 value = 4 } }
+    check_variable = { which = h34_mind2 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes2 = {
+    OR = { is_variable_equal = { which = h34_vote2 value = 1 } check_variable = { which = h34_deal2 value = 1 } }
+}
+
+h34_owe2 = {
+    AND = { h34_seated2 = yes check_variable = { which = h34_bond2 value = 1 } is_variable_equal = { which = h34_time2 value = 0 } }
+}
+
+h34_standard2 = {
+    h34_accept2 = yes
+    always = yes
+}
+
+h34_special2 = {
+    h34_accept2 = yes
+    check_variable = { which = h34_ask2 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask2 value = 8 } is_variable_equal = { which = h34_ask2 value = 9 } is_variable_equal = { which = h34_ask2 value = 10 } is_variable_equal = { which = h34_ask2 value = 11 } is_variable_equal = { which = h34_ask2 value = 14 } is_variable_equal = { which = h34_ask2 value = 16 } } } AND = { is_variable_equal = { which = h34_bond2 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask2 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask2 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated3 = {
+    always = yes
+    4119 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept3 = {
+    check_variable = { which = h34_rate3 value = 1 }
+    NOT = { check_variable = { which = h34_rate3 value = 4 } }
+    check_variable = { which = h34_mind3 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes3 = {
+    OR = { is_variable_equal = { which = h34_vote3 value = 1 } check_variable = { which = h34_deal3 value = 1 } }
+}
+
+h34_owe3 = {
+    AND = { h34_seated3 = yes check_variable = { which = h34_bond3 value = 1 } is_variable_equal = { which = h34_time3 value = 0 } }
+}
+
+h34_standard3 = {
+    h34_accept3 = yes
+    always = yes
+}
+
+h34_special3 = {
+    h34_accept3 = yes
+    check_variable = { which = h34_ask3 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask3 value = 8 } is_variable_equal = { which = h34_ask3 value = 9 } is_variable_equal = { which = h34_ask3 value = 10 } is_variable_equal = { which = h34_ask3 value = 11 } is_variable_equal = { which = h34_ask3 value = 14 } is_variable_equal = { which = h34_ask3 value = 16 } } } AND = { is_variable_equal = { which = h34_bond3 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask3 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask3 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated4 = {
+    mission_completed = anbexp_ram_home
+    4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept4 = {
+    check_variable = { which = h34_rate4 value = 1 }
+    NOT = { check_variable = { which = h34_rate4 value = 4 } }
+    check_variable = { which = h34_mind4 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes4 = {
+    OR = { is_variable_equal = { which = h34_vote4 value = 1 } check_variable = { which = h34_deal4 value = 1 } }
+}
+
+h34_owe4 = {
+    AND = { h34_seated4 = yes check_variable = { which = h34_bond4 value = 1 } is_variable_equal = { which = h34_time4 value = 0 } }
+}
+
+h34_standard4 = {
+    h34_accept4 = yes
+    NOT = { 4147 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special4 = {
+    h34_accept4 = yes
+    check_variable = { which = h34_ask4 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask4 value = 8 } is_variable_equal = { which = h34_ask4 value = 9 } is_variable_equal = { which = h34_ask4 value = 10 } is_variable_equal = { which = h34_ask4 value = 11 } is_variable_equal = { which = h34_ask4 value = 14 } is_variable_equal = { which = h34_ask4 value = 16 } } } AND = { is_variable_equal = { which = h34_bond4 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask4 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask4 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated5 = {
+    mission_completed = I01_noble_hold
+    2868 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept5 = {
+    check_variable = { which = h34_rate5 value = 1 }
+    NOT = { check_variable = { which = h34_rate5 value = 4 } }
+    check_variable = { which = h34_mind5 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes5 = {
+    OR = { is_variable_equal = { which = h34_vote5 value = 1 } check_variable = { which = h34_deal5 value = 1 } }
+}
+
+h34_owe5 = {
+    AND = { h34_seated5 = yes check_variable = { which = h34_bond5 value = 1 } is_variable_equal = { which = h34_time5 value = 0 } }
+}
+
+h34_standard5 = {
+    h34_accept5 = yes
+    always = yes
+}
+
+h34_special5 = {
+    h34_accept5 = yes
+    check_variable = { which = h34_ask5 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask5 value = 8 } is_variable_equal = { which = h34_ask5 value = 9 } is_variable_equal = { which = h34_ask5 value = 10 } is_variable_equal = { which = h34_ask5 value = 11 } is_variable_equal = { which = h34_ask5 value = 14 } is_variable_equal = { which = h34_ask5 value = 16 } } } AND = { is_variable_equal = { which = h34_bond5 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask5 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask5 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated6 = {
+    mission_completed = anbexp_mith_home
+    4236 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept6 = {
+    check_variable = { which = h34_rate6 value = 1 }
+    NOT = { check_variable = { which = h34_rate6 value = 4 } }
+    check_variable = { which = h34_mind6 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes6 = {
+    OR = { is_variable_equal = { which = h34_vote6 value = 1 } check_variable = { which = h34_deal6 value = 1 } }
+}
+
+h34_owe6 = {
+    AND = { h34_seated6 = yes check_variable = { which = h34_bond6 value = 1 } is_variable_equal = { which = h34_time6 value = 0 } }
+}
+
+h34_standard6 = {
+    h34_accept6 = yes
+    always = yes
+}
+
+h34_special6 = {
+    h34_accept6 = yes
+    check_variable = { which = h34_ask6 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask6 value = 8 } is_variable_equal = { which = h34_ask6 value = 9 } is_variable_equal = { which = h34_ask6 value = 10 } is_variable_equal = { which = h34_ask6 value = 11 } is_variable_equal = { which = h34_ask6 value = 14 } is_variable_equal = { which = h34_ask6 value = 16 } } } AND = { is_variable_equal = { which = h34_bond6 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask6 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask6 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated7 = {
+    mission_completed = I01_reach_for_the_stars
+    4020 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept7 = {
+    check_variable = { which = h34_rate7 value = 1 }
+    NOT = { check_variable = { which = h34_rate7 value = 4 } }
+    check_variable = { which = h34_mind7 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes7 = {
+    OR = { is_variable_equal = { which = h34_vote7 value = 1 } check_variable = { which = h34_deal7 value = 1 } }
+}
+
+h34_owe7 = {
+    AND = { h34_seated7 = yes check_variable = { which = h34_bond7 value = 1 } is_variable_equal = { which = h34_time7 value = 0 } }
+}
+
+h34_standard7 = {
+    h34_accept7 = yes
+    always = yes
+}
+
+h34_special7 = {
+    h34_accept7 = yes
+    check_variable = { which = h34_ask7 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask7 value = 8 } is_variable_equal = { which = h34_ask7 value = 9 } is_variable_equal = { which = h34_ask7 value = 10 } is_variable_equal = { which = h34_ask7 value = 11 } is_variable_equal = { which = h34_ask7 value = 14 } is_variable_equal = { which = h34_ask7 value = 16 } } } AND = { is_variable_equal = { which = h34_bond7 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask7 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask7 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated8 = {
+    mission_completed = anbexp_koz_home
+    4056 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept8 = {
+    check_variable = { which = h34_rate8 value = 1 }
+    NOT = { check_variable = { which = h34_rate8 value = 4 } }
+    check_variable = { which = h34_mind8 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes8 = {
+    OR = { is_variable_equal = { which = h34_vote8 value = 1 } check_variable = { which = h34_deal8 value = 1 } }
+}
+
+h34_owe8 = {
+    AND = { h34_seated8 = yes check_variable = { which = h34_bond8 value = 1 } is_variable_equal = { which = h34_time8 value = 0 } }
+}
+
+h34_standard8 = {
+    h34_accept8 = yes
+    NOT = { 4056 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special8 = {
+    h34_accept8 = yes
+    check_variable = { which = h34_ask8 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask8 value = 8 } is_variable_equal = { which = h34_ask8 value = 9 } is_variable_equal = { which = h34_ask8 value = 10 } is_variable_equal = { which = h34_ask8 value = 11 } is_variable_equal = { which = h34_ask8 value = 14 } is_variable_equal = { which = h34_ask8 value = 16 } } } AND = { is_variable_equal = { which = h34_bond8 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask8 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask8 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated9 = {
+    mission_completed = anbexp_frost_home
+    4208 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept9 = {
+    check_variable = { which = h34_rate9 value = 1 }
+    NOT = { check_variable = { which = h34_rate9 value = 4 } }
+    check_variable = { which = h34_mind9 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes9 = {
+    OR = { is_variable_equal = { which = h34_vote9 value = 1 } check_variable = { which = h34_deal9 value = 1 } }
+}
+
+h34_owe9 = {
+    AND = { h34_seated9 = yes check_variable = { which = h34_bond9 value = 1 } is_variable_equal = { which = h34_time9 value = 0 } }
+}
+
+h34_standard9 = {
+    h34_accept9 = yes
+    NOT = { OR = { AND = { is_variable_equal = { which = h34_rate9 value = 1 } 4208 = { local_autonomy = 96 } } AND = { is_variable_equal = { which = h34_rate9 value = 2 } 4208 = { local_autonomy = 91 } } AND = { is_variable_equal = { which = h34_rate9 value = 3 } 4208 = { local_autonomy = 81 } } } }
+}
+
+h34_special9 = {
+    h34_accept9 = yes
+    check_variable = { which = h34_ask9 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask9 value = 8 } is_variable_equal = { which = h34_ask9 value = 9 } is_variable_equal = { which = h34_ask9 value = 10 } is_variable_equal = { which = h34_ask9 value = 11 } is_variable_equal = { which = h34_ask9 value = 14 } is_variable_equal = { which = h34_ask9 value = 16 } } } AND = { is_variable_equal = { which = h34_bond9 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask9 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask9 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated10 = {
+    mission_completed = h20_home
+    4039 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept10 = {
+    check_variable = { which = h34_rate10 value = 1 }
+    NOT = { check_variable = { which = h34_rate10 value = 4 } }
+    check_variable = { which = h34_mind10 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes10 = {
+    OR = { is_variable_equal = { which = h34_vote10 value = 1 } check_variable = { which = h34_deal10 value = 1 } }
+}
+
+h34_owe10 = {
+    AND = { h34_seated10 = yes check_variable = { which = h34_bond10 value = 1 } is_variable_equal = { which = h34_time10 value = 0 } }
+}
+
+h34_standard10 = {
+    h34_accept10 = yes
+    always = yes
+}
+
+h34_special10 = {
+    h34_accept10 = yes
+    check_variable = { which = h34_ask10 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask10 value = 8 } is_variable_equal = { which = h34_ask10 value = 9 } is_variable_equal = { which = h34_ask10 value = 10 } is_variable_equal = { which = h34_ask10 value = 11 } is_variable_equal = { which = h34_ask10 value = 14 } is_variable_equal = { which = h34_ask10 value = 16 } } } AND = { is_variable_equal = { which = h34_bond10 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask10 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask10 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated11 = {
+    mission_completed = h21_home
+    2973 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept11 = {
+    check_variable = { which = h34_rate11 value = 1 }
+    NOT = { check_variable = { which = h34_rate11 value = 4 } }
+    check_variable = { which = h34_mind11 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes11 = {
+    OR = { is_variable_equal = { which = h34_vote11 value = 1 } check_variable = { which = h34_deal11 value = 1 } }
+}
+
+h34_owe11 = {
+    AND = { h34_seated11 = yes check_variable = { which = h34_bond11 value = 1 } is_variable_equal = { which = h34_time11 value = 0 } }
+}
+
+h34_standard11 = {
+    h34_accept11 = yes
+    NOT = { 2973 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special11 = {
+    h34_accept11 = yes
+    check_variable = { which = h34_ask11 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask11 value = 8 } is_variable_equal = { which = h34_ask11 value = 9 } is_variable_equal = { which = h34_ask11 value = 10 } is_variable_equal = { which = h34_ask11 value = 11 } is_variable_equal = { which = h34_ask11 value = 14 } is_variable_equal = { which = h34_ask11 value = 16 } } } AND = { is_variable_equal = { which = h34_bond11 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask11 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask11 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated12 = {
+    mission_completed = h22_home
+    4093 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept12 = {
+    check_variable = { which = h34_rate12 value = 1 }
+    NOT = { check_variable = { which = h34_rate12 value = 4 } }
+    check_variable = { which = h34_mind12 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes12 = {
+    OR = { is_variable_equal = { which = h34_vote12 value = 1 } check_variable = { which = h34_deal12 value = 1 } }
+}
+
+h34_owe12 = {
+    AND = { h34_seated12 = yes check_variable = { which = h34_bond12 value = 1 } is_variable_equal = { which = h34_time12 value = 0 } }
+}
+
+h34_standard12 = {
+    h34_accept12 = yes
+    NOT = { OR = { AND = { is_variable_equal = { which = h34_rate12 value = 1 } 4093 = { local_autonomy = 96 } } AND = { is_variable_equal = { which = h34_rate12 value = 2 } 4093 = { local_autonomy = 91 } } AND = { is_variable_equal = { which = h34_rate12 value = 3 } 4093 = { local_autonomy = 81 } } } }
+}
+
+h34_special12 = {
+    h34_accept12 = yes
+    check_variable = { which = h34_ask12 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask12 value = 8 } is_variable_equal = { which = h34_ask12 value = 9 } is_variable_equal = { which = h34_ask12 value = 10 } is_variable_equal = { which = h34_ask12 value = 11 } is_variable_equal = { which = h34_ask12 value = 14 } is_variable_equal = { which = h34_ask12 value = 16 } } } AND = { is_variable_equal = { which = h34_bond12 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask12 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask12 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated13 = {
+    mission_completed = h26_home
+    4217 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept13 = {
+    check_variable = { which = h34_rate13 value = 1 }
+    NOT = { check_variable = { which = h34_rate13 value = 4 } }
+    check_variable = { which = h34_mind13 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes13 = {
+    OR = { is_variable_equal = { which = h34_vote13 value = 1 } check_variable = { which = h34_deal13 value = 1 } }
+}
+
+h34_owe13 = {
+    AND = { h34_seated13 = yes check_variable = { which = h34_bond13 value = 1 } is_variable_equal = { which = h34_time13 value = 0 } }
+}
+
+h34_standard13 = {
+    h34_accept13 = yes
+    always = yes
+}
+
+h34_special13 = {
+    h34_accept13 = yes
+    check_variable = { which = h34_ask13 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask13 value = 8 } is_variable_equal = { which = h34_ask13 value = 9 } is_variable_equal = { which = h34_ask13 value = 10 } is_variable_equal = { which = h34_ask13 value = 11 } is_variable_equal = { which = h34_ask13 value = 14 } is_variable_equal = { which = h34_ask13 value = 16 } } } AND = { is_variable_equal = { which = h34_bond13 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask13 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask13 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated14 = {
+    mission_completed = h28_home
+    4218 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept14 = {
+    check_variable = { which = h34_rate14 value = 1 }
+    NOT = { check_variable = { which = h34_rate14 value = 4 } }
+    check_variable = { which = h34_mind14 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes14 = {
+    OR = { is_variable_equal = { which = h34_vote14 value = 1 } check_variable = { which = h34_deal14 value = 1 } }
+}
+
+h34_owe14 = {
+    AND = { h34_seated14 = yes check_variable = { which = h34_bond14 value = 1 } is_variable_equal = { which = h34_time14 value = 0 } }
+}
+
+h34_standard14 = {
+    h34_accept14 = yes
+    NOT = { 4218 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special14 = {
+    h34_accept14 = yes
+    check_variable = { which = h34_ask14 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask14 value = 8 } is_variable_equal = { which = h34_ask14 value = 9 } is_variable_equal = { which = h34_ask14 value = 10 } is_variable_equal = { which = h34_ask14 value = 11 } is_variable_equal = { which = h34_ask14 value = 14 } is_variable_equal = { which = h34_ask14 value = 16 } } } AND = { is_variable_equal = { which = h34_bond14 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask14 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask14 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated15 = {
+    always = yes
+    4078 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept15 = {
+    check_variable = { which = h34_rate15 value = 1 }
+    NOT = { check_variable = { which = h34_rate15 value = 4 } }
+    check_variable = { which = h34_mind15 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes15 = {
+    OR = { is_variable_equal = { which = h34_vote15 value = 1 } check_variable = { which = h34_deal15 value = 1 } }
+}
+
+h34_owe15 = {
+    AND = { h34_seated15 = yes check_variable = { which = h34_bond15 value = 1 } is_variable_equal = { which = h34_time15 value = 0 } }
+}
+
+h34_standard15 = {
+    h34_accept15 = yes
+    always = yes
+}
+
+h34_special15 = {
+    h34_accept15 = yes
+    check_variable = { which = h34_ask15 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask15 value = 8 } is_variable_equal = { which = h34_ask15 value = 9 } is_variable_equal = { which = h34_ask15 value = 10 } is_variable_equal = { which = h34_ask15 value = 11 } is_variable_equal = { which = h34_ask15 value = 14 } is_variable_equal = { which = h34_ask15 value = 16 } } } AND = { is_variable_equal = { which = h34_bond15 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask15 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask15 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated16 = {
+    mission_completed = h29_home
+    4247 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept16 = {
+    check_variable = { which = h34_rate16 value = 1 }
+    NOT = { check_variable = { which = h34_rate16 value = 4 } }
+    check_variable = { which = h34_mind16 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes16 = {
+    OR = { is_variable_equal = { which = h34_vote16 value = 1 } check_variable = { which = h34_deal16 value = 1 } }
+}
+
+h34_owe16 = {
+    AND = { h34_seated16 = yes check_variable = { which = h34_bond16 value = 1 } is_variable_equal = { which = h34_time16 value = 0 } }
+}
+
+h34_standard16 = {
+    h34_accept16 = yes
+    always = yes
+}
+
+h34_special16 = {
+    h34_accept16 = yes
+    check_variable = { which = h34_ask16 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask16 value = 8 } is_variable_equal = { which = h34_ask16 value = 9 } is_variable_equal = { which = h34_ask16 value = 10 } is_variable_equal = { which = h34_ask16 value = 11 } is_variable_equal = { which = h34_ask16 value = 14 } is_variable_equal = { which = h34_ask16 value = 16 } } } AND = { is_variable_equal = { which = h34_bond16 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask16 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask16 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated17 = {
+    mission_completed = h30_home
+    4284 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept17 = {
+    check_variable = { which = h34_rate17 value = 1 }
+    NOT = { check_variable = { which = h34_rate17 value = 4 } }
+    check_variable = { which = h34_mind17 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes17 = {
+    OR = { is_variable_equal = { which = h34_vote17 value = 1 } check_variable = { which = h34_deal17 value = 1 } }
+}
+
+h34_owe17 = {
+    AND = { h34_seated17 = yes check_variable = { which = h34_bond17 value = 1 } is_variable_equal = { which = h34_time17 value = 0 } }
+}
+
+h34_standard17 = {
+    h34_accept17 = yes
+    always = yes
+}
+
+h34_special17 = {
+    h34_accept17 = yes
+    check_variable = { which = h34_ask17 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask17 value = 8 } is_variable_equal = { which = h34_ask17 value = 9 } is_variable_equal = { which = h34_ask17 value = 10 } is_variable_equal = { which = h34_ask17 value = 11 } is_variable_equal = { which = h34_ask17 value = 14 } is_variable_equal = { which = h34_ask17 value = 16 } } } AND = { is_variable_equal = { which = h34_bond17 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask17 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask17 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated18 = {
+    always = yes
+    4350 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept18 = {
+    check_variable = { which = h34_rate18 value = 1 }
+    NOT = { check_variable = { which = h34_rate18 value = 4 } }
+    check_variable = { which = h34_mind18 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes18 = {
+    OR = { is_variable_equal = { which = h34_vote18 value = 1 } check_variable = { which = h34_deal18 value = 1 } }
+}
+
+h34_owe18 = {
+    AND = { h34_seated18 = yes check_variable = { which = h34_bond18 value = 1 } is_variable_equal = { which = h34_time18 value = 0 } }
+}
+
+h34_standard18 = {
+    h34_accept18 = yes
+    NOT = { OR = { AND = { is_variable_equal = { which = h34_rate18 value = 1 } 4350 = { local_autonomy = 96 } } AND = { is_variable_equal = { which = h34_rate18 value = 2 } 4350 = { local_autonomy = 91 } } AND = { is_variable_equal = { which = h34_rate18 value = 3 } 4350 = { local_autonomy = 81 } } } }
+}
+
+h34_special18 = {
+    h34_accept18 = yes
+    check_variable = { which = h34_ask18 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask18 value = 8 } is_variable_equal = { which = h34_ask18 value = 9 } is_variable_equal = { which = h34_ask18 value = 10 } is_variable_equal = { which = h34_ask18 value = 11 } is_variable_equal = { which = h34_ask18 value = 14 } is_variable_equal = { which = h34_ask18 value = 16 } } } AND = { is_variable_equal = { which = h34_bond18 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask18 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask18 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated19 = {
+    always = yes
+    4311 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept19 = {
+    check_variable = { which = h34_rate19 value = 1 }
+    NOT = { check_variable = { which = h34_rate19 value = 4 } }
+    check_variable = { which = h34_mind19 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes19 = {
+    OR = { is_variable_equal = { which = h34_vote19 value = 1 } check_variable = { which = h34_deal19 value = 1 } }
+}
+
+h34_owe19 = {
+    AND = { h34_seated19 = yes check_variable = { which = h34_bond19 value = 1 } is_variable_equal = { which = h34_time19 value = 0 } }
+}
+
+h34_standard19 = {
+    h34_accept19 = yes
+    always = yes
+}
+
+h34_special19 = {
+    h34_accept19 = yes
+    check_variable = { which = h34_ask19 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask19 value = 8 } is_variable_equal = { which = h34_ask19 value = 9 } is_variable_equal = { which = h34_ask19 value = 10 } is_variable_equal = { which = h34_ask19 value = 11 } is_variable_equal = { which = h34_ask19 value = 14 } is_variable_equal = { which = h34_ask19 value = 16 } } } AND = { is_variable_equal = { which = h34_bond19 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask19 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask19 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated20 = {
+    mission_completed = h31_home
+    4265 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept20 = {
+    check_variable = { which = h34_rate20 value = 1 }
+    NOT = { check_variable = { which = h34_rate20 value = 4 } }
+    check_variable = { which = h34_mind20 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes20 = {
+    OR = { is_variable_equal = { which = h34_vote20 value = 1 } check_variable = { which = h34_deal20 value = 1 } }
+}
+
+h34_owe20 = {
+    AND = { h34_seated20 = yes check_variable = { which = h34_bond20 value = 1 } is_variable_equal = { which = h34_time20 value = 0 } }
+}
+
+h34_standard20 = {
+    h34_accept20 = yes
+    always = yes
+}
+
+h34_special20 = {
+    h34_accept20 = yes
+    check_variable = { which = h34_ask20 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask20 value = 8 } is_variable_equal = { which = h34_ask20 value = 9 } is_variable_equal = { which = h34_ask20 value = 10 } is_variable_equal = { which = h34_ask20 value = 11 } is_variable_equal = { which = h34_ask20 value = 14 } is_variable_equal = { which = h34_ask20 value = 16 } } } AND = { is_variable_equal = { which = h34_bond20 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask20 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask20 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated21 = {
+    mission_completed = h32_home
+    4266 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept21 = {
+    check_variable = { which = h34_rate21 value = 1 }
+    NOT = { check_variable = { which = h34_rate21 value = 4 } }
+    check_variable = { which = h34_mind21 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes21 = {
+    OR = { is_variable_equal = { which = h34_vote21 value = 1 } check_variable = { which = h34_deal21 value = 1 } }
+}
+
+h34_owe21 = {
+    AND = { h34_seated21 = yes check_variable = { which = h34_bond21 value = 1 } is_variable_equal = { which = h34_time21 value = 0 } }
+}
+
+h34_standard21 = {
+    h34_accept21 = yes
+    NOT = { 4266 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special21 = {
+    h34_accept21 = yes
+    check_variable = { which = h34_ask21 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask21 value = 8 } is_variable_equal = { which = h34_ask21 value = 9 } is_variable_equal = { which = h34_ask21 value = 10 } is_variable_equal = { which = h34_ask21 value = 11 } is_variable_equal = { which = h34_ask21 value = 14 } is_variable_equal = { which = h34_ask21 value = 16 } } } AND = { is_variable_equal = { which = h34_bond21 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask21 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask21 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated22 = {
+    always = yes
+    4323 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept22 = {
+    check_variable = { which = h34_rate22 value = 1 }
+    NOT = { check_variable = { which = h34_rate22 value = 4 } }
+    check_variable = { which = h34_mind22 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes22 = {
+    OR = { is_variable_equal = { which = h34_vote22 value = 1 } check_variable = { which = h34_deal22 value = 1 } }
+}
+
+h34_owe22 = {
+    AND = { h34_seated22 = yes check_variable = { which = h34_bond22 value = 1 } is_variable_equal = { which = h34_time22 value = 0 } }
+}
+
+h34_standard22 = {
+    h34_accept22 = yes
+    always = yes
+}
+
+h34_special22 = {
+    h34_accept22 = yes
+    check_variable = { which = h34_ask22 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask22 value = 8 } is_variable_equal = { which = h34_ask22 value = 9 } is_variable_equal = { which = h34_ask22 value = 10 } is_variable_equal = { which = h34_ask22 value = 11 } is_variable_equal = { which = h34_ask22 value = 14 } is_variable_equal = { which = h34_ask22 value = 16 } } } AND = { is_variable_equal = { which = h34_bond22 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask22 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask22 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated23 = {
+    mission_completed = anbexp_khu_home
+    2863 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept23 = {
+    check_variable = { which = h34_rate23 value = 1 }
+    NOT = { check_variable = { which = h34_rate23 value = 4 } }
+    check_variable = { which = h34_mind23 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes23 = {
+    OR = { is_variable_equal = { which = h34_vote23 value = 1 } check_variable = { which = h34_deal23 value = 1 } }
+}
+
+h34_owe23 = {
+    AND = { h34_seated23 = yes check_variable = { which = h34_bond23 value = 1 } is_variable_equal = { which = h34_time23 value = 0 } }
+}
+
+h34_standard23 = {
+    h34_accept23 = yes
+    always = yes
+}
+
+h34_special23 = {
+    h34_accept23 = yes
+    check_variable = { which = h34_ask23 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask23 value = 8 } is_variable_equal = { which = h34_ask23 value = 9 } is_variable_equal = { which = h34_ask23 value = 10 } is_variable_equal = { which = h34_ask23 value = 11 } is_variable_equal = { which = h34_ask23 value = 14 } is_variable_equal = { which = h34_ask23 value = 16 } } } AND = { is_variable_equal = { which = h34_bond23 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask23 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask23 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated24 = {
+    mission_completed = h25_home
+    4100 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept24 = {
+    check_variable = { which = h34_rate24 value = 1 }
+    NOT = { check_variable = { which = h34_rate24 value = 4 } }
+    check_variable = { which = h34_mind24 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes24 = {
+    OR = { is_variable_equal = { which = h34_vote24 value = 1 } check_variable = { which = h34_deal24 value = 1 } }
+}
+
+h34_owe24 = {
+    AND = { h34_seated24 = yes check_variable = { which = h34_bond24 value = 1 } is_variable_equal = { which = h34_time24 value = 0 } }
+}
+
+h34_standard24 = {
+    h34_accept24 = yes
+    always = yes
+}
+
+h34_special24 = {
+    h34_accept24 = yes
+    check_variable = { which = h34_ask24 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask24 value = 8 } is_variable_equal = { which = h34_ask24 value = 9 } is_variable_equal = { which = h34_ask24 value = 10 } is_variable_equal = { which = h34_ask24 value = 11 } is_variable_equal = { which = h34_ask24 value = 14 } is_variable_equal = { which = h34_ask24 value = 16 } } } AND = { is_variable_equal = { which = h34_bond24 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask24 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask24 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated25 = {
+    mission_completed = h24_home
+    2942 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept25 = {
+    check_variable = { which = h34_rate25 value = 1 }
+    NOT = { check_variable = { which = h34_rate25 value = 4 } }
+    check_variable = { which = h34_mind25 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes25 = {
+    OR = { is_variable_equal = { which = h34_vote25 value = 1 } check_variable = { which = h34_deal25 value = 1 } }
+}
+
+h34_owe25 = {
+    AND = { h34_seated25 = yes check_variable = { which = h34_bond25 value = 1 } is_variable_equal = { which = h34_time25 value = 0 } }
+}
+
+h34_standard25 = {
+    h34_accept25 = yes
+    NOT = { OR = { AND = { is_variable_equal = { which = h34_rate25 value = 1 } 2942 = { local_autonomy = 96 } } AND = { is_variable_equal = { which = h34_rate25 value = 2 } 2942 = { local_autonomy = 91 } } AND = { is_variable_equal = { which = h34_rate25 value = 3 } 2942 = { local_autonomy = 81 } } } }
+}
+
+h34_special25 = {
+    h34_accept25 = yes
+    check_variable = { which = h34_ask25 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask25 value = 8 } is_variable_equal = { which = h34_ask25 value = 9 } is_variable_equal = { which = h34_ask25 value = 10 } is_variable_equal = { which = h34_ask25 value = 11 } is_variable_equal = { which = h34_ask25 value = 14 } is_variable_equal = { which = h34_ask25 value = 16 } } } AND = { is_variable_equal = { which = h34_bond25 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask25 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask25 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated26 = {
+    mission_completed = h23_home
+    4238 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept26 = {
+    check_variable = { which = h34_rate26 value = 1 }
+    NOT = { check_variable = { which = h34_rate26 value = 4 } }
+    check_variable = { which = h34_mind26 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes26 = {
+    OR = { is_variable_equal = { which = h34_vote26 value = 1 } check_variable = { which = h34_deal26 value = 1 } }
+}
+
+h34_owe26 = {
+    AND = { h34_seated26 = yes check_variable = { which = h34_bond26 value = 1 } is_variable_equal = { which = h34_time26 value = 0 } }
+}
+
+h34_standard26 = {
+    h34_accept26 = yes
+    always = yes
+}
+
+h34_special26 = {
+    h34_accept26 = yes
+    check_variable = { which = h34_ask26 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask26 value = 8 } is_variable_equal = { which = h34_ask26 value = 9 } is_variable_equal = { which = h34_ask26 value = 10 } is_variable_equal = { which = h34_ask26 value = 11 } is_variable_equal = { which = h34_ask26 value = 14 } is_variable_equal = { which = h34_ask26 value = 16 } } } AND = { is_variable_equal = { which = h34_bond26 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask26 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask26 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated27 = {
+    mission_completed = h27_home
+    4124 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept27 = {
+    check_variable = { which = h34_rate27 value = 1 }
+    NOT = { check_variable = { which = h34_rate27 value = 4 } }
+    check_variable = { which = h34_mind27 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes27 = {
+    OR = { is_variable_equal = { which = h34_vote27 value = 1 } check_variable = { which = h34_deal27 value = 1 } }
+}
+
+h34_owe27 = {
+    AND = { h34_seated27 = yes check_variable = { which = h34_bond27 value = 1 } is_variable_equal = { which = h34_time27 value = 0 } }
+}
+
+h34_standard27 = {
+    h34_accept27 = yes
+    always = yes
+}
+
+h34_special27 = {
+    h34_accept27 = yes
+    check_variable = { which = h34_ask27 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask27 value = 8 } is_variable_equal = { which = h34_ask27 value = 9 } is_variable_equal = { which = h34_ask27 value = 10 } is_variable_equal = { which = h34_ask27 value = 11 } is_variable_equal = { which = h34_ask27 value = 14 } is_variable_equal = { which = h34_ask27 value = 16 } } } AND = { is_variable_equal = { which = h34_bond27 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask27 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask27 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}
+
+h34_seated28 = {
+    mission_completed = h33_home
+    2914 = { owned_by = ROOT controlled_by = ROOT is_city = yes has_seat_in_parliament = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } NOT = { has_province_modifier = anbexp_sund_silenced } }
+}
+
+
+h34_accept28 = {
+    check_variable = { which = h34_rate28 value = 1 }
+    NOT = { check_variable = { which = h34_rate28 value = 4 } }
+    check_variable = { which = h34_mind28 value = 1 }
+    check_variable = { which = h34_case value = 1 }
+    NOT = { is_variable_equal = { which = h34_form value = 6 } }
+}
+
+h34_yes28 = {
+    OR = { is_variable_equal = { which = h34_vote28 value = 1 } check_variable = { which = h34_deal28 value = 1 } }
+}
+
+h34_owe28 = {
+    AND = { h34_seated28 = yes check_variable = { which = h34_bond28 value = 1 } is_variable_equal = { which = h34_time28 value = 0 } }
+}
+
+h34_standard28 = {
+    h34_accept28 = yes
+    NOT = { 2914 = { OR = { has_province_modifier = h34_remission1 has_province_modifier = h34_remission2 has_province_modifier = h34_remission3 } } }
+}
+
+h34_special28 = {
+    h34_accept28 = yes
+    check_variable = { which = h34_ask28 value = 3 }
+    OR = { NOT = { OR = { is_variable_equal = { which = h34_ask28 value = 8 } is_variable_equal = { which = h34_ask28 value = 9 } is_variable_equal = { which = h34_ask28 value = 10 } is_variable_equal = { which = h34_ask28 value = 11 } is_variable_equal = { which = h34_ask28 value = 14 } is_variable_equal = { which = h34_ask28 value = 16 } } } AND = { is_variable_equal = { which = h34_bond28 value = 0 } NOT = { check_variable = { which = h34_pledges value = 2 } } OR = { NOT = { is_variable_equal = { which = h34_ask28 value = 11 } } is_variable_equal = { which = h34_firsts value = 0 } } } }
+    OR = { NOT = { is_variable_equal = { which = h34_ask28 value = 12 } } is_variable_equal = { which = h34_limits value = 0 } }
+}

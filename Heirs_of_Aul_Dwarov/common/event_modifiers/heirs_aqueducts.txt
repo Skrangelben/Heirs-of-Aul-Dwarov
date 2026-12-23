@@ -1,0 +1,7 @@
+h15_flow2 = { local_production_efficiency = 0.075 local_development_cost = -0.075 local_unrest = -0.5 local_build_cost = -0.05 }
+h15_flow3 = { local_production_efficiency = 0.10 local_development_cost = -0.10 local_unrest = -1 local_build_cost = -0.10 }
+h15_power = { trade_goods_size_modifier = 0.05 local_build_time = -0.10 }
+h15_health = { DA_fake_medicine_illness_spawn_chance_counter = 5 DA_fake_medicine_quarantine_efficiency = 0.10 global_unrest = -1 }
+h15_turbines = { DA_fake_research_speed_gain_percentage = 0.05 }
+h15_logistics = { global_supply_limit_modifier = 0.10 land_attrition = -0.10 }
+h15_writ = {  }

@@ -1,0 +1,27 @@
+# Country scope. No stock, payments or player orders.
+h17_supply = {
+    if = { limit = { h17_route = yes }
+        if = { limit = { 4130 = { has_great_project = { type = ramvault_mines tier = 3 } } } set_variable = { which = h17_grade value = 3 } }
+        else_if = { limit = { 4130 = { has_great_project = { type = ramvault_mines tier = 2 } } } set_variable = { which = h17_grade value = 2 } }
+        else_if = { limit = { 4130 = { has_great_project = { type = ramvault_mines tier = 1 } } } set_variable = { which = h17_grade value = 1 } }
+    }
+    else = { set_variable = { which = h17_grade value = 0 } }
+    if = { limit = { h17_alloy = yes } if = { limit = { NOT = { has_country_modifier = h17_materials } } add_country_modifier = { name = h17_materials duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h17_materials } remove_country_modifier = h17_materials } }
+    if = { limit = { h17_discovery = yes } country_event = { id = heirs_work.111 } }
+}
+
+# Province scope, called only for stations in the existing railway pass.
+h17_station = {
+    if = { limit = { owner = { is_variable_equal = { which = h17_grade value = 1 } } } if = { limit = { NOT = { has_province_modifier = h17_steel_1 } } add_province_modifier = { name = h17_steel_1 duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h17_steel_1 } remove_province_modifier = h17_steel_1 } }
+    if = { limit = { owner = { is_variable_equal = { which = h17_grade value = 2 } } } if = { limit = { NOT = { has_province_modifier = h17_steel_2 } } add_province_modifier = { name = h17_steel_2 duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h17_steel_2 } remove_province_modifier = h17_steel_2 } }
+    if = { limit = { owner = { is_variable_equal = { which = h17_grade value = 3 } } } if = { limit = { NOT = { has_province_modifier = h17_steel_3 } } add_province_modifier = { name = h17_steel_3 duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h17_steel_3 } remove_province_modifier = h17_steel_3 } }
+}
+h17_clear = {
+    if = { limit = { has_province_modifier = h17_steel_1 } remove_province_modifier = h17_steel_1 }
+    if = { limit = { has_province_modifier = h17_steel_2 } remove_province_modifier = h17_steel_2 }
+    if = { limit = { has_province_modifier = h17_steel_3 } remove_province_modifier = h17_steel_3 }
+}

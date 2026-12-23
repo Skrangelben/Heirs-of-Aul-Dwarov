@@ -1,0 +1,9 @@
+h45_keeper = {
+    ai = no
+    OR = { tag = H70 heirs_vault_realm = yes }
+}
+h45_reading = {
+    h45_keeper = yes
+    is_variable_equal = { which = h12_view value = -45 }
+    NOT = { check_variable = { which = anbexp_arc_page value = 1 } }
+}

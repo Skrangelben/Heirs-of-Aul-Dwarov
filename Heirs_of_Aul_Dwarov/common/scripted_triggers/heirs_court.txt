@@ -1,0 +1,54 @@
+
+h12_council = { heirs_vault_realm = yes has_parliament = yes }
+h12_unread = { h12_council = yes has_active_debate = yes NOT = { check_variable = { which = h12_seen value = 1 } } }
+h12_order = { NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } }
+h12_free = { h12_council = yes h12_order = yes heirs_vault_free = yes NOT = { heirs_vault_pending = yes } }
+h12_petitioner = {
+    anbexp_sund_can_petition = yes
+    OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful }
+}
+h12_track = {
+    NOT = { has_province_modifier = DA_railway_mod_shut_down }
+    NOT = { has_province_modifier = dwarovar_rail }
+    has_terrain = dwarven_road
+    OR = { has_province_modifier = restored_rail has_province_modifier = advanced_rail has_province_modifier = rocket_rail }
+}
+h12_guest = {
+    h12_petitioner = yes
+    NOT = { has_province_modifier = h12_visited }
+}
+h12_audience_ready = {
+    h12_council = yes h12_order = yes h12_throne1 = yes treasury = 100
+    NOT = { has_country_modifier = h12_heard }
+}
+h12_tour_ready = {
+    h12_council = yes h12_order = yes h12_throne2 = yes treasury = 250 is_at_war = no
+    NOT = { has_country_modifier = h12_toured }
+    any_owned_province = { h12_guest = yes }
+}
+h12_may_swear = {
+    h12_throne3 = yes government = monarchy has_regency = no
+    NOT = { has_ruler_flag = h12_sworn }
+}
+h12_in_office = {
+    heirs_vault_realm = yes has_ruler_flag = h12_sworn
+    government = monarchy has_regency = no
+    NOT = { has_ruler_flag = h12_kept }
+}
+h12_peace = {
+    h12_order = yes
+    any_owned_province = { province_group = hold_province NOT = { area = amldihr_area } }
+    NOT = { any_owned_province = { province_group = hold_province has_province_modifier = anbexp_hold_restless } }
+}
+h12_throne1 = { heirs_vault_realm = yes owns = 4119 controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 1 } } }
+h12_yard1 = { heirs_vault_realm = yes owns = 2931 controls = 2931 2931 = { hw_working_site = yes has_great_project = { type = er_natvir_railyard tier = 1 } } }
+h12_throne2 = { heirs_vault_realm = yes owns = 4119 controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 2 } } }
+h12_yard2 = { heirs_vault_realm = yes owns = 2931 controls = 2931 2931 = { hw_working_site = yes has_great_project = { type = er_natvir_railyard tier = 2 } } }
+h12_throne3 = { heirs_vault_realm = yes owns = 4119 controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 3 } } }
+h12_yard3 = { heirs_vault_realm = yes owns = 2931 controls = 2931 2931 = { hw_working_site = yes has_great_project = { type = er_natvir_railyard tier = 3 } } }
+h12_ready_rail = { h12_free = yes is_variable_equal = { which = anbexp_rail_law value = 7 } owns = 2931 2931 = { anbexp_sund_seat = yes } }
+h12_ready_tenth = { h12_free = yes is_variable_equal = { which = anbexp_vote_judgement value = 7 } anbexp_vote_parties = yes }
+h12_ready_debt = { h12_free = yes is_variable_equal = { which = anbexp_metal_keys value = 7 } anbexp_metal_can_hear = yes }
+h12_ready_books = { h12_free = yes is_variable_equal = { which = anbexp_jor_records value = 7 } anbexp_stars_quorum = yes }
+h12_notice = { OR = { h12_ready_rail = yes h12_ready_tenth = yes h12_ready_debt = yes h12_ready_books = yes } }
+h12_ordinary = { h12_free = yes NOT = { has_country_modifier = h12_session } NOT = { OR = { is_variable_equal = { which = anbexp_rail_law value = 7 } is_variable_equal = { which = anbexp_vote_judgement value = 7 } is_variable_equal = { which = anbexp_metal_keys value = 7 } is_variable_equal = { which = anbexp_jor_records value = 7 } } } any_owned_province = { has_seat_in_parliament = yes } }

@@ -1,0 +1,22 @@
+# A timer is never re-created by this pulse. Only an overdue, paid expedition can resume.
+on_monthly_pulse = {
+    if = {
+        limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+        if = {
+            limit = { owns = 4236 is_variable_equal = { which = anbexp_mith_last_phase value = 2 } }
+            country_event = { id = anbexp_mith_last.20 }
+        }
+        if = {
+            limit = { owns = 2868 is_variable_equal = { which = anbexp_orl_last_phase value = 2 } }
+            country_event = { id = anbexp_orl_last.20 }
+        }
+        if = {
+            limit = { owns = 4020 is_variable_equal = { which = anbexp_vaz_last_phase value = 2 } }
+            country_event = { id = anbexp_vaz_last.20 }
+        }
+        if = {
+            limit = { owns = 2963 is_variable_equal = { which = anbexp_jor_last_phase value = 2 } }
+            country_event = { id = anbexp_jor_last.20 }
+        }
+    }
+}

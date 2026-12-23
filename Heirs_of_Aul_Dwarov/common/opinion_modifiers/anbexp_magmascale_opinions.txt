@@ -1,0 +1,10 @@
+# Taken unchanged from ACE (common/opinion_modifiers/ACE_opinion_misc_modifiers.txt)
+flooded_my_shit = {
+	opinion = -200
+	yearly_decay = 4
+}
+
+flooded_my_shit_briefly = {
+	opinion = -100
+	yearly_decay = 4
+}

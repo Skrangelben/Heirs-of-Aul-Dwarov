@@ -1,0 +1,9 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_disaster_anbexp_sundering"
+		texturefile = "gfx//interface//disasters//estates_holds.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+}
+

@@ -1,0 +1,602 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_h47_archive"
+        texturefile = "gfx/interface/heirs_reclamation/h47_archive.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_battle"
+        texturefile = "gfx/interface/heirs_reclamation/h47_battle.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_add"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_add.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_back"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_back.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_choose"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_choose.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_clear"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_clear.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_drop"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_drop.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_limit"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_limit.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_roll"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_roll.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_show"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_show.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_vault"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_vault.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_view"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_view.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_btn_visit"
+        texturefile = "gfx/interface/heirs_reclamation/h47_btn_visit.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_10"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_10.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_11"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_11.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_12"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_12.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_13"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_13.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_14"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_14.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_15"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_15.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_16"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_16.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_17"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_17.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_18"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_18.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_19"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_19.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_20"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_20.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_21"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_21.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_22"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_22.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_23"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_23.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_24"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_24.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_6"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_6.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_7"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_7.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_8"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_8.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_9"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_9.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_empty"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_empty.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_honour"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_honour.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_case_locked"
+        texturefile = "gfx/interface/heirs_reclamation/h47_case_locked.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_court"
+        texturefile = "gfx/interface/heirs_reclamation/h47_court.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_door5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_door5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_exit"
+        texturefile = "gfx/interface/heirs_reclamation/h47_exit.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_head1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_head1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_head2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_head2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_head3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_head3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_head4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_head4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_head5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_head5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_helmets"
+        texturefile = "gfx/interface/heirs_reclamation/h47_helmets.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_home"
+        texturefile = "gfx/interface/heirs_reclamation/h47_home.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_10"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_10.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_11"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_11.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_12"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_12.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_13"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_13.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_14"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_14.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_15"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_15.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_16"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_16.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_17"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_17.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_18"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_18.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_19"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_19.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_20"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_20.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_21"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_21.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_22"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_22.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_23"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_23.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_24"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_24.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_6"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_6.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_7"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_7.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_8"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_8.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_9"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_9.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_empty"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_empty.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_icon_locked"
+        texturefile = "gfx/interface/heirs_reclamation/h47_icon_locked.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_info"
+        texturefile = "gfx/interface/heirs_reclamation/h47_info.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_inset1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_inset1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_inset2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_inset2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_inset4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_inset4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_inset5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_inset5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_memorial"
+        texturefile = "gfx/interface/heirs_reclamation/h47_memorial.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_next"
+        texturefile = "gfx/interface/heirs_reclamation/h47_next.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_off"
+        texturefile = "gfx/interface/heirs_reclamation/h47_off.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_on"
+        texturefile = "gfx/interface/heirs_reclamation/h47_on.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_prev"
+        texturefile = "gfx/interface/heirs_reclamation/h47_prev.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_ribbon"
+        texturefile = "gfx/interface/heirs_reclamation/h47_ribbon.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_shell"
+        texturefile = "gfx/interface/heirs_reclamation/h47_shell.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_10"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_10.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_11"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_11.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_12"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_12.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_13"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_13.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_14"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_14.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_15"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_15.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_16"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_16.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_17"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_17.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_18"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_18.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_19"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_19.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_20"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_20.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_6"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_6.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_7"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_7.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_8"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_8.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_9"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_9.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_stand_empty"
+        texturefile = "gfx/interface/heirs_reclamation/h47_stand_empty.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_three"
+        texturefile = "gfx/interface/heirs_reclamation/h47_three.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_top1"
+        texturefile = "gfx/interface/heirs_reclamation/h47_top1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_top2"
+        texturefile = "gfx/interface/heirs_reclamation/h47_top2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_top3"
+        texturefile = "gfx/interface/heirs_reclamation/h47_top3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_top4"
+        texturefile = "gfx/interface/heirs_reclamation/h47_top4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h47_top5"
+        texturefile = "gfx/interface/heirs_reclamation/h47_top5.dds"
+        noOfFrames = 1
+    }
+}

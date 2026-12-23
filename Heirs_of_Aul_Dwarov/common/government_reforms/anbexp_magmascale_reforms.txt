@@ -1,0 +1,56 @@
+# Taken unchanged from ACE (common/government_reforms/99_ace_government_reforms.txt)
+magmascales_stratocratic_rule = {
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	icon = "prussian_monarchy"
+	allow_convert = no
+	valid_for_new_country = no
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+	potential = {
+		has_reform = magmascales_stratocratic_rule
+	}
+	nation_designer_cost = 25
+	has_term_election = no
+	heir = no
+	conditional = {
+		allow = {
+			end_game_tags_blocked = yes
+		}
+		can_change_primary_culture = no
+	}
+	modifiers = {
+		general_cost = -0.2
+		stability_cost_modifier = -0.2
+		max_absolutism = 10
+		power_projection_from_insults = 1
+		free_mil_policy = 1
+	}
+	custom_attributes = {
+		locked_government_type = yes
+		generals_become_rulers = yes
+		royal_marriage = no
+		enables_divine_idea_group = yes
+		enables_aristocratic_idea_group = no
+	}
+}
+
+magmascale_engineer_generals_reform = {
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	icon = "prussian_monarchy"
+	allow_convert = no
+	valid_for_new_country = no
+	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
+	potential = {
+		has_reform = magmascale_engineer_generals_reform
+	}
+	nation_designer_cost = 25
+	modifiers = {
+		leader_land_fire = 1
+		leader_siege = 1
+		free_leader_pool = 2
+		mil_tech_cost_modifier = -0.1
+	}
+}

@@ -1,0 +1,22 @@
+anbexp_rail_lamps = { production_efficiency = 0.025 }
+
+anbexp_rail_axles = { build_cost = -0.05 }
+
+anbexp_rail_freight = { trade_steering = 0.10 }
+
+anbexp_rail_soldiers = { land_attrition = -0.05 }
+
+anbexp_rail_tax = { global_tax_modifier = 0.05 }
+
+anbexp_rail_local = { global_unrest = -1 }
+
+anbexp_rail_guild = { trade_efficiency = 0.05 }
+
+anbexp_rail_link = { global_trade_power = 0.05 }
+
+anbexp_rail_signal = { movement_speed = 0.10 }
+
+anbexp_rail_rest = {  }
+
+anbexp_rail_wait = {  }
+

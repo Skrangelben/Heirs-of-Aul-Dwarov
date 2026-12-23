@@ -1,0 +1,269 @@
+namespace = anbexp_metals
+
+country_event = {
+	id = anbexp_metals.1
+	title = anbexp_metals.1.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } desc = anbexp_metals.1.d0 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 3 } } desc = anbexp_metals.1.d1 }
+	desc = { trigger = { NOT = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 3 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } } desc = anbexp_metals.1.d2 }
+	option = {
+		name = anbexp_metals.1.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.2
+	title = anbexp_metals.2.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } desc = anbexp_metals.2.d0 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } desc = anbexp_metals.2.d1 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } } desc = anbexp_metals.2.d2 }
+	option = {
+		name = anbexp_metals.2.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.3
+	title = anbexp_metals.3.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { 4236 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_metals.3.d0 }
+	desc = { trigger = { 4236 = { NOT = { has_province_flag = anbexp_ended_without_find } } } desc = anbexp_metals.3.d1 }
+	option = {
+		name = anbexp_metals.3.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.4
+	title = anbexp_metals.4.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { 2868 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_metals.4.d0 }
+	desc = { trigger = { 2868 = { NOT = { has_province_flag = anbexp_ended_without_find } } } desc = anbexp_metals.4.d1 }
+	option = {
+		name = anbexp_metals.4.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.5
+	title = anbexp_metals.5.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 } }
+	desc = { trigger = { 4236 = { has_province_flag = DA_AT_book_taught } } desc = anbexp_metals.5.d0 }
+	desc = { trigger = { 4236 = { has_province_flag = DA_AT_name_struck } } desc = anbexp_metals.5.d1 }
+	desc = { trigger = { NOT = { OR = { 4236 = { has_province_flag = DA_AT_book_taught } 4236 = { has_province_flag = DA_AT_name_struck } } } } desc = anbexp_metals.5.d2 }
+	option = {
+		name = anbexp_metals.5.option0
+		trigger = { 4236 = { has_province_flag = DA_AT_book_taught } }
+		if = { limit = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 }  }
+			set_variable = { which = anbexp_metal_roll value = 1 }
+			add_prestige = 15
+			4236 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.5.option1
+		trigger = { 4236 = { has_province_flag = DA_AT_name_struck } }
+		if = { limit = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 }  }
+			set_variable = { which = anbexp_metal_roll value = 2 }
+			add_prestige = 10
+			4236 = { anbexp_hold_mood_up = yes }
+			if = { limit = { has_estate = estate_nobles }
+				add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.5.option2
+		trigger = { 4236 = { has_province_flag = DA_AT_name_struck } }
+		if = { limit = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 }  }
+			set_variable = { which = anbexp_metal_roll value = 3 }
+			if = { limit = { has_estate = estate_nobles }
+				add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+			}
+			4236 = { anbexp_hold_mood_down = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.5.option3
+		trigger = { NOT = { OR = { 4236 = { has_province_flag = DA_AT_book_taught } 4236 = { has_province_flag = DA_AT_name_struck } } } }
+		if = { limit = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 }  }
+			set_variable = { which = anbexp_metal_roll value = 4 }
+			add_prestige = 5
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_metals.10
+	title = anbexp_metals.10.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = { owns = 4236 owns = 2868 NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } is_variable_equal = { which = anbexp_metal_alloy value = 5 } }
+	desc = { trigger = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } desc = anbexp_metals.10.d0 }
+	desc = { trigger = { NOT = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } } desc = anbexp_metals.10.d1 }
+	option = {
+		name = anbexp_metals.10.option0
+		if = { limit = { owns = 4236 owns = 2868 NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } is_variable_equal = { which = anbexp_metal_alloy value = 5 }  }
+			set_variable = { which = anbexp_metal_alloy value = 1 }
+			add_country_modifier = { name = anbexp_metal_armouries duration = -1 }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.10.option1
+		if = { limit = { owns = 4236 owns = 2868 NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } is_variable_equal = { which = anbexp_metal_alloy value = 5 }  }
+			set_variable = { which = anbexp_metal_alloy value = 2 }
+			add_country_modifier = { name = anbexp_metal_jewellers duration = -1 }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.10.option2
+		trigger = { 4236 = { has_province_modifier = anbexp_hold_content } 2868 = { has_province_modifier = anbexp_hold_content } }
+		if = { limit = { owns = 4236 owns = 2868 NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } is_variable_equal = { which = anbexp_metal_alloy value = 5 } 4236 = { has_province_modifier = anbexp_hold_content } 2868 = { has_province_modifier = anbexp_hold_content } }
+			set_variable = { which = anbexp_metal_alloy value = 3 }
+			add_country_modifier = { name = anbexp_metal_peace duration = -1 }
+			custom_tooltip = anbexp_metal_peace_tt
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_metals.11
+	title = anbexp_metals.11.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { mission_completed = anbexp_mith_foundry owns = 4236 mission_completed = anbexp_orl_age owns = 2868 } desc = anbexp_metals.11.d0 }
+	desc = { trigger = { mission_completed = anbexp_mith_foundry owns = 4236 NOT = { AND = { mission_completed = anbexp_orl_age owns = 2868 } } } desc = anbexp_metals.11.d1 }
+	desc = { trigger = { mission_completed = anbexp_orl_age owns = 2868 NOT = { AND = { mission_completed = anbexp_mith_foundry owns = 4236 } } } desc = anbexp_metals.11.d2 }
+	option = {
+		name = anbexp_metals.11.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.6
+	title = anbexp_metals.6.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_debts_struck NOT = { has_country_flag = DA_HO_ledger_kept } } desc = anbexp_metals.6.d0 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } NOT = { OR = { has_country_flag = DA_HO_debts_struck has_country_flag = DA_HO_ledger_kept } } } desc = anbexp_metals.6.d1 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } has_country_flag = DA_HO_debts_struck } desc = anbexp_metals.6.d2 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } NOT = { has_country_flag = DA_HO_debts_struck } } desc = anbexp_metals.6.d3 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_ledger_kept } desc = anbexp_metals.6.d4 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } has_country_flag = DA_HO_debts_struck } desc = anbexp_metals.6.d5 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } NOT = { OR = { has_country_flag = DA_HO_debts_struck has_country_flag = DA_HO_ledger_kept } } } desc = anbexp_metals.6.d6 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 3 } has_country_flag = DA_HO_ledger_kept NOT = { has_country_flag = DA_HO_debts_struck } } desc = anbexp_metals.6.d7 }
+	option = {
+		name = anbexp_metals.6.option0
+		trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_debts_struck NOT = { has_country_flag = DA_HO_ledger_kept } }
+		if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_debts_struck NOT = { has_country_flag = DA_HO_ledger_kept } }
+			set_variable = { which = anbexp_metal_keys value = 1 }
+			add_prestige = 15
+			2868 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.6.option1
+		trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } NOT = { OR = { has_country_flag = DA_HO_debts_struck has_country_flag = DA_HO_ledger_kept } } }
+		if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes is_variable_equal = { which = anbexp_orl_chains value = 1 } NOT = { OR = { has_country_flag = DA_HO_debts_struck has_country_flag = DA_HO_ledger_kept } } }
+			set_variable = { which = anbexp_metal_keys value = 6 }
+			add_prestige = 5
+			2868 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.6.option2
+		trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } }
+		if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes is_variable_equal = { which = anbexp_orl_chains value = 2 } }
+			set_variable = { which = anbexp_metal_keys value = 2 }
+			add_country_modifier = { name = anbexp_metal_accord duration = 3650 }
+			2868 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.6.option3
+		trigger = { OR = { is_variable_equal = { which = anbexp_orl_chains value = 2 } is_variable_equal = { which = anbexp_orl_chains value = 3 } AND = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_ledger_kept } } }
+		if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes OR = { is_variable_equal = { which = anbexp_orl_chains value = 2 } is_variable_equal = { which = anbexp_orl_chains value = 3 } AND = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_ledger_kept } } }
+			set_variable = { which = anbexp_metal_keys value = 7 }
+			custom_tooltip = anbexp_metal_bill_tt
+			hidden_effect = { anbexp_metal_table = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+	option = {
+		name = anbexp_metals.6.option4
+		trigger = { OR = { is_variable_equal = { which = anbexp_orl_chains value = 2 } is_variable_equal = { which = anbexp_orl_chains value = 3 } AND = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_ledger_kept } } treasury = 500 }
+		if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes OR = { is_variable_equal = { which = anbexp_orl_chains value = 2 } is_variable_equal = { which = anbexp_orl_chains value = 3 } AND = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_ledger_kept } } treasury = 500 }
+			set_variable = { which = anbexp_metal_keys value = 3 }
+			add_treasury = -500
+			2868 = { anbexp_hold_mood_up = yes }
+			add_prestige = 5
+		}
+		else = {
+			custom_tooltip = anbexp_metal_expired_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_metals.7
+	title = anbexp_metals.7.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_metals.7.d
+	option = {
+		name = anbexp_metals.7.option0
+	}
+}
+
+country_event = {
+	id = anbexp_metals.8
+	title = anbexp_metals.8.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_metals.8.d
+	option = {
+		name = anbexp_metals.8.option0
+	}
+}
+

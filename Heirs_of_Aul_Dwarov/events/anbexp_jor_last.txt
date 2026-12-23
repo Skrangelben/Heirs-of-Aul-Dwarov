@@ -1,0 +1,61 @@
+# 0.7.28: only the paid mission opens this country ledger. No AKT exploration callbacks.
+# 2 ready (may be abroad), 11..14 report out, 30/365 timer outstanding, 99 finished.
+namespace = anbexp_jor_last
+
+country_event = {
+    id = anbexp_jor_last.20
+    title = anbexp_jor_last_expedition_title
+    desc = anbexp_jor_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2963 is_variable_equal = { which = anbexp_jor_last_phase value = 2 } }
+            if = {
+                limit = { 2963 = { NOT = { has_province_flag = DA_Ducaniel_lab_found } } }
+                set_variable = { which = anbexp_jor_last_phase value = 11 }
+                country_event = { id = anbexp_jor_last.1 }
+            }
+            else = { set_variable = { which = anbexp_jor_last_phase value = 99 } }
+        }
+    }
+    option = { name = anbexp_jor_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_jor_last.1
+	title = "DA_ADK_explore.202.t"
+	desc = "DA_ADK_explore.202.d"
+	picture = DA_research_facility_eventPicture
+    is_triggered_only = yes
+    goto = 2963
+    option = {
+		name = "DA_ADK_explore.202.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_jor_last_phase value = 11 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2963 }
+                if = {
+                    limit = { 2963 = { NOT = { has_province_flag = DA_Ducaniel_lab_found } } }
+                    hidden_effect = { set_variable = { which = anbexp_jor_last_phase value = 99 } 2963 = { set_province_flag = DA_Ducaniel_lab_found } }
+                    2963 = {
+                        custom_tooltip = DA_ADK_explore.202.tooltip
+                        owner = {
+                        	add_adk_effect = { add = 10 }
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_jor_last_phase value = 99 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_jor_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}

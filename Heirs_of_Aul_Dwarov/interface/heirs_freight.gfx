@@ -1,0 +1,102 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_hf_aqua"
+        texturefile = "gfx/interface/heirs_court/hf_aqua.dds"
+        noOfFrames = 7
+    }
+    spriteType = {
+        name = "GFX_hf_board"
+        texturefile = "gfx/interface/heirs_court/hf_board.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_button"
+        texturefile = "gfx/interface/heirs_court/hf_button.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hf_close"
+        texturefile = "gfx/interface/heirs_court/hf_close.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_depot"
+        texturefile = "gfx/interface/heirs_court/hf_depot.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_gold"
+        texturefile = "gfx/interface/heirs_court/hf_gold.dds"
+        noOfFrames = 7
+    }
+    spriteType = {
+        name = "GFX_hf_grain"
+        texturefile = "gfx/interface/heirs_court/hf_grain.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_iron"
+        texturefile = "gfx/interface/heirs_court/hf_iron.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_lamp"
+        texturefile = "gfx/interface/heirs_court/hf_lamp.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hf_left"
+        texturefile = "gfx/interface/heirs_court/hf_left.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_mini"
+        texturefile = "gfx/interface/heirs_court/hf_mini.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hf_modal"
+        texturefile = "gfx/interface/heirs_court/hf_modal.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hf_right"
+        texturefile = "gfx/interface/heirs_court/hf_right.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_scene"
+        texturefile = "gfx/interface/heirs_court/hf_scene.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hf_shade"
+        texturefile = "gfx/interface/heirs_court/hf_shade.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_signal"
+        texturefile = "gfx/interface/heirs_court/hf_signal.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hf_small"
+        texturefile = "gfx/interface/heirs_court/hf_small.dds"
+        noOfFrames = 5
+    }
+    spriteType = {
+        name = "GFX_hf_water"
+        texturefile = "gfx/interface/heirs_court/hf_water.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_hf_wide"
+        texturefile = "gfx/interface/heirs_court/hf_wide.dds"
+        noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_hf_wideTab"
+        texturefile = "gfx/interface/heirs_court/hf_wideTab.dds"
+        noOfFrames = 2
+    }
+}

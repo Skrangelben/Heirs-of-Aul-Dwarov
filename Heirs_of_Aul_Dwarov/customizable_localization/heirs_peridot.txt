@@ -1,0 +1,53 @@
+defined_text = {
+    name = h31_pass_get
+    random = no
+    text = { localisation_key = h31_line_pass_0 trigger = { heirs_vault_access = yes mission_completed = h31_final h31_paid = yes h31_receipt = yes h31_gate = yes mission_completed = h30_final } }
+    text = { localisation_key = h31_line_pass_1 trigger = { heirs_vault_access = yes mission_completed = h31_final h31_paid = yes h31_receipt = yes h31_gate = yes } }
+    text = { localisation_key = h31_line_pass_2 trigger = { heirs_vault_access = yes mission_completed = h31_final h31_paid = yes h31_receipt = yes h31_court = yes mission_completed = h30_final } }
+    text = { localisation_key = h31_line_pass_3 trigger = { heirs_vault_access = yes mission_completed = h31_final h31_paid = yes h31_receipt = yes h31_court = yes } }
+    text = { localisation_key = h31_line_pass_4 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_visitor_get
+    random = no
+    text = { localisation_key = h31_line_visitor_0 trigger = { is_variable_equal = { which = h31_by_deputy value = 1 } } }
+    text = { localisation_key = h31_line_visitor_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_proof_get
+    random = no
+    text = { localisation_key = h31_line_proof_0 trigger = { h31_gate = yes } }
+    text = { localisation_key = h31_line_proof_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_owl_get
+    random = no
+    text = { localisation_key = h31_line_owl_0 trigger = { h31_owls_kept = yes } }
+    text = { localisation_key = h31_line_owl_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_code_get
+    random = no
+    text = { localisation_key = h31_line_code_0 trigger = { h31_code_kept = yes } }
+    text = { localisation_key = h31_line_code_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_oath_get
+    random = no
+    text = { localisation_key = h31_line_oath_0 trigger = { h31_oaths_released = yes } }
+    text = { localisation_key = h31_line_oath_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_terms_get
+    random = no
+    text = { localisation_key = h31_line_terms_0 trigger = { h31_gate = yes } }
+    text = { localisation_key = h31_line_terms_1 trigger = { h31_court = yes } }
+    text = { localisation_key = h31_line_terms_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h31_reward_get
+    random = no
+    text = { localisation_key = h31_line_reward_0 trigger = { h31_gate = yes } }
+    text = { localisation_key = h31_line_reward_1 trigger = { h31_court = yes } }
+    text = { localisation_key = h31_line_reward_2 trigger = { always = yes } }
+}

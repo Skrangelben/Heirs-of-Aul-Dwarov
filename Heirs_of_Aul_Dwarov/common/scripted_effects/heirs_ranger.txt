@@ -1,0 +1,137 @@
+h25_settle = {
+    change_culture = flint_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h25_late = {
+    stunad_skomdihr_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h25_settle = yes
+    }
+}
+h25_return = {
+    stunad_skomdihr_area = { limit = { owned_by = ROOT is_city = yes } h25_settle = yes }
+    if = { limit = { has_parliament = yes } 4100 = { set_seat_in_parliament = yes } }
+}
+h25_install_shops = {
+    4100 = { if = { limit = { NOT = { has_province_modifier = h25_shops } } add_province_modifier = { name = h25_shops duration = -1 } } }
+}
+h25_install_tools = {
+    4100 = { if = { limit = { NOT = { has_province_modifier = h25_tools } } add_province_modifier = { name = h25_tools duration = -1 } } }
+}
+h25_install_halls = {
+    4100 = { if = { limit = { NOT = { has_province_modifier = h25_halls } } add_province_modifier = { name = h25_halls duration = -1 } } }
+}
+h25_clear_local = {
+    if = { limit = { has_province_modifier = h25_shops } remove_province_modifier = h25_shops }
+    if = { limit = { has_province_modifier = h25_tools } remove_province_modifier = h25_tools }
+    if = { limit = { has_province_modifier = h25_halls } remove_province_modifier = h25_halls }
+}
+h25_wards = {
+    4265 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4266 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4323 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    2863 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4097 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    2963 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    2942 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4238 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4124 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    2914 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    912 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4020 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    4147 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    5424 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+    526 = { if = { limit = { h25_site = yes } if = { limit = { NOT = { has_province_modifier = h25_ward } } add_province_modifier = { name = h25_ward duration = -1 } } } else = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } } }
+}
+h25_drop_wards = {
+    4265 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4266 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4323 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    2863 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4097 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    2963 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    2942 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4238 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4124 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    2914 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    912 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4020 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    4147 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    5424 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+    526 = { if = { limit = { has_province_modifier = h25_ward } remove_province_modifier = h25_ward } }
+}
+h25_put_line = {
+    2944 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2945 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2946 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2962 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    4240 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2969 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2968 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2970 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+    2979 = { if = { limit = { NOT = { has_province_modifier = h25_road } } add_province_modifier = { name = h25_road duration = -1 } } }
+}
+h25_drop_line = {
+    2944 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2945 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2946 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2962 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    4240 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2969 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2968 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2970 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+    2979 = { if = { limit = { has_province_modifier = h25_road } remove_province_modifier = h25_road } }
+}
+h25_start_line = {
+    if = { limit = { h25_line = yes } h25_put_line = yes } else = { h25_drop_line = yes }
+}
+h25_close = {
+    4100 = { h25_clear_local = yes }
+    if = { limit = { mission_completed = h25_standard } h25_drop_wards = yes }
+    if = { limit = { mission_completed = h25_contracts } h25_drop_line = yes }
+}
+h25_sync = {
+    if = { limit = { h25_safe = yes } 
+    h25_late = yes
+    if = { limit = { mission_completed = h25_shops } h25_install_shops = yes }
+    if = { limit = { mission_completed = h25_handles } h25_install_tools = yes }
+    if = { limit = { mission_completed = h25_halls } h25_install_halls = yes }
+    if = { limit = { mission_completed = h25_standard } h25_wards = yes }
+    if = { limit = { mission_completed = h25_contracts } h25_start_line = yes }
+ } else = { h25_close = yes }
+}
+h25_file_guest = {
+    if = { limit = { h25_driven = yes } set_variable = { which = h25_file value = 4 } } else_if = { limit = { h25_sealed = yes } set_variable = { which = h25_file value = 3 } } else_if = { limit = { h25_traded = yes } set_variable = { which = h25_file value = 2 } } else = { set_variable = { which = h25_file value = 1 } }
+}
+h25_read_chapter_1 = {
+    if = { limit = { mission_completed = h25_roll NOT = { h25_read_1 = yes } } set_variable = { which = h25_chapter value = 1 } }
+}
+h25_read_chapter_2 = {
+    if = { limit = { mission_completed = h25_mother NOT = { h25_read_2 = yes } h25_read_1 = yes } set_variable = { which = h25_chapter value = 2 } }
+}
+h25_read_chapter_3 = {
+    if = { limit = { mission_completed = h25_bunk NOT = { h25_read_3 = yes } h25_read_2 = yes } set_variable = { which = h25_chapter value = 3 } }
+}
+h25_read_chapter_4 = {
+    if = { limit = { mission_completed = h25_tree NOT = { h25_read_4 = yes } h25_read_3 = yes } set_variable = { which = h25_chapter value = 4 } }
+}
+h25_read_chapter_5 = {
+    if = { limit = { mission_completed = h25_rule NOT = { h25_read_5 = yes } h25_read_4 = yes } set_variable = { which = h25_chapter value = 5 } }
+}
+h25_summon = {
+    set_variable = { which = h25_verdict value = 1 } country_event = { id = heirs_ranger.6 }
+}
+h25_weigh = {
+    if = { limit = { NOT = { check_variable = { which = h25_verdict value = 1 } } } if = { limit = { h25_driven = yes } set_variable = { which = h25_account_at_gate value = 4 } } else_if = { limit = { h25_sealed = yes } set_variable = { which = h25_account_at_gate value = 3 } } else_if = { limit = { h25_traded = yes } set_variable = { which = h25_account_at_gate value = 2 } } else = { set_variable = { which = h25_account_at_gate value = 1 } } h25_summon = yes }
+}
+h25_wait = {
+    if = { limit = { is_variable_equal = { which = h25_verdict value = 1 } } set_variable = { which = h25_verdict value = 7 } }
+}
+h25_welcome = {
+    if = { limit = { h25_open = yes } if = { limit = { is_variable_equal = { which = h25_account_at_gate value = 4 } } set_variable = { which = h25_verdict value = 5 } } else_if = { limit = { is_variable_equal = { which = h25_account_at_gate value = 3 } } set_variable = { which = h25_verdict value = 4 } } else_if = { limit = { is_variable_equal = { which = h25_account_at_gate value = 2 } } set_variable = { which = h25_verdict value = 3 } } else = { set_variable = { which = h25_verdict value = 2 } } 4100 = { anbexp_hold_mood_up = yes } country_event = { id = heirs_ranger.7 } } else = { h25_wait = yes }
+}
+h25_bar = {
+    if = { limit = { h25_open = yes } set_variable = { which = h25_verdict value = 6 } add_prestige = 10 country_event = { id = heirs_ranger.7 } } else = { h25_wait = yes }
+}

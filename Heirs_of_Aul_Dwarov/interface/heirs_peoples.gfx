@@ -1,0 +1,22 @@
+spriteTypes = {
+    spriteType = { name = "GFX_dwarven_castle" texturefile = "gfx/interface/buildings/dwarven_castle.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_gnomish_communities" texturefile = "gfx/interface/buildings/gnomish_communities.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_human_neighborhood" texturefile = "gfx/interface/buildings/human_neighborhood.tga" loadType = "INGAME" }
+    spriteType = { name = "GFX_goblin_cave_system" texturefile = "gfx/interface/buildings/goblin_cave_system.tga" loadType = "INGAME" }
+    spriteType = { name = "hp86_icon_masons" texturefile = "gfx/interface/anbexp/hp86_masons.dds" }
+    spriteType = { name = "hp86_icon_anvil" texturefile = "gfx/interface/anbexp/hp86_anvil.dds" }
+    spriteType = { name = "hp86_icon_estate" texturefile = "gfx/interface/anbexp/hp86_estate.dds" }
+    spriteType = { name = "hp86_icon_stars" texturefile = "gfx/interface/anbexp/hp86_stars.dds" }
+    spriteType = { name = "hp86_icon_pipe" texturefile = "gfx/interface/anbexp/hp86_pipe.dds" }
+    spriteType = { name = "hp86_icon_ram" texturefile = "gfx/interface/anbexp/hp86_ram.dds" }
+    spriteType = { name = "hp86_icon_wheel" texturefile = "gfx/interface/anbexp/hp86_wheel.dds" }
+    spriteType = { name = "hp86_icon_key" texturefile = "gfx/interface/anbexp/hp86_key.dds" }
+    spriteType = { name = "hp86_icon_coin" texturefile = "gfx/interface/anbexp/hp86_coin.dds" }
+    spriteType = { name = "hp86_icon_ice" texturefile = "gfx/interface/anbexp/hp86_ice.dds" }
+    spriteType = { name = "hp86_icon_lease" texturefile = "gfx/interface/anbexp/hp86_lease.dds" }
+    spriteType = { name = "hp86_icon_relief" texturefile = "gfx/interface/anbexp/hp86_relief.dds" }
+    spriteType = { name = "hp86_icon_sore" texturefile = "gfx/interface/anbexp/hp86_sore.dds" }
+    spriteType = { name = "hp86_icon_task" texturefile = "gfx/interface/anbexp/hp86_task.dds" }
+    spriteType = { name = "GFX_hp86_guide" texturefile = "gfx/interface/anbexp/hp86_guide.dds" }
+    spriteType = { name = "GFX_hp86_panel" texturefile = "gfx/interface/anbexp/hp86_panel.dds" }
+}

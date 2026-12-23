@@ -1,0 +1,24 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h24_home } h24_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 2942 } anbexp_page_16_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h24_home }
+            h24_sync = yes
+            if = { limit = { is_variable_equal = { which = h24_guest value = 7 } h24_safe = yes } h24_open_guest = yes }
+            if = { limit = { is_variable_equal = { which = h24_verdict value = 7 } h24_hearing = yes } h24_summon = yes }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { province_id = 2942 }
+        FROM = { if = { limit = { heirs_vault_realm = yes mission_completed = h24_home } h24_close = yes } }
+    }
+    if = { limit = { province_id = 4119 } if = { limit = { has_province_modifier = h24_royal } remove_province_modifier = h24_royal } }
+    if = { limit = { province_id = 4238 } if = { limit = { has_province_modifier = h24_academy } remove_province_modifier = h24_academy } }
+    if = { limit = { province_id = 4093 } if = { limit = { has_province_modifier = h24_justice } remove_province_modifier = h24_justice } }
+    if = { limit = { OR = { province_id = 2987 province_id = 2957 province_id = 2956 province_id = 2954 province_id = 2955 province_id = 2943 } has_province_modifier = h24_road } h24_drop_line = yes }
+}

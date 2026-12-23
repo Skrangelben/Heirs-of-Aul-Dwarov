@@ -1,0 +1,29 @@
+ha88_bill_crown = {
+    category = 1
+    allow = { has_idea = ha88_crown_1 ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
+    effect = {
+        if = {
+            limit = { has_idea = ha88_crown_1 ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
+            custom_tooltip = ha88_inspect_tt
+            hidden_effect = { random_owned_province = { limit = { ha88_down_seat = yes } anbexp_hold_mood_down = yes } }
+        }
+    }
+    modifier = { global_tax_modifier = 0.10 }
+    chance = { factor = 2 }
+    ai_will_do = { factor = 0 }
+}
+
+ha88_bill_charters = {
+    category = 1
+    allow = { has_idea = ha88_charters_1 ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
+    effect = {
+        if = {
+            limit = { has_idea = ha88_charters_1 ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
+            custom_tooltip = ha88_hearing_tt
+            hidden_effect = { random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes } }
+        }
+    }
+    modifier = { build_cost = -0.05 }
+    chance = { factor = 2 }
+    ai_will_do = { factor = 0 }
+}

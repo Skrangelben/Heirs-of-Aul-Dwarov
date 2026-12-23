@@ -1,0 +1,225 @@
+# ANBEXP 0.7.25, 0.7.26 (2026-12-20): own events, Platinum Chains in Haraz Orldhum (claude/HOLD_HARAZ_ORLDHUM_FORSLAG.md, mission 6; user
+# decision 2026-12-19: in, in the dark tone). Texts by ChatGPT. Each answer has an echo three to five years later (.2, .3, .4).
+# 0.7.26 (ChatGPT's review of v0.7.25, B1 and B2):
+# - the answer is kept in the country variable anbexp_orl_chains of the country that gave it (1 no chains, 2 prisoners of war, 3 the old
+#   law; 0 never asked, 5 asked and not answered, 6 answered while the hold was not ours: asked again when it is). The province flags of
+#   0.7.25 on 2868 (anbexp_orl_no_chains, anbexp_orl_old_law) are still set.
+# - an answer counts only while we own 2868 and the question is open. The echoes fall on the country that chose; what they do to the hold
+#   (.2) is done only if the hold is still ours.
+# - .3: the unrest after the law for prisoners of war lies for ten years on our provinces with goblin or orc people (the base's
+#   has_any_goblin_pop_trigger / has_any_orcish_pop_trigger), not on the whole realm as in 0.7.25. The provinces are picked once, at the answer.
+# Not built: the faster filling of the ting's disaster after the old law (the disaster does not exist yet).
+namespace = anbexp_orl
+
+country_event = {
+	id = anbexp_orl.1
+	title = anbexp_orl.1.t
+	desc = anbexp_orl.1.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_orl.1.a
+		ai_chance = { factor = 30 }
+		if = {
+			limit = {
+				owns = 2868
+				is_variable_equal = { which = anbexp_orl_chains value = 5 }
+			}
+			if = {
+				limit = { has_estate = estate_nobles }
+				add_estate_loyalty = {
+					estate = estate_nobles
+					loyalty = -15
+				}
+			}
+			if = {
+				limit = { has_estate = estate_burghers }
+				add_estate_loyalty = {
+					estate = estate_burghers
+					loyalty = 10
+				}
+			}
+			2868 = { anbexp_hold_mood_down = yes }
+			if = {
+				limit = { owns = 4236 }
+				4236 = { anbexp_hold_mood_up = yes }
+			}
+            every_owned_province = {
+                limit = {
+                    province_group = hold_province
+                    has_seat_in_parliament = yes
+                    NOT = { area = amldihr_area }
+                    NOT = { province_id = 2868 }
+                    NOT = { province_id = 4236 }
+                    has_goblin_minority_trigger = yes
+                }
+                anbexp_hold_mood_up = yes
+            }
+			custom_tooltip = anbexp_later_tt
+			hidden_effect = {
+				set_variable = { which = anbexp_orl_chains value = 1 }
+				2868 = { set_province_flag = anbexp_orl_no_chains }
+				country_event = { id = anbexp_orl.2 days = 1095 random = 730 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_orl_chains value = 5 } }
+					set_variable = { which = anbexp_orl_chains value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_orl.1.b
+		ai_chance = { factor = 40 }
+		if = {
+			limit = {
+				owns = 2868
+				is_variable_equal = { which = anbexp_orl_chains value = 5 }
+			}
+			orldhum_area = {
+				limit = { owned_by = ROOT }
+				add_province_modifier = {
+					name = anbexp_orl_chains_war
+					duration = 7300
+				}
+			}
+			if = {
+				limit = { has_estate = estate_nobles }
+				add_estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 10
+				}
+			}
+			custom_tooltip = anbexp_later_tt
+			hidden_effect = {
+				set_variable = { which = anbexp_orl_chains value = 2 }
+				country_event = { id = anbexp_orl.3 days = 1095 random = 730 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_orl_chains value = 5 } }
+					set_variable = { which = anbexp_orl_chains value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_orl.1.c
+		ai_chance = { factor = 30 }
+		if = {
+			limit = {
+				owns = 2868
+				is_variable_equal = { which = anbexp_orl_chains value = 5 }
+			}
+			orldhum_area = {
+				limit = { owned_by = ROOT }
+				add_province_modifier = {
+					name = anbexp_orl_chains_old
+					duration = 7300
+				}
+			}
+			if = {
+				limit = { has_estate = estate_nobles }
+				add_estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 20
+				}
+			}
+			custom_tooltip = anbexp_later_tt
+			hidden_effect = {
+				set_variable = { which = anbexp_orl_chains value = 3 }
+				2868 = { set_province_flag = anbexp_orl_old_law }
+				country_event = { id = anbexp_orl.4 days = 1095 random = 730 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_orl_chains value = 5 } }
+					set_variable = { which = anbexp_orl_chains value = 6 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_orl.2
+	title = anbexp_orl.2.t
+	desc = anbexp_orl.2.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_orl.2.a
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = {
+				estate = estate_nobles
+				loyalty = -5
+			}
+		}
+		if = {
+			limit = { owns = 2868 }
+			2868 = { anbexp_hold_mood_up = yes }
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_orl.3
+	title = anbexp_orl.3.t
+	desc = anbexp_orl.3.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_orl.3.a
+		every_owned_province = {
+			limit = {
+				OR = {
+					has_any_goblin_pop_trigger = yes
+					has_any_orcish_pop_trigger = yes
+				}
+			}
+			add_province_modifier = {
+				name = anbexp_orl_chains_unrest
+				duration = 3650
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_orl.4
+	title = anbexp_orl.4.t
+	desc = anbexp_orl.4.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_orl.4.a
+		add_prestige = -5
+		custom_tooltip = anbexp_orl_others_restless_tt
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					province_group = hold_province
+					NOT = { area = amldihr_area }
+					NOT = { province_id = 2868 }
+					has_seat_in_parliament = yes
+				}
+				anbexp_hold_mood_down = yes
+			}
+		}
+	}
+}

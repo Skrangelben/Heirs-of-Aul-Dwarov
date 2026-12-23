@@ -1,0 +1,16 @@
+anbexp_vote_table = {
+	if = {
+		limit = { anbexp_vote_parties = yes is_variable_equal = { which = anbexp_vote_judgement value = 7 } has_active_debate = no NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } }
+		start_debate = anbexp_vote_tenth
+		if = { limit = { current_debate = anbexp_vote_tenth } set_variable = { which = anbexp_vote_judgement value = 8 } if = { limit = { 4236 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+				4236 = { back_current_issue = yes }
+			}
+		}
+	}
+}
+
+anbexp_vote_refer = {
+	set_variable = { which = anbexp_vote_judgement value = 7 }
+	anbexp_vote_table = yes
+}
+

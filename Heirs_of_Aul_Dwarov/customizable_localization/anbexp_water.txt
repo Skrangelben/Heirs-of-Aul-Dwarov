@@ -1,0 +1,72 @@
+defined_text = {
+	name = anbexp_water_read_state
+	random = no
+	text = { localisation_key = anbexp_water_read_state_0 trigger = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } } }
+	text = { localisation_key = anbexp_water_read_state_1 trigger = { is_variable_equal = { which = anbexp_water_state value = 1 } check_variable = { which = anbexp_water_works value = 3 } } }
+	text = { localisation_key = anbexp_water_read_state_2 trigger = { is_variable_equal = { which = anbexp_water_state value = 1 } } }
+	text = { localisation_key = anbexp_water_read_state_3 trigger = { is_variable_equal = { which = anbexp_water_state value = 2 } check_variable = { which = anbexp_water_watch value = 3 } } }
+	text = { localisation_key = anbexp_water_read_state_4 trigger = { is_variable_equal = { which = anbexp_water_state value = 2 } } }
+	text = { localisation_key = anbexp_water_read_state_5 trigger = { is_variable_equal = { which = anbexp_water_state value = 4 } } }
+	text = { localisation_key = anbexp_water_read_state_6 trigger = { check_variable = { which = anbexp_water_reserve value = 1 } } }
+	text = { localisation_key = anbexp_water_read_state_7 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_voyage
+	random = no
+	text = { localisation_key = anbexp_water_read_voyage_0 trigger = { is_variable_equal = { which = anbexp_water_survey value = 1 } } }
+	text = { localisation_key = anbexp_water_read_voyage_1 trigger = { is_variable_equal = { which = anbexp_water_survey value = 2 } } }
+	text = { localisation_key = anbexp_water_read_voyage_2 trigger = { is_variable_equal = { which = anbexp_water_survey value = 3 } } }
+	text = { localisation_key = anbexp_water_read_voyage_3 trigger = { is_variable_equal = { which = anbexp_water_survey value = 4 } } }
+	text = { localisation_key = anbexp_water_read_voyage_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_intake
+	random = no
+	text = { localisation_key = anbexp_water_read_intake_0 trigger = { NOT = { anbexp_water_sound = yes } } }
+	text = { localisation_key = anbexp_water_read_intake_1 trigger = { NOT = { anbexp_water_clean = yes } } }
+	text = { localisation_key = anbexp_water_read_intake_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_dam
+	random = no
+	text = { localisation_key = anbexp_water_read_dam_0 trigger = { NOT = { owns = 676 } } }
+	text = { localisation_key = anbexp_water_read_dam_1 trigger = { 676 = { NOT = { controlled_by = ROOT } } } }
+	text = { localisation_key = anbexp_water_read_dam_2 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 3 } } } }
+	text = { localisation_key = anbexp_water_read_dam_3 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 2 } } } }
+	text = { localisation_key = anbexp_water_read_dam_4 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 1 } } } }
+	text = { localisation_key = anbexp_water_read_dam_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_r4
+	random = no
+	text = { localisation_key = anbexp_water_read_r4_0 trigger = { DA_RW_working_4 = yes } }
+	text = { localisation_key = anbexp_water_read_r4_1 trigger = { DA_RW_owned_4 = no } }
+	text = { localisation_key = anbexp_water_read_r4_2 trigger = { DA_RW_shut_4 = yes } }
+	text = { localisation_key = anbexp_water_read_r4_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_r5
+	random = no
+	text = { localisation_key = anbexp_water_read_r5_0 trigger = { DA_RW_working_5 = yes } }
+	text = { localisation_key = anbexp_water_read_r5_1 trigger = { DA_RW_owned_5 = no } }
+	text = { localisation_key = anbexp_water_read_r5_2 trigger = { DA_RW_shut_5 = yes } }
+	text = { localisation_key = anbexp_water_read_r5_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = anbexp_water_read_next
+	random = no
+	text = { localisation_key = anbexp_water_read_next_0 trigger = { NOT = { check_variable = { which = anbexp_water_survey value = 4 } } } }
+	text = { localisation_key = anbexp_water_read_next_1 trigger = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } } }
+	text = { localisation_key = anbexp_water_read_next_2 trigger = { is_variable_equal = { which = anbexp_water_works value = 1 } } }
+	text = { localisation_key = anbexp_water_read_next_3 trigger = { is_variable_equal = { which = anbexp_water_works value = 2 } } }
+	text = { localisation_key = anbexp_water_read_next_4 trigger = { is_variable_equal = { which = anbexp_water_works value = 3 } } }
+	text = { localisation_key = anbexp_water_read_next_5 trigger = { NOT = { owns = 2931 2931 = { controlled_by = ROOT } } } }
+	text = { localisation_key = anbexp_water_read_next_6 trigger = { always = yes } }
+}
+

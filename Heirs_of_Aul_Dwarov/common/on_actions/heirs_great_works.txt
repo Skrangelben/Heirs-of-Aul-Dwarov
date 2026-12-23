@@ -1,0 +1,4 @@
+on_startup = { hw_refresh_country = yes }
+on_monthly_pulse = { hw_refresh_country = yes }
+on_province_owner_change = { hw_refresh_here = yes }
+on_great_project_constructed = { hw_refresh_here = yes }

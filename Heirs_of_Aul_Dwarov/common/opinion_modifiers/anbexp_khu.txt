@@ -1,0 +1,16 @@
+anbexp_khu_easy = {
+	opinion = 15 max = 15 yearly_decay = 1 years = 15
+}
+
+anbexp_khu_dear = {
+	opinion = -15 min = -15 yearly_decay = 1 years = 15
+}
+
+anbexp_khu_mercy = {
+	opinion = 30 max = 30 yearly_decay = 1 years = 15
+}
+
+anbexp_khu_compact = {
+	opinion = 40 max = 40 yearly_decay = 1 years = 15
+}
+

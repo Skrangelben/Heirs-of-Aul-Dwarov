@@ -1,0 +1,52 @@
+# ANBEXP 0.7.0 (2026-12-20): scripted effects taken unchanged from Hold of Amldihr (common/scripted_effects/amld_scripted_effects.txt).
+
+# Raises the standing modifier Restoring the Empire one step (amld_empire_1 to amld_empire_5).
+amld_add_part_of_empire = {
+	custom_tooltip = amld_upgrade_empire_tolltip
+	if = {
+		limit = {
+			has_country_modifier = amld_empire_1
+		}
+		remove_country_modifier = amld_empire_1
+		add_country_modifier = { 
+			name = amld_empire_2
+			duration = -1
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_modifier = amld_empire_2
+		}
+		remove_country_modifier = amld_empire_2
+		add_country_modifier = { 
+			name = amld_empire_3
+			duration = -1
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_modifier = amld_empire_3
+		}
+		remove_country_modifier = amld_empire_3
+		add_country_modifier = { 
+			name = amld_empire_4
+			duration = -1
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_modifier = amld_empire_4
+		}
+		remove_country_modifier = amld_empire_4
+		add_country_modifier = { 
+			name = amld_empire_5
+			duration = -1
+		}
+	}
+	else = {
+		add_country_modifier = { 
+			name = amld_empire_1
+			duration = -1
+		}
+	}
+}

@@ -1,0 +1,12 @@
+anbexp_ghul_tools = {
+	opinion = 40 max = 40 yearly_decay = 2 years = 20
+}
+
+anbexp_ghul_compact = {
+	opinion = 100 max = 100
+}
+
+anbexp_ghul_voices = {
+	opinion = 25 max = 25 yearly_decay = 1 years = 25
+}
+

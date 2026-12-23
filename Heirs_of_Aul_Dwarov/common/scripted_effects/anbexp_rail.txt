@@ -1,0 +1,62 @@
+anbexp_rail_dispatch = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 is_variable_equal = { which = anbexp_rail_phase value = 2 } }
+		if = { limit = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_switchyard_found } } }
+			set_variable = { which = anbexp_rail_phase value = 11 }
+			country_event = { id = anbexp_rail.1 }
+		}
+		else_if = { limit = { NOT = { 2931 = { has_province_flag = DA_Er_Natvir_timetable_found } } }
+			set_variable = { which = anbexp_rail_phase value = 12 }
+			country_event = { id = anbexp_rail.2 }
+		}
+		else_if = { limit = { NOT = { 2931 = { has_province_flag = DA_Railway_HQ_found } } }
+			set_variable = { which = anbexp_rail_phase value = 13 }
+			country_event = { id = anbexp_rail.3 }
+		}
+		else = { set_variable = { which = anbexp_rail_phase value = 99 } }
+	}
+}
+
+anbexp_rail_start = {
+	if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 7 } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } has_active_debate = no }
+		start_debate = anbexp_rail_bill
+		if = { limit = { current_debate = anbexp_rail_bill }
+			set_variable = { which = anbexp_rail_law value = 8 }
+		}
+	}
+}
+
+anbexp_rail_mail = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 mission_completed = anbexp_rail_whistle is_variable_equal = { which = anbexp_rail_arrival value = 1 } NOT = { check_variable = { which = anbexp_rail_posted value = 6 } } }
+		if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter4119 value = 1 } } 4119 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter4119 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.20 }
+		}
+		else_if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter4236 value = 1 } } 4236 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter4236 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.21 }
+		}
+		else_if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter4020 value = 1 } } 4020 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter4020 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.22 }
+		}
+		else_if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter2868 value = 1 } } 2868 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter2868 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.23 }
+		}
+		else_if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter2963 value = 1 } } 2963 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter2963 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.24 }
+		}
+		else_if = { limit = { NOT = { check_variable = { which = anbexp_rail_letter4147 value = 1 } } 4147 = { owned_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } } }
+			set_variable = { which = anbexp_rail_letter4147 value = 1 }
+			change_variable = { which = anbexp_rail_posted value = 1 }
+			country_event = { id = anbexp_rail.25 }
+		}
+	}
+}
+

@@ -1,0 +1,825 @@
+defined_text = {
+	name = getTraditionNameGroupKrak
+	random = no
+	text = { localisation_key = magic_list_krak_default }
+}
+
+defined_text = {
+	name = ha_ice_lesson_1
+	random = no
+	text = { localisation_key = ha_ice_lesson_1_0 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_lesson_1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_state_1
+	random = no
+	text = { localisation_key = ha_ice_state_1_0 trigger = { ha_ice_learned_1 = no } }
+	text = { localisation_key = ha_ice_state_1_1 trigger = { has_country_modifier = magical_infrastructure_no_war_magic } }
+	text = { localisation_key = ha_ice_state_1_2 trigger = { NOT = { krak_can_pay_icecraft_spell = { school = evocation level = 2 id = krak_default_1 } } } }
+	text = { localisation_key = ha_ice_state_1_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_price_1
+	random = no
+	text = { localisation_key = ha_ice_price_1_0 trigger = { has_magical_tradition_mana_discount = { school = evocation discount = free } } }
+	text = { localisation_key = ha_ice_price_1_1 trigger = { check_variable = { which = krak_discount_spell value = 1 } } }
+	text = { localisation_key = ha_ice_price_1_2 trigger = { has_magical_tradition_mana_discount = { school = evocation discount = half } } }
+	text = { localisation_key = ha_ice_price_1_3 trigger = { has_magical_tradition_mana_discount = { school = evocation discount = three_quarter } } }
+	text = { localisation_key = ha_ice_price_1_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = getKrakSlot1Name
+	random = no
+	text = { localisation_key = magic_list_krak_spell_1_default }
+}
+
+defined_text = {
+	name = getKrakSlot1Subtitle
+	random = no
+	text = { localisation_key = magic_list_krak_spell_1_default_subtitle }
+}
+
+defined_text = {
+	name = getKrakSlot1Desc
+	random = no
+	text = { localisation_key = magic_list_krak_spell_1_default_desc }
+}
+
+defined_text = {
+	name = ha_ice_power_1
+	random = no
+	text = { localisation_key = ha_ice_power_1_0 trigger = { has_country_flag = icecraft_equipment_upgrade estate_influence = { estate = estate_mages influence = 66 } } }
+	text = { localisation_key = ha_ice_power_1_1 trigger = { has_country_flag = icecraft_equipment_upgrade estate_influence = { estate = estate_mages influence = 33 } } }
+	text = { localisation_key = ha_ice_power_1_2 trigger = { has_country_flag = icecraft_equipment_upgrade } }
+	text = { localisation_key = ha_ice_power_1_3 trigger = { estate_influence = { estate = estate_mages influence = 66 } } }
+	text = { localisation_key = ha_ice_power_1_4 trigger = { estate_influence = { estate = estate_mages influence = 33 } } }
+	text = { localisation_key = ha_ice_power_1_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_lesson_2
+	random = no
+	text = { localisation_key = ha_ice_lesson_2_0 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_lesson_2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_state_2
+	random = no
+	text = { localisation_key = ha_ice_state_2_0 trigger = { ha_ice_learned_2 = no } }
+	text = { localisation_key = ha_ice_state_2_1 trigger = { ha_ice_mine_work = no } }
+	text = { localisation_key = ha_ice_state_2_2 trigger = { NOT = { krak_can_pay_icecraft_spell = { school = transmutation level = 1 id = krak_default_2 } } } }
+	text = { localisation_key = ha_ice_state_2_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_price_2
+	random = no
+	text = { localisation_key = ha_ice_price_2_0 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = free } } }
+	text = { localisation_key = ha_ice_price_2_1 trigger = { check_variable = { which = krak_discount_spell value = 1 } } }
+	text = { localisation_key = ha_ice_price_2_2 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = half } } }
+	text = { localisation_key = ha_ice_price_2_3 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = three_quarter } } }
+	text = { localisation_key = ha_ice_price_2_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = getKrakSlot2Name
+	random = no
+	text = { localisation_key = magic_list_krak_spell_2_default }
+}
+
+defined_text = {
+	name = getKrakSlot2Subtitle
+	random = no
+	text = { localisation_key = magic_list_krak_spell_2_default_subtitle }
+}
+
+defined_text = {
+	name = getKrakSlot2Desc
+	random = no
+	text = { localisation_key = magic_list_krak_spell_2_default_desc }
+}
+
+defined_text = {
+	name = ha_ice_power_2
+	random = no
+	text = { localisation_key = ha_ice_power_2_0 trigger = { estate_influence = { estate = estate_mages influence = 66 } } }
+	text = { localisation_key = ha_ice_power_2_1 trigger = { estate_influence = { estate = estate_mages influence = 33 } } }
+	text = { localisation_key = ha_ice_power_2_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_lesson_3
+	random = no
+	text = { localisation_key = ha_ice_lesson_3_0 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_lesson_3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_state_3
+	random = no
+	text = { localisation_key = ha_ice_state_3_0 trigger = { ha_ice_learned_3 = no } }
+	text = { localisation_key = ha_ice_state_3_1 trigger = { ha_ice_gem_work = no } }
+	text = { localisation_key = ha_ice_state_3_2 trigger = { NOT = { krak_can_pay_icecraft_spell = { school = transmutation level = 1 id = krak_default_3 } } } }
+	text = { localisation_key = ha_ice_state_3_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_price_3
+	random = no
+	text = { localisation_key = ha_ice_price_3_0 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = free } } }
+	text = { localisation_key = ha_ice_price_3_1 trigger = { check_variable = { which = krak_discount_spell value = 1 } } }
+	text = { localisation_key = ha_ice_price_3_2 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = half } } }
+	text = { localisation_key = ha_ice_price_3_3 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = three_quarter } } }
+	text = { localisation_key = ha_ice_price_3_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = getKrakSlot3Name
+	random = no
+	text = { localisation_key = magic_list_krak_spell_3_default }
+}
+
+defined_text = {
+	name = getKrakSlot3Subtitle
+	random = no
+	text = { localisation_key = magic_list_krak_spell_3_default_subtitle }
+}
+
+defined_text = {
+	name = getKrakSlot3Desc
+	random = no
+	text = { localisation_key = magic_list_krak_spell_3_default_desc }
+}
+
+defined_text = {
+	name = ha_ice_power_3
+	random = no
+	text = { localisation_key = ha_ice_power_3_0 trigger = { has_country_flag = icecraft_gems_upgrade estate_influence = { estate = estate_mages influence = 66 } } }
+	text = { localisation_key = ha_ice_power_3_1 trigger = { has_country_flag = icecraft_gems_upgrade estate_influence = { estate = estate_mages influence = 33 } } }
+	text = { localisation_key = ha_ice_power_3_2 trigger = { has_country_flag = icecraft_gems_upgrade } }
+	text = { localisation_key = ha_ice_power_3_3 trigger = { estate_influence = { estate = estate_mages influence = 66 } } }
+	text = { localisation_key = ha_ice_power_3_4 trigger = { estate_influence = { estate = estate_mages influence = 33 } } }
+	text = { localisation_key = ha_ice_power_3_5 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_lesson_4
+	random = no
+	text = { localisation_key = ha_ice_lesson_4_0 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_lesson_4_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_state_4
+	random = no
+	text = { localisation_key = ha_ice_state_4_0 trigger = { ha_ice_learned_4 = no } }
+	text = { localisation_key = ha_ice_state_4_1 trigger = { krak_any_icefield_region_available = no } }
+	text = { localisation_key = ha_ice_state_4_2 trigger = { NOT = { krak_can_pay_icecraft_spell = { school = abjuration level = 2 id = krak_default_4 } } } }
+	text = { localisation_key = ha_ice_state_4_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_price_4
+	random = no
+	text = { localisation_key = ha_ice_price_4_0 trigger = { has_magical_tradition_mana_discount = { school = abjuration discount = free } } }
+	text = { localisation_key = ha_ice_price_4_1 trigger = { check_variable = { which = krak_discount_spell value = 1 } } }
+	text = { localisation_key = ha_ice_price_4_2 trigger = { has_magical_tradition_mana_discount = { school = abjuration discount = half } } }
+	text = { localisation_key = ha_ice_price_4_3 trigger = { has_magical_tradition_mana_discount = { school = abjuration discount = three_quarter } } }
+	text = { localisation_key = ha_ice_price_4_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = getKrakSlot4Name
+	random = no
+	text = { localisation_key = magic_list_krak_spell_4_default }
+}
+
+defined_text = {
+	name = getKrakSlot4Subtitle
+	random = no
+	text = { localisation_key = magic_list_krak_spell_4_default_subtitle }
+}
+
+defined_text = {
+	name = getKrakSlot4Desc
+	random = no
+	text = { localisation_key = magic_list_krak_spell_4_default_desc }
+}
+
+defined_text = {
+	name = ha_ice_power_4
+	random = no
+	text = { localisation_key = ha_ice_power_4_0 }
+}
+
+defined_text = {
+	name = ha_ice_lesson_5
+	random = no
+	text = { localisation_key = ha_ice_lesson_5_0 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_lesson_5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_state_5
+	random = no
+	text = { localisation_key = ha_ice_state_5_0 trigger = { ha_ice_learned_5 = no } }
+	text = { localisation_key = ha_ice_state_5_1 trigger = { NOT = { any_owned_province = { ha_ice_valid_hold = yes } } } }
+	text = { localisation_key = ha_ice_state_5_2 trigger = { NOT = { krak_can_pay_icecraft_spell = { school = transmutation level = 3 id = krak_default_5 } } } }
+	text = { localisation_key = ha_ice_state_5_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_price_5
+	random = no
+	text = { localisation_key = ha_ice_price_5_0 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = free } } }
+	text = { localisation_key = ha_ice_price_5_1 trigger = { check_variable = { which = krak_discount_spell value = 1 } } }
+	text = { localisation_key = ha_ice_price_5_2 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = half } } }
+	text = { localisation_key = ha_ice_price_5_3 trigger = { has_magical_tradition_mana_discount = { school = transmutation discount = three_quarter } } }
+	text = { localisation_key = ha_ice_price_5_4 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = getKrakSlot5Name
+	random = no
+	text = { localisation_key = magic_list_krak_spell_5_default }
+}
+
+defined_text = {
+	name = getKrakSlot5Subtitle
+	random = no
+	text = { localisation_key = magic_list_krak_spell_5_default_subtitle }
+}
+
+defined_text = {
+	name = getKrakSlot5Desc
+	random = no
+	text = { localisation_key = magic_list_krak_spell_5_default_desc }
+}
+
+defined_text = {
+	name = ha_ice_power_5
+	random = no
+	text = { localisation_key = ha_ice_power_5_0 trigger = { has_dlc = "Mandate of Heaven" } }
+	text = { localisation_key = ha_ice_power_5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_arms
+	random = no
+	text = { localisation_key = ha_ice_arms_0 trigger = { has_country_flag = icecraft_equipment_upgrade } }
+	text = { localisation_key = ha_ice_arms_1 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_arms_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_jewels
+	random = no
+	text = { localisation_key = ha_ice_jewels_0 trigger = { has_country_flag = icecraft_gems_upgrade } }
+	text = { localisation_key = ha_ice_jewels_1 trigger = { ha_ice_native = yes } }
+	text = { localisation_key = ha_ice_jewels_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_war
+	random = no
+	text = { localisation_key = ha_ice_war_0 trigger = { has_cast_war_magic = yes } }
+	text = { localisation_key = ha_ice_war_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_mines
+	random = no
+	text = { localisation_key = ha_ice_mines_0 trigger = { any_owned_province = { is_core = ROOT province_with_mineable_goods = yes } } }
+	text = { localisation_key = ha_ice_mines_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_stones
+	random = no
+	text = { localisation_key = ha_ice_stones_0 trigger = { any_owned_province = { is_core = ROOT trade_goods = gems } } }
+	text = { localisation_key = ha_ice_stones_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4175
+	random = no
+	text = { localisation_key = ha_ice_tower_4175_0 trigger = { 4175 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4175_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4181
+	random = no
+	text = { localisation_key = ha_ice_tower_4181_0 trigger = { 4181 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4181_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4194
+	random = no
+	text = { localisation_key = ha_ice_tower_4194_0 trigger = { 4194 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4194_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4197
+	random = no
+	text = { localisation_key = ha_ice_tower_4197_0 trigger = { 4197 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4197_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4200
+	random = no
+	text = { localisation_key = ha_ice_tower_4200_0 trigger = { 4200 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4200_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4190
+	random = no
+	text = { localisation_key = ha_ice_tower_4190_0 trigger = { 4190 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4190_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_tower_4184
+	random = no
+	text = { localisation_key = ha_ice_tower_4184_0 trigger = { 4184 = { owned_by = ROOT has_building = mage_tower } } }
+	text = { localisation_key = ha_ice_tower_4184_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_0
+	random = no
+	text = { localisation_key = ha_ice_region_0_0 trigger = { krak_icefield_northern_pass_available = yes } }
+	text = { localisation_key = ha_ice_region_0_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_1
+	random = no
+	text = { localisation_key = ha_ice_region_1_0 trigger = { krak_icefield_west_dwarovar_available = yes } }
+	text = { localisation_key = ha_ice_region_1_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_2
+	random = no
+	text = { localisation_key = ha_ice_region_2_0 trigger = { krak_icefield_serpentreach_available = yes } }
+	text = { localisation_key = ha_ice_region_2_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_3
+	random = no
+	text = { localisation_key = ha_ice_region_3_0 trigger = { krak_icefield_middle_dwarovar_available = yes } }
+	text = { localisation_key = ha_ice_region_3_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_4
+	random = no
+	text = { localisation_key = ha_ice_region_4_0 trigger = { krak_icefield_tree_of_stone_available = yes } }
+	text = { localisation_key = ha_ice_region_4_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_region_5
+	random = no
+	text = { localisation_key = ha_ice_region_5_0 trigger = { krak_icefield_jade_mines_available = yes } }
+	text = { localisation_key = ha_ice_region_5_1 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4119
+	random = no
+	text = { localisation_key = ha_ice_hold_4119_0 trigger = { 4119 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4119_1 trigger = { NOT = { 4119 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4119_2 trigger = { NOT = { 4119 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4119_3 trigger = { NOT = { 4119 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4119_4 trigger = { 4119 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4119_5 trigger = { 4119 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4119_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4147
+	random = no
+	text = { localisation_key = ha_ice_hold_4147_0 trigger = { 4147 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4147_1 trigger = { NOT = { 4147 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4147_2 trigger = { NOT = { 4147 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4147_3 trigger = { NOT = { 4147 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4147_4 trigger = { 4147 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4147_5 trigger = { 4147 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4147_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4020
+	random = no
+	text = { localisation_key = ha_ice_hold_4020_0 trigger = { 4020 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4020_1 trigger = { NOT = { 4020 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4020_2 trigger = { NOT = { 4020 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4020_3 trigger = { NOT = { 4020 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4020_4 trigger = { 4020 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4020_5 trigger = { 4020 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4020_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4236
+	random = no
+	text = { localisation_key = ha_ice_hold_4236_0 trigger = { 4236 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4236_1 trigger = { NOT = { 4236 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4236_2 trigger = { NOT = { 4236 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4236_3 trigger = { NOT = { 4236 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4236_4 trigger = { 4236 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4236_5 trigger = { 4236 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4236_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2868
+	random = no
+	text = { localisation_key = ha_ice_hold_2868_0 trigger = { 2868 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2868_1 trigger = { NOT = { 2868 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2868_2 trigger = { NOT = { 2868 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2868_3 trigger = { NOT = { 2868 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2868_4 trigger = { 2868 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2868_5 trigger = { 2868 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2868_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4056
+	random = no
+	text = { localisation_key = ha_ice_hold_4056_0 trigger = { 4056 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4056_1 trigger = { NOT = { 4056 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4056_2 trigger = { NOT = { 4056 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4056_3 trigger = { NOT = { 4056 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4056_4 trigger = { 4056 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4056_5 trigger = { 4056 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4056_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2863
+	random = no
+	text = { localisation_key = ha_ice_hold_2863_0 trigger = { 2863 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2863_1 trigger = { NOT = { 2863 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2863_2 trigger = { NOT = { 2863 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2863_3 trigger = { NOT = { 2863 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2863_4 trigger = { 2863 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2863_5 trigger = { 2863 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2863_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2931
+	random = no
+	text = { localisation_key = ha_ice_hold_2931_0 trigger = { 2931 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2931_1 trigger = { NOT = { 2931 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2931_2 trigger = { NOT = { 2931 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2931_3 trigger = { NOT = { 2931 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2931_4 trigger = { 2931 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2931_5 trigger = { 2931 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2931_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2963
+	random = no
+	text = { localisation_key = ha_ice_hold_2963_0 trigger = { 2963 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2963_1 trigger = { NOT = { 2963 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2963_2 trigger = { NOT = { 2963 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2963_3 trigger = { NOT = { 2963 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2963_4 trigger = { 2963 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2963_5 trigger = { 2963 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2963_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4093
+	random = no
+	text = { localisation_key = ha_ice_hold_4093_0 trigger = { 4093 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4093_1 trigger = { NOT = { 4093 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4093_2 trigger = { NOT = { 4093 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4093_3 trigger = { NOT = { 4093 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4093_4 trigger = { 4093 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4093_5 trigger = { 4093 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4093_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4238
+	random = no
+	text = { localisation_key = ha_ice_hold_4238_0 trigger = { 4238 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4238_1 trigger = { NOT = { 4238 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4238_2 trigger = { NOT = { 4238 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4238_3 trigger = { NOT = { 4238 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4238_4 trigger = { 4238 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4238_5 trigger = { 4238 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4238_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4100
+	random = no
+	text = { localisation_key = ha_ice_hold_4100_0 trigger = { 4100 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4100_1 trigger = { NOT = { 4100 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4100_2 trigger = { NOT = { 4100 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4100_3 trigger = { NOT = { 4100 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4100_4 trigger = { 4100 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4100_5 trigger = { 4100 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4100_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2942
+	random = no
+	text = { localisation_key = ha_ice_hold_2942_0 trigger = { 2942 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2942_1 trigger = { NOT = { 2942 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2942_2 trigger = { NOT = { 2942 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2942_3 trigger = { NOT = { 2942 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2942_4 trigger = { 2942 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2942_5 trigger = { 2942 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2942_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2973
+	random = no
+	text = { localisation_key = ha_ice_hold_2973_0 trigger = { 2973 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2973_1 trigger = { NOT = { 2973 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2973_2 trigger = { NOT = { 2973 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2973_3 trigger = { NOT = { 2973 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2973_4 trigger = { 2973 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2973_5 trigger = { 2973 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2973_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4039
+	random = no
+	text = { localisation_key = ha_ice_hold_4039_0 trigger = { 4039 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4039_1 trigger = { NOT = { 4039 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4039_2 trigger = { NOT = { 4039 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4039_3 trigger = { NOT = { 4039 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4039_4 trigger = { 4039 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4039_5 trigger = { 4039 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4039_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4124
+	random = no
+	text = { localisation_key = ha_ice_hold_4124_0 trigger = { 4124 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4124_1 trigger = { NOT = { 4124 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4124_2 trigger = { NOT = { 4124 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4124_3 trigger = { NOT = { 4124 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4124_4 trigger = { 4124 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4124_5 trigger = { 4124 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4124_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_2914
+	random = no
+	text = { localisation_key = ha_ice_hold_2914_0 trigger = { 2914 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_2914_1 trigger = { NOT = { 2914 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2914_2 trigger = { NOT = { 2914 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2914_3 trigger = { NOT = { 2914 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_2914_4 trigger = { 2914 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_2914_5 trigger = { 2914 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_2914_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4078
+	random = no
+	text = { localisation_key = ha_ice_hold_4078_0 trigger = { 4078 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4078_1 trigger = { NOT = { 4078 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4078_2 trigger = { NOT = { 4078 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4078_3 trigger = { NOT = { 4078 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4078_4 trigger = { 4078 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4078_5 trigger = { 4078 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4078_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4217
+	random = no
+	text = { localisation_key = ha_ice_hold_4217_0 trigger = { 4217 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4217_1 trigger = { NOT = { 4217 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4217_2 trigger = { NOT = { 4217 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4217_3 trigger = { NOT = { 4217 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4217_4 trigger = { 4217 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4217_5 trigger = { 4217 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4217_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4218
+	random = no
+	text = { localisation_key = ha_ice_hold_4218_0 trigger = { 4218 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4218_1 trigger = { NOT = { 4218 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4218_2 trigger = { NOT = { 4218 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4218_3 trigger = { NOT = { 4218 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4218_4 trigger = { 4218 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4218_5 trigger = { 4218 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4218_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4247
+	random = no
+	text = { localisation_key = ha_ice_hold_4247_0 trigger = { 4247 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4247_1 trigger = { NOT = { 4247 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4247_2 trigger = { NOT = { 4247 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4247_3 trigger = { NOT = { 4247 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4247_4 trigger = { 4247 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4247_5 trigger = { 4247 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4247_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4284
+	random = no
+	text = { localisation_key = ha_ice_hold_4284_0 trigger = { 4284 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4284_1 trigger = { NOT = { 4284 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4284_2 trigger = { NOT = { 4284 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4284_3 trigger = { NOT = { 4284 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4284_4 trigger = { 4284 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4284_5 trigger = { 4284 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4284_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4265
+	random = no
+	text = { localisation_key = ha_ice_hold_4265_0 trigger = { 4265 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4265_1 trigger = { NOT = { 4265 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4265_2 trigger = { NOT = { 4265 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4265_3 trigger = { NOT = { 4265 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4265_4 trigger = { 4265 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4265_5 trigger = { 4265 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4265_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4266
+	random = no
+	text = { localisation_key = ha_ice_hold_4266_0 trigger = { 4266 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4266_1 trigger = { NOT = { 4266 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4266_2 trigger = { NOT = { 4266 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4266_3 trigger = { NOT = { 4266 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4266_4 trigger = { 4266 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4266_5 trigger = { 4266 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4266_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4350
+	random = no
+	text = { localisation_key = ha_ice_hold_4350_0 trigger = { 4350 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4350_1 trigger = { NOT = { 4350 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4350_2 trigger = { NOT = { 4350 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4350_3 trigger = { NOT = { 4350 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4350_4 trigger = { 4350 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4350_5 trigger = { 4350 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4350_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4311
+	random = no
+	text = { localisation_key = ha_ice_hold_4311_0 trigger = { 4311 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4311_1 trigger = { NOT = { 4311 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4311_2 trigger = { NOT = { 4311 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4311_3 trigger = { NOT = { 4311 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4311_4 trigger = { 4311 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4311_5 trigger = { 4311 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4311_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4313
+	random = no
+	text = { localisation_key = ha_ice_hold_4313_0 trigger = { 4313 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4313_1 trigger = { NOT = { 4313 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4313_2 trigger = { NOT = { 4313 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4313_3 trigger = { NOT = { 4313 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4313_4 trigger = { 4313 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4313_5 trigger = { 4313 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4313_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4323
+	random = no
+	text = { localisation_key = ha_ice_hold_4323_0 trigger = { 4323 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4323_1 trigger = { NOT = { 4323 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4323_2 trigger = { NOT = { 4323 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4323_3 trigger = { NOT = { 4323 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4323_4 trigger = { 4323 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4323_5 trigger = { 4323 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4323_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_62
+	random = no
+	text = { localisation_key = ha_ice_hold_62_0 trigger = { 62 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_62_1 trigger = { NOT = { 62 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_62_2 trigger = { NOT = { 62 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_62_3 trigger = { NOT = { 62 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_62_4 trigger = { 62 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_62_5 trigger = { 62 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_62_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_526
+	random = no
+	text = { localisation_key = ha_ice_hold_526_0 trigger = { 526 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_526_1 trigger = { NOT = { 526 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_526_2 trigger = { NOT = { 526 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_526_3 trigger = { NOT = { 526 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_526_4 trigger = { 526 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_526_5 trigger = { 526 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_526_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_4097
+	random = no
+	text = { localisation_key = ha_ice_hold_4097_0 trigger = { 4097 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_4097_1 trigger = { NOT = { 4097 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4097_2 trigger = { NOT = { 4097 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4097_3 trigger = { NOT = { 4097 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_4097_4 trigger = { 4097 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_4097_5 trigger = { 4097 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_4097_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_912
+	random = no
+	text = { localisation_key = ha_ice_hold_912_0 trigger = { 912 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_912_1 trigger = { NOT = { 912 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_912_2 trigger = { NOT = { 912 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_912_3 trigger = { NOT = { 912 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_912_4 trigger = { 912 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_912_5 trigger = { 912 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_912_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_hold_5424
+	random = no
+	text = { localisation_key = ha_ice_hold_5424_0 trigger = { 5424 = { has_province_modifier = krak_ice_hold_modifier } } }
+	text = { localisation_key = ha_ice_hold_5424_1 trigger = { NOT = { 5424 = { owned_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_5424_2 trigger = { NOT = { 5424 = { controlled_by = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_5424_3 trigger = { NOT = { 5424 = { is_city = yes is_core = ROOT } } } }
+	text = { localisation_key = ha_ice_hold_5424_4 trigger = { 5424 = { ha_ice_repaired = no } } }
+	text = { localisation_key = ha_ice_hold_5424_5 trigger = { 5424 = { ha_ice_valid_hold = yes } } }
+	text = { localisation_key = ha_ice_hold_5424_6 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_forge
+	random = no
+	text = { localisation_key = ha_ice_forge_0 trigger = { DA_FF_forge_at_tier_3 = yes } }
+	text = { localisation_key = ha_ice_forge_1 trigger = { DA_FF_forge_at_tier_2 = yes } }
+	text = { localisation_key = ha_ice_forge_2 trigger = { DA_FF_forge_at_tier_1 = yes } }
+	text = { localisation_key = ha_ice_forge_3 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_mithril
+	random = no
+	text = { localisation_key = ha_ice_mithril_0 trigger = { ha_ice_mithradhum_ready = yes } }
+	text = { localisation_key = ha_ice_mithril_1 trigger = { DA_FF_order_open_ice_mithril = yes } }
+	text = { localisation_key = ha_ice_mithril_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_fireglass
+	random = no
+	text = { localisation_key = ha_ice_fireglass_0 trigger = { ha_ice_gor_burad_ready = yes } }
+	text = { localisation_key = ha_ice_fireglass_1 trigger = { DA_FF_order_open_twice_tempered = yes } }
+	text = { localisation_key = ha_ice_fireglass_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = ha_ice_dark
+	random = no
+	text = { localisation_key = ha_ice_dark_0 trigger = { DA_FF_order_open_dark_ice = yes } }
+	text = { localisation_key = ha_ice_dark_1 trigger = { 4208 = { has_province_flag = DA_FF_giant_buried } } }
+	text = { localisation_key = ha_ice_dark_2 trigger = { always = yes } }
+}

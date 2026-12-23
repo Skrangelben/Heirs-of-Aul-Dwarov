@@ -1,0 +1,54 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_great_project_amld_hall_of_ancestors"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_hall_of_ancestors.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_citadel_hold"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_citadel_hold.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_assembly_halls"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_assembly_halls.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_artifice_halls"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_artifice_halls.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_golem_factory"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_golem_factory.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_magic_academy"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_magic_academy.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_central_bank"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_central_bank.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_bleakbeards_barracks"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_bleakbeards_barracks.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_halfling_district"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_halfling_district.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_ruby_palace"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_ruby_palace.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_bronze_palace"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_bronze_palace.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_mithril_market"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_mithril_market.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_amld_silver_palace"	
+		texturefile = "gfx//interface//great_projects//great_project_amld_silver_palace.dds"
+	}
+}

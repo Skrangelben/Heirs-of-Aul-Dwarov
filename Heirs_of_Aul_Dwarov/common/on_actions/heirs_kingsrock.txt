@@ -1,0 +1,3 @@
+on_monthly_pulse = {
+    if = { limit = { h45_keeper = yes } h45_scan = yes }
+}

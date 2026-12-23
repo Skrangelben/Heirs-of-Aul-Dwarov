@@ -1,0 +1,27 @@
+h23_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h23_safe = {
+    heirs_vault_realm = yes owns = 4238 controls = 4238
+    4238 = { is_core = ROOT hw_sound = yes has_siege = no }
+}
+h23_edge = { mission_completed = h22_quarry 2948 = { h23_town = yes has_province_modifier = h22_work_quarry } }
+h23_fire = { mission_completed = h20_restored 4039 = { h23_town = yes hw_sound = yes } }
+h23_marble = { hw87_masons = yes 2942 = { h23_town = yes } }
+h23_watch = {
+    hw87_spectacle_factory_route = yes
+    4238 = { hw87_spectacle_factory_operating = yes }
+}
+h23_runes = { has_country_flag = DA_RS_HOLD_Orlghelovar_enabled }
+h23_school_kept = {
+    4238 = { has_province_flag = DA_Orlghelovar_exp2 has_province_flag = DA_Orlghelovar_school_kept
+        NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h23_clinic = { 4093 = { h23_town = yes hw_sound = yes is_core = ROOT } }
+h23_trial = { h23_safe = yes is_at_war = no }
+h23_lease = { h23_guest_open = yes treasury = 100 4238 = { hp86_invite_gnomish = yes } }
+h23_hosts = { h23_guest_open = yes 4238 = { has_province_modifier = hp86_family_gnomish hp86_local_lenses = yes } }
+h23_guest_open = { is_variable_equal = { which = h23_guest_choice value = 1 } h23_safe = yes }
+h23_council_open = { is_variable_equal = { which = h23_council_choice value = 1 } h23_safe = yes }
+h23_light_open = { is_variable_equal = { which = h23_light_choice value = 1 } h23_trial = yes }
+h23_guests = { OR = { is_variable_equal = { which = h23_guest_choice value = 2 } is_variable_equal = { which = h23_guest_choice value = 3 } is_variable_equal = { which = h23_guest_choice value = 4 } } }
+h23_appointed = { OR = { is_variable_equal = { which = h23_council_choice value = 2 } is_variable_equal = { which = h23_council_choice value = 3 } is_variable_equal = { which = h23_council_choice value = 4 } } }
+h23_dedicated = { OR = { is_variable_equal = { which = h23_light_choice value = 2 } is_variable_equal = { which = h23_light_choice value = 3 } is_variable_equal = { which = h23_light_choice value = 4 } } }

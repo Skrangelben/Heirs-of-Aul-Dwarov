@@ -1,0 +1,66 @@
+h23_settle = {
+    change_culture = cobalt_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h23_settle_late = {
+    orlghelovar_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h23_settle = yes
+    }
+}
+h23_return = {
+    orlghelovar_area = { limit = { owned_by = ROOT is_city = yes } h23_settle = yes }
+    if = { limit = { has_parliament = yes } 4238 = { set_seat_in_parliament = yes } }
+}
+h23_water = {
+    if = { limit = { h15_running = yes } set_variable = { which = h23_samples_origin value = 1 } }
+    else = { add_treasury = -50 set_variable = { which = h23_samples_origin value = 2 } }
+    country_event = { id = heirs_glass.9 }
+}
+h23_install_ore = { 2939 = { if = { limit = { NOT = { has_province_modifier = h23_ore } } add_province_modifier = { name = h23_ore duration = -1 } } } }
+h23_install_bench = { 4238 = { if = { limit = { NOT = { has_province_modifier = h23_bench } } add_province_modifier = { name = h23_bench duration = -1 } } } }
+h23_install_seal = { 4238 = { if = { limit = { NOT = { has_province_modifier = h23_seal } } add_province_modifier = { name = h23_seal duration = -1 } } } }
+h23_install_doctors = { if = { limit = { NOT = { has_country_modifier = h23_doctors } } add_country_modifier = { name = h23_doctors duration = -1 } } }
+h23_install_centre = { if = { limit = { NOT = { has_country_modifier = h23_centre } } add_country_modifier = { name = h23_centre duration = -1 } } }
+h23_sync = {
+    if = { limit = { mission_completed = h23_cobalt h23_safe = yes 2939 = { h23_town = yes } } h23_install_ore = yes } else = { 2939 = { if = { limit = { has_province_modifier = h23_ore } remove_province_modifier = h23_ore } } }
+    if = { limit = { mission_completed = h23_marble h23_safe = yes  } h23_install_bench = yes } else = { 4238 = { if = { limit = { has_province_modifier = h23_bench } remove_province_modifier = h23_bench } } }
+    if = { limit = { mission_completed = h23_blue h23_safe = yes  } h23_install_seal = yes } else = { 4238 = { if = { limit = { has_province_modifier = h23_seal } remove_province_modifier = h23_seal } } }
+    if = { limit = { mission_completed = h23_doctors h23_safe = yes  } h23_install_doctors = yes } else = { if = { limit = { has_country_modifier = h23_doctors } remove_country_modifier = h23_doctors } }
+    if = { limit = { mission_completed = h23_centre h23_safe = yes h23_clinic = yes } h23_install_centre = yes } else = { if = { limit = { has_country_modifier = h23_centre } remove_country_modifier = h23_centre } }
+}
+h23_open_guest = { set_variable = { which = h23_guest_choice value = 1 } country_event = { id = heirs_glass.4 } }
+h23_defer_guest = { if = { limit = { is_variable_equal = { which = h23_guest_choice value = 1 } } set_variable = { which = h23_guest_choice value = 7 } } }
+h23_open_council = { set_variable = { which = h23_council_choice value = 1 } country_event = { id = heirs_glass.5 } }
+h23_defer_council = { if = { limit = { is_variable_equal = { which = h23_council_choice value = 1 } } set_variable = { which = h23_council_choice value = 7 } } }
+h23_open_light = { set_variable = { which = h23_light_choice value = 1 } country_event = { id = heirs_glass.16 } }
+h23_defer_light = { if = { limit = { is_variable_equal = { which = h23_light_choice value = 1 } } set_variable = { which = h23_light_choice value = 7 } } }
+h23_choose_lease = {
+    if = { limit = { h23_lease = yes } 4238 = { hp86_settle_gnomish = yes hw87_register = yes } if = { limit = { 4238 = { has_province_modifier = hp86_family_gnomish } } set_variable = { which = h23_guest_choice value = 2 } add_treasury = -100 } else = { h23_defer_guest = yes } } else = { h23_defer_guest = yes }
+}
+h23_choose_post = {
+    if = { limit = { h23_guest_open = yes } set_variable = { which = h23_guest_choice value = 3 } add_dip_power = 5 } else = { h23_defer_guest = yes }
+}
+h23_choose_hosts = {
+    if = { limit = { h23_hosts = yes } set_variable = { which = h23_guest_choice value = 4 } add_prestige = 5 } else = { h23_defer_guest = yes }
+}
+h23_choose_glasslord = {
+    if = { limit = { h23_council_open = yes } set_variable = { which = h23_council_choice value = 2 } if = { limit = { has_estate = estate_burghers } add_estate_loyalty = { estate = estate_burghers loyalty = 5 } } 4238 = { anbexp_hold_mood_up = yes } } else = { h23_defer_council = yes }
+}
+h23_choose_mage = {
+    if = { limit = { h23_council_open = yes } set_variable = { which = h23_council_choice value = 3 } if = { limit = { has_estate = estate_mages } add_estate_loyalty = { estate = estate_mages loyalty = 5 } } if = { limit = { has_estate = estate_da_runesmiths } add_estate_loyalty = { estate = estate_da_runesmiths loyalty = -5 } } add_adm_power = 25 } else = { h23_defer_council = yes }
+}
+h23_choose_smith = {
+    if = { limit = { h23_council_open = yes } set_variable = { which = h23_council_choice value = 4 } if = { limit = { has_estate = estate_da_runesmiths } add_estate_loyalty = { estate = estate_da_runesmiths loyalty = 5 } } if = { limit = { has_estate = estate_mages } add_estate_loyalty = { estate = estate_mages loyalty = -5 } } add_dip_power = 25 } else = { h23_defer_council = yes }
+}
+h23_choose_break = {
+    if = { limit = { h23_light_open = yes } set_variable = { which = h23_light_choice value = 2 } if = { limit = { NOT = { has_country_modifier = orlghelovar_laser_cutter } } add_country_modifier = { name = orlghelovar_laser_cutter duration = -1 } } country_event = { id = heirs_glass.17 } } else = { h23_defer_light = yes }
+}
+h23_choose_blind = {
+    if = { limit = { h23_light_open = yes } set_variable = { which = h23_light_choice value = 3 } if = { limit = { NOT = { has_country_modifier = h23_blind } } add_country_modifier = { name = h23_blind duration = -1 } } country_event = { id = heirs_glass.17 } } else = { h23_defer_light = yes }
+}
+h23_choose_illuminate = {
+    if = { limit = { h23_light_open = yes } set_variable = { which = h23_light_choice value = 4 } if = { limit = { NOT = { has_country_modifier = h23_illuminate } } add_country_modifier = { name = h23_illuminate duration = -1 } } country_event = { id = heirs_glass.17 } } else = { h23_defer_light = yes }
+}

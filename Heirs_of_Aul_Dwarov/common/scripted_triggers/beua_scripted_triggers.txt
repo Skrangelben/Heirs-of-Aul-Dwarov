@@ -1,0 +1,116 @@
+########################################################
+####### Locations	                             #######
+########################################################
+beua_capital_in_aelantir = {
+    capital_scope = {
+        OR = {
+            continent = north_america
+            continent = south_america
+        }
+    }
+}
+
+beua_capital_in_serpentspine = {
+    capital_scope = {
+        continent = serpentspine
+    }
+}
+
+beua_capital_in_insyaa = {
+    capital_scope = {
+        continent = oceania
+    }
+}
+
+beua_capital_in_haless = {
+    capital_scope = {
+        continent = asia
+    }
+}
+
+beua_capital_in_sarhal = {
+    capital_scope = {
+        continent = africa
+    }
+}
+
+beua_capital_in_ruby_mountains = {
+    capital_scope = {
+        OR = {
+            area = east_ruby_mountains_area
+            area = west_ruby_mountains_area
+        }
+    }
+}
+
+beua_capital_in_gerudia_superregion = {
+    capital_scope = { 
+        superregion = gerudia_superregion 
+    }
+}
+
+beua_capital_in_deepwoods_superregion = {
+    capital_scope = {
+        superregion = deepwoods_superregion
+    }
+}
+
+########################################################
+####### Age of Discover                          #######
+########################################################
+beua_competent_court = {
+    employed_advisor = { category = ADM }
+    employed_advisor = { category = DIP }
+    employed_advisor = { category = MIL }
+
+    OR = {
+        has_adm_advisor_2 = yes
+        has_dip_advisor_2 = yes
+        has_mil_advisor_2 = yes
+    }
+}
+
+beua_gene_pillar = {
+    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+		value = 1
+		province_group = gene_pillars
+	}
+}
+
+########################################################
+####### Age of Unraveling                        #######
+########################################################
+beua_audit_government = {
+    NOT = {
+        corruption = 0.1
+        num_of_loans = 1
+    }
+    stability = 2
+}
+
+beua_precursor_relics_5 = {
+    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+		value = 5
+		trade_goods = precursor_relics
+	}
+}
+
+########################################################
+####### Age of Witchkings                        #######
+########################################################
+beua_large_crownland = {
+    crown_land_share = 50
+}
+
+########################################################
+####### Age of Artificiers                       #######
+########################################################
+beua_has_advanced_magical_or_artificer_infrastructure = {
+    OR = {
+        OR = {
+            has_country_modifier = magical_infrastructure_3
+            has_country_modifier = magical_infrastructure_4
+        }
+        has_country_flag = artifice_unlocked_expert
+    }
+}

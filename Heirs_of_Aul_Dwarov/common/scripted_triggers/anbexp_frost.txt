@@ -1,0 +1,58 @@
+anbexp_frost_safe = {
+	owns = 4208 4208 = { controlled_by = ROOT is_city = yes is_core = ROOT NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_frost_table = {
+	has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } has_active_debate = no OR = { 4208 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+}
+
+anbexp_frost_consult = {
+	anbexp_frost_safe = yes OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_frost_stone NOT = { has_country_modifier = anbexp_frost_rest }
+}
+
+anbexp_frost_credit = {
+	mission_completed = anbexp_khu_bank anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 }
+}
+
+anbexp_frost_supply1 = {
+	anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } OR = { treasury = 100 anbexp_frost_credit = yes }
+}
+
+anbexp_frost_supply2 = {
+	anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } OR = { treasury = 200 anbexp_frost_credit = yes }
+}
+
+anbexp_frost_supply3 = {
+	anbexp_frost_safe = yes NOT = { check_variable = { which = anbexp_frost_trip value = 1 } } OR = { treasury = 300 anbexp_frost_credit = yes }
+}
+
+anbexp_frost_can_cast1 = {
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_smiths
+	magical_tradition_spell_trigger = { group = krak subgroup = default slot = 1 player = yes }
+}
+
+anbexp_frost_can_cast2 = {
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_drill
+	magical_tradition_spell_trigger = { group = krak subgroup = default slot = 2 player = yes }
+}
+
+anbexp_frost_can_cast3 = {
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_gems
+	magical_tradition_spell_trigger = { group = krak subgroup = default slot = 3 player = yes }
+}
+
+anbexp_frost_can_cast4 = {
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_field
+	magical_tradition_spell_trigger = { group = krak subgroup = default slot = 4 player = yes }
+}
+
+anbexp_frost_can_cast5 = {
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_holds
+	magical_tradition_spell_trigger = { group = krak subgroup = default slot = 5 player = yes }
+}
+

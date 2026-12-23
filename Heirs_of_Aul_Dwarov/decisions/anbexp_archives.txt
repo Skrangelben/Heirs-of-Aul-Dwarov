@@ -1,0 +1,20 @@
+country_decisions = {
+	anbexp_arc_visit = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } }
+		allow = { always = yes }
+		effect = {
+			custom_tooltip = anbexp_arc_open_tt
+			hidden_effect = { set_variable = { which = h12_view value = 0 } anbexp_arc_index = yes heirs_vault_record = yes set_variable = { which = heirs_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 1 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_arc_leave = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_arc_page value = 1 } }
+		allow = { always = yes }
+		effect = { hidden_effect = { set_variable = { which = anbexp_arc_page value = 0 } } }
+		ai_will_do = { factor = 0 }
+	}
+}
+

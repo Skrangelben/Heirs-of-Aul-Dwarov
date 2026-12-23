@@ -1,0 +1,455 @@
+custom_button = {
+    name = h15_enter
+    potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+    tooltip = h15_enter_tip
+    frame = { number = 2 trigger = { always = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 }  } set_variable = { which = anbexp_arc_page value = 0 } set_variable = { which = h12_view value = 5 } set_variable = { which = h15_sheet value = 0 } anbexp_water_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = h15_enter_label
+    potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+    name = h15_water_flag
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } NOT = { OR = { DA_AM_on_research = yes DA_AM_count_school = yes DA_AM_count_facility = yes DA_AM_on_capacity = yes DA_AM_count_works = yes DA_AM_on_el_exp = yes DA_AM_on_el_level = yes DA_AM_on_el_aside = yes DA_AM_on_el_marvel = yes h49_explore = yes } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_2
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 1 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_3
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 2 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_4
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 3 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_5
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 4 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_6
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 5 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_7
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 6 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_8
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 7 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_9
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 8 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_10
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 9 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } NOT = { calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_water_flag_11
+    potential = { heirs_vault_realm = yes check_variable = { which = anbexp_water_works value = 1 } calc_true_if = { amount = 10 OR = { DA_AM_on_research = yes } OR = { DA_AM_count_school = yes } OR = { DA_AM_count_facility = yes } OR = { DA_AM_on_capacity = yes } OR = { DA_AM_count_works = yes } OR = { DA_AM_on_el_exp = yes } OR = { DA_AM_on_el_level = yes } OR = { DA_AM_on_el_aside = yes } OR = { DA_AM_on_el_marvel = yes } OR = { h49_explore = yes } } h49_due_1 = yes }
+    tooltip = h15_water_flag_tip
+    frame = { number = 2 trigger = { h15_urgent = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { country_event = { id = heirs_batch.11 } } }
+}
+
+custom_button = {
+    name = h15_book
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_book_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h15_sheet value = 0 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h15_sheet value = 0 } anbexp_water_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = h15_book_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_routes
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_routes_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h15_sheet value = 1 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h15_sheet value = 1 } anbexp_water_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = h15_routes_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_policies
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_policies_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h15_sheet value = 2 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h15_sheet value = 2 } anbexp_water_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = h15_policies_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_review
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_review_tip
+    frame = { number = 2 trigger = { OR = { hw_can_14 = yes h15_change = yes } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes OR = { hw_can_14 = yes h15_change = yes } heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } if = { limit = { hw_can_14 = yes } country_event = { id = heirs_work.114 } } else_if = { limit = { h15_change = yes } country_event = { id = heirs_water.1 } } } } }
+}
+
+custom_text_box = {
+    name = h15_review_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_trains
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_trains_tip
+    frame = { number = 2 trigger = { always = no } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h12_view value = 4 } set_variable = { which = h14_sheet value = 2 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h15_trains_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_report
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_report_tip
+    frame = { number = 2 trigger = { always = no } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes check_variable = { which = anbexp_water_survey value = 1 } heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } anbexp_water_refresh = yes country_event = { id = anbexp_water.4 } } } }
+}
+
+custom_text_box = {
+    name = h15_report_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h15_return
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+    tooltip = h15_return_tip
+    frame = { number = 2 trigger = { always = no } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h12_view value = 0 } set_variable = { which = hw_site value = 14 } set_variable = { which = hw_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 39 } } } }
+}
+
+custom_text_box = {
+    name = h15_return_caption
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_text_box = {
+    name = h15_note
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes }
+}
+
+custom_icon = {
+    name = h15_water_image
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } owns = 2963 }
+}
+
+custom_icon = {
+    name = h15_water_empty
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } NOT = { owns = 2963 } }
+}
+
+custom_text_box = {
+    name = h15_rank
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_status
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_trend
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_priority
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_icon = {
+    name = h15_band0_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_side0_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_value0_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_icon = {
+    name = h15_band0_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_side0_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_value0_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_icon = {
+    name = h15_band0_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_side0_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_value0_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h15_source0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_source1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_source2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_source3
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading3
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_source4
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading4
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_source5
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_reading5
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_icon = {
+    name = h15_band1_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_side1_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_value1_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_icon = {
+    name = h15_band1_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_side1_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_value1_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_icon = {
+    name = h15_band1_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_side1_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_value1_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h15_current
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_law
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_buffer
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_icon = {
+    name = h15_band2_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_side2_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_value2_0
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_icon = {
+    name = h15_band2_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_side2_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_value2_1
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_icon = {
+    name = h15_band2_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_side2_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h15_value2_2
+    potential = { is_variable_equal = { which = h12_view value = 5 } heirs_vault_access = yes is_variable_equal = { which = h15_sheet value = 2 } }
+}

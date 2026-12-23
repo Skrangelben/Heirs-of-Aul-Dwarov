@@ -1,0 +1,134 @@
+namespace = anbexp_water
+
+country_event = {
+	id = anbexp_water.1
+	title = anbexp_water_survey_title
+	desc = anbexp_water_survey_desc
+	picture = BIG_BOOK_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { is_variable_equal = { which = anbexp_water_survey value = 1 } }
+	immediate = {
+		set_variable = { which = anbexp_water_survey value = 2 }
+		anbexp_water_land = yes
+	}
+	option = { name = anbexp_water_survey_title }
+}
+
+country_event = {
+	id = anbexp_water.2
+	title = anbexp_water.2.t
+	desc = anbexp_water.2.d
+	picture = USA_EXPLORERS_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_water_survey value = 3 } }
+	option = {
+		name = anbexp_water.2.a
+		if = { limit = { is_variable_equal = { which = anbexp_water_survey value = 3 } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_water_sound = yes }
+			hidden_effect = { set_variable = { which = anbexp_water_survey value = 4 } }
+			add_dip_power = 25
+		}
+		else_if = { limit = { is_variable_equal = { which = anbexp_water_survey value = 3 } }
+			hidden_effect = { set_variable = { which = anbexp_water_survey value = 2 } }
+			custom_tooltip = anbexp_water_wait_tt
+		}
+	}
+	option = {
+		name = anbexp_water.2.b
+		if = { limit = { is_variable_equal = { which = anbexp_water_survey value = 3 } ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_water_sound = yes }
+			hidden_effect = { set_variable = { which = anbexp_water_survey value = 5 } }
+			custom_tooltip = anbexp_water_plans_tt
+		}
+		else_if = { limit = { is_variable_equal = { which = anbexp_water_survey value = 3 } }
+			hidden_effect = { set_variable = { which = anbexp_water_survey value = 2 } }
+			custom_tooltip = anbexp_water_wait_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_water.3
+	title = anbexp_water.3.t
+	desc = anbexp_water.3.d
+	picture = GREAT_BUILDING_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_works value = 1 } anbexp_water_sound = yes anbexp_water_fault = yes NOT = { check_variable = { which = anbexp_water_reserve value = 1 } } is_variable_equal = { which = anbexp_water_watch value = 3 } }
+	option = {
+		name = anbexp_ghul.3.cheap
+		trigger = { anbexp_ghul_live_charter = yes treasury = 25 }
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_works value = 1 } anbexp_water_sound = yes anbexp_water_fault = yes NOT = { check_variable = { which = anbexp_water_reserve value = 1 } } is_variable_equal = { which = anbexp_water_watch value = 3 } anbexp_ghul_live_charter = yes treasury = 25 }
+			add_treasury = -25
+			custom_tooltip = anbexp_ghul_cheap_tt
+			hidden_effect = { set_variable = { which = anbexp_water_reserve value = 12 } anbexp_water_refresh = yes }
+		}
+		else = { custom_tooltip = anbexp_water_stale_tt }
+	}
+	option = {
+		name = anbexp_ghul.3.long
+		trigger = { anbexp_ghul_live_shield = yes treasury = 50 }
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_works value = 1 } anbexp_water_sound = yes anbexp_water_fault = yes NOT = { check_variable = { which = anbexp_water_reserve value = 1 } } is_variable_equal = { which = anbexp_water_watch value = 3 } anbexp_ghul_live_shield = yes treasury = 50 }
+			add_treasury = -50
+			custom_tooltip = anbexp_ghul_long_tt
+			hidden_effect = { set_variable = { which = anbexp_water_reserve value = 18 } anbexp_water_refresh = yes }
+		}
+		else = { custom_tooltip = anbexp_water_stale_tt }
+	}
+	option = {
+		name = anbexp_water.3.a
+		trigger = { NOT = { anbexp_ghul_live_charter = yes } NOT = { anbexp_ghul_live_shield = yes } treasury = 50 }
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_works value = 1 } anbexp_water_sound = yes anbexp_water_fault = yes NOT = { check_variable = { which = anbexp_water_reserve value = 1 } } is_variable_equal = { which = anbexp_water_watch value = 3 } NOT = { anbexp_ghul_live_charter = yes } NOT = { anbexp_ghul_live_shield = yes } treasury = 50 }
+			add_treasury = -50
+			custom_tooltip = anbexp_water_reserve_tt
+			hidden_effect = { set_variable = { which = anbexp_water_reserve value = 12 } anbexp_water_refresh = yes }
+		}
+		else = { custom_tooltip = anbexp_water_stale_tt }
+	}
+	option = {
+		name = anbexp_water.3.b
+		custom_tooltip = anbexp_water_ration_tt
+	}
+}
+
+country_event = {
+	id = anbexp_water.4
+	title = anbexp_water.4.t
+	desc = anbexp_water.4.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_survey value = 1 } }
+	option = {
+		name = anbexp_ghul.4.log
+		trigger = { check_variable = { which = anbexp_ghul_stage value = 1 } }
+		hidden_effect = {
+			country_event = { id = anbexp_ghul.8 }
+		}
+	}
+    option = {
+        name = h15_ledger
+        trigger = { heirs_vault_access = yes }
+        hidden_effect = {
+            if = { limit = { heirs_vault_access = yes }
+                set_variable = { which = anbexp_arc_page value = 0 }
+                set_variable = { which = h12_view value = 5 }
+                set_variable = { which = h15_sheet value = 0 }
+                anbexp_water_refresh = yes
+            }
+        }
+    }
+	option = {
+		name = anbexp_water.4.a
+	}
+}
+
+country_event = {
+	id = anbexp_water.5
+	title = anbexp_water.5.t
+	desc = anbexp_water.5.d
+	picture = DA_train_image_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_water_works value = 4 } }
+	option = {
+		name = anbexp_water.5.a
+	}
+}
+

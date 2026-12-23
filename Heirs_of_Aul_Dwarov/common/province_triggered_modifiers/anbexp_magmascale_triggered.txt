@@ -1,0 +1,39 @@
+# Taken unchanged from ACE (common/province_triggered_modifiers/ACE_province_triggered_modifiers.txt)
+AC5_exploited_hold = {
+	potential = {
+		always = yes
+	}
+
+	trigger = {
+		NOT = {
+			is_capital_of = owner
+		}
+		owner = {
+			tag = AC5
+		}
+	}
+
+	local_development_cost = -0.4
+	local_build_time = -0.4
+	local_tax_modifier = -0.5
+	local_production_efficiency = -0.5
+	local_manpower_modifier = -0.5
+
+	on_activation = {
+		remove_province_modifier = AC5_exploited_hold_aftermath
+	}
+
+	on_deactivation = {
+		if = {
+			limit = {
+				owner = {
+					tag = AC5
+				}
+			}
+			add_province_modifier = {
+				name = AC5_exploited_hold_aftermath
+				duration = 10950
+			}
+		}
+	}
+}

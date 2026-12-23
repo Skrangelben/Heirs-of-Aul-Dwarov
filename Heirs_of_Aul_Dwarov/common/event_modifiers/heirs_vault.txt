@@ -1,0 +1,8 @@
+# Empty receipts retain compatible finds/timers on a 0.8.1 save without a donor dependency.
+artifact_owned_raqhar = { }
+artifact_owned_rune_cheese = { }
+planar_relics_asra_cooldown = { }
+planar_relics_raqhar_cooldown = { }
+heirs_blade_measured = { DA_fake_research_speed_gain_percentage = 0.05 }
+heirs_blade_drawn = { discipline = 0.05 }
+heirs_fathers_rations = { land_attrition = -0.10 }

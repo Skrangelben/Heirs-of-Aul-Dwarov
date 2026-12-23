@@ -1,0 +1,766 @@
+# ANBEXP 0.7.8 (2026-12-20): own events. The Kronium Expedition (mission Kronium Expedition, event amld.19) reaches the hold it was
+# sent to after the travel delay (182 days for new journeys). Empty hold: settled and cored for us, two empty neighbours get expedition targets (as amld.19 did at once
+# in 0.7.3). Already ours: counted as the expedition's hold. Taken by someone else: the expedition turns home and amld.19 is asked again, free.
+namespace = anbexp_expedition
+
+country_event = {
+	id = anbexp_expedition.1
+	title = anbexp_expedition.2.t
+	desc = anbexp_expedition.2.d
+	picture = COLONIZATION_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		2863 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2868 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4236 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4147 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4020 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4208 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2931 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4056 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2963 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4238 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2942 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4093 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4100 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2973 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4039 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4217 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4078 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4124 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		2914 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4218 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4247 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4265 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4284 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+		4266 = {
+			if = {
+				limit = { has_province_flag = anbexp_expedition_underway }
+				clr_province_flag = anbexp_expedition_underway
+				save_event_target_as = anbexp_expedition_hold
+				if = {
+					limit = { is_empty = yes }
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					random_empty_neighbor_province = {
+						limit = { can_spawn_expedition = yes }
+						spawn_expedition = yes
+					}
+					create_colony = 1000
+					add_core = ROOT
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else_if = {
+					limit = { owned_by = ROOT }
+					set_province_flag = kronium_expedition
+					ROOT = { country_event = { id = anbexp_expedition.2 } }
+				}
+				else = {
+					ROOT = { country_event = { id = anbexp_expedition.3 } }
+				}
+			}
+		}
+	}
+
+	option = {
+		name = anbexp_expedition.2.a
+	}
+}
+
+country_event = {
+	id = anbexp_expedition.2
+	title = anbexp_expedition.2.t
+	desc = anbexp_expedition.2.d
+	picture = COLONIZATION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_expedition.2.a
+		custom_tooltip = anbexp_expedition_arrived_tt
+	}
+}
+
+country_event = {
+	id = anbexp_expedition.3
+	title = anbexp_expedition.3.t
+	desc = anbexp_expedition.3.d
+	picture = COLONIZATION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_expedition.3.a
+		country_event = { id = amld.19 }
+	}
+}

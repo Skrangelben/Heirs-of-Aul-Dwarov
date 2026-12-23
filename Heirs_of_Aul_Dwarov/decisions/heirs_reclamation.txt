@@ -1,0 +1,12 @@
+country_decisions = {
+    h47_visit = {
+        major = no
+        potential = { heirs_vault_access = yes h47_reading = no }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = h47_visit_tt
+            hidden_effect = { h47_open = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

@@ -1,0 +1,10 @@
+hw87_proof_house = {
+    potential = { hp86_realm = yes }
+    trigger = { any_owned_province = { hw87_cannon_foundry_operating = yes } }
+    artillery_cost = -0.05
+}
+hw87_marble_contract = {
+    potential = { hp86_realm = yes }
+    trigger = { hw87_masons = yes }
+    great_project_upgrade_cost = -0.05
+}

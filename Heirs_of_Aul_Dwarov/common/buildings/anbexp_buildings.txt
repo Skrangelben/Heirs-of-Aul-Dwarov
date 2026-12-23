@@ -1,0 +1,26 @@
+### ANBENNAR EXPANDED - COMPAT
+### A dummy "building" used only as a help button in the province build grid: hovering it shows the building's
+### description.
+anbexp_grid_help = {
+	cost = 1
+	time = 1
+
+	build_trigger = {
+		FROM = {
+			ai = no
+		}
+	}
+
+	potential = {
+	}
+
+	on_built = {
+		remove_building = anbexp_grid_help
+	}
+
+	on_destroyed = {
+	}
+
+	modifier = {
+	}
+}

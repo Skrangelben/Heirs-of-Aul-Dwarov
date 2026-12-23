@@ -1,0 +1,586 @@
+namespace = anbexp_koz
+
+country_event = {
+	id = anbexp_koz.1
+	title = anbexp_koz.1.t
+	desc = anbexp_koz.1.desc
+	picture = ARTWORK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.1.a
+		if = { limit = { anbexp_koz_safe = yes }
+			4056 = { add_province_modifier = { name = anbexp_koz_bridge duration = 3650 } }
+		}
+	}
+	option = {
+		name = anbexp_koz.1.b
+		add_mil_power = 15
+	}
+}
+
+country_event = {
+	id = anbexp_koz.2
+	title = anbexp_koz.2.t
+	desc = anbexp_koz.2.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.2.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.3
+	title = anbexp_koz.3.t
+	desc = anbexp_koz.3.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.3.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.5
+	title = anbexp_koz.5.t
+	desc = anbexp_koz.5.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.5.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.7
+	title = anbexp_koz.7.t
+	desc = anbexp_koz.7.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.7.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.8
+	title = anbexp_koz.8.t
+	desc = anbexp_koz.8.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
+	option = {
+		name = anbexp_koz.8.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.4
+	title = anbexp_koz.4.t
+	desc = anbexp_koz.4.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_train value = 10 } }
+	option = {
+		name = anbexp_koz.4.a
+		custom_tooltip = anbexp_koz_train1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_train value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_train1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_train value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.4.b
+		custom_tooltip = anbexp_koz_train2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_train value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_train2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_train value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.4.c
+		custom_tooltip = anbexp_koz_train3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_train value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_train3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_train value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.4.d
+		trigger = { anbexp_koz_table = yes }
+		custom_tooltip = anbexp_koz_assembly_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_train value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes anbexp_koz_table = yes }
+					anbexp_koz_vote_train = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_train value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_koz.24
+	title = anbexp_koz.24.t
+	desc = anbexp_koz.24.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_train value = 1 } NOT = { check_variable = { which = anbexp_koz_train value = 4 } } }
+	option = {
+		name = anbexp_koz.24.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.6
+	title = anbexp_koz.6.t
+	desc = anbexp_koz.6.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_king value = 10 } }
+	option = {
+		name = anbexp_koz.6.a
+		custom_tooltip = anbexp_koz_king1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_king value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_king1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_king value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.6.b
+		custom_tooltip = anbexp_koz_king2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_king value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_king2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_king value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.6.c
+		custom_tooltip = anbexp_koz_king3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_king value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_king3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_king value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.6.d
+		trigger = { anbexp_koz_table = yes }
+		custom_tooltip = anbexp_koz_assembly_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_king value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes anbexp_koz_table = yes }
+					anbexp_koz_vote_king = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_king value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_koz.26
+	title = anbexp_koz.26.t
+	desc = anbexp_koz.26.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } }
+	option = {
+		name = anbexp_koz.26.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.9
+	title = anbexp_koz.9.t
+	desc = anbexp_koz.9.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
+	option = {
+		name = anbexp_koz.9.a
+		custom_tooltip = anbexp_koz_ledger1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_ledger1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_ledger value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.9.b
+		custom_tooltip = anbexp_koz_ledger2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_ledger2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_ledger value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.9.c
+		custom_tooltip = anbexp_koz_ledger3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_ledger3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_ledger value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.9.d
+		trigger = { anbexp_koz_table = yes }
+		custom_tooltip = anbexp_koz_assembly_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes anbexp_koz_table = yes }
+					anbexp_koz_vote_ledger = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_ledger value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_koz.29
+	title = anbexp_koz.29.t
+	desc = anbexp_koz.29.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_ledger value = 1 } NOT = { check_variable = { which = anbexp_koz_ledger value = 4 } } }
+	option = {
+		name = anbexp_koz.29.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.10
+	title = anbexp_koz.10.t
+	desc = anbexp_koz.10.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_fate value = 10 } }
+	option = {
+		name = anbexp_koz.10.a
+		custom_tooltip = anbexp_koz_fate1_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_fate value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_fate1 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_fate value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.10.b
+		custom_tooltip = anbexp_koz_fate2_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_fate value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_fate2 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_fate value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.10.c
+		custom_tooltip = anbexp_koz_fate3_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_fate value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes  }
+					anbexp_koz_rule_fate3 = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_fate value = 11 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.10.d
+		trigger = { anbexp_koz_table = yes }
+		custom_tooltip = anbexp_koz_assembly_tt
+		hidden_effect = {
+			if = { limit = { is_variable_equal = { which = anbexp_koz_fate value = 10 } }
+				if = { limit = { anbexp_koz_safe = yes anbexp_koz_table = yes }
+					anbexp_koz_vote_fate = yes
+				}
+				else = {
+					set_variable = { which = anbexp_koz_fate value = 11 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_koz.30
+	title = anbexp_koz.30.t
+	desc = anbexp_koz.30.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_fate value = 1 } NOT = { check_variable = { which = anbexp_koz_fate value = 4 } } }
+	option = {
+		name = anbexp_koz.30.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.11
+	title = anbexp_koz.11.t
+	desc = anbexp_koz.11.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_operate = yes }
+	option = {
+		name = anbexp_koz.11.a
+		trigger = { any_owned_province = { province_group = hold_province has_province_modifier = anbexp_hold_restless } }
+		custom_tooltip = anbexp_koz_op_watch_tt
+		hidden_effect = {
+			if = { limit = { anbexp_koz_operate = yes any_owned_province = { province_group = hold_province has_province_modifier = anbexp_hold_restless } }
+				add_dip_power = -25
+				add_treasury = -75
+				add_country_modifier = { name = anbexp_koz_busy duration = 1825 }
+				set_variable = { which = anbexp_koz_job value = 1 }
+				if = { limit = { 4056 = { has_province_modifier = anbexp_hold_restless } }
+					random_list = {
+						25 = { add_prestige = -5 country_event = { id = anbexp_koz.13 } }
+						75 = {
+							every_owned_province = { limit = { province_group = hold_province has_province_modifier = anbexp_hold_restless } add_province_modifier = { name = anbexp_koz_watch duration = 1825 } }
+							country_event = { id = anbexp_koz.12 }
+						}
+					}
+				}
+				else = {
+					every_owned_province = { limit = { province_group = hold_province has_province_modifier = anbexp_hold_restless } add_province_modifier = { name = anbexp_koz_watch duration = 1825 } }
+					country_event = { id = anbexp_koz.12 }
+				}
+			}
+			else = {
+				country_event = { id = anbexp_koz.14 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.11.b
+		trigger = { corruption = 0.5 }
+		custom_tooltip = anbexp_koz_op_coin_tt
+		hidden_effect = {
+			if = { limit = { anbexp_koz_operate = yes corruption = 0.5 }
+				add_dip_power = -25
+				add_treasury = -75
+				add_country_modifier = { name = anbexp_koz_busy duration = 1825 }
+				set_variable = { which = anbexp_koz_job value = 2 }
+				if = { limit = { 4056 = { has_province_modifier = anbexp_hold_restless } }
+					random_list = {
+						25 = { add_prestige = -5 country_event = { id = anbexp_koz.13 } }
+						75 = {
+							add_corruption = -0.5
+							country_event = { id = anbexp_koz.12 }
+						}
+					}
+				}
+				else = {
+					add_corruption = -0.5
+					country_event = { id = anbexp_koz.12 }
+				}
+			}
+			else = {
+				country_event = { id = anbexp_koz.14 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.11.c
+		trigger = { any_rival_country = { always = yes } }
+		custom_tooltip = anbexp_koz_op_foreign_tt
+		hidden_effect = {
+			if = { limit = { anbexp_koz_operate = yes any_rival_country = { always = yes } }
+				add_dip_power = -25
+				add_treasury = -75
+				add_country_modifier = { name = anbexp_koz_busy duration = 1825 }
+				set_variable = { which = anbexp_koz_job value = 3 }
+				if = { limit = { 4056 = { has_province_modifier = anbexp_hold_restless } }
+					random_list = {
+						25 = { add_prestige = -5 country_event = { id = anbexp_koz.13 } }
+						75 = {
+							random_rival_country = { ROOT = { add_spy_network_in = { who = PREV value = 25 } } }
+							country_event = { id = anbexp_koz.12 }
+						}
+					}
+				}
+				else = {
+					random_rival_country = { ROOT = { add_spy_network_in = { who = PREV value = 25 } } }
+					country_event = { id = anbexp_koz.12 }
+				}
+			}
+			else = {
+				country_event = { id = anbexp_koz.14 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.11.d
+		trigger = { always = yes }
+		custom_tooltip = anbexp_koz_op_counter_tt
+		hidden_effect = {
+			if = { limit = { anbexp_koz_operate = yes always = yes }
+				add_dip_power = -25
+				add_treasury = -75
+				add_country_modifier = { name = anbexp_koz_busy duration = 1825 }
+				set_variable = { which = anbexp_koz_job value = 4 }
+				if = { limit = { 4056 = { has_province_modifier = anbexp_hold_restless } }
+					random_list = {
+						25 = { add_prestige = -5 country_event = { id = anbexp_koz.13 } }
+						75 = {
+							add_country_modifier = { name = anbexp_koz_counter duration = 1825 }
+							country_event = { id = anbexp_koz.12 }
+						}
+					}
+				}
+				else = {
+					add_country_modifier = { name = anbexp_koz_counter duration = 1825 }
+					country_event = { id = anbexp_koz.12 }
+				}
+			}
+			else = {
+				country_event = { id = anbexp_koz.14 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.11.e
+		trigger = { has_estate = estate_nobles }
+		custom_tooltip = anbexp_koz_op_estates_tt
+		hidden_effect = {
+			if = { limit = { anbexp_koz_operate = yes has_estate = estate_nobles }
+				add_dip_power = -25
+				add_treasury = -75
+				add_country_modifier = { name = anbexp_koz_busy duration = 1825 }
+				set_variable = { which = anbexp_koz_job value = 5 }
+				if = { limit = { 4056 = { has_province_modifier = anbexp_hold_restless } }
+					random_list = {
+						25 = { add_prestige = -5 country_event = { id = anbexp_koz.13 } }
+						75 = {
+							add_estate_influence_modifier = { estate = estate_nobles influence = -5 duration = 1825 desc = anbexp_koz_inquiry }
+							country_event = { id = anbexp_koz.12 }
+						}
+					}
+				}
+				else = {
+					add_estate_influence_modifier = { estate = estate_nobles influence = -5 duration = 1825 desc = anbexp_koz_inquiry }
+					country_event = { id = anbexp_koz.12 }
+				}
+			}
+			else = {
+				country_event = { id = anbexp_koz.14 }
+			}
+		}
+	}
+	option = {
+		name = anbexp_koz.11.f
+	}
+}
+
+country_event = {
+	id = anbexp_koz.12
+	title = anbexp_koz.12.t
+	desc = anbexp_koz.12.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
+	option = {
+		name = anbexp_koz.12.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.13
+	title = anbexp_koz.13.t
+	desc = anbexp_koz.13.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
+	option = {
+		name = anbexp_koz.13.a
+	}
+}
+
+country_event = {
+	id = anbexp_koz.14
+	title = anbexp_koz.14.t
+	desc = anbexp_koz.14.desc
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
+	option = {
+		name = anbexp_koz.14.a
+	}
+}
+

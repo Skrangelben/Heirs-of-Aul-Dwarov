@@ -1,0 +1,8 @@
+# ANBEXP 0.6.5 (2026-12-20): hooks between content taken from Hold of Amldihr and our mission tree.
+# One place to repoint when HoA's missions are built in.
+
+# Ancestor Call is unlocked by the mission Holy Sites (user decision 2026-12-20). That mission is not built yet.
+# Since 0.7.2 the mission is in the tree, so this is HoA's own condition again.
+anbexp_ancestor_call_unlocked = {
+	mission_completed = amld_holy_sites
+}

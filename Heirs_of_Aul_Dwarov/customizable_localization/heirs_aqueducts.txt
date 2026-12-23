@@ -1,0 +1,295 @@
+defined_text = {
+    name = h15_section_get
+    random = no
+    text = { localisation_key = h15_section_0 trigger = { is_variable_equal = { which = h15_sheet value = 1 } } }
+    text = { localisation_key = h15_section_1 trigger = { is_variable_equal = { which = h15_sheet value = 2 } } }
+    text = { localisation_key = h15_section_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_price_get
+    random = no
+    text = { localisation_key = h15_price_0 trigger = { h15_fare = yes } }
+    text = { localisation_key = h15_price_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_wait_get
+    random = no
+    text = { localisation_key = h15_wait_hf152 trigger = { h15_fare = yes hf_supply2 = yes } }
+    text = { localisation_key = h15_wait_hf167 trigger = { h15_fare = yes hf_supply1 = yes } }
+    text = { localisation_key = h15_wait_hf305 trigger = { hf_supply2 = yes } }
+    text = { localisation_key = h15_wait_hf335 trigger = { hf_supply1 = yes } }
+    text = { localisation_key = h15_wait_0 trigger = { h15_fare = yes } }
+    text = { localisation_key = h15_wait_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_chosen_get
+    random = no
+    text = { localisation_key = h15_chosen_0 trigger = { is_variable_equal = { which = h15_policy value = 1 } } }
+    text = { localisation_key = h15_chosen_1 trigger = { is_variable_equal = { which = h15_policy value = 2 } } }
+    text = { localisation_key = h15_chosen_2 trigger = { is_variable_equal = { which = h15_policy value = 3 } } }
+    text = { localisation_key = h15_chosen_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_license_get
+    random = no
+    text = { localisation_key = h15_license_0 trigger = { NOT = { h15_tier3 = yes } } }
+    text = { localisation_key = h15_license_1 trigger = { 2963 = { has_province_modifier = hw_grant_14 } } }
+    text = { localisation_key = h15_license_2 trigger = { NOT = { h15_pressure = yes } } }
+    text = { localisation_key = h15_license_3 trigger = { hw_can_14 = yes } }
+    text = { localisation_key = h15_license_4 trigger = { has_country_modifier = h15_writ } }
+    text = { localisation_key = h15_license_5 trigger = { NOT = { treasury = 200 } } }
+    text = { localisation_key = h15_license_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_fix_get
+    random = no
+    text = { localisation_key = h15_fix_0 trigger = { NOT = { owns = 2963 } } }
+    text = { localisation_key = h15_fix_1 trigger = { NOT = { controls = 2963 } } }
+    text = { localisation_key = h15_fix_2 trigger = { 2963 = { NOT = { is_core = ROOT } } } }
+    text = { localisation_key = h15_fix_3 trigger = { NOT = { anbexp_water_sound = yes } } }
+    text = { localisation_key = h15_fix_4 trigger = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } } }
+    text = { localisation_key = h15_fix_5 trigger = { 2963 = { devastation = 10 } } }
+    text = { localisation_key = h15_fix_6 trigger = { NOT = { anbexp_water_clean = yes } } }
+    text = { localisation_key = h15_fix_7 trigger = { anbexp_ghul_shortage = yes } }
+    text = { localisation_key = h15_fix_8 trigger = { NOT = { owns = 676 } } }
+    text = { localisation_key = h15_fix_9 trigger = { NOT = { controls = 676 } } }
+    text = { localisation_key = h15_fix_10 trigger = { NOT = { anbexp_water_dam = yes } } }
+    text = { localisation_key = h15_fix_11 trigger = { is_variable_equal = { which = anbexp_water_works value = 1 } } }
+    text = { localisation_key = h15_fix_12 trigger = { NOT = { AND = { owns = 2931 controls = 2931 } } } }
+    text = { localisation_key = h15_fix_13 trigger = { NOT = { DA_RW_working_4 = yes } } }
+    text = { localisation_key = h15_fix_14 trigger = { NOT = { DA_RW_working_5 = yes } } }
+    text = { localisation_key = h15_fix_15 trigger = { is_variable_equal = { which = anbexp_water_works value = 2 } } }
+    text = { localisation_key = h15_fix_16 trigger = { 676 = { NOT = { has_great_project = { type = jorkad_dam tier = 2 } } } } }
+    text = { localisation_key = h15_fix_17 trigger = { is_variable_equal = { which = anbexp_water_works value = 3 } } }
+    text = { localisation_key = h15_fix_18 trigger = { 2963 = { NOT = { ace_province_is_or_accepts_culture = yes } } } }
+    text = { localisation_key = h15_fix_19 trigger = { 2963 = { NOT = { OR = { development = 15 has_dwarven_hold_2 = yes } } } } }
+    text = { localisation_key = h15_fix_20 trigger = { NOT = { h15_site = yes } } }
+    text = { localisation_key = h15_fix_21 trigger = { NOT = { h15_tier3 = yes } } }
+    text = { localisation_key = h15_fix_22 trigger = { 2963 = { has_province_modifier = hw_grant_14 } } }
+    text = { localisation_key = h15_fix_23 trigger = { hw_can_14 = yes } }
+    text = { localisation_key = h15_fix_24 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_danger_get
+    random = no
+    text = { localisation_key = h15_danger_0 trigger = { NOT = { anbexp_water_sound = yes } } }
+    text = { localisation_key = h15_danger_1 trigger = { h15_urgent = yes is_variable_equal = { which = anbexp_water_state value = 2 } } }
+    text = { localisation_key = h15_danger_2 trigger = { h15_urgent = yes } }
+    text = { localisation_key = h15_danger_3 trigger = { NOT = { check_variable = { which = anbexp_water_reserve value = 2 } } h15_last_measure = yes } }
+    text = { localisation_key = h15_danger_4 trigger = { is_variable_equal = { which = anbexp_water_reserve value = 2 } h15_empty = yes } }
+    text = { localisation_key = h15_danger_5 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_measures_get
+    random = no
+    text = { localisation_key = h49_unsurveyed trigger = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } } }
+    text = { localisation_key = h15_measures_0 trigger = { NOT = { anbexp_water_sound = yes } } }
+    text = { localisation_key = h15_measures_1 trigger = { check_variable = { which = anbexp_water_reserve value = 1 } } }
+    text = { localisation_key = h15_measures_2 trigger = { h15_empty = yes } }
+    text = { localisation_key = h15_measures_3 trigger = { h15_double = yes } }
+    text = { localisation_key = h15_measures_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_target_get
+    random = no
+    text = { localisation_key = h15_target_0 trigger = { heirs_vault_access = yes } }
+    text = { localisation_key = h15_target_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_action_get
+    random = no
+    text = { localisation_key = h15_action_0 trigger = { check_variable = { which = h15_policy value = 1 } } }
+    text = { localisation_key = h15_action_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_tier_get
+    random = no
+    text = { localisation_key = h15_tier_0 trigger = { h15_tier3 = yes } }
+    text = { localisation_key = h15_tier_1 trigger = { h15_tier2 = yes } }
+    text = { localisation_key = h15_tier_2 trigger = { h15_tier1 = yes } }
+    text = { localisation_key = h15_tier_3 trigger = { NOT = { owns = 2963 } } }
+    text = { localisation_key = h15_tier_4 trigger = { NOT = { controls = 2963 } } }
+    text = { localisation_key = h15_tier_5 trigger = { 2963 = { has_great_project = { type = jorkad_aqueduct tier = 1 } } } }
+    text = { localisation_key = h15_tier_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_security_get
+    random = no
+    text = { localisation_key = h15_security_0 trigger = { h15_protected = yes } }
+    text = { localisation_key = h15_security_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_pressure_text_get
+    random = no
+    text = { localisation_key = h15_pressure_text_0 trigger = { NOT = { check_variable = { which = anbexp_water_works value = 1 } } } }
+    text = { localisation_key = h15_pressure_text_1 trigger = { is_variable_equal = { which = anbexp_water_state value = 1 } } }
+    text = { localisation_key = h15_pressure_text_2 trigger = { is_variable_equal = { which = anbexp_water_state value = 2 } } }
+    text = { localisation_key = h15_pressure_text_3 trigger = { is_variable_equal = { which = anbexp_water_state value = 4 } } }
+    text = { localisation_key = h15_pressure_text_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_count_get
+    random = no
+    text = { localisation_key = h15_count_0 trigger = { is_variable_equal = { which = anbexp_water_state value = 4 } } }
+    text = { localisation_key = h15_count_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_use_get
+    random = no
+    text = { localisation_key = h15_use_0 trigger = { NOT = { check_variable = { which = h15_capacity value = 1 } } } }
+    text = { localisation_key = h15_use_1 trigger = { h15_pressure = yes check_variable = { which = h15_store which = h15_capacity } } }
+    text = { localisation_key = h15_use_2 trigger = { h15_pressure = yes } }
+    text = { localisation_key = h15_use_3 trigger = { check_variable = { which = anbexp_water_reserve value = 1 } } }
+    text = { localisation_key = h15_use_4 trigger = { h15_protected = yes is_variable_equal = { which = h15_policy value = 2 } h15_open = yes } }
+    text = { localisation_key = h15_use_5 trigger = { h15_protected = yes } }
+    text = { localisation_key = h15_use_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_order_get
+    random = no
+    text = { localisation_key = h15_order_0 trigger = { h15_running = yes check_variable = { which = h15_policy value = 1 } } }
+    text = { localisation_key = h15_order_1 trigger = { check_variable = { which = h15_policy value = 1 } } }
+    text = { localisation_key = h15_order_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_totals_get
+    random = no
+    text = { localisation_key = h15_totals_0 trigger = { is_variable_equal = { which = h15_rate value = 3 } } }
+    text = { localisation_key = h15_totals_1 trigger = { is_variable_equal = { which = h15_rate value = 2 } } }
+    text = { localisation_key = h15_totals_2 trigger = { is_variable_equal = { which = h15_rate value = 1 } } }
+    text = { localisation_key = h15_totals_3 trigger = { is_variable_equal = { which = anbexp_water_state value = 1 } check_variable = { which = anbexp_water_works value = 3 } } }
+    text = { localisation_key = h15_totals_4 trigger = { is_variable_equal = { which = anbexp_water_state value = 1 } } }
+    text = { localisation_key = h15_totals_5 trigger = { is_variable_equal = { which = anbexp_water_state value = 2 } } }
+    text = { localisation_key = h15_totals_6 trigger = { check_variable = { which = anbexp_water_reserve value = 1 } } }
+    text = { localisation_key = h15_totals_7 trigger = { is_variable_equal = { which = anbexp_water_state value = 3 } } }
+    text = { localisation_key = h15_totals_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_benefits_get
+    random = no
+    text = { localisation_key = h15_benefits_0 trigger = { has_country_modifier = h15_health } }
+    text = { localisation_key = h15_benefits_1 trigger = { has_country_modifier = h15_turbines } }
+    text = { localisation_key = h15_benefits_2 trigger = { has_country_modifier = h15_logistics } }
+    text = { localisation_key = h15_benefits_3 trigger = { check_variable = { which = h15_policy value = 1 } } }
+    text = { localisation_key = h15_benefits_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_intake_get
+    random = no
+    text = { localisation_key = h15_intake_0 trigger = { NOT = { anbexp_water_sound = yes } } }
+    text = { localisation_key = h15_intake_1 trigger = { NOT = { anbexp_water_clean = yes } } }
+    text = { localisation_key = h15_intake_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_grove_get
+    random = no
+    text = { localisation_key = h15_grove_0 trigger = { anbexp_ghul_shortage = yes } }
+    text = { localisation_key = h15_grove_1 trigger = { anbexp_ghul_live_shield = yes } }
+    text = { localisation_key = h15_grove_2 trigger = { anbexp_ghul_live_charter = yes } }
+    text = { localisation_key = h15_grove_3 trigger = { anbexp_ghul_live_crown = yes } }
+    text = { localisation_key = h15_grove_4 trigger = { anbexp_ghul_hostile = yes } }
+    text = { localisation_key = h15_grove_5 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_dam_get
+    random = no
+    text = { localisation_key = h15_dam_0 trigger = { NOT = { owns = 676 } } }
+    text = { localisation_key = h15_dam_1 trigger = { NOT = { controls = 676 } } }
+    text = { localisation_key = h15_dam_2 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 3 } } } }
+    text = { localisation_key = h15_dam_3 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 2 } } } }
+    text = { localisation_key = h15_dam_4 trigger = { 676 = { has_great_project = { type = jorkad_dam tier = 1 } } } }
+    text = { localisation_key = h15_dam_5 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_hub_get
+    random = no
+    text = { localisation_key = h15_hub_0 trigger = { owns = 2931 controls = 2931 } }
+    text = { localisation_key = h15_hub_1 trigger = { owns = 2931 } }
+    text = { localisation_key = h15_hub_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_line4_get
+    random = no
+    text = { localisation_key = h15_line4_0 trigger = { DA_RW_working_4 = yes } }
+    text = { localisation_key = h15_line4_1 trigger = { NOT = { DA_RW_owned_4 = yes } } }
+    text = { localisation_key = h15_line4_2 trigger = { DA_RW_shut_4 = yes } }
+    text = { localisation_key = h15_line4_3 trigger = { DA_RW_ruined_4 = yes } }
+    text = { localisation_key = h15_line4_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_line5_get
+    random = no
+    text = { localisation_key = h15_line5_0 trigger = { DA_RW_working_5 = yes } }
+    text = { localisation_key = h15_line5_1 trigger = { NOT = { DA_RW_owned_5 = yes } } }
+    text = { localisation_key = h15_line5_2 trigger = { DA_RW_shut_5 = yes } }
+    text = { localisation_key = h15_line5_3 trigger = { DA_RW_ruined_5 = yes } }
+    text = { localisation_key = h15_line5_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_mains_get
+    random = no
+    text = { localisation_key = h15_mains_0 trigger = { has_country_flag = DA_PR_done.Jorkad_Mains } }
+    text = { localisation_key = h15_mains_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h15_trains_status_get
+    random = no
+    text = { localisation_key = h15_trains_status_0 trigger = { NOT = { h15_pressure = yes } } }
+    text = { localisation_key = h15_trains_status_1 trigger = { NOT = { is_variable_equal = { which = h14_service value = 1 } } } }
+    text = { localisation_key = h15_trains_status_2 trigger = { NOT = { h14_serving = yes } } }
+    text = { localisation_key = h15_trains_status_3 trigger = { has_country_modifier = h14_cisterns } }
+    text = { localisation_key = h15_trains_status_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h49_h15_store_get
+    random = no
+    text = { localisation_key = h49_h15_store_amount trigger = { check_variable = { which = h15_store value = 1 } } }
+    text = { localisation_key = h49_h15_store_empty trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h49_h15_served_get
+    random = no
+    text = { localisation_key = h49_h15_served_amount trigger = { check_variable = { which = h15_served value = 1 } } }
+    text = { localisation_key = h49_h15_served_empty trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h49_h15_capacity_get
+    random = no
+    text = { localisation_key = h49_h15_capacity_amount trigger = { check_variable = { which = h15_capacity value = 1 } } }
+    text = { localisation_key = h49_h15_capacity_empty trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h49_water_get
+    random = no
+    text = { localisation_key = h49_measured trigger = { check_variable = { which = anbexp_water_works value = 1 } } }
+    text = { localisation_key = h49_uncounted trigger = { always = yes } }
+}

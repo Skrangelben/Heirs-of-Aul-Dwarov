@@ -1,0 +1,47 @@
+anbexp_sund_petition_lords = {
+	category = 2
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		mission_completed = anbexp_orl_lords
+		2868 = { owned_by = ROOT anbexp_sund_can_petition = yes }
+	}
+	on_issue_taken = {
+		hidden_effect = { if = { limit = { 2868 = { owned_by = ROOT anbexp_sund_can_petition = yes } } 2868 = { back_current_issue = yes } }  }
+	}
+	effect = {
+		if = {
+			limit = { 2868 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+			2868 = { anbexp_hold_mood_up = yes }
+			if = { limit = { has_estate = estate_nobles } add_estate_loyalty = { estate = estate_nobles loyalty = 5 } }
+			if = { limit = { has_estate = estate_burghers } add_estate_loyalty = { estate = estate_burghers loyalty = -5 } }
+			if = { limit = { NOT = { has_country_modifier = anbexp_metal_peace } 4236 = { owned_by = ROOT anbexp_sund_seat = yes } }
+				4236 = { anbexp_hold_mood_down = yes }
+			}
+		}
+	}
+	modifier = { leader_land_shock = 1 }
+	chance = { factor = 2 modifier = { factor = 2 has_country_modifier = anbexp_sund_compact } }
+	ai_will_do = { factor = 100 }
+}
+
+anbexp_sund_petition_water = {
+	category = 2
+	allow = {
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		mission_completed = anbexp_jor_plumbing
+		2963 = { owned_by = ROOT anbexp_sund_can_petition = yes }
+	}
+	on_issue_taken = {
+		hidden_effect = { if = { limit = { 2963 = { owned_by = ROOT anbexp_sund_can_petition = yes } } 2963 = { back_current_issue = yes } }  }
+	}
+	effect = {
+		if = {
+			limit = { 2963 = { owned_by = ROOT anbexp_sund_can_petition = yes } }
+			2963 = { anbexp_hold_mood_up = yes }
+		}
+	}
+	modifier = { development_cost = -0.05 state_maintenance_modifier = -0.1 }
+	chance = { factor = 2 modifier = { factor = 2 has_country_modifier = anbexp_sund_compact } }
+	ai_will_do = { factor = 100 }
+}
+

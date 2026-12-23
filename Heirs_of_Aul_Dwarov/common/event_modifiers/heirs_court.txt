@@ -1,0 +1,11 @@
+h12_session = {  }
+h12_toured = {  }
+h12_heard = {  }
+h12_visited = { local_unrest = -1 }
+h12_relief = { supply_limit_modifier = 0.05 }
+h12_reward1 = { reform_progress_growth = 0.10 }
+h12_reward2 = { state_maintenance_modifier = -0.10 }
+h12_reward3 = { num_accepted_cultures = 1 }
+h12_line1 = { local_friendly_movement_speed = 0.03 supply_limit_modifier = 0.05 local_build_time = -0.05 local_state_maintenance_modifier = -0.10 }
+h12_line2 = { local_friendly_movement_speed = 0.06 supply_limit_modifier = 0.10 local_build_time = -0.10 local_state_maintenance_modifier = -0.20 }
+h12_line3 = { local_friendly_movement_speed = 0.10 supply_limit_modifier = 0.15 local_build_time = -0.15 local_state_maintenance_modifier = -0.30 }

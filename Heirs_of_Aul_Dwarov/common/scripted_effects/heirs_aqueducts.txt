@@ -1,0 +1,71 @@
+# Province effects. A serviced hold receives exactly one pressure modifier.
+h15_clear = {
+    if = { limit = { has_province_modifier = h15_flow2 } remove_province_modifier = h15_flow2 }
+    if = { limit = { has_province_modifier = h15_flow3 } remove_province_modifier = h15_flow3 }
+    if = { limit = { has_province_modifier = h15_power } remove_province_modifier = h15_power }
+}
+h15_flow = {
+    if = { limit = { ROOT = { is_variable_equal = { which = h15_rate value = 1 } } } if = { limit = { NOT = { has_province_modifier = anbexp_water_flow } } add_province_modifier = { name = anbexp_water_flow duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = anbexp_water_flow } remove_province_modifier = anbexp_water_flow } }
+    if = { limit = { ROOT = { is_variable_equal = { which = h15_rate value = 2 } } } if = { limit = { NOT = { has_province_modifier = h15_flow2 } } add_province_modifier = { name = h15_flow2 duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h15_flow2 } remove_province_modifier = h15_flow2 } }
+    if = { limit = { ROOT = { is_variable_equal = { which = h15_rate value = 3 } } } if = { limit = { NOT = { has_province_modifier = h15_flow3 } } add_province_modifier = { name = h15_flow3 duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h15_flow3 } remove_province_modifier = h15_flow3 } }
+    if = { limit = { ROOT = { has_country_modifier = h15_turbines } } if = { limit = { NOT = { has_province_modifier = h15_power } } add_province_modifier = { name = h15_power duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h15_power } remove_province_modifier = h15_power } }
+    ROOT = { change_variable = { which = h15_served value = 1 } }
+}
+
+# Country effects. Reopening the ledger never creates or spends a measure of water.
+h15_gauge = {
+    if = { limit = { h15_tier3 = yes }
+        if = { limit = { is_variable_equal = { which = h15_policy value = 3 } h15_open = yes } set_variable = { which = h15_capacity value = 12 } }
+        else = { set_variable = { which = h15_capacity value = 6 } }
+    }
+    else_if = { limit = { h15_tier2 = yes } set_variable = { which = h15_capacity value = 4 } }
+    else_if = { limit = { h15_tier1 = yes } set_variable = { which = h15_capacity value = 2 } }
+    else = { set_variable = { which = h15_capacity value = 0 } set_variable = { which = h15_cover value = 0 } }
+    if = { limit = { is_variable_equal = { which = h15_capacity value = 0 } check_variable = { which = h15_store value = 1 } } set_variable = { which = h15_store value = 0 } }
+    if = { limit = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 3 } } set_variable = { which = h15_store value = 2 } }
+    if = { limit = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 5 } } set_variable = { which = h15_store value = 4 } }
+    if = { limit = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 7 } } set_variable = { which = h15_store value = 6 } }
+    if = { limit = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 13 } } set_variable = { which = h15_store value = 12 } }
+}
+h15_month = {
+    h15_gauge = yes
+    set_variable = { which = h15_cover value = 0 }
+    if = { limit = { h15_pressure = yes }
+        if = { limit = { is_variable_equal = { which = h15_capacity value = 2 } NOT = { check_variable = { which = h15_store value = 2 } } } change_variable = { which = h15_store value = 1 } }
+        if = { limit = { is_variable_equal = { which = h15_capacity value = 4 } NOT = { check_variable = { which = h15_store value = 4 } } } change_variable = { which = h15_store value = 1 } }
+        if = { limit = { is_variable_equal = { which = h15_capacity value = 6 } NOT = { check_variable = { which = h15_store value = 6 } } } change_variable = { which = h15_store value = 1 } }
+        if = { limit = { is_variable_equal = { which = h15_capacity value = 12 } NOT = { check_variable = { which = h15_store value = 12 } } } change_variable = { which = h15_store value = 1 } }
+    }
+    else_if = { limit = { h15_protected = yes }
+        set_variable = { which = h15_cover value = 1 }
+        change_variable = { which = h15_store value = -1 }
+        if = { limit = { is_variable_equal = { which = h15_policy value = 2 } h15_open = yes check_variable = { which = h15_store value = 1 } } change_variable = { which = h15_store value = -1 } }
+    }
+}
+h15_orders = {
+    set_variable = { which = h15_served value = 0 }
+    set_variable = { which = h15_rate value = 0 }
+    if = { limit = { is_variable_equal = { which = anbexp_water_state value = 4 } }
+        if = { limit = { h15_tier3 = yes } set_variable = { which = h15_rate value = 3 } }
+        else_if = { limit = { h15_tier2 = yes } set_variable = { which = h15_rate value = 2 } }
+        else = { set_variable = { which = h15_rate value = 1 } }
+    }
+    if = { limit = { is_variable_equal = { which = h15_policy value = 1 } h15_running = yes } if = { limit = { NOT = { has_country_modifier = h15_health } } add_country_modifier = { name = h15_health duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h15_health } remove_country_modifier = h15_health } }
+    if = { limit = { is_variable_equal = { which = h15_policy value = 2 } h15_running = yes } if = { limit = { NOT = { has_country_modifier = h15_turbines } } add_country_modifier = { name = h15_turbines duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h15_turbines } remove_country_modifier = h15_turbines } }
+    if = { limit = { is_variable_equal = { which = h15_policy value = 3 } h15_running = yes } if = { limit = { NOT = { has_country_modifier = h15_logistics } } add_country_modifier = { name = h15_logistics duration = -1 } } }
+    else = { if = { limit = { has_country_modifier = h15_logistics } remove_country_modifier = h15_logistics } }
+}
+h15_stop = {
+    set_variable = { which = h15_served value = 0 }
+    set_variable = { which = h15_rate value = 0 }
+    if = { limit = { has_country_modifier = h15_health } remove_country_modifier = h15_health }
+    if = { limit = { has_country_modifier = h15_turbines } remove_country_modifier = h15_turbines }
+    if = { limit = { has_country_modifier = h15_logistics } remove_country_modifier = h15_logistics }
+    every_owned_province = { limit = { province_group = hold_province continent = serpentspine } if = { limit = { has_province_modifier = anbexp_water_flow } remove_province_modifier = anbexp_water_flow } h15_clear = yes }
+}

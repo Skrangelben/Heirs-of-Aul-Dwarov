@@ -1,0 +1,55 @@
+anbexp_frost_grudge = {
+	local_unrest = 2
+}
+
+anbexp_frost_gatehouse = {
+	local_defensiveness = 0.15
+}
+
+anbexp_frost_rations = {
+	local_unrest = -1
+}
+
+anbexp_frost_bench = {
+	local_autonomy = -0.05
+}
+
+anbexp_frost_exchange = {
+	province_trade_power_modifier = 0.2
+}
+
+anbexp_frost_officers = {
+	leader_land_shock = 1
+}
+
+anbexp_frost_rail = {
+	movement_speed = 0.05
+}
+
+anbexp_frost_wardens = {
+	defensiveness = 0.1
+}
+
+anbexp_frost_eternal = {
+	production_efficiency = 0.05
+}
+
+anbexp_frost_free = {
+	development_cost = -0.05
+}
+
+anbexp_frost_rampart = {
+	defensiveness = 0.1
+}
+
+anbexp_frost_riders = {
+	cavalry_power = 0.1
+}
+
+anbexp_frost_rest = {
+}
+
+anbexp_frost_ward = {
+	defensiveness = 0.1
+}
+

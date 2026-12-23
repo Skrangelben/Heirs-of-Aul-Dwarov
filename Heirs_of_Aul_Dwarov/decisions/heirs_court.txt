@@ -1,0 +1,16 @@
+
+country_decisions = {
+    h12_entry = {
+        major = no
+        potential = { heirs_vault_realm = yes OR = { has_parliament = yes h12_throne1 = yes } NOT = { check_variable = { which = h12_view value = 1 } } }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = h12_entry_tt
+            hidden_effect = {
+                h12_open = yes
+                if = { limit = { has_parliament = no } set_variable = { which = h12_view value = 3 } }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

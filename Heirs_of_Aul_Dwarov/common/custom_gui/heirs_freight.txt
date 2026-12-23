@@ -1,0 +1,697 @@
+custom_window = {
+    name = hf_original
+    potential = { NOT = { AND = { hf_access = yes hf_pick = yes } } }
+}
+
+custom_text_box = {
+    name = hf_op_name
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_op_card
+    potential = { always = yes }
+    tooltip = hf_op_card_tip
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_refresh = yes set_variable = { which = hf_page value = 3 } set_variable = { which = hf_back value = 4 } } } }
+}
+
+custom_icon = {
+    name = hf_op_bulb
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_op_status
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_op_next
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_op_details
+    potential = { hf_pick = yes }
+    tooltip = hf_op_details_tip
+    frame = { number = 2 trigger = { always = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_pick = yes hf_here = yes } hf_refresh = yes set_variable = { which = hf_page value = 3 } set_variable = { which = hf_back value = 4 } } } }
+}
+
+custom_text_box = {
+    name = hf_op_details_label
+    potential = { hf_pick = yes }
+}
+
+custom_window = {
+    name = hf_artwork
+    potential = { hf_access = yes hf_pick = yes }
+}
+
+custom_window = {
+    name = hf_desks
+    potential = { NOT = { AND = { hf_access = yes is_variable_equal = { which = hf_page value = 1 } } } }
+}
+
+custom_icon = {
+    name = hf_panel
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_report
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_cargo_grain
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_grain_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_grain_value
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_cargo_water
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_water_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_water_value
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_cargo_iron
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_iron_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_iron_value
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_name
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_cargo_image
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_icon = {
+    name = hf_cargo_signal
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_cargo_status
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_cargo_holds
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_view_line
+    potential = { hf_pick = yes }
+    tooltip = hf_view_line_tip
+    effect = { hidden_effect = { if = { limit = { hf_pick = yes hf_here = yes } set_variable = { which = hf_page value = 3 } set_variable = { which = hf_back value = 1 } hf_counts = yes } } }
+}
+
+custom_text_box = {
+    name = hf_view_line_label
+    potential = { hf_pick = yes }
+}
+
+custom_button = {
+    name = hf_cargo_left
+    potential = { always = yes }
+    tooltip = hf_cargo_left_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_left_hold = yes  } } }
+}
+
+custom_button = {
+    name = hf_cargo_right
+    potential = { always = yes }
+    tooltip = hf_cargo_right_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_right_hold = yes  } } }
+}
+
+custom_text_box = {
+    name = hf_cargo_hold
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_res_label0
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_res_count0
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_res0
+    potential = { always = yes }
+    frame = { number = 7 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 13.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 13.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 13.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 13.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 13.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 13.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.75 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.75 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.75 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.75 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.75 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.75 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 18.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 18.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 18.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 18.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 18.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 18.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 21.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 21.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 21.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 21.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 21.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 21.0 } } } } } } }
+    frame = { number = 6 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 11.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 11.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 11.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 11.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 11.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 11.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 13.125 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 13.125 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 13.125 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 13.125 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 13.125 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 13.125 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 17.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 17.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 17.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 17.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 17.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 17.5 } } } } } } }
+    frame = { number = 5 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 8.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 8.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 8.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 8.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 8.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 8.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 14.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 14.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 14.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 14.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 14.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 14.0 } } } } } } }
+    frame = { number = 4 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.75 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.75 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.75 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.75 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.75 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.75 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.875 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.875 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.875 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.875 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.875 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.875 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.5 } } } } } } }
+    frame = { number = 3 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.0 } } } } } } }
+    frame = { number = 2 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 1.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 1.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 1.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 1.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 1.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 1.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 1.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 1.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 1.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 1.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 1.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 1.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.625 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.625 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.625 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.625 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.625 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.625 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.5 } } } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_res_label1
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_res_count1
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_res1
+    potential = { always = yes }
+    frame = { number = 7 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 4.0 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 6.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 12.0 } } } } }
+    frame = { number = 6 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.667 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 3.333 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 5.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 10.0 } } } } }
+    frame = { number = 5 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.333 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 2.667 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 4.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 8.0 } } } } }
+    frame = { number = 4 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.0 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 3.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 6.0 } } } } }
+    frame = { number = 3 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 0.667 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 1.333 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 4.0 } } } } }
+    frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 0.333 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 0.667 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 1.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 2.0 } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_button = {
+    name = hf_view_depot
+    potential = { hf_known = yes }
+    tooltip = hf_view_depot_tip
+    effect = { hidden_effect = { if = { limit = { hf_known = yes hf_here = yes } set_variable = { which = hf_page value = 2 } hf_settle = yes hf_trace = yes } } }
+}
+
+custom_text_box = {
+    name = hf_view_depot_label
+    potential = { hf_known = yes }
+}
+
+custom_window = {
+    name = hf_freight
+    potential = { hf_access = yes is_variable_equal = { which = hf_page value = 1 } }
+}
+
+custom_button = {
+    name = hf_max_ops
+    potential = { hf_access = yes DA_WW_maxed_2931 = yes }
+    tooltip = hf_max_ops_tip
+    frame = { number = 2 trigger = { NOT = { AND = { is_variable_equal = { which = hf_page value = 1 } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_access = yes DA_WW_maxed_2931 = yes hf_here = yes } set_variable = { which = hf_page value = 4 } hf_counts = yes } } }
+}
+
+custom_text_box = {
+    name = hf_max_ops_label
+    potential = { hf_access = yes DA_WW_maxed_2931 = yes }
+}
+
+custom_button = {
+    name = hf_max_cargo
+    potential = { hf_access = yes DA_WW_maxed_2931 = yes }
+    tooltip = hf_max_cargo_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = hf_page value = 1 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_access = yes DA_WW_maxed_2931 = yes hf_here = yes } set_variable = { which = hf_page value = 1 } hf_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = hf_max_cargo_label
+    potential = { hf_access = yes DA_WW_maxed_2931 = yes }
+}
+
+custom_button = {
+    name = hf_works_ops
+    potential = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } }
+    tooltip = hf_works_ops_tip
+    frame = { number = 2 trigger = { NOT = { AND = { is_variable_equal = { which = hf_page value = 1 } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } hf_here = yes } set_variable = { which = hf_page value = 4 } hf_counts = yes } } }
+}
+
+custom_text_box = {
+    name = hf_works_ops_label
+    potential = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } }
+}
+
+custom_button = {
+    name = hf_works_cargo
+    potential = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } }
+    tooltip = hf_works_cargo_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = hf_page value = 1 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } hf_here = yes } set_variable = { which = hf_page value = 1 } hf_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = hf_works_cargo_label
+    potential = { hf_access = yes NOT = { AND = { DA_WW_maxed_2931 = yes } } }
+}
+
+custom_window = {
+    name = hf_ordinary
+    potential = { NOT = { AND = { OR = { AND = { hf_access = yes is_variable_equal = { which = hf_page value = 2 } } AND = { hf_access = yes is_variable_equal = { which = hf_page value = 3 } } } } } }
+}
+
+custom_icon = {
+    name = hf_depot_dark
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_frame
+    potential = { always = yes }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_depot_name
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_depot_left
+    potential = { always = yes }
+    tooltip = hf_depot_left_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_left_hold = yes hf_trace = yes } } }
+}
+
+custom_button = {
+    name = hf_depot_right
+    potential = { always = yes }
+    tooltip = hf_depot_right_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_right_hold = yes hf_trace = yes } } }
+}
+
+custom_button = {
+    name = hf_depot_x
+    potential = { always = yes }
+    tooltip = hf_depot_x_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } set_variable = { which = hf_page value = 1 } hf_refresh = yes } } }
+}
+
+custom_icon = {
+    name = hf_depot_view
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_grain
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_grain_label
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_grain_count
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_bar_grain
+    potential = { always = yes }
+    frame = { number = 7 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 13.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 13.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 13.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 13.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 13.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 13.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.75 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.75 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.75 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.75 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.75 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.75 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 18.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 18.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 18.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 18.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 18.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 18.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 21.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 21.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 21.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 21.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 21.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 21.0 } } } } } } }
+    frame = { number = 6 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 11.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 11.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 11.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 11.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 11.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 11.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 13.125 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 13.125 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 13.125 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 13.125 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 13.125 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 13.125 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 15.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 15.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 15.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 15.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 15.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 15.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 17.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 17.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 17.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 17.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 17.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 17.5 } } } } } } }
+    frame = { number = 5 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 8.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 8.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 8.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 8.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 8.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 8.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 12.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 12.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 12.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 12.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 12.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 12.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 14.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 14.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 14.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 14.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 14.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 14.0 } } } } } } }
+    frame = { number = 4 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.75 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.75 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.75 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.75 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.75 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.75 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.875 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.875 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.875 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.875 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.875 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.875 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 9.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 9.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 9.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 9.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 9.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 9.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 10.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 10.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 10.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 10.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 10.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 10.5 } } } } } } }
+    frame = { number = 3 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 4.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 4.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 4.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 4.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 4.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 4.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 5.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 5.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 5.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 5.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 5.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 5.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 6.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 6.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 6.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 6.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 6.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 6.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 7.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 7.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 7.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 7.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 7.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 7.0 } } } } } } }
+    frame = { number = 2 trigger = { OR = { AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 6 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 1.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 1.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 1.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 1.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 1.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 1.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 9 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 1.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 1.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 1.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 1.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 1.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 1.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 12 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 13.5 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.25 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.25 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.25 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.25 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.25 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.25 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.5 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 15.75 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 2.625 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 2.625 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 2.625 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 2.625 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 2.625 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 2.625 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 18 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.0 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.0 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.0 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.0 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.0 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.0 } } } } AND = { check_variable = { which = h16_cap value = 1 } is_variable_equal = { which = h16_cap value = 21 } OR = { AND = { hf_slot0 = yes check_variable = { which = h16_food0 value = 3.5 } } AND = { hf_slot1 = yes check_variable = { which = h16_food1 value = 3.5 } } AND = { hf_slot2 = yes check_variable = { which = h16_food2 value = 3.5 } } AND = { hf_slot3 = yes check_variable = { which = h16_food3 value = 3.5 } } AND = { hf_slot4 = yes check_variable = { which = h16_food4 value = 3.5 } } AND = { hf_slot5 = yes check_variable = { which = h16_food5 value = 3.5 } } } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_depot_source_grain
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_note_grain
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_water
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_water_label
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_water_count
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_bar_water
+    potential = { always = yes }
+    frame = { number = 7 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 4.0 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 6.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 12.0 } } } } }
+    frame = { number = 6 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.667 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 3.333 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 5.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 10.0 } } } } }
+    frame = { number = 5 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.333 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 2.667 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 4.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 8.0 } } } } }
+    frame = { number = 4 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 1.0 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 3.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 6.0 } } } } }
+    frame = { number = 3 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 0.667 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 1.333 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 2.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 4.0 } } } } }
+    frame = { number = 2 trigger = { OR = { AND = { is_variable_equal = { which = h15_capacity value = 2 } check_variable = { which = h15_store value = 0.333 } } AND = { is_variable_equal = { which = h15_capacity value = 4 } check_variable = { which = h15_store value = 0.667 } } AND = { is_variable_equal = { which = h15_capacity value = 6 } check_variable = { which = h15_store value = 1.0 } } AND = { is_variable_equal = { which = h15_capacity value = 12 } check_variable = { which = h15_store value = 2.0 } } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_depot_source_water
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_note_water
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_depot_signal
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_depot_road
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_depot_why
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_depot_line
+    potential = { hf_pick = yes }
+    tooltip = hf_depot_line_tip
+    effect = { hidden_effect = { if = { limit = { hf_pick = yes hf_here = yes } set_variable = { which = hf_page value = 3 } set_variable = { which = hf_back value = 2 } hf_counts = yes } } }
+}
+
+custom_text_box = {
+    name = hf_depot_line_label
+    potential = { hf_pick = yes }
+}
+
+custom_button = {
+    name = hf_depot_back
+    potential = { always = yes }
+    tooltip = hf_depot_back_tip
+    frame = { number = 2 trigger = { always = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } set_variable = { which = hf_page value = 1 } hf_refresh = yes } } }
+}
+
+custom_text_box = {
+    name = hf_depot_back_label
+    potential = { always = yes }
+}
+
+custom_window = {
+    name = hf_depot
+    potential = { hf_access = yes is_variable_equal = { which = hf_page value = 2 } }
+}
+
+custom_icon = {
+    name = hf_line_dark
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_line_frame
+    potential = { always = yes }
+    frame = { number = 2 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_line_name
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_line_left
+    potential = { always = yes }
+    tooltip = hf_line_left_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_left_line = yes  } } }
+}
+
+custom_button = {
+    name = hf_line_right
+    potential = { always = yes }
+    tooltip = hf_line_right_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } hf_right_line = yes  } } }
+}
+
+custom_button = {
+    name = hf_line_x
+    potential = { always = yes }
+    tooltip = hf_line_x_tip
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } set_variable = { which = hf_page value = 1 } hf_refresh = yes } } }
+}
+
+custom_icon = {
+    name = hf_line_view
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_icon = {
+    name = hf_line_lamp
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_node0
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_node1
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_node2
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_line_shipment
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_line_keeper
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_consign_grain
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_grain_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_grain_value
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_consign_water
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_water_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_water_value
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_consign_iron
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_iron_title
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_consign_iron_value
+    potential = { always = yes }
+}
+
+custom_icon = {
+    name = hf_line_bulb
+    potential = { always = yes }
+    frame = { number = 4 trigger = { hf_signal_0 = yes } }
+    frame = { number = 4 trigger = { hf_signal_1 = yes } }
+    frame = { number = 4 trigger = { hf_signal_2 = yes } }
+    frame = { number = 2 trigger = { hf_signal_3 = yes } }
+    frame = { number = 5 trigger = { hf_signal_4 = yes } }
+    frame = { number = 4 trigger = { hf_signal_5 = yes } }
+    frame = { number = 3 trigger = { hf_signal_6 = yes } }
+    frame = { number = 4 trigger = { NOT = { AND = { hf_pick = yes } } } }
+    frame = { number = 1 trigger = { always = yes } }
+}
+
+custom_text_box = {
+    name = hf_line_state
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_line_reach
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_line_food
+    potential = { always = yes }
+}
+
+custom_text_box = {
+    name = hf_line_help
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_line_back
+    potential = { always = yes }
+    tooltip = hf_line_back_tip
+    frame = { number = 2 trigger = { always = no } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { always = yes hf_here = yes } if = { limit = { is_variable_equal = { which = hf_back value = 2 } } set_variable = { which = hf_page value = 2 } hf_trace = yes } else_if = { limit = { is_variable_equal = { which = hf_back value = 4 } } set_variable = { which = hf_page value = 4 } } else = { set_variable = { which = hf_page value = 1 } hf_refresh = yes } } } }
+}
+
+custom_text_box = {
+    name = hf_line_back_label
+    potential = { always = yes }
+}
+
+custom_button = {
+    name = hf_operations
+    potential = { hf_pick = yes }
+    tooltip = hf_operations_tip
+    frame = { number = 2 trigger = { always = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { hf_pick = yes hf_here = yes } set_variable = { which = hf_page value = 4 } hf_counts = yes } } }
+}
+
+custom_text_box = {
+    name = hf_operations_label
+    potential = { hf_pick = yes }
+}
+
+custom_window = {
+    name = hf_line
+    potential = { hf_access = yes is_variable_equal = { which = hf_page value = 3 } }
+}

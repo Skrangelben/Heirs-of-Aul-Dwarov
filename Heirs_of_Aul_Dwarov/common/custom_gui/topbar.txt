@@ -1,0 +1,1433 @@
+custom_window = {
+	name = guib_settings_window
+	potential = { NOT = { has_global_flag = settings_done } }
+}
+
+custom_icon = {
+	name = guib_settings_bg
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_settings_title
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_disable_region_title
+	potential = { always = yes }
+}
+
+custom_window = {
+	name = guib_settings_map_window
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = guib_settings_north_aelantir
+	tooltip = guib_settings_north_aelantir
+	potential = { NOT = { has_global_flag = delete_north_aelantir_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_north_aelantir_region
+		if = { limit = { capital_scope = { continent = north_america } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_north_aelantir = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_north_aelantir_disabled
+	tooltip = guib_settings_north_aelantir
+	potential = { has_global_flag = delete_north_aelantir_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_north_aelantir_region
+		if = { limit = { capital_scope = { continent = north_america } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_north_aelantir = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_north_aelantir_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_north_aelantir_region
+			capital_scope = { continent = north_america }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_north_aelantir_region
+			tag_needs_north_aelantir = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_south_aelantir
+	tooltip = guib_settings_south_aelantir
+	potential = { NOT = { has_global_flag = delete_south_aelantir_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_south_aelantir_region
+		if = { limit = { capital_scope = { continent = south_america } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_south_aelantir = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_south_aelantir_disabled
+	tooltip = guib_settings_south_aelantir
+	potential = { has_global_flag = delete_south_aelantir_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_south_aelantir_region
+		if = { limit = { capital_scope = { continent = south_america } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_south_aelantir = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_south_aelantir_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_south_aelantir_region
+			capital_scope = { continent = south_america }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_south_aelantir_region
+			tag_needs_south_aelantir = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_cannor
+	tooltip = guib_settings_cannor
+	potential = { NOT = { has_global_flag = delete_cannor_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_cannor_region
+		custom_tooltip = institutions_warning_tt
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = western_cannor_superregion
+						superregion = escann_superregion
+						superregion = gerudia_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_cannor = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_cannor_disabled
+	tooltip = guib_settings_cannor
+	potential = { has_global_flag = delete_cannor_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_cannor_region
+		custom_tooltip = institutions_warning_tt
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = western_cannor_superregion
+						superregion = escann_superregion
+						superregion = gerudia_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_cannor = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_cannor_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_cannor_region
+			capital_scope = { 
+				OR = {
+					superregion = western_cannor_superregion
+					superregion = escann_superregion
+					superregion = gerudia_superregion
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_cannor_region
+			tag_needs_cannor = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_deepwoods
+	tooltip = guib_settings_deepwoods
+	potential = { NOT = { has_global_flag = delete_deepwoods_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_deepwoods_region
+		if = { limit = { capital_scope = { superregion = deepwoods_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_deepwoods = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_deepwoods_disabled
+	tooltip = guib_settings_deepwoods
+	potential = { has_global_flag = delete_deepwoods_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_deepwoods_region
+		if = { limit = { capital_scope = { superregion = deepwoods_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_deepwoods = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_deepwoods_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_deepwoods_region
+			capital_scope = { superregion = deepwoods_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_deepwoods_region
+			tag_needs_deepwoods = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_bulwar
+	tooltip = guib_settings_bulwar
+	potential = { NOT = { has_global_flag = delete_bulwar_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_bulwar_region
+		if = { limit = { capital_scope = { superregion = bulwar_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_bulwar = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_bulwar_disabled
+	tooltip = guib_settings_bulwar
+	potential = { has_global_flag = delete_bulwar_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_bulwar_region
+		if = { limit = { capital_scope = { superregion = bulwar_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_bulwar = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_bulwar_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_bulwar_region
+			capital_scope = { superregion = bulwar_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_bulwar_region
+			tag_needs_bulwar = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# north_sarhal now covers: north_salahad_superregion (akasik, kheterata, west_salahad)
+# + gol_region individually (gol is in south_salahad_superregion alongside gazraak which belongs to east sarhal)
+custom_button = {
+	name = guib_settings_north_sarhal
+	tooltip = guib_settings_north_sarhal
+	potential = { NOT = { has_global_flag = delete_north_sarhal_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_north_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = north_salahad_superregion
+						region = gol_region
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_north_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_north_sarhal_disabled
+	tooltip = guib_settings_north_sarhal
+	potential = { has_global_flag = delete_north_sarhal_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_north_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = north_salahad_superregion
+						region = gol_region
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_north_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_north_sarhal_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_north_sarhal_region
+			capital_scope = { 
+				OR = {
+					superregion = north_salahad_superregion
+					region = gol_region
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_north_sarhal_region
+			tag_needs_north_sarhal = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# south_sarhal now covers: fangaula_superregion + tanib_dajek_superregion + taneyas_superregion
+# fangaula = kubaci, janama, dao_nako
+# tanib_dajek = horashesh, khetapera, fahvanosy
+# taneyas = throden_gokad, katala_raz, odu_kherass
+custom_button = {
+	name = guib_settings_south_sarhal
+	tooltip = guib_settings_south_sarhal
+	potential = { NOT = { has_global_flag = delete_south_sarhal_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_south_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = fangaula_superregion
+						superregion = tanib_dajek_superregion
+						superregion = taneyas_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_south_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_south_sarhal_disabled
+	tooltip = guib_settings_south_sarhal
+	potential = { has_global_flag = delete_south_sarhal_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_south_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = fangaula_superregion
+						superregion = tanib_dajek_superregion
+						superregion = taneyas_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_south_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_south_sarhal_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_south_sarhal_region
+			capital_scope = { 
+				OR = {
+					superregion = fangaula_superregion
+					superregion = tanib_dajek_superregion
+					superregion = taneyas_superregion
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_south_sarhal_region
+			tag_needs_south_sarhal = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# east_sarhal now covers: east_sarhal_superregion + djinnakah_superregion + gazraak_region
+# east_sarhal_superregion = bamaliwuni, ishyamtumu, yetefesefi, telekenid, shadow_swamp, dreksaret, denibari
+# djinnakah_superregion = jasiir_jadid, ardimya
+# gazraak_region is in south_salahad_superregion (with gol), listed individually to avoid destroying gol here
+custom_button = {
+	name = guib_settings_east_sarhal
+	tooltip = guib_settings_east_sarhal
+	potential = { NOT = { has_global_flag = delete_east_sarhal_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_east_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = east_sarhal_superregion
+						superregion = djinnakah_superregion
+						region = gazraak_region
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_east_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_east_sarhal_disabled
+	tooltip = guib_settings_east_sarhal
+	potential = { has_global_flag = delete_east_sarhal_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_east_sarhal_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = east_sarhal_superregion
+						superregion = djinnakah_superregion
+						region = gazraak_region
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_east_sarhal = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_east_sarhal_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_east_sarhal_region
+			capital_scope = { 
+				OR = {
+					superregion = east_sarhal_superregion
+					superregion = djinnakah_superregion
+					region = gazraak_region
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_east_sarhal_region
+			tag_needs_east_sarhal = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_rahen
+	tooltip = guib_settings_rahen
+	potential = { NOT = { has_global_flag = delete_rahen_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_rahen_region
+		if = { limit = { capital_scope = { superregion = rahen_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_rahen = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_rahen_disabled
+	tooltip = guib_settings_rahen
+	potential = { has_global_flag = delete_rahen_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_rahen_region
+		if = { limit = { capital_scope = { superregion = rahen_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_rahen = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_rahen_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_rahen_region
+			capital_scope = { superregion = rahen_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_rahen_region
+			tag_needs_rahen = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# haless now covers: yanshen_superregion + vimdatrong_superregion
+# yanshen = lower_yanshen, upper_yanshen, demon_hills, north_yanshen
+# vimdatrong = xianjie, thidinkai, bomdan, ringlet_isles, lupulan_rainforest
+# (replaces the old south_haless_superregion which no longer exists)
+custom_button = {
+	name = guib_settings_haless
+	tooltip = guib_settings_haless
+	potential = { NOT = { has_global_flag = delete_haless_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_haless_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = yanshen_superregion
+						superregion = vimdatrong_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_haless = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_haless_disabled
+	tooltip = guib_settings_haless
+	potential = { has_global_flag = delete_haless_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_haless_region
+		if = {
+			limit = {
+				capital_scope = { 
+					OR = {
+						superregion = yanshen_superregion
+						superregion = vimdatrong_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_haless = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_haless_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_haless_region
+			capital_scope = { 
+				OR = {
+					superregion = yanshen_superregion
+					superregion = vimdatrong_superregion
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_haless_region
+			tag_needs_haless = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# gozenguun now uses gozengun_superregion (was north_haless_superregion, which no longer exists)
+# gozengun_superregion = shuvuushudi, gowon, khaashalg, moduk, nomsyulhan
+custom_button = {
+	name = guib_settings_gozenguun
+	tooltip = guib_settings_gozenguun
+	potential = { NOT = { has_global_flag = delete_gozenguun_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_gozenguun_region
+		if = {
+			limit = {
+				capital_scope = { 
+					superregion = gozengun_superregion
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_gozenguun = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_gozenguun_disabled
+	tooltip = guib_settings_gozenguun
+	potential = { has_global_flag = delete_gozenguun_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_gozenguun_region
+		if = {
+			limit = {
+				capital_scope = { 
+					superregion = gozengun_superregion
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_gozenguun = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_gozenguun_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_gozenguun_region
+			capital_scope = { 
+				superregion = gozengun_superregion
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_gozenguun_region
+			tag_needs_gozenguun = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_forbidden_plains
+	tooltip = guib_settings_forbidden_plains
+	potential = { NOT = { has_global_flag = delete_forbidden_plains_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_forbidden_plains_region
+		if = { limit = { capital_scope = { superregion = forbidden_lands_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_forbidden_plains = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_forbidden_plains_disabled
+	tooltip = guib_settings_forbidden_plains
+	potential = { has_global_flag = delete_forbidden_plains_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_forbidden_plains_region
+		if = { limit = { capital_scope = { superregion = forbidden_lands_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_forbidden_plains = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_forbidden_plains_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_forbidden_plains_region
+			capital_scope = { superregion = forbidden_lands_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_forbidden_plains_region
+			tag_needs_forbidden_plains = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_west_serpentspine
+	tooltip = guib_settings_west_serpentspine
+	potential = { NOT = { has_global_flag = delete_west_serpentspine_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_west_serpentspine_region
+		if = { limit = { capital_scope = { superregion = west_serpentspine_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_west_serpentspine = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_west_serpentspine_disabled
+	tooltip = guib_settings_west_serpentspine
+	potential = { has_global_flag = delete_west_serpentspine_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_west_serpentspine_region
+		if = { limit = { capital_scope = { superregion = west_serpentspine_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_west_serpentspine = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_west_serpentspine_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_west_serpentspine_region
+			capital_scope = { superregion = west_serpentspine_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_west_serpentspine_region
+			tag_needs_west_serpentspine = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+custom_button = {
+	name = guib_settings_east_serpentspine
+	tooltip = guib_settings_east_serpentspine
+	potential = { NOT = { has_global_flag = delete_east_serpentspine_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_east_serpentspine_region
+		if = { limit = { capital_scope = { superregion = east_serpentspine_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_east_serpentspine = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_east_serpentspine_disabled
+	tooltip = guib_settings_east_serpentspine
+	potential = { has_global_flag = delete_east_serpentspine_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_east_serpentspine_region
+		if = { limit = { capital_scope = { superregion = east_serpentspine_superregion } }
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_east_serpentspine = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_east_serpentspine_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_east_serpentspine_region
+			capital_scope = { superregion = east_serpentspine_superregion }
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_east_serpentspine_region
+			tag_needs_east_serpentspine = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+# insyaa now enabled - uses kanolowele_superregion + insyaan_lowlands_superregion
+# + charkuchar_superregion + hinuilands_superregion
+custom_button = {
+	name = guib_settings_insyaa
+	tooltip = guib_settings_insyaa
+	potential = { NOT = { has_global_flag = delete_insyaa_region } }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = disable_region_tt
+		set_global_flag = delete_insyaa_region
+		if = {
+			limit = {
+				capital_scope = {
+					OR = {
+						superregion = kanolowele_superregion
+						superregion = insyaan_lowlands_superregion
+						superregion = charkuchar_superregion
+						superregion = hinuilands_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_insyaa = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_button = {
+	name = guib_settings_insyaa_disabled
+	tooltip = guib_settings_insyaa
+	potential = { has_global_flag = delete_insyaa_region }
+	trigger = { }
+	
+	effect = {
+		clr_global_flag = delete_insyaa_region
+		if = {
+			limit = {
+				capital_scope = {
+					OR = {
+						superregion = kanolowele_superregion
+						superregion = insyaan_lowlands_superregion
+						superregion = charkuchar_superregion
+						superregion = hinuilands_superregion
+					}
+				}
+			}
+			custom_tooltip = tag_in_this_region_tt
+		}
+		if = { limit = { tag_needs_insyaa = yes }
+			custom_tooltip = tag_need_this_region_tt
+		}
+	}
+}
+custom_icon = {
+	name = guib_settings_insyaa_alert
+	potential = { always = yes }
+	frame = {
+		number = 1
+		trigger = {
+			has_global_flag = delete_insyaa_region
+			capital_scope = {
+				OR = {
+					superregion = kanolowele_superregion
+					superregion = insyaan_lowlands_superregion
+					superregion = charkuchar_superregion
+					superregion = hinuilands_superregion
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = {
+			has_global_flag = delete_insyaa_region
+			tag_needs_insyaa = yes
+		}
+	}
+	frame = { number = 3 trigger = { always = yes } }
+}
+
+
+custom_button = {
+	name = guib_settings_hide_all
+	tooltip = settings_hide_all_title
+	potential = { always = yes }
+	trigger = {
+		hidden_trigger = {
+			NOT = {
+				AND = {
+					has_global_flag = delete_south_sarhal_region
+					has_global_flag = delete_east_sarhal_region
+					has_global_flag = delete_north_aelantir_region
+					has_global_flag = delete_bulwar_region
+					has_global_flag = delete_north_sarhal_region
+					has_global_flag = delete_south_aelantir_region
+					has_global_flag = delete_cannor_region
+					has_global_flag = delete_deepwoods_region
+					has_global_flag = delete_rahen_region
+					has_global_flag = delete_haless_region
+					has_global_flag = delete_gozenguun_region
+					has_global_flag = delete_forbidden_plains_region
+					has_global_flag = delete_east_serpentspine_region
+					has_global_flag = delete_west_serpentspine_region
+					has_global_flag = delete_insyaa_region
+				}
+			}
+		}
+	}
+	
+	effect = {
+		custom_tooltip = disable_all_region_tt
+		set_global_flag = delete_south_sarhal_region
+		set_global_flag = delete_east_sarhal_region
+		set_global_flag = delete_north_aelantir_region
+		set_global_flag = delete_bulwar_region
+		set_global_flag = delete_north_sarhal_region
+		set_global_flag = delete_south_aelantir_region
+		set_global_flag = delete_cannor_region
+		set_global_flag = delete_deepwoods_region
+		set_global_flag = delete_rahen_region
+		set_global_flag = delete_haless_region
+		set_global_flag = delete_gozenguun_region
+		set_global_flag = delete_forbidden_plains_region
+		set_global_flag = delete_east_serpentspine_region
+		set_global_flag = delete_west_serpentspine_region
+		set_global_flag = delete_insyaa_region
+		
+		custom_tooltip = tag_in_this_region_tt
+		custom_tooltip = tag_need_this_region_tt
+	}
+}
+custom_button = {
+	name = guib_settings_show_all
+	tooltip = settings_show_all_title
+	potential = { always = yes }
+	trigger = {
+		hidden_trigger = {
+			OR = {
+				has_global_flag = delete_south_sarhal_region
+				has_global_flag = delete_east_sarhal_region
+				has_global_flag = delete_north_aelantir_region
+				has_global_flag = delete_bulwar_region
+				has_global_flag = delete_north_sarhal_region
+				has_global_flag = delete_south_aelantir_region
+				has_global_flag = delete_cannor_region
+				has_global_flag = delete_deepwoods_region
+				has_global_flag = delete_rahen_region
+				has_global_flag = delete_haless_region
+				has_global_flag = delete_gozenguun_region
+				has_global_flag = delete_forbidden_plains_region
+				has_global_flag = delete_east_serpentspine_region
+				has_global_flag = delete_west_serpentspine_region
+				has_global_flag = delete_insyaa_region
+			}
+		}
+	}
+	
+	effect = {
+		clr_global_flag = delete_south_sarhal_region
+		clr_global_flag = delete_east_sarhal_region
+		clr_global_flag = delete_north_aelantir_region
+		clr_global_flag = delete_bulwar_region
+		clr_global_flag = delete_north_sarhal_region
+		clr_global_flag = delete_south_aelantir_region
+		clr_global_flag = delete_cannor_region
+		clr_global_flag = delete_deepwoods_region
+		clr_global_flag = delete_rahen_region
+		clr_global_flag = delete_haless_region
+		clr_global_flag = delete_gozenguun_region
+		clr_global_flag = delete_forbidden_plains_region
+		clr_global_flag = delete_east_serpentspine_region
+		clr_global_flag = delete_west_serpentspine_region
+		clr_global_flag = delete_insyaa_region
+	}
+}
+
+custom_text_box = {
+	name = guib_alert_text
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_great_conquerors_title
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_gc_mode_title
+	tooltip = guib_gc_mode_button_tooltip
+	potential = { always = yes }
+}
+custom_button = {
+	name = guib_gc_mode_button_left
+	tooltip = guib_gc_mode_button_tooltip
+	potential = { }
+	trigger = { } 
+	effect = {
+		if = {
+			limit = { has_global_flag = great_conqueror }
+			clr_global_flag = great_conqueror
+		}
+		else_if = {
+			limit = { has_global_flag = mythical_conqueror }
+			clr_global_flag = mythical_conqueror
+			set_global_flag = great_conqueror
+		}
+		else = {
+			set_global_flag = mythical_conqueror
+		}
+	}
+}
+custom_button = {
+	name = guib_gc_mode_button_right
+	tooltip = guib_gc_mode_button_tooltip
+	potential = { }
+	trigger = { } 
+	effect = {
+		if = {
+			limit = { has_global_flag = great_conqueror }
+			clr_global_flag = great_conqueror
+			set_global_flag = mythical_conqueror
+		}
+		else_if = {
+			limit = { has_global_flag = mythical_conqueror }
+			clr_global_flag = mythical_conqueror
+		}
+		else = {
+			set_global_flag = great_conqueror
+		}
+	}
+}
+custom_text_box = {
+	name = guib_gc_mode_value
+	tooltip = guib_gc_mode_button_tooltip
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_gc_variance_title
+	tooltip = guib_gc_variance_button_tooltip
+	potential = { always = yes }
+}
+custom_button = {
+	name = guib_gc_variance_button_left
+	tooltip = guib_gc_variance_button_tooltip
+	potential = { }
+	trigger = {
+		hidden_trigger = {
+			OR = {
+				has_global_flag = great_conqueror
+				has_global_flag = mythical_conqueror
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_global_flag = variant_conqueror }
+			clr_global_flag = variant_conqueror
+		}
+		else = {
+			set_global_flag = variant_conqueror
+		}
+	}
+}
+custom_button = {
+	name = guib_gc_variance_button_right
+	tooltip = guib_gc_variance_button_tooltip
+	potential = { }
+	trigger = {
+		hidden_trigger = {
+			OR = {
+				has_global_flag = great_conqueror
+				has_global_flag = mythical_conqueror
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_global_flag = variant_conqueror }
+			clr_global_flag = variant_conqueror
+		}
+		else = {
+			set_global_flag = variant_conqueror
+		}
+	}
+}
+custom_text_box = {
+	name = guib_gc_variance_value
+	tooltip = guib_gc_variance_button_tooltip
+	potential = { always = yes }
+}
+
+custom_text_box = {
+	name = guib_gc_delay_title
+	tooltip = guib_gc_delay_button_tooltip
+	potential = { always = yes }
+}
+custom_button = {
+	name = guib_gc_delay_button_left
+	tooltip = guib_gc_delay_button_tooltip
+	potential = { }
+	trigger = {
+		hidden_trigger = {
+			OR = {
+				has_global_flag = great_conqueror
+				has_global_flag = mythical_conqueror
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_global_flag = delayed_conquerors }
+			clr_global_flag = delayed_conquerors
+		}
+		else = {
+			set_global_flag = delayed_conquerors
+		}
+	}
+}
+custom_button = {
+	name = guib_gc_delay_button_right
+	tooltip = guib_gc_delay_button_tooltip
+	potential = { }
+	trigger = {
+		hidden_trigger = {
+			OR = {
+				has_global_flag = great_conqueror
+				has_global_flag = mythical_conqueror
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { has_global_flag = delayed_conquerors }
+			clr_global_flag = delayed_conquerors
+		}
+		else = {
+			set_global_flag = delayed_conquerors
+		}
+	}
+}
+custom_text_box = {
+	name = guib_gc_delay_value
+	tooltip = guib_gc_delay_button_tooltip
+	potential = { always = yes }
+}
+
+
+
+custom_text_box = {
+	name = guib_achievements_title
+	potential = { always = yes }
+}
+
+custom_button = {
+	name = guib_achievements_button_left
+	tooltip = guib_achievement_tooltip
+	potential = { }
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = settings_achievement_disabled_tt
+			NOT = { has_global_flag = settings_multiplayer }
+		}
+	} 
+	effect = {
+		if = {
+			limit = { has_global_flag = achievements_disabled }
+			clr_global_flag = achievements_disabled
+		}
+		else = {
+			set_global_flag = achievements_disabled
+		}
+	}
+}
+custom_button = {
+	name = guib_achievements_button_right
+	tooltip = guib_achievement_tooltip
+	potential = { }
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = settings_achievement_disabled_tt
+			NOT = { has_global_flag = settings_multiplayer }
+		}
+	} 
+	effect = {
+		if = {
+			limit = { has_global_flag = achievements_disabled }
+			clr_global_flag = achievements_disabled
+		}
+		else = {
+			set_global_flag = achievements_disabled
+		}
+	}
+}
+
+custom_text_box = {
+	name = guib_achievements_on
+	tooltip = guib_achievement_tooltip
+	potential = {
+		NOT = { has_global_flag = achievements_disabled }
+	}
+}
+
+custom_text_box = {
+	name = guib_achievements_off
+	tooltip = guib_achievement_tooltip
+	potential = {
+		has_global_flag = achievements_disabled
+	}
+}
+
+
+custom_button = {
+	name = guib_settings_start_button
+	potential = { }
+	trigger = { }
+	
+	effect = {
+		custom_tooltip = settings_wont_be_available_tt
+		if = {
+			limit = {
+				OR = {
+					has_global_flag = delete_south_sarhal_region
+					has_global_flag = delete_east_sarhal_region
+					has_global_flag = delete_north_aelantir_region
+					has_global_flag = delete_bulwar_region
+					has_global_flag = delete_north_sarhal_region
+					has_global_flag = delete_south_aelantir_region
+					has_global_flag = delete_cannor_region
+					has_global_flag = delete_deepwoods_region
+					has_global_flag = delete_rahen_region
+					has_global_flag = delete_haless_region
+					has_global_flag = delete_gozenguun_region
+					has_global_flag = delete_forbidden_plains_region
+					has_global_flag = delete_east_serpentspine_region
+					has_global_flag = delete_west_serpentspine_region
+					has_global_flag = delete_insyaa_region
+				}
+			}
+			custom_tooltip = settings_regions_are_gonna_get_removed_tt
+		}
+		hidden_effect = {
+			if = { limit = { has_global_flag = delete_bulwar_region }
+				bulwar_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_north_sarhal_region }
+				north_salahad_superregion = { destroy_province_permanently = yes }
+				gol_region = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_south_sarhal_region }
+				fangaula_superregion = { destroy_province_permanently = yes }
+				tanib_dajek_superregion = { destroy_province_permanently = yes }
+				taneyas_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_east_sarhal_region }
+				east_sarhal_superregion = { destroy_province_permanently = yes }
+				djinnakah_superregion = { destroy_province_permanently = yes }
+				gazraak_region = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_north_aelantir_region }
+				north_america = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_south_aelantir_region }
+				south_america = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_cannor_region }
+				western_cannor_superregion = { destroy_province_permanently = yes }
+				escann_superregion = { destroy_province_permanently = yes }
+				gerudia_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_deepwoods_region }
+				deepwoods_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_rahen_region }
+				rahen_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_forbidden_plains_region }
+				forbidden_lands_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_haless_region }
+				yanshen_superregion = { destroy_province_permanently = yes }
+				vimdatrong_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_east_serpentspine_region }
+				east_serpentspine_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_west_serpentspine_region }
+				west_serpentspine_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_gozenguun_region }
+				gozengun_superregion = { destroy_province_permanently = yes }
+			}
+			if = { limit = { has_global_flag = delete_insyaa_region }
+				kanolowele_superregion = { destroy_province_permanently = yes }
+				insyaan_lowlands_superregion = { destroy_province_permanently = yes }
+				charkuchar_superregion = { destroy_province_permanently = yes }
+				hinuilands_superregion = { destroy_province_permanently = yes }
+			}
+		}
+		set_global_flag = settings_done
+		clr_global_flag = settings_opened
+	}
+}
+
+
+
+
+#stuff to unclog the error log cause pdx fucked up
+
+custom_button = {
+	name = guib_settings_bg
+	potential = { always = no }
+	trigger = { }
+	effect = { }
+}
+
+custom_text_box = {
+	name = guib_settings_bg
+	potential = { always = no }
+}

@@ -1,0 +1,15 @@
+anbexp_stars_quorum = {
+	OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering }
+	2963 = { owned_by = ROOT anbexp_sund_seat = yes }
+}
+
+anbexp_stars_sky_open = {
+	mission_completed = anbexp_vaz_centre mission_completed = anbexp_vaz_looked OR = { is_variable_equal = { which = anbexp_vaz_after value = 1 } is_variable_equal = { which = anbexp_vaz_after value = 2 } is_variable_equal = { which = anbexp_vaz_after value = 3 } }
+	OR = { is_variable_equal = { which = anbexp_vaz_chair_record value = 3 } AND = { 4020 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } DA_SZ_observatory_at_tier_3 = yes OR = { OR = { has_country_flag = DA_SZ_alliance has_country_flag = DA_SZ_refused 4020 = { has_province_flag = DA_Setzunkhupa_guest_gone } } AND = { 4020 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } AND = { 4020 = { NOT = { has_province_flag = DA_Setzunkhupa_guest_found } } NOT = { OR = { has_country_flag = DA_SZ_alliance has_country_flag = DA_SZ_refused 4020 = { has_province_flag = DA_Setzunkhupa_guest_gone } } } NOT = { is_variable_equal = { which = anbexp_vaz_last_phase value = 12 } } } } } } }
+}
+
+anbexp_stars_hall_open = {
+	mission_completed = anbexp_jor_fallen OR = { is_variable_equal = { which = anbexp_jor_stone value = 1 } is_variable_equal = { which = anbexp_jor_stone value = 2 } is_variable_equal = { which = anbexp_jor_stone value = 3 } is_variable_equal = { which = anbexp_jor_stone value = 4 } }
+	OR = { 2963 = { has_province_flag = anbexp_ended_without_find } DA_DL_lab_tier_3 = yes }
+}
+

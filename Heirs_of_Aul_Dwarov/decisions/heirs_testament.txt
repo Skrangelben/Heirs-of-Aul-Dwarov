@@ -1,0 +1,12 @@
+country_decisions = {
+    h43_open_book = {
+        major = no
+        potential = { h43_company = yes }
+        allow = { always = yes }
+        effect = {
+            custom_tooltip = h43_open_book_tt
+            hidden_effect = { h43_read = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

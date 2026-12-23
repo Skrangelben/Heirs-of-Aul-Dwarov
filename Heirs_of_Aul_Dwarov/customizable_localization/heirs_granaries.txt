@@ -1,0 +1,992 @@
+defined_text = {
+    name = h16_bottom_get
+    random = no
+    text = { localisation_key = h16_bottom_0 trigger = { h16_shortage = yes } }
+    text = { localisation_key = h16_bottom_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_section_get
+    random = no
+    text = { localisation_key = h16_section_0 trigger = { is_variable_equal = { which = h16_sheet value = 0 } } }
+    text = { localisation_key = h16_section_1 trigger = { is_variable_equal = { which = h16_sheet value = 1 } } }
+    text = { localisation_key = h16_section_2 trigger = { is_variable_equal = { which = h16_sheet value = 2 } } }
+    text = { localisation_key = h16_section_3 trigger = { is_variable_equal = { which = h16_sheet value = 3 } } }
+    text = { localisation_key = h16_section_4 trigger = { is_variable_equal = { which = h16_sheet value = 4 } } }
+    text = { localisation_key = h16_section_5 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_years_get
+    random = no
+    text = { localisation_key = h16_years_0 trigger = { h16_riders = yes } }
+    text = { localisation_key = h16_years_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_chosen_get
+    random = no
+    text = { localisation_key = h16_chosen_0 trigger = { is_variable_equal = { which = h16_policy value = 1 } } }
+    text = { localisation_key = h16_chosen_1 trigger = { is_variable_equal = { which = h16_policy value = 2 } } }
+    text = { localisation_key = h16_chosen_2 trigger = { is_variable_equal = { which = h16_policy value = 3 } } }
+    text = { localisation_key = h16_chosen_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_price_get
+    random = no
+    text = { localisation_key = h16_price_0 trigger = { NOT = { owns = 4147 } } }
+    text = { localisation_key = h16_price_1 trigger = { h16_tier3 = no } }
+    text = { localisation_key = h16_price_2 trigger = { 4147 = { has_siege = yes } } }
+    text = { localisation_key = h16_price_3 trigger = { 4147 = { has_province_modifier = hw_grant_10 } } }
+    text = { localisation_key = h16_price_4 trigger = { hw_can_10 = yes } }
+    text = { localisation_key = h16_price_5 trigger = { has_country_modifier = h16_term } }
+    text = { localisation_key = h16_price_6 trigger = { NOT = { treasury = 200 } } }
+    text = { localisation_key = h16_price_7 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_road_get
+    random = no
+    text = { localisation_key = h16_road_0 trigger = { NOT = { owns = 4147 } } }
+    text = { localisation_key = h16_road_1 trigger = { NOT = { controls = 4147 } } }
+    text = { localisation_key = h16_road_2 trigger = { 4147 = { hw_working_site = no } } }
+    text = { localisation_key = h16_road_3 trigger = { h16_source = no } }
+    text = { localisation_key = h16_road_4 trigger = { 4147 = { has_siege = yes } } }
+    text = { localisation_key = h16_road_5 trigger = { h12_yard1 = no } }
+    text = { localisation_key = h16_road_6 trigger = { 2931 = { has_siege = yes } } }
+    text = { localisation_key = h16_road_7 trigger = { h14_gate_4147 = no } }
+    text = { localisation_key = h16_road_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_where_get
+    random = no
+    text = { localisation_key = h16_where_0 trigger = { heirs_vault_access = yes } }
+    text = { localisation_key = h16_where_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_report_get
+    random = no
+    text = { localisation_key = h16_report_0 trigger = { NOT = { check_variable = { which = h16_food0 value = 1 } } h16_watch0 = yes } }
+    text = { localisation_key = h16_report_1 trigger = { NOT = { check_variable = { which = h16_food1 value = 1 } } h16_watch1 = yes } }
+    text = { localisation_key = h16_report_2 trigger = { NOT = { check_variable = { which = h16_food2 value = 1 } } h16_watch2 = yes } }
+    text = { localisation_key = h16_report_3 trigger = { NOT = { check_variable = { which = h16_food3 value = 1 } } h16_watch3 = yes } }
+    text = { localisation_key = h16_report_4 trigger = { NOT = { check_variable = { which = h16_food4 value = 1 } } h16_watch4 = yes } }
+    text = { localisation_key = h16_report_5 trigger = { NOT = { check_variable = { which = h16_food5 value = 1 } } h16_watch5 = yes } }
+    text = { localisation_key = h16_report_6 trigger = { NOT = { check_variable = { which = h16_food0 value = 2 } } h16_watch0 = yes } }
+    text = { localisation_key = h16_report_7 trigger = { NOT = { check_variable = { which = h16_food1 value = 2 } } h16_watch1 = yes } }
+    text = { localisation_key = h16_report_8 trigger = { NOT = { check_variable = { which = h16_food2 value = 2 } } h16_watch2 = yes } }
+    text = { localisation_key = h16_report_9 trigger = { NOT = { check_variable = { which = h16_food3 value = 2 } } h16_watch3 = yes } }
+    text = { localisation_key = h16_report_10 trigger = { NOT = { check_variable = { which = h16_food4 value = 2 } } h16_watch4 = yes } }
+    text = { localisation_key = h16_report_11 trigger = { NOT = { check_variable = { which = h16_food5 value = 2 } } h16_watch5 = yes } }
+    text = { localisation_key = h16_report_12 trigger = { NOT = { check_variable = { which = h16_food0 value = 3 } } h16_watch0 = yes } }
+    text = { localisation_key = h16_report_13 trigger = { NOT = { check_variable = { which = h16_food1 value = 3 } } h16_watch1 = yes } }
+    text = { localisation_key = h16_report_14 trigger = { NOT = { check_variable = { which = h16_food2 value = 3 } } h16_watch2 = yes } }
+    text = { localisation_key = h16_report_15 trigger = { NOT = { check_variable = { which = h16_food3 value = 3 } } h16_watch3 = yes } }
+    text = { localisation_key = h16_report_16 trigger = { NOT = { check_variable = { which = h16_food4 value = 3 } } h16_watch4 = yes } }
+    text = { localisation_key = h16_report_17 trigger = { NOT = { check_variable = { which = h16_food5 value = 3 } } h16_watch5 = yes } }
+    text = { localisation_key = h16_report_18 trigger = { NOT = { check_variable = { which = h16_food0 value = 4 } } h16_watch0 = yes } }
+    text = { localisation_key = h16_report_19 trigger = { NOT = { check_variable = { which = h16_food1 value = 4 } } h16_watch1 = yes } }
+    text = { localisation_key = h16_report_20 trigger = { NOT = { check_variable = { which = h16_food2 value = 4 } } h16_watch2 = yes } }
+    text = { localisation_key = h16_report_21 trigger = { NOT = { check_variable = { which = h16_food3 value = 4 } } h16_watch3 = yes } }
+    text = { localisation_key = h16_report_22 trigger = { NOT = { check_variable = { which = h16_food4 value = 4 } } h16_watch4 = yes } }
+    text = { localisation_key = h16_report_23 trigger = { NOT = { check_variable = { which = h16_food5 value = 4 } } h16_watch5 = yes } }
+    text = { localisation_key = h16_report_24 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_warning_get
+    random = no
+    text = { localisation_key = h16_warning_0 trigger = { h16_red = yes } }
+    text = { localisation_key = h16_warning_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_action_get
+    random = no
+    text = { localisation_key = h16_action_0 trigger = { check_variable = { which = h16_policy value = 1 } } }
+    text = { localisation_key = h16_action_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_target_get
+    random = no
+    text = { localisation_key = h16_target_0 trigger = { is_variable_equal = { which = h16_pick value = 4119 } } }
+    text = { localisation_key = h16_target_1 trigger = { is_variable_equal = { which = h16_pick value = 4236 } } }
+    text = { localisation_key = h16_target_2 trigger = { is_variable_equal = { which = h16_pick value = 4020 } } }
+    text = { localisation_key = h16_target_3 trigger = { is_variable_equal = { which = h16_pick value = 2868 } } }
+    text = { localisation_key = h16_target_4 trigger = { is_variable_equal = { which = h16_pick value = 2963 } } }
+    text = { localisation_key = h16_target_5 trigger = { is_variable_equal = { which = h16_pick value = 2931 } } }
+    text = { localisation_key = h16_target_6 trigger = { is_variable_equal = { which = h16_pick value = 4056 } } }
+    text = { localisation_key = h16_target_7 trigger = { is_variable_equal = { which = h16_pick value = 4208 } } }
+    text = { localisation_key = h16_target_8 trigger = { is_variable_equal = { which = h16_pick value = 4149 } } }
+    text = { localisation_key = h16_target_9 trigger = { is_variable_equal = { which = h16_pick value = 4128 } } }
+    text = { localisation_key = h16_target_10 trigger = { is_variable_equal = { which = h16_pick value = 4122 } } }
+    text = { localisation_key = h16_target_11 trigger = { is_variable_equal = { which = h16_pick value = 4039 } } }
+    text = { localisation_key = h16_target_12 trigger = { is_variable_equal = { which = h16_pick value = 2973 } } }
+    text = { localisation_key = h16_target_13 trigger = { is_variable_equal = { which = h16_pick value = 4093 } } }
+    text = { localisation_key = h16_target_14 trigger = { is_variable_equal = { which = h16_pick value = 4217 } } }
+    text = { localisation_key = h16_target_15 trigger = { is_variable_equal = { which = h16_pick value = 4218 } } }
+    text = { localisation_key = h16_target_16 trigger = { is_variable_equal = { which = h16_pick value = 4078 } } }
+    text = { localisation_key = h16_target_17 trigger = { is_variable_equal = { which = h16_pick value = 4247 } } }
+    text = { localisation_key = h16_target_18 trigger = { is_variable_equal = { which = h16_pick value = 4284 } } }
+    text = { localisation_key = h16_target_19 trigger = { is_variable_equal = { which = h16_pick value = 4350 } } }
+    text = { localisation_key = h16_target_20 trigger = { is_variable_equal = { which = h16_pick value = 4311 } } }
+    text = { localisation_key = h16_target_21 trigger = { is_variable_equal = { which = h16_pick value = 4313 } } }
+    text = { localisation_key = h16_target_22 trigger = { is_variable_equal = { which = h16_pick value = 4265 } } }
+    text = { localisation_key = h16_target_23 trigger = { is_variable_equal = { which = h16_pick value = 4266 } } }
+    text = { localisation_key = h16_target_24 trigger = { is_variable_equal = { which = h16_pick value = 4323 } } }
+    text = { localisation_key = h16_target_25 trigger = { is_variable_equal = { which = h16_pick value = 2863 } } }
+    text = { localisation_key = h16_target_26 trigger = { is_variable_equal = { which = h16_pick value = 4100 } } }
+    text = { localisation_key = h16_target_27 trigger = { is_variable_equal = { which = h16_pick value = 2942 } } }
+    text = { localisation_key = h16_target_28 trigger = { is_variable_equal = { which = h16_pick value = 4238 } } }
+    text = { localisation_key = h16_target_29 trigger = { is_variable_equal = { which = h16_pick value = 4124 } } }
+    text = { localisation_key = h16_target_30 trigger = { is_variable_equal = { which = h16_pick value = 2914 } } }
+    text = { localisation_key = h16_target_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_rank_get
+    random = no
+    text = { localisation_key = h16_rank_0 trigger = { is_variable_equal = { which = h16_count value = 5 } } }
+    text = { localisation_key = h16_rank_1 trigger = { is_variable_equal = { which = h16_count value = 3 } } }
+    text = { localisation_key = h16_rank_2 trigger = { is_variable_equal = { which = h16_count value = 1 } } }
+    text = { localisation_key = h16_rank_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_farms_get
+    random = no
+    text = { localisation_key = h16_farms_0 trigger = { is_variable_equal = { which = h16_rate value = 2 } } }
+    text = { localisation_key = h16_farms_1 trigger = { is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_farms_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot0_flow_get
+    random = no
+    text = { localisation_key = h16_depot0_flow_0 trigger = { NOT = { check_variable = { which = h16_cap value = 1 } } } }
+    text = { localisation_key = h16_depot0_flow_1 trigger = { is_variable_equal = { which = h16_state0 value = 3 } NOT = { check_variable = { which = h16_fed0 value = 1 } } } }
+    text = { localisation_key = h16_depot0_flow_2 trigger = { is_variable_equal = { which = h16_state0 value = 3 } NOT = { check_variable = { which = h16_food0 value = 2 } } } }
+    text = { localisation_key = h16_depot0_flow_3 trigger = { is_variable_equal = { which = h16_state0 value = 3 } NOT = { check_variable = { which = h16_food0 value = 4 } } } }
+    text = { localisation_key = h16_depot0_flow_4 trigger = { is_variable_equal = { which = h16_state0 value = 3 } } }
+    text = { localisation_key = h16_depot0_flow_5 trigger = { is_variable_equal = { which = h16_state0 value = 1 } check_variable = { which = h16_food0 which = h16_cap } } }
+    text = { localisation_key = h16_depot0_flow_6 trigger = { is_variable_equal = { which = h16_state0 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot0_flow_7 trigger = { is_variable_equal = { which = h16_state0 value = 1 } } }
+    text = { localisation_key = h16_depot0_flow_8 trigger = { is_variable_equal = { which = h16_state0 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot0_flow_9 trigger = { is_variable_equal = { which = h16_state0 value = 2 } } }
+    text = { localisation_key = h16_depot0_flow_10 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot0_qty_get
+    random = no
+    text = { localisation_key = h16_depot0_qty_0 trigger = { check_variable = { which = h16_cap value = 1 } } }
+    text = { localisation_key = h16_depot0_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot1_name_get
+    random = no
+    text = { localisation_key = h16_depot1_name_0 trigger = { is_variable_equal = { which = h16_slot1 value = 4119 } } }
+    text = { localisation_key = h16_depot1_name_1 trigger = { is_variable_equal = { which = h16_slot1 value = 4236 } } }
+    text = { localisation_key = h16_depot1_name_2 trigger = { is_variable_equal = { which = h16_slot1 value = 4020 } } }
+    text = { localisation_key = h16_depot1_name_3 trigger = { is_variable_equal = { which = h16_slot1 value = 2868 } } }
+    text = { localisation_key = h16_depot1_name_4 trigger = { is_variable_equal = { which = h16_slot1 value = 2963 } } }
+    text = { localisation_key = h16_depot1_name_5 trigger = { is_variable_equal = { which = h16_slot1 value = 2931 } } }
+    text = { localisation_key = h16_depot1_name_6 trigger = { is_variable_equal = { which = h16_slot1 value = 4056 } } }
+    text = { localisation_key = h16_depot1_name_7 trigger = { is_variable_equal = { which = h16_slot1 value = 4208 } } }
+    text = { localisation_key = h16_depot1_name_8 trigger = { is_variable_equal = { which = h16_slot1 value = 4149 } } }
+    text = { localisation_key = h16_depot1_name_9 trigger = { is_variable_equal = { which = h16_slot1 value = 4128 } } }
+    text = { localisation_key = h16_depot1_name_10 trigger = { is_variable_equal = { which = h16_slot1 value = 4122 } } }
+    text = { localisation_key = h16_depot1_name_11 trigger = { is_variable_equal = { which = h16_slot1 value = 4039 } } }
+    text = { localisation_key = h16_depot1_name_12 trigger = { is_variable_equal = { which = h16_slot1 value = 2973 } } }
+    text = { localisation_key = h16_depot1_name_13 trigger = { is_variable_equal = { which = h16_slot1 value = 4093 } } }
+    text = { localisation_key = h16_depot1_name_14 trigger = { is_variable_equal = { which = h16_slot1 value = 4217 } } }
+    text = { localisation_key = h16_depot1_name_15 trigger = { is_variable_equal = { which = h16_slot1 value = 4218 } } }
+    text = { localisation_key = h16_depot1_name_16 trigger = { is_variable_equal = { which = h16_slot1 value = 4078 } } }
+    text = { localisation_key = h16_depot1_name_17 trigger = { is_variable_equal = { which = h16_slot1 value = 4247 } } }
+    text = { localisation_key = h16_depot1_name_18 trigger = { is_variable_equal = { which = h16_slot1 value = 4284 } } }
+    text = { localisation_key = h16_depot1_name_19 trigger = { is_variable_equal = { which = h16_slot1 value = 4350 } } }
+    text = { localisation_key = h16_depot1_name_20 trigger = { is_variable_equal = { which = h16_slot1 value = 4311 } } }
+    text = { localisation_key = h16_depot1_name_21 trigger = { is_variable_equal = { which = h16_slot1 value = 4313 } } }
+    text = { localisation_key = h16_depot1_name_22 trigger = { is_variable_equal = { which = h16_slot1 value = 4265 } } }
+    text = { localisation_key = h16_depot1_name_23 trigger = { is_variable_equal = { which = h16_slot1 value = 4266 } } }
+    text = { localisation_key = h16_depot1_name_24 trigger = { is_variable_equal = { which = h16_slot1 value = 4323 } } }
+    text = { localisation_key = h16_depot1_name_25 trigger = { is_variable_equal = { which = h16_slot1 value = 2863 } } }
+    text = { localisation_key = h16_depot1_name_26 trigger = { is_variable_equal = { which = h16_slot1 value = 4100 } } }
+    text = { localisation_key = h16_depot1_name_27 trigger = { is_variable_equal = { which = h16_slot1 value = 2942 } } }
+    text = { localisation_key = h16_depot1_name_28 trigger = { is_variable_equal = { which = h16_slot1 value = 4238 } } }
+    text = { localisation_key = h16_depot1_name_29 trigger = { is_variable_equal = { which = h16_slot1 value = 4124 } } }
+    text = { localisation_key = h16_depot1_name_30 trigger = { is_variable_equal = { which = h16_slot1 value = 2914 } } }
+    text = { localisation_key = h16_depot1_name_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot1_type_get
+    random = no
+    text = { localisation_key = h16_depot1_type_0 trigger = { NOT = { check_variable = { which = h16_count value = 1 } } } }
+    text = { localisation_key = h16_depot1_type_1 trigger = { is_variable_equal = { which = h16_state1 value = 3 } } }
+    text = { localisation_key = h16_depot1_type_2 trigger = { check_variable = { which = h16_slot1 value = 1 } h16_edit1 = no } }
+    text = { localisation_key = h16_depot1_type_3 trigger = { check_variable = { which = h16_slot1 value = 1 } } }
+    text = { localisation_key = h16_depot1_type_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot1_flow_get
+    random = no
+    text = { localisation_key = h16_depot1_flow_0 trigger = { NOT = { check_variable = { which = h16_count value = 1 } } } }
+    text = { localisation_key = h16_depot1_flow_1 trigger = { NOT = { check_variable = { which = h16_slot1 value = 1 } } } }
+    text = { localisation_key = h16_depot1_flow_2 trigger = { is_variable_equal = { which = h16_state1 value = 3 } NOT = { check_variable = { which = h16_fed1 value = 1 } } } }
+    text = { localisation_key = h16_depot1_flow_3 trigger = { is_variable_equal = { which = h16_state1 value = 3 } NOT = { check_variable = { which = h16_food1 value = 2 } } } }
+    text = { localisation_key = h16_depot1_flow_4 trigger = { is_variable_equal = { which = h16_state1 value = 3 } NOT = { check_variable = { which = h16_food1 value = 4 } } } }
+    text = { localisation_key = h16_depot1_flow_5 trigger = { is_variable_equal = { which = h16_state1 value = 3 } } }
+    text = { localisation_key = h16_depot1_flow_6 trigger = { is_variable_equal = { which = h16_state1 value = 1 } check_variable = { which = h16_food1 which = h16_cap } } }
+    text = { localisation_key = h16_depot1_flow_7 trigger = { is_variable_equal = { which = h16_state1 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot1_flow_8 trigger = { is_variable_equal = { which = h16_state1 value = 1 } } }
+    text = { localisation_key = h16_depot1_flow_9 trigger = { is_variable_equal = { which = h16_state1 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot1_flow_10 trigger = { is_variable_equal = { which = h16_state1 value = 2 } } }
+    text = { localisation_key = h16_depot1_flow_11 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot1_qty_get
+    random = no
+    text = { localisation_key = h16_depot1_qty_0 trigger = { check_variable = { which = h16_count value = 1 } check_variable = { which = h16_slot1 value = 1 } } }
+    text = { localisation_key = h16_depot1_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot2_name_get
+    random = no
+    text = { localisation_key = h16_depot2_name_0 trigger = { is_variable_equal = { which = h16_slot2 value = 4119 } } }
+    text = { localisation_key = h16_depot2_name_1 trigger = { is_variable_equal = { which = h16_slot2 value = 4236 } } }
+    text = { localisation_key = h16_depot2_name_2 trigger = { is_variable_equal = { which = h16_slot2 value = 4020 } } }
+    text = { localisation_key = h16_depot2_name_3 trigger = { is_variable_equal = { which = h16_slot2 value = 2868 } } }
+    text = { localisation_key = h16_depot2_name_4 trigger = { is_variable_equal = { which = h16_slot2 value = 2963 } } }
+    text = { localisation_key = h16_depot2_name_5 trigger = { is_variable_equal = { which = h16_slot2 value = 2931 } } }
+    text = { localisation_key = h16_depot2_name_6 trigger = { is_variable_equal = { which = h16_slot2 value = 4056 } } }
+    text = { localisation_key = h16_depot2_name_7 trigger = { is_variable_equal = { which = h16_slot2 value = 4208 } } }
+    text = { localisation_key = h16_depot2_name_8 trigger = { is_variable_equal = { which = h16_slot2 value = 4149 } } }
+    text = { localisation_key = h16_depot2_name_9 trigger = { is_variable_equal = { which = h16_slot2 value = 4128 } } }
+    text = { localisation_key = h16_depot2_name_10 trigger = { is_variable_equal = { which = h16_slot2 value = 4122 } } }
+    text = { localisation_key = h16_depot2_name_11 trigger = { is_variable_equal = { which = h16_slot2 value = 4039 } } }
+    text = { localisation_key = h16_depot2_name_12 trigger = { is_variable_equal = { which = h16_slot2 value = 2973 } } }
+    text = { localisation_key = h16_depot2_name_13 trigger = { is_variable_equal = { which = h16_slot2 value = 4093 } } }
+    text = { localisation_key = h16_depot2_name_14 trigger = { is_variable_equal = { which = h16_slot2 value = 4217 } } }
+    text = { localisation_key = h16_depot2_name_15 trigger = { is_variable_equal = { which = h16_slot2 value = 4218 } } }
+    text = { localisation_key = h16_depot2_name_16 trigger = { is_variable_equal = { which = h16_slot2 value = 4078 } } }
+    text = { localisation_key = h16_depot2_name_17 trigger = { is_variable_equal = { which = h16_slot2 value = 4247 } } }
+    text = { localisation_key = h16_depot2_name_18 trigger = { is_variable_equal = { which = h16_slot2 value = 4284 } } }
+    text = { localisation_key = h16_depot2_name_19 trigger = { is_variable_equal = { which = h16_slot2 value = 4350 } } }
+    text = { localisation_key = h16_depot2_name_20 trigger = { is_variable_equal = { which = h16_slot2 value = 4311 } } }
+    text = { localisation_key = h16_depot2_name_21 trigger = { is_variable_equal = { which = h16_slot2 value = 4313 } } }
+    text = { localisation_key = h16_depot2_name_22 trigger = { is_variable_equal = { which = h16_slot2 value = 4265 } } }
+    text = { localisation_key = h16_depot2_name_23 trigger = { is_variable_equal = { which = h16_slot2 value = 4266 } } }
+    text = { localisation_key = h16_depot2_name_24 trigger = { is_variable_equal = { which = h16_slot2 value = 4323 } } }
+    text = { localisation_key = h16_depot2_name_25 trigger = { is_variable_equal = { which = h16_slot2 value = 2863 } } }
+    text = { localisation_key = h16_depot2_name_26 trigger = { is_variable_equal = { which = h16_slot2 value = 4100 } } }
+    text = { localisation_key = h16_depot2_name_27 trigger = { is_variable_equal = { which = h16_slot2 value = 2942 } } }
+    text = { localisation_key = h16_depot2_name_28 trigger = { is_variable_equal = { which = h16_slot2 value = 4238 } } }
+    text = { localisation_key = h16_depot2_name_29 trigger = { is_variable_equal = { which = h16_slot2 value = 4124 } } }
+    text = { localisation_key = h16_depot2_name_30 trigger = { is_variable_equal = { which = h16_slot2 value = 2914 } } }
+    text = { localisation_key = h16_depot2_name_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot2_type_get
+    random = no
+    text = { localisation_key = h16_depot2_type_0 trigger = { NOT = { check_variable = { which = h16_count value = 2 } } } }
+    text = { localisation_key = h16_depot2_type_1 trigger = { is_variable_equal = { which = h16_state2 value = 3 } } }
+    text = { localisation_key = h16_depot2_type_2 trigger = { check_variable = { which = h16_slot2 value = 1 } h16_edit2 = no } }
+    text = { localisation_key = h16_depot2_type_3 trigger = { check_variable = { which = h16_slot2 value = 1 } } }
+    text = { localisation_key = h16_depot2_type_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot2_flow_get
+    random = no
+    text = { localisation_key = h16_depot2_flow_0 trigger = { NOT = { check_variable = { which = h16_count value = 2 } } } }
+    text = { localisation_key = h16_depot2_flow_1 trigger = { NOT = { check_variable = { which = h16_slot2 value = 1 } } } }
+    text = { localisation_key = h16_depot2_flow_2 trigger = { is_variable_equal = { which = h16_state2 value = 3 } NOT = { check_variable = { which = h16_fed2 value = 1 } } } }
+    text = { localisation_key = h16_depot2_flow_3 trigger = { is_variable_equal = { which = h16_state2 value = 3 } NOT = { check_variable = { which = h16_food2 value = 2 } } } }
+    text = { localisation_key = h16_depot2_flow_4 trigger = { is_variable_equal = { which = h16_state2 value = 3 } NOT = { check_variable = { which = h16_food2 value = 4 } } } }
+    text = { localisation_key = h16_depot2_flow_5 trigger = { is_variable_equal = { which = h16_state2 value = 3 } } }
+    text = { localisation_key = h16_depot2_flow_6 trigger = { is_variable_equal = { which = h16_state2 value = 1 } check_variable = { which = h16_food2 which = h16_cap } } }
+    text = { localisation_key = h16_depot2_flow_7 trigger = { is_variable_equal = { which = h16_state2 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot2_flow_8 trigger = { is_variable_equal = { which = h16_state2 value = 1 } } }
+    text = { localisation_key = h16_depot2_flow_9 trigger = { is_variable_equal = { which = h16_state2 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot2_flow_10 trigger = { is_variable_equal = { which = h16_state2 value = 2 } } }
+    text = { localisation_key = h16_depot2_flow_11 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot2_qty_get
+    random = no
+    text = { localisation_key = h16_depot2_qty_0 trigger = { check_variable = { which = h16_count value = 2 } check_variable = { which = h16_slot2 value = 1 } } }
+    text = { localisation_key = h16_depot2_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot3_name_get
+    random = no
+    text = { localisation_key = h16_depot3_name_0 trigger = { is_variable_equal = { which = h16_slot3 value = 4119 } } }
+    text = { localisation_key = h16_depot3_name_1 trigger = { is_variable_equal = { which = h16_slot3 value = 4236 } } }
+    text = { localisation_key = h16_depot3_name_2 trigger = { is_variable_equal = { which = h16_slot3 value = 4020 } } }
+    text = { localisation_key = h16_depot3_name_3 trigger = { is_variable_equal = { which = h16_slot3 value = 2868 } } }
+    text = { localisation_key = h16_depot3_name_4 trigger = { is_variable_equal = { which = h16_slot3 value = 2963 } } }
+    text = { localisation_key = h16_depot3_name_5 trigger = { is_variable_equal = { which = h16_slot3 value = 2931 } } }
+    text = { localisation_key = h16_depot3_name_6 trigger = { is_variable_equal = { which = h16_slot3 value = 4056 } } }
+    text = { localisation_key = h16_depot3_name_7 trigger = { is_variable_equal = { which = h16_slot3 value = 4208 } } }
+    text = { localisation_key = h16_depot3_name_8 trigger = { is_variable_equal = { which = h16_slot3 value = 4149 } } }
+    text = { localisation_key = h16_depot3_name_9 trigger = { is_variable_equal = { which = h16_slot3 value = 4128 } } }
+    text = { localisation_key = h16_depot3_name_10 trigger = { is_variable_equal = { which = h16_slot3 value = 4122 } } }
+    text = { localisation_key = h16_depot3_name_11 trigger = { is_variable_equal = { which = h16_slot3 value = 4039 } } }
+    text = { localisation_key = h16_depot3_name_12 trigger = { is_variable_equal = { which = h16_slot3 value = 2973 } } }
+    text = { localisation_key = h16_depot3_name_13 trigger = { is_variable_equal = { which = h16_slot3 value = 4093 } } }
+    text = { localisation_key = h16_depot3_name_14 trigger = { is_variable_equal = { which = h16_slot3 value = 4217 } } }
+    text = { localisation_key = h16_depot3_name_15 trigger = { is_variable_equal = { which = h16_slot3 value = 4218 } } }
+    text = { localisation_key = h16_depot3_name_16 trigger = { is_variable_equal = { which = h16_slot3 value = 4078 } } }
+    text = { localisation_key = h16_depot3_name_17 trigger = { is_variable_equal = { which = h16_slot3 value = 4247 } } }
+    text = { localisation_key = h16_depot3_name_18 trigger = { is_variable_equal = { which = h16_slot3 value = 4284 } } }
+    text = { localisation_key = h16_depot3_name_19 trigger = { is_variable_equal = { which = h16_slot3 value = 4350 } } }
+    text = { localisation_key = h16_depot3_name_20 trigger = { is_variable_equal = { which = h16_slot3 value = 4311 } } }
+    text = { localisation_key = h16_depot3_name_21 trigger = { is_variable_equal = { which = h16_slot3 value = 4313 } } }
+    text = { localisation_key = h16_depot3_name_22 trigger = { is_variable_equal = { which = h16_slot3 value = 4265 } } }
+    text = { localisation_key = h16_depot3_name_23 trigger = { is_variable_equal = { which = h16_slot3 value = 4266 } } }
+    text = { localisation_key = h16_depot3_name_24 trigger = { is_variable_equal = { which = h16_slot3 value = 4323 } } }
+    text = { localisation_key = h16_depot3_name_25 trigger = { is_variable_equal = { which = h16_slot3 value = 2863 } } }
+    text = { localisation_key = h16_depot3_name_26 trigger = { is_variable_equal = { which = h16_slot3 value = 4100 } } }
+    text = { localisation_key = h16_depot3_name_27 trigger = { is_variable_equal = { which = h16_slot3 value = 2942 } } }
+    text = { localisation_key = h16_depot3_name_28 trigger = { is_variable_equal = { which = h16_slot3 value = 4238 } } }
+    text = { localisation_key = h16_depot3_name_29 trigger = { is_variable_equal = { which = h16_slot3 value = 4124 } } }
+    text = { localisation_key = h16_depot3_name_30 trigger = { is_variable_equal = { which = h16_slot3 value = 2914 } } }
+    text = { localisation_key = h16_depot3_name_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot3_type_get
+    random = no
+    text = { localisation_key = h16_depot3_type_0 trigger = { NOT = { check_variable = { which = h16_count value = 3 } } } }
+    text = { localisation_key = h16_depot3_type_1 trigger = { is_variable_equal = { which = h16_state3 value = 3 } } }
+    text = { localisation_key = h16_depot3_type_2 trigger = { check_variable = { which = h16_slot3 value = 1 } h16_edit3 = no } }
+    text = { localisation_key = h16_depot3_type_3 trigger = { check_variable = { which = h16_slot3 value = 1 } } }
+    text = { localisation_key = h16_depot3_type_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot3_flow_get
+    random = no
+    text = { localisation_key = h16_depot3_flow_0 trigger = { NOT = { check_variable = { which = h16_count value = 3 } } } }
+    text = { localisation_key = h16_depot3_flow_1 trigger = { NOT = { check_variable = { which = h16_slot3 value = 1 } } } }
+    text = { localisation_key = h16_depot3_flow_2 trigger = { is_variable_equal = { which = h16_state3 value = 3 } NOT = { check_variable = { which = h16_fed3 value = 1 } } } }
+    text = { localisation_key = h16_depot3_flow_3 trigger = { is_variable_equal = { which = h16_state3 value = 3 } NOT = { check_variable = { which = h16_food3 value = 2 } } } }
+    text = { localisation_key = h16_depot3_flow_4 trigger = { is_variable_equal = { which = h16_state3 value = 3 } NOT = { check_variable = { which = h16_food3 value = 4 } } } }
+    text = { localisation_key = h16_depot3_flow_5 trigger = { is_variable_equal = { which = h16_state3 value = 3 } } }
+    text = { localisation_key = h16_depot3_flow_6 trigger = { is_variable_equal = { which = h16_state3 value = 1 } check_variable = { which = h16_food3 which = h16_cap } } }
+    text = { localisation_key = h16_depot3_flow_7 trigger = { is_variable_equal = { which = h16_state3 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot3_flow_8 trigger = { is_variable_equal = { which = h16_state3 value = 1 } } }
+    text = { localisation_key = h16_depot3_flow_9 trigger = { is_variable_equal = { which = h16_state3 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot3_flow_10 trigger = { is_variable_equal = { which = h16_state3 value = 2 } } }
+    text = { localisation_key = h16_depot3_flow_11 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot3_qty_get
+    random = no
+    text = { localisation_key = h16_depot3_qty_0 trigger = { check_variable = { which = h16_count value = 3 } check_variable = { which = h16_slot3 value = 1 } } }
+    text = { localisation_key = h16_depot3_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot4_name_get
+    random = no
+    text = { localisation_key = h16_depot4_name_0 trigger = { is_variable_equal = { which = h16_slot4 value = 4119 } } }
+    text = { localisation_key = h16_depot4_name_1 trigger = { is_variable_equal = { which = h16_slot4 value = 4236 } } }
+    text = { localisation_key = h16_depot4_name_2 trigger = { is_variable_equal = { which = h16_slot4 value = 4020 } } }
+    text = { localisation_key = h16_depot4_name_3 trigger = { is_variable_equal = { which = h16_slot4 value = 2868 } } }
+    text = { localisation_key = h16_depot4_name_4 trigger = { is_variable_equal = { which = h16_slot4 value = 2963 } } }
+    text = { localisation_key = h16_depot4_name_5 trigger = { is_variable_equal = { which = h16_slot4 value = 2931 } } }
+    text = { localisation_key = h16_depot4_name_6 trigger = { is_variable_equal = { which = h16_slot4 value = 4056 } } }
+    text = { localisation_key = h16_depot4_name_7 trigger = { is_variable_equal = { which = h16_slot4 value = 4208 } } }
+    text = { localisation_key = h16_depot4_name_8 trigger = { is_variable_equal = { which = h16_slot4 value = 4149 } } }
+    text = { localisation_key = h16_depot4_name_9 trigger = { is_variable_equal = { which = h16_slot4 value = 4128 } } }
+    text = { localisation_key = h16_depot4_name_10 trigger = { is_variable_equal = { which = h16_slot4 value = 4122 } } }
+    text = { localisation_key = h16_depot4_name_11 trigger = { is_variable_equal = { which = h16_slot4 value = 4039 } } }
+    text = { localisation_key = h16_depot4_name_12 trigger = { is_variable_equal = { which = h16_slot4 value = 2973 } } }
+    text = { localisation_key = h16_depot4_name_13 trigger = { is_variable_equal = { which = h16_slot4 value = 4093 } } }
+    text = { localisation_key = h16_depot4_name_14 trigger = { is_variable_equal = { which = h16_slot4 value = 4217 } } }
+    text = { localisation_key = h16_depot4_name_15 trigger = { is_variable_equal = { which = h16_slot4 value = 4218 } } }
+    text = { localisation_key = h16_depot4_name_16 trigger = { is_variable_equal = { which = h16_slot4 value = 4078 } } }
+    text = { localisation_key = h16_depot4_name_17 trigger = { is_variable_equal = { which = h16_slot4 value = 4247 } } }
+    text = { localisation_key = h16_depot4_name_18 trigger = { is_variable_equal = { which = h16_slot4 value = 4284 } } }
+    text = { localisation_key = h16_depot4_name_19 trigger = { is_variable_equal = { which = h16_slot4 value = 4350 } } }
+    text = { localisation_key = h16_depot4_name_20 trigger = { is_variable_equal = { which = h16_slot4 value = 4311 } } }
+    text = { localisation_key = h16_depot4_name_21 trigger = { is_variable_equal = { which = h16_slot4 value = 4313 } } }
+    text = { localisation_key = h16_depot4_name_22 trigger = { is_variable_equal = { which = h16_slot4 value = 4265 } } }
+    text = { localisation_key = h16_depot4_name_23 trigger = { is_variable_equal = { which = h16_slot4 value = 4266 } } }
+    text = { localisation_key = h16_depot4_name_24 trigger = { is_variable_equal = { which = h16_slot4 value = 4323 } } }
+    text = { localisation_key = h16_depot4_name_25 trigger = { is_variable_equal = { which = h16_slot4 value = 2863 } } }
+    text = { localisation_key = h16_depot4_name_26 trigger = { is_variable_equal = { which = h16_slot4 value = 4100 } } }
+    text = { localisation_key = h16_depot4_name_27 trigger = { is_variable_equal = { which = h16_slot4 value = 2942 } } }
+    text = { localisation_key = h16_depot4_name_28 trigger = { is_variable_equal = { which = h16_slot4 value = 4238 } } }
+    text = { localisation_key = h16_depot4_name_29 trigger = { is_variable_equal = { which = h16_slot4 value = 4124 } } }
+    text = { localisation_key = h16_depot4_name_30 trigger = { is_variable_equal = { which = h16_slot4 value = 2914 } } }
+    text = { localisation_key = h16_depot4_name_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot4_type_get
+    random = no
+    text = { localisation_key = h16_depot4_type_0 trigger = { NOT = { check_variable = { which = h16_count value = 4 } } } }
+    text = { localisation_key = h16_depot4_type_1 trigger = { is_variable_equal = { which = h16_state4 value = 3 } } }
+    text = { localisation_key = h16_depot4_type_2 trigger = { check_variable = { which = h16_slot4 value = 1 } h16_edit4 = no } }
+    text = { localisation_key = h16_depot4_type_3 trigger = { check_variable = { which = h16_slot4 value = 1 } } }
+    text = { localisation_key = h16_depot4_type_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot4_flow_get
+    random = no
+    text = { localisation_key = h16_depot4_flow_0 trigger = { NOT = { check_variable = { which = h16_count value = 4 } } } }
+    text = { localisation_key = h16_depot4_flow_1 trigger = { NOT = { check_variable = { which = h16_slot4 value = 1 } } } }
+    text = { localisation_key = h16_depot4_flow_2 trigger = { is_variable_equal = { which = h16_state4 value = 3 } NOT = { check_variable = { which = h16_fed4 value = 1 } } } }
+    text = { localisation_key = h16_depot4_flow_3 trigger = { is_variable_equal = { which = h16_state4 value = 3 } NOT = { check_variable = { which = h16_food4 value = 2 } } } }
+    text = { localisation_key = h16_depot4_flow_4 trigger = { is_variable_equal = { which = h16_state4 value = 3 } NOT = { check_variable = { which = h16_food4 value = 4 } } } }
+    text = { localisation_key = h16_depot4_flow_5 trigger = { is_variable_equal = { which = h16_state4 value = 3 } } }
+    text = { localisation_key = h16_depot4_flow_6 trigger = { is_variable_equal = { which = h16_state4 value = 1 } check_variable = { which = h16_food4 which = h16_cap } } }
+    text = { localisation_key = h16_depot4_flow_7 trigger = { is_variable_equal = { which = h16_state4 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot4_flow_8 trigger = { is_variable_equal = { which = h16_state4 value = 1 } } }
+    text = { localisation_key = h16_depot4_flow_9 trigger = { is_variable_equal = { which = h16_state4 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot4_flow_10 trigger = { is_variable_equal = { which = h16_state4 value = 2 } } }
+    text = { localisation_key = h16_depot4_flow_11 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot4_qty_get
+    random = no
+    text = { localisation_key = h16_depot4_qty_0 trigger = { check_variable = { which = h16_count value = 4 } check_variable = { which = h16_slot4 value = 1 } } }
+    text = { localisation_key = h16_depot4_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot5_name_get
+    random = no
+    text = { localisation_key = h16_depot5_name_0 trigger = { is_variable_equal = { which = h16_slot5 value = 4119 } } }
+    text = { localisation_key = h16_depot5_name_1 trigger = { is_variable_equal = { which = h16_slot5 value = 4236 } } }
+    text = { localisation_key = h16_depot5_name_2 trigger = { is_variable_equal = { which = h16_slot5 value = 4020 } } }
+    text = { localisation_key = h16_depot5_name_3 trigger = { is_variable_equal = { which = h16_slot5 value = 2868 } } }
+    text = { localisation_key = h16_depot5_name_4 trigger = { is_variable_equal = { which = h16_slot5 value = 2963 } } }
+    text = { localisation_key = h16_depot5_name_5 trigger = { is_variable_equal = { which = h16_slot5 value = 2931 } } }
+    text = { localisation_key = h16_depot5_name_6 trigger = { is_variable_equal = { which = h16_slot5 value = 4056 } } }
+    text = { localisation_key = h16_depot5_name_7 trigger = { is_variable_equal = { which = h16_slot5 value = 4208 } } }
+    text = { localisation_key = h16_depot5_name_8 trigger = { is_variable_equal = { which = h16_slot5 value = 4149 } } }
+    text = { localisation_key = h16_depot5_name_9 trigger = { is_variable_equal = { which = h16_slot5 value = 4128 } } }
+    text = { localisation_key = h16_depot5_name_10 trigger = { is_variable_equal = { which = h16_slot5 value = 4122 } } }
+    text = { localisation_key = h16_depot5_name_11 trigger = { is_variable_equal = { which = h16_slot5 value = 4039 } } }
+    text = { localisation_key = h16_depot5_name_12 trigger = { is_variable_equal = { which = h16_slot5 value = 2973 } } }
+    text = { localisation_key = h16_depot5_name_13 trigger = { is_variable_equal = { which = h16_slot5 value = 4093 } } }
+    text = { localisation_key = h16_depot5_name_14 trigger = { is_variable_equal = { which = h16_slot5 value = 4217 } } }
+    text = { localisation_key = h16_depot5_name_15 trigger = { is_variable_equal = { which = h16_slot5 value = 4218 } } }
+    text = { localisation_key = h16_depot5_name_16 trigger = { is_variable_equal = { which = h16_slot5 value = 4078 } } }
+    text = { localisation_key = h16_depot5_name_17 trigger = { is_variable_equal = { which = h16_slot5 value = 4247 } } }
+    text = { localisation_key = h16_depot5_name_18 trigger = { is_variable_equal = { which = h16_slot5 value = 4284 } } }
+    text = { localisation_key = h16_depot5_name_19 trigger = { is_variable_equal = { which = h16_slot5 value = 4350 } } }
+    text = { localisation_key = h16_depot5_name_20 trigger = { is_variable_equal = { which = h16_slot5 value = 4311 } } }
+    text = { localisation_key = h16_depot5_name_21 trigger = { is_variable_equal = { which = h16_slot5 value = 4313 } } }
+    text = { localisation_key = h16_depot5_name_22 trigger = { is_variable_equal = { which = h16_slot5 value = 4265 } } }
+    text = { localisation_key = h16_depot5_name_23 trigger = { is_variable_equal = { which = h16_slot5 value = 4266 } } }
+    text = { localisation_key = h16_depot5_name_24 trigger = { is_variable_equal = { which = h16_slot5 value = 4323 } } }
+    text = { localisation_key = h16_depot5_name_25 trigger = { is_variable_equal = { which = h16_slot5 value = 2863 } } }
+    text = { localisation_key = h16_depot5_name_26 trigger = { is_variable_equal = { which = h16_slot5 value = 4100 } } }
+    text = { localisation_key = h16_depot5_name_27 trigger = { is_variable_equal = { which = h16_slot5 value = 2942 } } }
+    text = { localisation_key = h16_depot5_name_28 trigger = { is_variable_equal = { which = h16_slot5 value = 4238 } } }
+    text = { localisation_key = h16_depot5_name_29 trigger = { is_variable_equal = { which = h16_slot5 value = 4124 } } }
+    text = { localisation_key = h16_depot5_name_30 trigger = { is_variable_equal = { which = h16_slot5 value = 2914 } } }
+    text = { localisation_key = h16_depot5_name_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot5_type_get
+    random = no
+    text = { localisation_key = h16_depot5_type_0 trigger = { NOT = { check_variable = { which = h16_count value = 5 } } } }
+    text = { localisation_key = h16_depot5_type_1 trigger = { is_variable_equal = { which = h16_state5 value = 3 } } }
+    text = { localisation_key = h16_depot5_type_2 trigger = { check_variable = { which = h16_slot5 value = 1 } h16_edit5 = no } }
+    text = { localisation_key = h16_depot5_type_3 trigger = { check_variable = { which = h16_slot5 value = 1 } } }
+    text = { localisation_key = h16_depot5_type_4 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot5_flow_get
+    random = no
+    text = { localisation_key = h16_depot5_flow_0 trigger = { NOT = { check_variable = { which = h16_count value = 5 } } } }
+    text = { localisation_key = h16_depot5_flow_1 trigger = { NOT = { check_variable = { which = h16_slot5 value = 1 } } } }
+    text = { localisation_key = h16_depot5_flow_2 trigger = { is_variable_equal = { which = h16_state5 value = 3 } NOT = { check_variable = { which = h16_fed5 value = 1 } } } }
+    text = { localisation_key = h16_depot5_flow_3 trigger = { is_variable_equal = { which = h16_state5 value = 3 } NOT = { check_variable = { which = h16_food5 value = 2 } } } }
+    text = { localisation_key = h16_depot5_flow_4 trigger = { is_variable_equal = { which = h16_state5 value = 3 } NOT = { check_variable = { which = h16_food5 value = 4 } } } }
+    text = { localisation_key = h16_depot5_flow_5 trigger = { is_variable_equal = { which = h16_state5 value = 3 } } }
+    text = { localisation_key = h16_depot5_flow_6 trigger = { is_variable_equal = { which = h16_state5 value = 1 } check_variable = { which = h16_food5 which = h16_cap } } }
+    text = { localisation_key = h16_depot5_flow_7 trigger = { is_variable_equal = { which = h16_state5 value = 1 } is_variable_equal = { which = h16_rate value = 1 } } }
+    text = { localisation_key = h16_depot5_flow_8 trigger = { is_variable_equal = { which = h16_state5 value = 1 } } }
+    text = { localisation_key = h16_depot5_flow_9 trigger = { is_variable_equal = { which = h16_state5 value = 2 } h16_exports = no } }
+    text = { localisation_key = h16_depot5_flow_10 trigger = { is_variable_equal = { which = h16_state5 value = 2 } } }
+    text = { localisation_key = h16_depot5_flow_11 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_depot5_qty_get
+    random = no
+    text = { localisation_key = h16_depot5_qty_0 trigger = { check_variable = { which = h16_count value = 5 } check_variable = { which = h16_slot5 value = 1 } } }
+    text = { localisation_key = h16_depot5_qty_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4119_state_get
+    random = no
+    text = { localisation_key = h16_site4119_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4119 } is_variable_equal = { which = h16_slot2 value = 4119 } is_variable_equal = { which = h16_slot3 value = 4119 } is_variable_equal = { which = h16_slot4 value = 4119 } is_variable_equal = { which = h16_slot5 value = 4119 } } } }
+    text = { localisation_key = h16_site4119_state_1 trigger = { NOT = { owns = 4119 } } }
+    text = { localisation_key = h16_site4119_state_2 trigger = { NOT = { controls = 4119 } } }
+    text = { localisation_key = h16_site4119_state_3 trigger = { 4119 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4119_state_4 trigger = { 4119 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4119_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4119_state_6 trigger = { h16_pick_4119 = yes is_variable_equal = { which = h16_pick value = 4119 } } }
+    text = { localisation_key = h16_site4119_state_7 trigger = { h16_pick_4119 = yes } }
+    text = { localisation_key = h16_site4119_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4236_state_get
+    random = no
+    text = { localisation_key = h16_site4236_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4236 } is_variable_equal = { which = h16_slot2 value = 4236 } is_variable_equal = { which = h16_slot3 value = 4236 } is_variable_equal = { which = h16_slot4 value = 4236 } is_variable_equal = { which = h16_slot5 value = 4236 } } } }
+    text = { localisation_key = h16_site4236_state_1 trigger = { NOT = { owns = 4236 } } }
+    text = { localisation_key = h16_site4236_state_2 trigger = { NOT = { controls = 4236 } } }
+    text = { localisation_key = h16_site4236_state_3 trigger = { 4236 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4236_state_4 trigger = { 4236 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4236_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4236_state_6 trigger = { h16_pick_4236 = yes is_variable_equal = { which = h16_pick value = 4236 } } }
+    text = { localisation_key = h16_site4236_state_7 trigger = { h16_pick_4236 = yes } }
+    text = { localisation_key = h16_site4236_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4020_state_get
+    random = no
+    text = { localisation_key = h16_site4020_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4020 } is_variable_equal = { which = h16_slot2 value = 4020 } is_variable_equal = { which = h16_slot3 value = 4020 } is_variable_equal = { which = h16_slot4 value = 4020 } is_variable_equal = { which = h16_slot5 value = 4020 } } } }
+    text = { localisation_key = h16_site4020_state_1 trigger = { NOT = { owns = 4020 } } }
+    text = { localisation_key = h16_site4020_state_2 trigger = { NOT = { controls = 4020 } } }
+    text = { localisation_key = h16_site4020_state_3 trigger = { 4020 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4020_state_4 trigger = { 4020 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4020_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4020_state_6 trigger = { h16_pick_4020 = yes is_variable_equal = { which = h16_pick value = 4020 } } }
+    text = { localisation_key = h16_site4020_state_7 trigger = { h16_pick_4020 = yes } }
+    text = { localisation_key = h16_site4020_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2868_state_get
+    random = no
+    text = { localisation_key = h16_site2868_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2868 } is_variable_equal = { which = h16_slot2 value = 2868 } is_variable_equal = { which = h16_slot3 value = 2868 } is_variable_equal = { which = h16_slot4 value = 2868 } is_variable_equal = { which = h16_slot5 value = 2868 } } } }
+    text = { localisation_key = h16_site2868_state_1 trigger = { NOT = { owns = 2868 } } }
+    text = { localisation_key = h16_site2868_state_2 trigger = { NOT = { controls = 2868 } } }
+    text = { localisation_key = h16_site2868_state_3 trigger = { 2868 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2868_state_4 trigger = { 2868 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2868_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2868_state_6 trigger = { h16_pick_2868 = yes is_variable_equal = { which = h16_pick value = 2868 } } }
+    text = { localisation_key = h16_site2868_state_7 trigger = { h16_pick_2868 = yes } }
+    text = { localisation_key = h16_site2868_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2963_state_get
+    random = no
+    text = { localisation_key = h16_site2963_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2963 } is_variable_equal = { which = h16_slot2 value = 2963 } is_variable_equal = { which = h16_slot3 value = 2963 } is_variable_equal = { which = h16_slot4 value = 2963 } is_variable_equal = { which = h16_slot5 value = 2963 } } } }
+    text = { localisation_key = h16_site2963_state_1 trigger = { NOT = { owns = 2963 } } }
+    text = { localisation_key = h16_site2963_state_2 trigger = { NOT = { controls = 2963 } } }
+    text = { localisation_key = h16_site2963_state_3 trigger = { 2963 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2963_state_4 trigger = { 2963 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2963_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2963_state_6 trigger = { h16_pick_2963 = yes is_variable_equal = { which = h16_pick value = 2963 } } }
+    text = { localisation_key = h16_site2963_state_7 trigger = { h16_pick_2963 = yes } }
+    text = { localisation_key = h16_site2963_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2931_state_get
+    random = no
+    text = { localisation_key = h16_site2931_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2931 } is_variable_equal = { which = h16_slot2 value = 2931 } is_variable_equal = { which = h16_slot3 value = 2931 } is_variable_equal = { which = h16_slot4 value = 2931 } is_variable_equal = { which = h16_slot5 value = 2931 } } } }
+    text = { localisation_key = h16_site2931_state_1 trigger = { NOT = { owns = 2931 } } }
+    text = { localisation_key = h16_site2931_state_2 trigger = { NOT = { controls = 2931 } } }
+    text = { localisation_key = h16_site2931_state_3 trigger = { 2931 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2931_state_4 trigger = { 2931 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2931_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2931_state_6 trigger = { h16_pick_2931 = yes is_variable_equal = { which = h16_pick value = 2931 } } }
+    text = { localisation_key = h16_site2931_state_7 trigger = { h16_pick_2931 = yes } }
+    text = { localisation_key = h16_site2931_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4056_state_get
+    random = no
+    text = { localisation_key = h16_site4056_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4056 } is_variable_equal = { which = h16_slot2 value = 4056 } is_variable_equal = { which = h16_slot3 value = 4056 } is_variable_equal = { which = h16_slot4 value = 4056 } is_variable_equal = { which = h16_slot5 value = 4056 } } } }
+    text = { localisation_key = h16_site4056_state_1 trigger = { NOT = { owns = 4056 } } }
+    text = { localisation_key = h16_site4056_state_2 trigger = { NOT = { controls = 4056 } } }
+    text = { localisation_key = h16_site4056_state_3 trigger = { 4056 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4056_state_4 trigger = { 4056 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4056_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4056_state_6 trigger = { h16_pick_4056 = yes is_variable_equal = { which = h16_pick value = 4056 } } }
+    text = { localisation_key = h16_site4056_state_7 trigger = { h16_pick_4056 = yes } }
+    text = { localisation_key = h16_site4056_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4208_state_get
+    random = no
+    text = { localisation_key = h16_site4208_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4208 } is_variable_equal = { which = h16_slot2 value = 4208 } is_variable_equal = { which = h16_slot3 value = 4208 } is_variable_equal = { which = h16_slot4 value = 4208 } is_variable_equal = { which = h16_slot5 value = 4208 } } } }
+    text = { localisation_key = h16_site4208_state_1 trigger = { NOT = { owns = 4208 } } }
+    text = { localisation_key = h16_site4208_state_2 trigger = { NOT = { controls = 4208 } } }
+    text = { localisation_key = h16_site4208_state_3 trigger = { 4208 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4208_state_4 trigger = { 4208 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4208_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4208_state_6 trigger = { h16_pick_4208 = yes is_variable_equal = { which = h16_pick value = 4208 } } }
+    text = { localisation_key = h16_site4208_state_7 trigger = { h16_pick_4208 = yes } }
+    text = { localisation_key = h16_site4208_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4149_state_get
+    random = no
+    text = { localisation_key = h16_site4149_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4149 } is_variable_equal = { which = h16_slot2 value = 4149 } is_variable_equal = { which = h16_slot3 value = 4149 } is_variable_equal = { which = h16_slot4 value = 4149 } is_variable_equal = { which = h16_slot5 value = 4149 } } } }
+    text = { localisation_key = h16_site4149_state_1 trigger = { NOT = { owns = 4149 } } }
+    text = { localisation_key = h16_site4149_state_2 trigger = { NOT = { controls = 4149 } } }
+    text = { localisation_key = h16_site4149_state_3 trigger = { 4149 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4149_state_4 trigger = { 4149 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4149_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4149_state_6 trigger = { h16_pick_4149 = yes is_variable_equal = { which = h16_pick value = 4149 } } }
+    text = { localisation_key = h16_site4149_state_7 trigger = { h16_pick_4149 = yes } }
+    text = { localisation_key = h16_site4149_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4128_state_get
+    random = no
+    text = { localisation_key = h16_site4128_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4128 } is_variable_equal = { which = h16_slot2 value = 4128 } is_variable_equal = { which = h16_slot3 value = 4128 } is_variable_equal = { which = h16_slot4 value = 4128 } is_variable_equal = { which = h16_slot5 value = 4128 } } } }
+    text = { localisation_key = h16_site4128_state_1 trigger = { NOT = { owns = 4128 } } }
+    text = { localisation_key = h16_site4128_state_2 trigger = { NOT = { controls = 4128 } } }
+    text = { localisation_key = h16_site4128_state_3 trigger = { 4128 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4128_state_4 trigger = { 4128 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4128_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4128_state_6 trigger = { h16_pick_4128 = yes is_variable_equal = { which = h16_pick value = 4128 } } }
+    text = { localisation_key = h16_site4128_state_7 trigger = { h16_pick_4128 = yes } }
+    text = { localisation_key = h16_site4128_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4122_state_get
+    random = no
+    text = { localisation_key = h16_site4122_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4122 } is_variable_equal = { which = h16_slot2 value = 4122 } is_variable_equal = { which = h16_slot3 value = 4122 } is_variable_equal = { which = h16_slot4 value = 4122 } is_variable_equal = { which = h16_slot5 value = 4122 } } } }
+    text = { localisation_key = h16_site4122_state_1 trigger = { NOT = { owns = 4122 } } }
+    text = { localisation_key = h16_site4122_state_2 trigger = { NOT = { controls = 4122 } } }
+    text = { localisation_key = h16_site4122_state_3 trigger = { 4122 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4122_state_4 trigger = { 4122 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4122_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4122_state_6 trigger = { h16_pick_4122 = yes is_variable_equal = { which = h16_pick value = 4122 } } }
+    text = { localisation_key = h16_site4122_state_7 trigger = { h16_pick_4122 = yes } }
+    text = { localisation_key = h16_site4122_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4039_state_get
+    random = no
+    text = { localisation_key = h16_site4039_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4039 } is_variable_equal = { which = h16_slot2 value = 4039 } is_variable_equal = { which = h16_slot3 value = 4039 } is_variable_equal = { which = h16_slot4 value = 4039 } is_variable_equal = { which = h16_slot5 value = 4039 } } } }
+    text = { localisation_key = h16_site4039_state_1 trigger = { NOT = { owns = 4039 } } }
+    text = { localisation_key = h16_site4039_state_2 trigger = { NOT = { controls = 4039 } } }
+    text = { localisation_key = h16_site4039_state_3 trigger = { 4039 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4039_state_4 trigger = { 4039 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4039_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4039_state_6 trigger = { h16_pick_4039 = yes is_variable_equal = { which = h16_pick value = 4039 } } }
+    text = { localisation_key = h16_site4039_state_7 trigger = { h16_pick_4039 = yes } }
+    text = { localisation_key = h16_site4039_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2973_state_get
+    random = no
+    text = { localisation_key = h16_site2973_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2973 } is_variable_equal = { which = h16_slot2 value = 2973 } is_variable_equal = { which = h16_slot3 value = 2973 } is_variable_equal = { which = h16_slot4 value = 2973 } is_variable_equal = { which = h16_slot5 value = 2973 } } } }
+    text = { localisation_key = h16_site2973_state_1 trigger = { NOT = { owns = 2973 } } }
+    text = { localisation_key = h16_site2973_state_2 trigger = { NOT = { controls = 2973 } } }
+    text = { localisation_key = h16_site2973_state_3 trigger = { 2973 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2973_state_4 trigger = { 2973 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2973_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2973_state_6 trigger = { h16_pick_2973 = yes is_variable_equal = { which = h16_pick value = 2973 } } }
+    text = { localisation_key = h16_site2973_state_7 trigger = { h16_pick_2973 = yes } }
+    text = { localisation_key = h16_site2973_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4093_state_get
+    random = no
+    text = { localisation_key = h16_site4093_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4093 } is_variable_equal = { which = h16_slot2 value = 4093 } is_variable_equal = { which = h16_slot3 value = 4093 } is_variable_equal = { which = h16_slot4 value = 4093 } is_variable_equal = { which = h16_slot5 value = 4093 } } } }
+    text = { localisation_key = h16_site4093_state_1 trigger = { NOT = { owns = 4093 } } }
+    text = { localisation_key = h16_site4093_state_2 trigger = { NOT = { controls = 4093 } } }
+    text = { localisation_key = h16_site4093_state_3 trigger = { 4093 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4093_state_4 trigger = { 4093 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4093_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4093_state_6 trigger = { h16_pick_4093 = yes is_variable_equal = { which = h16_pick value = 4093 } } }
+    text = { localisation_key = h16_site4093_state_7 trigger = { h16_pick_4093 = yes } }
+    text = { localisation_key = h16_site4093_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4217_state_get
+    random = no
+    text = { localisation_key = h16_site4217_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4217 } is_variable_equal = { which = h16_slot2 value = 4217 } is_variable_equal = { which = h16_slot3 value = 4217 } is_variable_equal = { which = h16_slot4 value = 4217 } is_variable_equal = { which = h16_slot5 value = 4217 } } } }
+    text = { localisation_key = h16_site4217_state_1 trigger = { NOT = { owns = 4217 } } }
+    text = { localisation_key = h16_site4217_state_2 trigger = { NOT = { controls = 4217 } } }
+    text = { localisation_key = h16_site4217_state_3 trigger = { 4217 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4217_state_4 trigger = { 4217 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4217_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4217_state_6 trigger = { h16_pick_4217 = yes is_variable_equal = { which = h16_pick value = 4217 } } }
+    text = { localisation_key = h16_site4217_state_7 trigger = { h16_pick_4217 = yes } }
+    text = { localisation_key = h16_site4217_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4218_state_get
+    random = no
+    text = { localisation_key = h16_site4218_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4218 } is_variable_equal = { which = h16_slot2 value = 4218 } is_variable_equal = { which = h16_slot3 value = 4218 } is_variable_equal = { which = h16_slot4 value = 4218 } is_variable_equal = { which = h16_slot5 value = 4218 } } } }
+    text = { localisation_key = h16_site4218_state_1 trigger = { NOT = { owns = 4218 } } }
+    text = { localisation_key = h16_site4218_state_2 trigger = { NOT = { controls = 4218 } } }
+    text = { localisation_key = h16_site4218_state_3 trigger = { 4218 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4218_state_4 trigger = { 4218 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4218_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4218_state_6 trigger = { h16_pick_4218 = yes is_variable_equal = { which = h16_pick value = 4218 } } }
+    text = { localisation_key = h16_site4218_state_7 trigger = { h16_pick_4218 = yes } }
+    text = { localisation_key = h16_site4218_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4078_state_get
+    random = no
+    text = { localisation_key = h16_site4078_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4078 } is_variable_equal = { which = h16_slot2 value = 4078 } is_variable_equal = { which = h16_slot3 value = 4078 } is_variable_equal = { which = h16_slot4 value = 4078 } is_variable_equal = { which = h16_slot5 value = 4078 } } } }
+    text = { localisation_key = h16_site4078_state_1 trigger = { NOT = { owns = 4078 } } }
+    text = { localisation_key = h16_site4078_state_2 trigger = { NOT = { controls = 4078 } } }
+    text = { localisation_key = h16_site4078_state_3 trigger = { 4078 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4078_state_4 trigger = { 4078 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4078_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4078_state_6 trigger = { h16_pick_4078 = yes is_variable_equal = { which = h16_pick value = 4078 } } }
+    text = { localisation_key = h16_site4078_state_7 trigger = { h16_pick_4078 = yes } }
+    text = { localisation_key = h16_site4078_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4247_state_get
+    random = no
+    text = { localisation_key = h16_site4247_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4247 } is_variable_equal = { which = h16_slot2 value = 4247 } is_variable_equal = { which = h16_slot3 value = 4247 } is_variable_equal = { which = h16_slot4 value = 4247 } is_variable_equal = { which = h16_slot5 value = 4247 } } } }
+    text = { localisation_key = h16_site4247_state_1 trigger = { NOT = { owns = 4247 } } }
+    text = { localisation_key = h16_site4247_state_2 trigger = { NOT = { controls = 4247 } } }
+    text = { localisation_key = h16_site4247_state_3 trigger = { 4247 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4247_state_4 trigger = { 4247 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4247_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4247_state_6 trigger = { h16_pick_4247 = yes is_variable_equal = { which = h16_pick value = 4247 } } }
+    text = { localisation_key = h16_site4247_state_7 trigger = { h16_pick_4247 = yes } }
+    text = { localisation_key = h16_site4247_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4284_state_get
+    random = no
+    text = { localisation_key = h16_site4284_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4284 } is_variable_equal = { which = h16_slot2 value = 4284 } is_variable_equal = { which = h16_slot3 value = 4284 } is_variable_equal = { which = h16_slot4 value = 4284 } is_variable_equal = { which = h16_slot5 value = 4284 } } } }
+    text = { localisation_key = h16_site4284_state_1 trigger = { NOT = { owns = 4284 } } }
+    text = { localisation_key = h16_site4284_state_2 trigger = { NOT = { controls = 4284 } } }
+    text = { localisation_key = h16_site4284_state_3 trigger = { 4284 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4284_state_4 trigger = { 4284 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4284_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4284_state_6 trigger = { h16_pick_4284 = yes is_variable_equal = { which = h16_pick value = 4284 } } }
+    text = { localisation_key = h16_site4284_state_7 trigger = { h16_pick_4284 = yes } }
+    text = { localisation_key = h16_site4284_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4350_state_get
+    random = no
+    text = { localisation_key = h16_site4350_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4350 } is_variable_equal = { which = h16_slot2 value = 4350 } is_variable_equal = { which = h16_slot3 value = 4350 } is_variable_equal = { which = h16_slot4 value = 4350 } is_variable_equal = { which = h16_slot5 value = 4350 } } } }
+    text = { localisation_key = h16_site4350_state_1 trigger = { NOT = { owns = 4350 } } }
+    text = { localisation_key = h16_site4350_state_2 trigger = { NOT = { controls = 4350 } } }
+    text = { localisation_key = h16_site4350_state_3 trigger = { 4350 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4350_state_4 trigger = { 4350 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4350_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4350_state_6 trigger = { h16_pick_4350 = yes is_variable_equal = { which = h16_pick value = 4350 } } }
+    text = { localisation_key = h16_site4350_state_7 trigger = { h16_pick_4350 = yes } }
+    text = { localisation_key = h16_site4350_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4311_state_get
+    random = no
+    text = { localisation_key = h16_site4311_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4311 } is_variable_equal = { which = h16_slot2 value = 4311 } is_variable_equal = { which = h16_slot3 value = 4311 } is_variable_equal = { which = h16_slot4 value = 4311 } is_variable_equal = { which = h16_slot5 value = 4311 } } } }
+    text = { localisation_key = h16_site4311_state_1 trigger = { NOT = { owns = 4311 } } }
+    text = { localisation_key = h16_site4311_state_2 trigger = { NOT = { controls = 4311 } } }
+    text = { localisation_key = h16_site4311_state_3 trigger = { 4311 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4311_state_4 trigger = { 4311 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4311_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4311_state_6 trigger = { h16_pick_4311 = yes is_variable_equal = { which = h16_pick value = 4311 } } }
+    text = { localisation_key = h16_site4311_state_7 trigger = { h16_pick_4311 = yes } }
+    text = { localisation_key = h16_site4311_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4313_state_get
+    random = no
+    text = { localisation_key = h16_site4313_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4313 } is_variable_equal = { which = h16_slot2 value = 4313 } is_variable_equal = { which = h16_slot3 value = 4313 } is_variable_equal = { which = h16_slot4 value = 4313 } is_variable_equal = { which = h16_slot5 value = 4313 } } } }
+    text = { localisation_key = h16_site4313_state_1 trigger = { NOT = { owns = 4313 } } }
+    text = { localisation_key = h16_site4313_state_2 trigger = { NOT = { controls = 4313 } } }
+    text = { localisation_key = h16_site4313_state_3 trigger = { 4313 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4313_state_4 trigger = { 4313 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4313_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4313_state_6 trigger = { h16_pick_4313 = yes is_variable_equal = { which = h16_pick value = 4313 } } }
+    text = { localisation_key = h16_site4313_state_7 trigger = { h16_pick_4313 = yes } }
+    text = { localisation_key = h16_site4313_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4265_state_get
+    random = no
+    text = { localisation_key = h16_site4265_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4265 } is_variable_equal = { which = h16_slot2 value = 4265 } is_variable_equal = { which = h16_slot3 value = 4265 } is_variable_equal = { which = h16_slot4 value = 4265 } is_variable_equal = { which = h16_slot5 value = 4265 } } } }
+    text = { localisation_key = h16_site4265_state_1 trigger = { NOT = { owns = 4265 } } }
+    text = { localisation_key = h16_site4265_state_2 trigger = { NOT = { controls = 4265 } } }
+    text = { localisation_key = h16_site4265_state_3 trigger = { 4265 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4265_state_4 trigger = { 4265 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4265_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4265_state_6 trigger = { h16_pick_4265 = yes is_variable_equal = { which = h16_pick value = 4265 } } }
+    text = { localisation_key = h16_site4265_state_7 trigger = { h16_pick_4265 = yes } }
+    text = { localisation_key = h16_site4265_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4266_state_get
+    random = no
+    text = { localisation_key = h16_site4266_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4266 } is_variable_equal = { which = h16_slot2 value = 4266 } is_variable_equal = { which = h16_slot3 value = 4266 } is_variable_equal = { which = h16_slot4 value = 4266 } is_variable_equal = { which = h16_slot5 value = 4266 } } } }
+    text = { localisation_key = h16_site4266_state_1 trigger = { NOT = { owns = 4266 } } }
+    text = { localisation_key = h16_site4266_state_2 trigger = { NOT = { controls = 4266 } } }
+    text = { localisation_key = h16_site4266_state_3 trigger = { 4266 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4266_state_4 trigger = { 4266 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4266_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4266_state_6 trigger = { h16_pick_4266 = yes is_variable_equal = { which = h16_pick value = 4266 } } }
+    text = { localisation_key = h16_site4266_state_7 trigger = { h16_pick_4266 = yes } }
+    text = { localisation_key = h16_site4266_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4323_state_get
+    random = no
+    text = { localisation_key = h16_site4323_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4323 } is_variable_equal = { which = h16_slot2 value = 4323 } is_variable_equal = { which = h16_slot3 value = 4323 } is_variable_equal = { which = h16_slot4 value = 4323 } is_variable_equal = { which = h16_slot5 value = 4323 } } } }
+    text = { localisation_key = h16_site4323_state_1 trigger = { NOT = { owns = 4323 } } }
+    text = { localisation_key = h16_site4323_state_2 trigger = { NOT = { controls = 4323 } } }
+    text = { localisation_key = h16_site4323_state_3 trigger = { 4323 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4323_state_4 trigger = { 4323 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4323_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4323_state_6 trigger = { h16_pick_4323 = yes is_variable_equal = { which = h16_pick value = 4323 } } }
+    text = { localisation_key = h16_site4323_state_7 trigger = { h16_pick_4323 = yes } }
+    text = { localisation_key = h16_site4323_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2863_state_get
+    random = no
+    text = { localisation_key = h16_site2863_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2863 } is_variable_equal = { which = h16_slot2 value = 2863 } is_variable_equal = { which = h16_slot3 value = 2863 } is_variable_equal = { which = h16_slot4 value = 2863 } is_variable_equal = { which = h16_slot5 value = 2863 } } } }
+    text = { localisation_key = h16_site2863_state_1 trigger = { NOT = { owns = 2863 } } }
+    text = { localisation_key = h16_site2863_state_2 trigger = { NOT = { controls = 2863 } } }
+    text = { localisation_key = h16_site2863_state_3 trigger = { 2863 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2863_state_4 trigger = { 2863 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2863_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2863_state_6 trigger = { h16_pick_2863 = yes is_variable_equal = { which = h16_pick value = 2863 } } }
+    text = { localisation_key = h16_site2863_state_7 trigger = { h16_pick_2863 = yes } }
+    text = { localisation_key = h16_site2863_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4100_state_get
+    random = no
+    text = { localisation_key = h16_site4100_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4100 } is_variable_equal = { which = h16_slot2 value = 4100 } is_variable_equal = { which = h16_slot3 value = 4100 } is_variable_equal = { which = h16_slot4 value = 4100 } is_variable_equal = { which = h16_slot5 value = 4100 } } } }
+    text = { localisation_key = h16_site4100_state_1 trigger = { NOT = { owns = 4100 } } }
+    text = { localisation_key = h16_site4100_state_2 trigger = { NOT = { controls = 4100 } } }
+    text = { localisation_key = h16_site4100_state_3 trigger = { 4100 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4100_state_4 trigger = { 4100 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4100_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4100_state_6 trigger = { h16_pick_4100 = yes is_variable_equal = { which = h16_pick value = 4100 } } }
+    text = { localisation_key = h16_site4100_state_7 trigger = { h16_pick_4100 = yes } }
+    text = { localisation_key = h16_site4100_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2942_state_get
+    random = no
+    text = { localisation_key = h16_site2942_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2942 } is_variable_equal = { which = h16_slot2 value = 2942 } is_variable_equal = { which = h16_slot3 value = 2942 } is_variable_equal = { which = h16_slot4 value = 2942 } is_variable_equal = { which = h16_slot5 value = 2942 } } } }
+    text = { localisation_key = h16_site2942_state_1 trigger = { NOT = { owns = 2942 } } }
+    text = { localisation_key = h16_site2942_state_2 trigger = { NOT = { controls = 2942 } } }
+    text = { localisation_key = h16_site2942_state_3 trigger = { 2942 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2942_state_4 trigger = { 2942 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2942_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2942_state_6 trigger = { h16_pick_2942 = yes is_variable_equal = { which = h16_pick value = 2942 } } }
+    text = { localisation_key = h16_site2942_state_7 trigger = { h16_pick_2942 = yes } }
+    text = { localisation_key = h16_site2942_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4238_state_get
+    random = no
+    text = { localisation_key = h16_site4238_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4238 } is_variable_equal = { which = h16_slot2 value = 4238 } is_variable_equal = { which = h16_slot3 value = 4238 } is_variable_equal = { which = h16_slot4 value = 4238 } is_variable_equal = { which = h16_slot5 value = 4238 } } } }
+    text = { localisation_key = h16_site4238_state_1 trigger = { NOT = { owns = 4238 } } }
+    text = { localisation_key = h16_site4238_state_2 trigger = { NOT = { controls = 4238 } } }
+    text = { localisation_key = h16_site4238_state_3 trigger = { 4238 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4238_state_4 trigger = { 4238 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4238_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4238_state_6 trigger = { h16_pick_4238 = yes is_variable_equal = { which = h16_pick value = 4238 } } }
+    text = { localisation_key = h16_site4238_state_7 trigger = { h16_pick_4238 = yes } }
+    text = { localisation_key = h16_site4238_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site4124_state_get
+    random = no
+    text = { localisation_key = h16_site4124_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 4124 } is_variable_equal = { which = h16_slot2 value = 4124 } is_variable_equal = { which = h16_slot3 value = 4124 } is_variable_equal = { which = h16_slot4 value = 4124 } is_variable_equal = { which = h16_slot5 value = 4124 } } } }
+    text = { localisation_key = h16_site4124_state_1 trigger = { NOT = { owns = 4124 } } }
+    text = { localisation_key = h16_site4124_state_2 trigger = { NOT = { controls = 4124 } } }
+    text = { localisation_key = h16_site4124_state_3 trigger = { 4124 = { has_siege = yes } } }
+    text = { localisation_key = h16_site4124_state_4 trigger = { 4124 = { hw_sound = no } } }
+    text = { localisation_key = h16_site4124_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site4124_state_6 trigger = { h16_pick_4124 = yes is_variable_equal = { which = h16_pick value = 4124 } } }
+    text = { localisation_key = h16_site4124_state_7 trigger = { h16_pick_4124 = yes } }
+    text = { localisation_key = h16_site4124_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_site2914_state_get
+    random = no
+    text = { localisation_key = h16_site2914_state_0 trigger = { OR = { is_variable_equal = { which = h16_slot1 value = 2914 } is_variable_equal = { which = h16_slot2 value = 2914 } is_variable_equal = { which = h16_slot3 value = 2914 } is_variable_equal = { which = h16_slot4 value = 2914 } is_variable_equal = { which = h16_slot5 value = 2914 } } } }
+    text = { localisation_key = h16_site2914_state_1 trigger = { NOT = { owns = 2914 } } }
+    text = { localisation_key = h16_site2914_state_2 trigger = { NOT = { controls = 2914 } } }
+    text = { localisation_key = h16_site2914_state_3 trigger = { 2914 = { has_siege = yes } } }
+    text = { localisation_key = h16_site2914_state_4 trigger = { 2914 = { hw_sound = no } } }
+    text = { localisation_key = h16_site2914_state_5 trigger = { h16_exports = no } }
+    text = { localisation_key = h16_site2914_state_6 trigger = { h16_pick_2914 = yes is_variable_equal = { which = h16_pick value = 2914 } } }
+    text = { localisation_key = h16_site2914_state_7 trigger = { h16_pick_2914 = yes } }
+    text = { localisation_key = h16_site2914_state_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h16_active_get
+    random = no
+    text = { localisation_key = h16_active_0 trigger = { check_variable = { which = h16_live value = 1 } } }
+    text = { localisation_key = h16_active_1 trigger = { check_variable = { which = h16_policy value = 1 } } }
+    text = { localisation_key = h16_active_2 trigger = { always = yes } }
+}
+
+defined_text = {
+	name = h16_cold_get
+	random = no
+	text = { localisation_key = h16_cold_on trigger = { h18_icebound = yes h16_source = yes } }
+	text = { localisation_key = h16_cold_off trigger = { always = yes } }
+}

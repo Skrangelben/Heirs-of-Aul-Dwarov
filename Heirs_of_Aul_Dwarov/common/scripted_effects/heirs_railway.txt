@@ -1,0 +1,84 @@
+# Province scope. Change only a modifier whose state has changed.
+h14_track_clear = {
+    if = { limit = { has_province_modifier = h14_path_relief } remove_province_modifier = h14_path_relief }
+    if = { limit = { has_province_modifier = h14_path_goods } remove_province_modifier = h14_path_goods }
+    if = { limit = { has_province_modifier = h14_path_army } remove_province_modifier = h14_path_army }
+}
+h14_track_apply = {
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 1 } } } if = { limit = { NOT = { has_province_modifier = h14_path_relief } } add_province_modifier = { name = h14_path_relief duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_path_relief } remove_province_modifier = h14_path_relief } }
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 2 } } } if = { limit = { NOT = { has_province_modifier = h14_path_goods } } add_province_modifier = { name = h14_path_goods duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_path_goods } remove_province_modifier = h14_path_goods } }
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 3 } } } if = { limit = { NOT = { has_province_modifier = h14_path_army } } add_province_modifier = { name = h14_path_army duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_path_army } remove_province_modifier = h14_path_army } }
+}
+h14_station_clear = {
+    if = { limit = { has_province_modifier = hf_trade_I } remove_province_modifier = hf_trade_I }
+    if = { limit = { has_province_modifier = hf_trade_II } remove_province_modifier = hf_trade_II }
+    h17_clear = yes
+    if = { limit = { has_province_modifier = h14_connected } remove_province_modifier = h14_connected }
+    if = { limit = { has_province_modifier = h14_hospital } remove_province_modifier = h14_hospital }
+    if = { limit = { has_province_modifier = h14_foundry } remove_province_modifier = h14_foundry }
+    if = { limit = { has_province_modifier = h14_requisition } remove_province_modifier = h14_requisition }
+}
+h14_station_apply = {
+    h17_station = yes
+    if = { limit = { NOT = { has_province_modifier = h14_connected } } add_province_modifier = { name = h14_connected duration = -1 } }
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 1 } } } if = { limit = { NOT = { has_province_modifier = h14_hospital } } add_province_modifier = { name = h14_hospital duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_hospital } remove_province_modifier = h14_hospital } }
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 2 } } hf_industry_site = yes } if = { limit = { NOT = { has_province_modifier = h14_foundry } } add_province_modifier = { name = h14_foundry duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_foundry } remove_province_modifier = h14_foundry } }
+    if = { limit = { has_province_modifier = h14_foundry owner = { hf_trade2 = yes } } if = { limit = { has_province_modifier = hf_trade_I } remove_province_modifier = hf_trade_I } if = { limit = { NOT = { AND = { has_province_modifier = hf_trade_II } } } add_province_modifier = { name = hf_trade_II duration = -1 } } } else_if = { limit = { has_province_modifier = h14_foundry owner = { hf_trade1 = yes } } if = { limit = { has_province_modifier = hf_trade_II } remove_province_modifier = hf_trade_II } if = { limit = { NOT = { AND = { has_province_modifier = hf_trade_I } } } add_province_modifier = { name = hf_trade_I duration = -1 } } } else = { if = { limit = { has_province_modifier = hf_trade_I } remove_province_modifier = hf_trade_I } if = { limit = { has_province_modifier = hf_trade_II } remove_province_modifier = hf_trade_II } }
+    if = { limit = { owner = { h14_serving = yes is_variable_equal = { which = h14_service value = 3 } is_at_war = yes } } if = { limit = { NOT = { has_province_modifier = h14_requisition } } add_province_modifier = { name = h14_requisition duration = -1 } } }
+    else = { if = { limit = { has_province_modifier = h14_requisition } remove_province_modifier = h14_requisition } }
+}
+
+# Country scope. No network counter, flag or timetable in AKT is written.
+h14_recount = { country_event = { id = heirs_batch.8 } }
+h14_dispatch = {
+    if = { limit = { h14_dispatchable = yes }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4119 } } 4119 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4236 } } 4236 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4020 } } 4020 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2868 } } 2868 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4147 } } 4147 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2931 } } 2931 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4056 } } 4056 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4208 } } 4208 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 526 } } 526 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4149 } } 4149 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4128 } } 4128 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4122 } } 4122 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4039 } } 4039 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2973 } } 2973 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4093 } } 4093 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4217 } } 4217 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4218 } } 4218 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4078 } } 4078 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4247 } } 4247 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4284 } } 4284 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4350 } } 4350 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4311 } } 4311 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4313 } } 4313 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4265 } } 4265 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4266 } } 4266 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4323 } } 4323 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2863 } } 2863 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4097 } } 4097 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4100 } } 4100 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2942 } } 2942 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4238 } } 4238 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 4124 } } 4124 = { add_devastation = -5 } }
+        if = { limit = { is_variable_equal = { which = h14_target value = 2914 } } 2914 = { add_devastation = -5 } }
+        if = { limit = { h15_fare = yes }
+            add_treasury = -50
+            if = { limit = { hf_supply2 = yes } add_country_modifier = { name = h14_cisterns duration = 152 } } else_if = { limit = { hf_supply1 = yes } add_country_modifier = { name = h14_cisterns duration = 167 } } else = { add_country_modifier = { name = h14_cisterns duration = 182 } }
+        }
+        else = {
+            add_treasury = -100
+            if = { limit = { hf_supply2 = yes } add_country_modifier = { name = h14_cisterns duration = 305 } } else_if = { limit = { hf_supply1 = yes } add_country_modifier = { name = h14_cisterns duration = 335 } } else = { add_country_modifier = { name = h14_cisterns duration = 365 } }
+        }
+        set_variable = { which = h14_target value = 0 }
+        h12_network = yes
+    }
+}

@@ -1,0 +1,121 @@
+anbexp_khu_scales = {
+	local_tax_modifier = 0.1
+}
+
+anbexp_khu_vaults = {
+	local_defensiveness = 0.1
+}
+
+anbexp_khu_sunlight = {
+	local_unrest = -1
+}
+
+anbexp_khu_masons = {
+	local_build_cost = -0.15
+}
+
+anbexp_khu_watch = {
+	local_defensiveness = 0.15
+}
+
+anbexp_khu_road = {
+	local_production_efficiency = 0.15
+}
+
+anbexp_khu_ancestor = {
+	tolerance_own = 1
+}
+
+anbexp_khu_divine = {
+	prestige = 0.5
+}
+
+anbexp_khu_stone = {
+	build_time = -0.1
+}
+
+anbexp_khu_crown = {
+	interest = -0.5
+}
+
+anbexp_khu_clans = {
+	trade_efficiency = 0.05
+}
+
+anbexp_khu_common = {
+	global_unrest = -1
+}
+
+anbexp_khu_rest = {
+}
+
+anbexp_khu_golems = {
+	build_cost = -0.05 build_time = -0.1
+}
+
+anbexp_khu_shores = {
+	local_build_cost = -0.2 local_build_time = -0.2
+}
+
+anbexp_khu_relief = {
+	local_development_cost = -0.05
+}
+
+anbexp_khu_levy = {
+	local_unrest = 2
+}
+
+anbexp_khu_lock = {
+}
+
+anbexp_khu_office4236 = {
+	local_production_efficiency = 0.1
+}
+
+anbexp_khu_office2868 = {
+	local_tax_modifier = 0.1
+}
+
+anbexp_khu_office4020 = {
+	local_development_cost = -0.05
+}
+
+anbexp_khu_office2963 = {
+	local_unrest = -1
+}
+
+anbexp_khu_office4147 = {
+	local_manpower_modifier = 0.1
+}
+
+anbexp_khu_office2931 = {
+	local_build_time = -0.1
+}
+
+anbexp_khu_office4056 = {
+	local_defensiveness = 0.1
+}
+
+anbexp_khu_office2863 = {
+	local_tax_modifier = 0.1
+}
+
+anbexp_khu_trade = {
+	trade_efficiency = 0.05
+}
+
+anbexp_khu_review = {
+}
+
+anbexp_khu_observer = {
+	trade_efficiency = 0.05
+}
+
+anbexp_khu_freeze = {
+	trade_efficiency = -0.05
+}
+
+anbexp_khu_caravan = {
+	trade_efficiency = 0.03
+}
+

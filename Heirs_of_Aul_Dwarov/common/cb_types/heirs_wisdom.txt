@@ -1,0 +1,18 @@
+cb_ha88_gate = {
+    valid_for_subject = no
+    prerequisites = {
+        hp86_realm = yes
+        has_idea = ha88_spine_7
+        NOT = { has_disaster = anbexp_sundering }
+        NOT = { has_country_flag = anbexp_sund_king }
+        FROM = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+            custom_trigger_tooltip = {
+                tooltip = ha88_frontier_tt
+                any_owned_province = { ha88_frontier = yes }
+            }
+        }
+    }
+    war_goal = ha88_gate_war
+}

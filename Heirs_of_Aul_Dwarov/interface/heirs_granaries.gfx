@@ -1,0 +1,3 @@
+spriteTypes = {
+    spriteType = { name = "GFX_h16_wheat" texturefile = "gfx/interface/heirs_court/h16_wheat.dds" noOfFrames = 2 }
+}

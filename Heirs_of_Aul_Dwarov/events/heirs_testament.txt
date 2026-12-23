@@ -1,0 +1,30 @@
+namespace = heirs_testament
+
+# A single appointment with an explicit, reversible-in-draft alternative.
+country_event = {
+    id = heirs_testament.1
+    title = heirs_testament.1.t
+    desc = { trigger = { h43_duran = yes } desc = heirs_testament.1.living }
+    desc = { trigger = { NOT = { h43_duran = yes } } desc = heirs_testament.1.left }
+    picture = GOOD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_testament.1.keep
+        trigger = { has_heir = yes }
+        custom_tooltip = h43_keep_tt
+        hidden_effect = { h43_keep = yes }
+    }
+    option = {
+        name = heirs_testament.1.wait
+        trigger = { has_heir = no }
+        custom_tooltip = h43_wait_tt
+        hidden_effect = { h43_keep = yes }
+    }
+    option = {
+        name = heirs_testament.1.olin
+        trigger = { h43_appointment = yes }
+        if = { limit = { has_heir = yes } custom_tooltip = h43_change_tt }
+        custom_tooltip = h43_appoint_tt
+        hidden_effect = { h43_appoint = yes }
+    }
+}

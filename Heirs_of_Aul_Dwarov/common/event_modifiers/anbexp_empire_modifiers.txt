@@ -1,0 +1,10 @@
+# ANBEXP 0.7.5 (2026-12-20): the two forms of the empire chosen at the proclamation (event amldihr.106). Own content.
+# parliament_effect_duration is in years: what the ting decides lasts five years shorter under the crown, five years longer under the holds.
+anbexp_empire_of_the_crown = {
+	parliament_effect_duration = -5
+}
+
+anbexp_empire_of_the_holds = {
+	parliament_effect_duration = 5
+	max_absolutism = -10
+}

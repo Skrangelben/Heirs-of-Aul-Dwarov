@@ -1,0 +1,357 @@
+# ANBEXP 0.6.4 (2026-12-20): reforms taken from Hold of Amldihr (Workshop 3393503483). HoA keeps them inside its copies of
+# the base reform files; here they stand in a file of their own and are listed in common/governments/00_governments.txt.
+
+# Tier 4 (monarchy: state_and_religion; republic: republic_and_religion). Carries the mechanic Ancestral Guidance.
+# Unlocked by a mission (HoA: Hall Of Ancestors).
+amld_hall_of_the_ancestors_clergy = {
+	icon = "amld_hall_of_the_ancestors_clergy"
+	allow_normal_conversion = yes
+	potential = {
+		has_unlocked_government_reform = {
+			government_reform = amld_hall_of_the_ancestors_clergy
+		}
+	}
+	trigger = {}
+	modifiers = {
+		church_loyalty_modifier = 0.05
+	}
+	removed_effect = {
+		hidden_effect = {
+			remove_country_modifier = amld_ancestor_just
+			remove_country_modifier = amld_ancestor_righteous
+			remove_country_modifier = amld_ancestor_kind_hearted
+			remove_country_modifier = amld_ancestor_free_thinker
+			remove_country_modifier = amld_ancestor_well_connected
+			remove_country_modifier = amld_ancestor_calm
+			remove_country_modifier = amld_ancestor_careful
+			remove_country_modifier = amld_ancestor_secretive
+			remove_country_modifier = amld_ancestor_intricate_web_weaver
+			remove_country_modifier = amld_ancestor_well_advised
+			remove_country_modifier = amld_ancestor_benevolent
+			remove_country_modifier = amld_ancestor_zealot
+			remove_country_modifier = amld_ancestor_pious
+			remove_country_modifier = amld_ancestor_lawgiver
+			remove_country_modifier = amld_ancestor_midas_touched
+			remove_country_modifier = amld_ancestor_incorruptible
+			remove_country_modifier = amld_ancestor_architectural_visionary
+			remove_country_modifier = amld_ancestor_scholar
+			remove_country_modifier = amld_ancestor_entrepreneur
+			remove_country_modifier = amld_ancestor_industrious
+			remove_country_modifier = amld_ancestor_expansionist
+			remove_country_modifier = amld_ancestor_charismatic_negotiator
+			remove_country_modifier = amld_ancestor_silver_tongue
+			remove_country_modifier = amld_ancestor_conqueror
+			remove_country_modifier = amld_ancestor_tactical_genius
+			remove_country_modifier = amld_ancestor_bold_fighter
+			remove_country_modifier = amld_ancestor_strict
+			remove_country_modifier = amld_ancestor_inspiring_leader
+			remove_country_modifier = amld_ancestor_martial_educator
+			remove_country_modifier = amld_ancestor_navigator
+			remove_country_modifier = amld_ancestor_fierce_negotiator
+			remove_country_modifier = amld_ancestor_reformist
+			remove_country_modifier = amld_ancestor_patron_of_arts
+			remove_country_modifier = amld_ancestor_humane
+			remove_country_modifier = amld_ancestor_renowned_adventurer
+		}
+	}
+ 	custom_attributes = {
+ 	}
+	conditional = {
+		allow = { has_dlc = "Domination" }
+		government_abilities = {
+			ancestor_guidance_mechanic
+		}
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+# ANBEXP 0.6.6 (2026-12-20): the crown in three steps on tier 1 (user decision): Kronium Throne at the formation,
+# Kronium Throne and Amlharaz when the ting is called (The Assembly), ACE's Amldihri High Monarchy at the proclamation.
+amld_t1_mon = {
+	icon = "amld_t6_strengthen_king"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	potential = { 
+		not = {has_country_flag = amld_assembly_question_answered}
+		has_unlocked_government_reform = {
+			government_reform = amld_t1_mon
+		} 
+	}
+	modifiers = {
+		unjustified_demands = -0.15
+	}
+	effect = {
+	}
+	removed_effect = {
+	}
+	custom_attributes = {
+		enables_plutocratic_idea_group = no
+		enables_aristocratic_idea_group = yes
+	}
+}
+
+amld_t1_amalharaz_mon = {
+	icon = "amld_t1_amalharaz"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	potential = { 
+		has_unlocked_government_reform = {
+			government_reform = amld_t1_amalharaz_mon
+		} 
+	}
+	modifiers = {
+		unjustified_demands = -0.15
+		holds_influence_modifier = 0.05 # ANBEXP 0.6.8: HoA's line, back now that the estate Holds exists
+		global_unrest = -2
+	}
+	effect = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					province_group = hold_province
+					has_seat_in_parliament = yes
+				}
+				add_province_modifier = { name = hold_has_parliament duration = -1 }
+			}
+		}
+	}
+	removed_effect = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = { province_group = hold_province }
+				remove_province_modifier = hold_has_parliament
+			}
+		}
+	}
+	conditional = {
+		allow = { 
+			OR = {
+				has_dlc = "Common Sense"
+				has_dlc = "Domination"
+			} 
+		}
+		has_parliament = yes
+	}
+	custom_attributes = {
+		anb_special_bribes = yes
+		dwarovar_assembly_of_holds_effect = yes
+		enables_plutocratic_idea_group = yes
+		enables_aristocratic_idea_group = no
+		enables_nepotism = yes
+	}
+}
+
+# Tier 5. Unlocked by Armies of the Holds.
+amld_T5_merc_reform = {
+	icon = "amld_T5_merc_reform"
+	allow_normal_conversion = yes
+	potential = {
+		has_dlc = "Domination"
+		has_unlocked_government_reform = {
+			government_reform = amld_T5_merc_reform
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+ 		mercenary_cost = -0.25
+		mercenary_manpower = 0.25
+		mercenary_discipline = 0.05
+		allow_mercenary_drill = yes
+	}
+ 	custom_attributes = {
+ 		mercs_do_not_cost_army_professionalism = yes
+ 	}
+	
+	ai = {
+		factor = 1
+	}
+}
+
+amld_T5_professional_reform = {
+	icon = "amld_T5_professional_reform"
+	allow_normal_conversion = yes
+	potential = {
+		has_dlc = "Domination"
+		has_unlocked_government_reform = {
+			government_reform = amld_T5_merc_reform
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+		drill_gain_modifier = 0.5
+		drill_decay_modifier = -0.25
+		land_attrition = -0.15
+	}
+ 	custom_attributes = {
+ 	}
+	
+	ai = {
+		factor = 1
+	}
+}
+
+# Tier 6. Unlocked by Amlharaz (ten holds).
+amld_t6_strengthen_rights = {
+	icon = "amld_t6_strengthen_rights"
+	allow_normal_conversion = yes
+	potential = {
+		has_unlocked_government_reform = {
+			government_reform = amld_t6_strengthen_rights
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+		parliament_backing_chance = 0.1
+		all_estate_loyalty_equilibrium = 0.05
+		global_autonomy = -0.1
+	}
+	conditional = {
+		allow = { has_dlc = "Common Sense" }
+		custom_attributes = {
+			halved_parliament_bribes = yes
+		}
+	}
+ 	custom_attributes = {
+ 	}
+	
+	ai = {
+		factor = 1
+	}
+}
+
+amld_t6_strengthen_king = {
+	icon = "amld_t6_strengthen_king"
+	allow_normal_conversion = yes
+	potential = {
+		has_unlocked_government_reform = {
+			government_reform = amld_t6_strengthen_king
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+			yearly_absolutism = 1
+			max_absolutism = 20
+			global_autonomy = -0.1
+	}
+ 	custom_attributes = {
+		seizing_land_no_rebels = yes
+ 	}
+	ai = {
+		factor = 1
+	}
+}
+
+# Tier 7. Unlocked by Acts of the Government. HoA's Indirect Administration (subject realms) is not taken; its place is
+# taken by our own Charters of the Holds for directly owned holds (approved by the user 2026-12-20).
+amld_direct_aministration = {
+	icon = "amld_direct_aministration"
+	allow_normal_conversion = yes
+	potential = {
+		has_unlocked_government_reform = {
+			government_reform = amld_direct_aministration
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+		governing_capacity = 250
+		min_autonomy_in_territories = -0.1
+	}
+ 	custom_attributes = {
+ 	}
+	ai = {
+		factor = 1
+	}
+}
+
+anbexp_charters_of_the_holds = {
+	icon = "amld_indirect_aministration"
+	allow_normal_conversion = yes
+	potential = {
+		has_unlocked_government_reform = {
+			government_reform = anbexp_charters_of_the_holds
+		}
+	}
+	trigger = {
+	}
+	modifiers = {
+		state_governing_cost = -0.15
+		parliament_backing_chance = 0.05
+		global_autonomy = 0.05
+	}
+	custom_attributes = {
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+# Tier 8. Unlocked by Restore Irrigation.
+amld_advanced_use_of_water = {
+	icon = "amld_advanced_use_of_water"
+	potential = { 
+		has_unlocked_government_reform = {
+			government_reform = amld_advanced_use_of_water
+		}
+	}
+	trigger = { 
+		custom_trigger_tooltip = {
+			tooltip = dwarovar_ensure_worker_rights_tooltip
+			has_country_flag = hoardcurse_happened
+		}
+	}
+	modifiers = {
+		development_cost = -0.05
+		burghers_loyalty_modifier = 0.05
+	}
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { has_country_modifier = adequate_remuneration }
+				set_country_flag = had_adequate_remuneration
+			}
+			else_if = {
+				limit = { has_country_modifier = adequate_labour }
+				set_country_flag = had_adequate_labour
+			}
+			remove_country_modifier = adequate_remuneration
+			remove_country_modifier = adequate_labour
+ 			every_owned_province = {
+ 				if = {
+ 					limit = {
+						or = {
+							trade_goods = grain
+							trade_goods = wine
+							trade_goods = livestock
+							trade_goods = fungi
+							trade_goods = serpentbloom
+						}
+ 					}
+ 					add_province_modifier = { 
+ 						name = amld_food_bonus_prod
+ 						duration = -1
+ 						hidden = yes
+ 					}
+ 				}
+ 			}
+		}
+	}
+	removed_effect = { ### ANBEXP 0.6.9: HoA has this block inside effect, where the game rejects it (error.log); moved out
+		hidden_effect = {
+			every_owned_province = {
+				limit = {has_province_modifier = amld_food_bonus_prod}
+				remove_province_modifier = amld_food_bonus_prod
+			}
+		}
+	}
+	custom_attributes = {
+		extra_food_production = yes
+	}
+	ai = { factor = 1 }
+}

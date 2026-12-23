@@ -1,0 +1,24 @@
+country_decisions = {
+    h13_confirm_custom = {
+        major = no
+        potential = { h13_legacy = yes }
+        allow = { h13_confirm = yes }
+        effect = { custom_tooltip = h13_confirm_tt hidden_effect = { if = { limit = { h13_confirm = yes } country_event = { id = heirs_throne.6 } } } }
+        ai_will_do = { factor = 0 }
+    }
+    h13_survey = {
+        major = no
+        potential = { h13_need_survey = yes }
+        allow = { treasury = 100 }
+        effect = {
+            custom_tooltip = h13_survey_tt
+            hidden_effect = {
+                if = {
+                    limit = { h13_can_survey = yes }
+                    random_owned_province = { limit = { h13_inspectable = yes } owner = { add_treasury = -100 } h13_rail_done = yes }
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

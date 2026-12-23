@@ -1,0 +1,1328 @@
+# The register has no political effects. The four display counters are reset on close.
+namespace = anbexp_moods
+country_event = {
+    id = anbexp_moods.1
+    title = anbexp_moods.1.t
+    desc = anbexp_moods.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } has_parliament = yes }
+    immediate = {
+set_variable = { which = anbexp_sund_progress value = 0 }
+set_variable = { which = anbexp_sund_rate value = 0 }
+set_variable = { which = anbexp_sund_revolts value = 0 }
+if = { limit = { has_country_flag = anbexp_sund_king }
+every_country = { limit = { has_country_flag = anbexp_sund_rebel } ROOT = { change_variable = { which = anbexp_sund_revolts value = 1 } } }
+}
+else = {
+if = { limit = { government = monarchy owns = 4119 is_subject = no has_any_disaster = no NOT = { has_country_modifier = anbexp_sund_peace } }
+if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 99 } }
+set_variable = { which = anbexp_sund_progress value = 99 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 98 } }
+set_variable = { which = anbexp_sund_progress value = 98 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 97 } }
+set_variable = { which = anbexp_sund_progress value = 97 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 96 } }
+set_variable = { which = anbexp_sund_progress value = 96 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 95 } }
+set_variable = { which = anbexp_sund_progress value = 95 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 94 } }
+set_variable = { which = anbexp_sund_progress value = 94 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 93 } }
+set_variable = { which = anbexp_sund_progress value = 93 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 92 } }
+set_variable = { which = anbexp_sund_progress value = 92 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 91 } }
+set_variable = { which = anbexp_sund_progress value = 91 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 90 } }
+set_variable = { which = anbexp_sund_progress value = 90 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 89 } }
+set_variable = { which = anbexp_sund_progress value = 89 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 88 } }
+set_variable = { which = anbexp_sund_progress value = 88 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 87 } }
+set_variable = { which = anbexp_sund_progress value = 87 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 86 } }
+set_variable = { which = anbexp_sund_progress value = 86 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 85 } }
+set_variable = { which = anbexp_sund_progress value = 85 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 84 } }
+set_variable = { which = anbexp_sund_progress value = 84 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 83 } }
+set_variable = { which = anbexp_sund_progress value = 83 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 82 } }
+set_variable = { which = anbexp_sund_progress value = 82 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 81 } }
+set_variable = { which = anbexp_sund_progress value = 81 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 80 } }
+set_variable = { which = anbexp_sund_progress value = 80 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 79 } }
+set_variable = { which = anbexp_sund_progress value = 79 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 78 } }
+set_variable = { which = anbexp_sund_progress value = 78 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 77 } }
+set_variable = { which = anbexp_sund_progress value = 77 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 76 } }
+set_variable = { which = anbexp_sund_progress value = 76 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 75 } }
+set_variable = { which = anbexp_sund_progress value = 75 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 74 } }
+set_variable = { which = anbexp_sund_progress value = 74 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 73 } }
+set_variable = { which = anbexp_sund_progress value = 73 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 72 } }
+set_variable = { which = anbexp_sund_progress value = 72 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 71 } }
+set_variable = { which = anbexp_sund_progress value = 71 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 70 } }
+set_variable = { which = anbexp_sund_progress value = 70 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 69 } }
+set_variable = { which = anbexp_sund_progress value = 69 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 68 } }
+set_variable = { which = anbexp_sund_progress value = 68 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 67 } }
+set_variable = { which = anbexp_sund_progress value = 67 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 66 } }
+set_variable = { which = anbexp_sund_progress value = 66 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 65 } }
+set_variable = { which = anbexp_sund_progress value = 65 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 64 } }
+set_variable = { which = anbexp_sund_progress value = 64 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 63 } }
+set_variable = { which = anbexp_sund_progress value = 63 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 62 } }
+set_variable = { which = anbexp_sund_progress value = 62 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 61 } }
+set_variable = { which = anbexp_sund_progress value = 61 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 60 } }
+set_variable = { which = anbexp_sund_progress value = 60 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 59 } }
+set_variable = { which = anbexp_sund_progress value = 59 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 58 } }
+set_variable = { which = anbexp_sund_progress value = 58 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 57 } }
+set_variable = { which = anbexp_sund_progress value = 57 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 56 } }
+set_variable = { which = anbexp_sund_progress value = 56 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 55 } }
+set_variable = { which = anbexp_sund_progress value = 55 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 54 } }
+set_variable = { which = anbexp_sund_progress value = 54 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 53 } }
+set_variable = { which = anbexp_sund_progress value = 53 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 52 } }
+set_variable = { which = anbexp_sund_progress value = 52 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 51 } }
+set_variable = { which = anbexp_sund_progress value = 51 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 50 } }
+set_variable = { which = anbexp_sund_progress value = 50 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 49 } }
+set_variable = { which = anbexp_sund_progress value = 49 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 48 } }
+set_variable = { which = anbexp_sund_progress value = 48 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 47 } }
+set_variable = { which = anbexp_sund_progress value = 47 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 46 } }
+set_variable = { which = anbexp_sund_progress value = 46 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 45 } }
+set_variable = { which = anbexp_sund_progress value = 45 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 44 } }
+set_variable = { which = anbexp_sund_progress value = 44 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 43 } }
+set_variable = { which = anbexp_sund_progress value = 43 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 42 } }
+set_variable = { which = anbexp_sund_progress value = 42 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 41 } }
+set_variable = { which = anbexp_sund_progress value = 41 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 40 } }
+set_variable = { which = anbexp_sund_progress value = 40 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 39 } }
+set_variable = { which = anbexp_sund_progress value = 39 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 38 } }
+set_variable = { which = anbexp_sund_progress value = 38 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 37 } }
+set_variable = { which = anbexp_sund_progress value = 37 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 36 } }
+set_variable = { which = anbexp_sund_progress value = 36 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 35 } }
+set_variable = { which = anbexp_sund_progress value = 35 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 34 } }
+set_variable = { which = anbexp_sund_progress value = 34 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 33 } }
+set_variable = { which = anbexp_sund_progress value = 33 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 32 } }
+set_variable = { which = anbexp_sund_progress value = 32 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 31 } }
+set_variable = { which = anbexp_sund_progress value = 31 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 30 } }
+set_variable = { which = anbexp_sund_progress value = 30 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 29 } }
+set_variable = { which = anbexp_sund_progress value = 29 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 28 } }
+set_variable = { which = anbexp_sund_progress value = 28 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 27 } }
+set_variable = { which = anbexp_sund_progress value = 27 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 26 } }
+set_variable = { which = anbexp_sund_progress value = 26 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 25 } }
+set_variable = { which = anbexp_sund_progress value = 25 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 24 } }
+set_variable = { which = anbexp_sund_progress value = 24 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 23 } }
+set_variable = { which = anbexp_sund_progress value = 23 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 22 } }
+set_variable = { which = anbexp_sund_progress value = 22 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 21 } }
+set_variable = { which = anbexp_sund_progress value = 21 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 20 } }
+set_variable = { which = anbexp_sund_progress value = 20 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 19 } }
+set_variable = { which = anbexp_sund_progress value = 19 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 18 } }
+set_variable = { which = anbexp_sund_progress value = 18 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 17 } }
+set_variable = { which = anbexp_sund_progress value = 17 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 16 } }
+set_variable = { which = anbexp_sund_progress value = 16 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 15 } }
+set_variable = { which = anbexp_sund_progress value = 15 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 14 } }
+set_variable = { which = anbexp_sund_progress value = 14 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 13 } }
+set_variable = { which = anbexp_sund_progress value = 13 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 12 } }
+set_variable = { which = anbexp_sund_progress value = 12 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 11 } }
+set_variable = { which = anbexp_sund_progress value = 11 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 10 } }
+set_variable = { which = anbexp_sund_progress value = 10 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 9 } }
+set_variable = { which = anbexp_sund_progress value = 9 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 8 } }
+set_variable = { which = anbexp_sund_progress value = 8 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 7 } }
+set_variable = { which = anbexp_sund_progress value = 7 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 6 } }
+set_variable = { which = anbexp_sund_progress value = 6 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 5 } }
+set_variable = { which = anbexp_sund_progress value = 5 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 4 } }
+set_variable = { which = anbexp_sund_progress value = 4 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 3 } }
+set_variable = { which = anbexp_sund_progress value = 3 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 2 } }
+set_variable = { which = anbexp_sund_progress value = 2 }
+}
+else_if = { limit = { has_disaster_progress = { disaster = anbexp_sundering value = 1 } }
+set_variable = { which = anbexp_sund_progress value = 1 }
+}
+if = { limit = { OR = { anbexp_sund_at_risk = yes has_disaster_progress = { disaster = anbexp_sundering value = 1 } } }
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 1 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 2 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 3 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 4 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 5 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 6 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 7 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 8 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 9 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 10 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 11 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 12 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 13 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 14 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 15 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 16 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 17 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 18 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 19 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 20 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 21 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 22 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 23 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 24 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 25 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 26 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 27 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 28 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 29 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 30 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 31 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 32 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 33 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes 4236 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 2868 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } NOT = { has_country_modifier = anbexp_metal_peace } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes 4208 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4147 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes 4093 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4039 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes 4039 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 2973 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes 4208 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4093 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes NOT = { legitimacy = 60 } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes war_exhaustion = 5.01 }
+change_variable = { which = anbexp_sund_rate value = 0.25 }
+}
+if = { limit = { anbexp_sund_at_risk = yes NOT = { stability = 0 } }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes has_country_modifier = anbexp_sund_debate }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes has_country_modifier = anbexp_metal_writs }
+change_variable = { which = anbexp_sund_rate value = 0.5 }
+}
+if = { limit = { anbexp_sund_at_risk = yes owns = 2868 is_variable_equal = { which = anbexp_orl_chains value = 3 } }
+change_variable = { which = anbexp_sund_rate value = 0.25 }
+}
+if = { limit = { anbexp_sund_at_risk = yes stability = 2 }
+change_variable = { which = anbexp_sund_rate value = -0.25 }
+}
+if = { limit = { anbexp_sund_at_risk = yes legitimacy = 90 }
+change_variable = { which = anbexp_sund_rate value = -0.25 }
+}
+if = { limit = { anbexp_sund_at_risk = yes owns = 4236 mission_completed = anbexp_mith_shields }
+change_variable = { which = anbexp_sund_rate value = -0.5 }
+}
+if = { limit = { NOT = { anbexp_sund_at_risk = yes } }
+change_variable = { which = anbexp_sund_rate value = -2 }
+}
+
+}
+
+}
+
+}
+
+        set_variable = { which = anbexp_count_restless value = 0 }
+        set_variable = { which = anbexp_count_watchful value = 0 }
+        set_variable = { which = anbexp_count_content value = 0 }
+        set_variable = { which = anbexp_count_pending value = 0 }
+        every_owned_province = {
+            limit = {
+                province_group = hold_province
+                NOT = { area = amldihr_area }
+                has_seat_in_parliament = yes
+            }
+            if = { limit = { has_province_modifier = anbexp_hold_restless } ROOT = { change_variable = { which = anbexp_count_restless value = 1 } } }
+            else_if = { limit = { has_province_modifier = anbexp_hold_watchful } ROOT = { change_variable = { which = anbexp_count_watchful value = 1 } } }
+            else_if = { limit = { has_province_modifier = anbexp_hold_content } ROOT = { change_variable = { which = anbexp_count_content value = 1 } } }
+            else_if = { limit = { NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } ROOT = { change_variable = { which = anbexp_count_pending value = 1 } } }
+        }
+    }
+    option = {
+        name = anbexp_moods.1.restless
+custom_tooltip = anbexp_sund_bench_tt
+if = { limit = { has_country_flag = anbexp_sund_king 62 = { has_province_flag = anbexp_sund_banner } A20 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_62_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 526 = { has_province_flag = anbexp_sund_banner } F23 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_526_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 912 = { has_province_flag = anbexp_sund_banner } A73 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_912_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2863 = { has_province_flag = anbexp_sund_banner } I07 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2863_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2868 = { has_province_flag = anbexp_sund_banner } I08 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2868_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2914 = { has_province_flag = anbexp_sund_banner } F47 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2914_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2931 = { has_province_flag = anbexp_sund_banner } I06 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2931_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2942 = { has_province_flag = anbexp_sund_banner } I11 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2942_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2963 = { has_province_flag = anbexp_sund_banner } I10 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2963_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 2973 = { has_province_flag = anbexp_sund_banner } H77 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_2973_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4020 = { has_province_flag = anbexp_sund_banner } I03 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4020_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4039 = { has_province_flag = anbexp_sund_banner } I16 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4039_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4056 = { has_province_flag = anbexp_sund_banner } I09 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4056_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4078 = { has_province_flag = anbexp_sund_banner } I15 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4078_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4093 = { has_province_flag = anbexp_sund_banner } H76 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4093_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4097 = { has_province_flag = anbexp_sund_banner } B36 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4097_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4100 = { has_province_flag = anbexp_sund_banner } I13 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4100_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4124 = { has_province_flag = anbexp_sund_banner } H78 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4124_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4147 = { has_province_flag = anbexp_sund_banner } I04 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4147_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4208 = { has_province_flag = anbexp_sund_banner } I02 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4208_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4217 = { has_province_flag = anbexp_sund_banner } I14 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4217_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4218 = { has_province_flag = anbexp_sund_banner } I17 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4218_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4236 = { has_province_flag = anbexp_sund_banner } I05 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4236_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4238 = { has_province_flag = anbexp_sund_banner } I12 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4238_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4247 = { has_province_flag = anbexp_sund_banner } H79 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4247_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4265 = { has_province_flag = anbexp_sund_banner } I18 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4265_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4266 = { has_province_flag = anbexp_sund_banner } I20 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4266_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4284 = { has_province_flag = anbexp_sund_banner } I19 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4284_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4311 = { has_province_flag = anbexp_sund_banner } I22 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4311_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4323 = { has_province_flag = anbexp_sund_banner } I25 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4323_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 4350 = { has_province_flag = anbexp_sund_banner } I21 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_4350_tt
+}
+
+if = { limit = { has_country_flag = anbexp_sund_king 5424 = { has_province_flag = anbexp_sund_banner } Y63 = { has_country_flag = anbexp_sund_rebel } }
+custom_tooltip = anbexp_sund_roll_5424_tt
+}
+
+        custom_tooltip = anbexp_moods_restless_tt
+        if = { limit = { NOT = { check_variable = { which = anbexp_count_restless value = 1 } } } custom_tooltip = anbexp_moods_empty_tt }
+        if = {
+            limit = { 62 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_62_tt
+        }
+        if = {
+            limit = { 526 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_526_tt
+        }
+        if = {
+            limit = { 912 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_912_tt
+        }
+        if = {
+            limit = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2863_tt
+        }
+        if = {
+            limit = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2868_tt
+        }
+        if = {
+            limit = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2914_tt
+        }
+        if = {
+            limit = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2931_tt
+        }
+        if = {
+            limit = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2942_tt
+        }
+        if = {
+            limit = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2963_tt
+        }
+        if = {
+            limit = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_2973_tt
+        }
+        if = {
+            limit = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4020_tt
+        }
+        if = {
+            limit = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4039_tt
+        }
+        if = {
+            limit = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4056_tt
+        }
+        if = {
+            limit = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4078_tt
+        }
+        if = {
+            limit = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4093_tt
+        }
+        if = {
+            limit = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4097_tt
+        }
+        if = {
+            limit = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4100_tt
+        }
+        if = {
+            limit = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4124_tt
+        }
+        if = {
+            limit = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4147_tt
+        }
+        if = {
+            limit = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4208_tt
+        }
+        if = {
+            limit = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4217_tt
+        }
+        if = {
+            limit = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4218_tt
+        }
+        if = {
+            limit = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4236_tt
+        }
+        if = {
+            limit = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4238_tt
+        }
+        if = {
+            limit = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4247_tt
+        }
+        if = {
+            limit = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4265_tt
+        }
+        if = {
+            limit = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4266_tt
+        }
+        if = {
+            limit = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4284_tt
+        }
+        if = {
+            limit = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4311_tt
+        }
+        if = {
+            limit = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4313_tt
+        }
+        if = {
+            limit = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4323_tt
+        }
+        if = {
+            limit = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_4350_tt
+        }
+        if = {
+            limit = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_restless } }
+            custom_tooltip = anbexp_roll_5424_tt
+        }
+    }
+    option = {
+        name = anbexp_moods.1.watchful
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 1 } }
+custom_tooltip = anbexp_vote_status1_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } }
+custom_tooltip = anbexp_vote_status2_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 3 } }
+custom_tooltip = anbexp_vote_status3_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 4 } }
+custom_tooltip = anbexp_vote_status4_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 9 } }
+custom_tooltip = anbexp_vote_status9_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 5 } }
+custom_tooltip = anbexp_vote_status5_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 7 } }
+custom_tooltip = anbexp_vote_status7_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } }
+custom_tooltip = anbexp_vote_status8_tt
+}
+
+        custom_tooltip = anbexp_moods_watchful_tt
+        if = { limit = { NOT = { check_variable = { which = anbexp_count_watchful value = 1 } } } custom_tooltip = anbexp_moods_empty_tt }
+        if = {
+            limit = { 62 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_62_tt
+        }
+        if = {
+            limit = { 526 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_526_tt
+        }
+        if = {
+            limit = { 912 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_912_tt
+        }
+        if = {
+            limit = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2863_tt
+        }
+        if = {
+            limit = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2868_tt
+        }
+        if = {
+            limit = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2914_tt
+        }
+        if = {
+            limit = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2931_tt
+        }
+        if = {
+            limit = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2942_tt
+        }
+        if = {
+            limit = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2963_tt
+        }
+        if = {
+            limit = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_2973_tt
+        }
+        if = {
+            limit = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4020_tt
+        }
+        if = {
+            limit = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4039_tt
+        }
+        if = {
+            limit = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4056_tt
+        }
+        if = {
+            limit = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4078_tt
+        }
+        if = {
+            limit = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4093_tt
+        }
+        if = {
+            limit = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4097_tt
+        }
+        if = {
+            limit = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4100_tt
+        }
+        if = {
+            limit = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4124_tt
+        }
+        if = {
+            limit = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4147_tt
+        }
+        if = {
+            limit = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4208_tt
+        }
+        if = {
+            limit = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4217_tt
+        }
+        if = {
+            limit = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4218_tt
+        }
+        if = {
+            limit = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4236_tt
+        }
+        if = {
+            limit = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4238_tt
+        }
+        if = {
+            limit = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4247_tt
+        }
+        if = {
+            limit = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4265_tt
+        }
+        if = {
+            limit = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4266_tt
+        }
+        if = {
+            limit = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4284_tt
+        }
+        if = {
+            limit = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4311_tt
+        }
+        if = {
+            limit = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4313_tt
+        }
+        if = {
+            limit = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4323_tt
+        }
+        if = {
+            limit = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_4350_tt
+        }
+        if = {
+            limit = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_watchful } }
+            custom_tooltip = anbexp_roll_5424_tt
+        }
+    }
+    option = {
+        name = anbexp_moods.1.content
+if = { limit = { mission_completed = anbexp_vaz_archive }
+custom_tooltip = anbexp_stars_archive_0_tt
+}
+if = { limit = { mission_completed = anbexp_vaz_centre }
+custom_tooltip = anbexp_stars_archive_1_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_chair_record value = 1 } }
+custom_tooltip = anbexp_stars_archive_2_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_chair_record value = 2 } }
+custom_tooltip = anbexp_stars_archive_3_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_chair_record value = 3 } }
+custom_tooltip = anbexp_stars_archive_4_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_reply value = 1 } }
+custom_tooltip = anbexp_stars_archive_5_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_reply value = 2 } }
+custom_tooltip = anbexp_stars_archive_6_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_reply value = 3 } }
+custom_tooltip = anbexp_stars_archive_7_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_reply value = 4 } }
+custom_tooltip = anbexp_stars_archive_8_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_vaz_reply value = 5 } }
+custom_tooltip = anbexp_stars_archive_9_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 1 } }
+custom_tooltip = anbexp_stars_archive_10_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 2 } }
+custom_tooltip = anbexp_stars_archive_11_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 3 } }
+custom_tooltip = anbexp_stars_archive_12_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 4 } }
+custom_tooltip = anbexp_stars_archive_13_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 1 } }
+custom_tooltip = anbexp_stars_archive_14_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 2 } }
+custom_tooltip = anbexp_stars_archive_15_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 3 } }
+custom_tooltip = anbexp_stars_archive_16_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 4 } }
+custom_tooltip = anbexp_stars_archive_17_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 5 } }
+custom_tooltip = anbexp_stars_archive_18_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 7 } }
+custom_tooltip = anbexp_stars_archive_19_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 8 } }
+custom_tooltip = anbexp_stars_archive_20_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 9 } }
+custom_tooltip = anbexp_stars_archive_21_tt
+}
+if = { limit = { OR = { is_variable_equal = { which = anbexp_jor_records value = 3 } is_variable_equal = { which = anbexp_jor_records value = 4 } } is_variable_equal = { which = anbexp_jor_stone value = 4 } }
+custom_tooltip = anbexp_stars_archive_22_tt
+}
+if = { limit = { OR = { is_variable_equal = { which = anbexp_jor_records value = 3 } is_variable_equal = { which = anbexp_jor_records value = 4 } } is_variable_equal = { which = anbexp_jor_stone value = 3 } }
+custom_tooltip = anbexp_stars_archive_23_tt
+}
+
+if = { limit = { mission_completed = anbexp_mith_foundry }
+custom_tooltip = anbexp_metal_record_0_tt
+}
+if = { limit = { mission_completed = anbexp_orl_age }
+custom_tooltip = anbexp_metal_record_1_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_roll value = 1 } }
+custom_tooltip = anbexp_metal_record_2_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_roll value = 2 } }
+custom_tooltip = anbexp_metal_record_3_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_roll value = 3 } }
+custom_tooltip = anbexp_metal_record_4_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_roll value = 4 } }
+custom_tooltip = anbexp_metal_record_5_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_roll value = 5 } }
+custom_tooltip = anbexp_metal_record_6_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 1 } }
+custom_tooltip = anbexp_metal_record_7_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 2 } }
+custom_tooltip = anbexp_metal_record_8_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 3 } }
+custom_tooltip = anbexp_metal_record_9_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 4 } }
+custom_tooltip = anbexp_metal_record_10_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 5 } }
+custom_tooltip = anbexp_metal_record_11_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 6 } }
+custom_tooltip = anbexp_metal_record_12_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 7 } }
+custom_tooltip = anbexp_metal_record_13_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 8 } }
+custom_tooltip = anbexp_metal_record_14_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_keys value = 9 } }
+custom_tooltip = anbexp_metal_record_15_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_alloy value = 1 } }
+custom_tooltip = anbexp_metal_record_16_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_alloy value = 2 } }
+custom_tooltip = anbexp_metal_record_17_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_alloy value = 3 } }
+custom_tooltip = anbexp_metal_record_18_tt
+}
+if = { limit = { is_variable_equal = { which = anbexp_metal_alloy value = 5 } }
+custom_tooltip = anbexp_metal_record_19_tt
+}
+
+        custom_tooltip = anbexp_moods_content_tt
+        if = { limit = { NOT = { check_variable = { which = anbexp_count_content value = 1 } } } custom_tooltip = anbexp_moods_empty_tt }
+        if = {
+            limit = { 62 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_62_tt
+        }
+        if = {
+            limit = { 526 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_526_tt
+        }
+        if = {
+            limit = { 912 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_912_tt
+        }
+        if = {
+            limit = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2863_tt
+        }
+        if = {
+            limit = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2868_tt
+        }
+        if = {
+            limit = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2914_tt
+        }
+        if = {
+            limit = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2931_tt
+        }
+        if = {
+            limit = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2942_tt
+        }
+        if = {
+            limit = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2963_tt
+        }
+        if = {
+            limit = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_2973_tt
+        }
+        if = {
+            limit = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4020_tt
+        }
+        if = {
+            limit = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4039_tt
+        }
+        if = {
+            limit = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4056_tt
+        }
+        if = {
+            limit = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4078_tt
+        }
+        if = {
+            limit = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4093_tt
+        }
+        if = {
+            limit = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4097_tt
+        }
+        if = {
+            limit = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4100_tt
+        }
+        if = {
+            limit = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4124_tt
+        }
+        if = {
+            limit = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4147_tt
+        }
+        if = {
+            limit = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4208_tt
+        }
+        if = {
+            limit = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4217_tt
+        }
+        if = {
+            limit = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4218_tt
+        }
+        if = {
+            limit = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4236_tt
+        }
+        if = {
+            limit = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4238_tt
+        }
+        if = {
+            limit = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4247_tt
+        }
+        if = {
+            limit = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4265_tt
+        }
+        if = {
+            limit = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4266_tt
+        }
+        if = {
+            limit = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4284_tt
+        }
+        if = {
+            limit = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4311_tt
+        }
+        if = {
+            limit = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4313_tt
+        }
+        if = {
+            limit = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4323_tt
+        }
+        if = {
+            limit = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_4350_tt
+        }
+        if = {
+            limit = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes has_province_modifier = anbexp_hold_content } }
+            custom_tooltip = anbexp_roll_5424_tt
+        }
+    }
+    option = {
+        name = anbexp_moods.1.pending
+        custom_tooltip = anbexp_moods_pending_tt
+        if = { limit = { NOT = { check_variable = { which = anbexp_count_pending value = 1 } } } custom_tooltip = anbexp_moods_empty_tt }
+        if = {
+            limit = { 62 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_62_tt
+        }
+        if = {
+            limit = { 526 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_526_tt
+        }
+        if = {
+            limit = { 912 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_912_tt
+        }
+        if = {
+            limit = { 2863 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2863_tt
+        }
+        if = {
+            limit = { 2868 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2868_tt
+        }
+        if = {
+            limit = { 2914 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2914_tt
+        }
+        if = {
+            limit = { 2931 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2931_tt
+        }
+        if = {
+            limit = { 2942 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2942_tt
+        }
+        if = {
+            limit = { 2963 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2963_tt
+        }
+        if = {
+            limit = { 2973 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_2973_tt
+        }
+        if = {
+            limit = { 4020 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4020_tt
+        }
+        if = {
+            limit = { 4039 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4039_tt
+        }
+        if = {
+            limit = { 4056 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4056_tt
+        }
+        if = {
+            limit = { 4078 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4078_tt
+        }
+        if = {
+            limit = { 4093 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4093_tt
+        }
+        if = {
+            limit = { 4097 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4097_tt
+        }
+        if = {
+            limit = { 4100 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4100_tt
+        }
+        if = {
+            limit = { 4124 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4124_tt
+        }
+        if = {
+            limit = { 4147 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4147_tt
+        }
+        if = {
+            limit = { 4208 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4208_tt
+        }
+        if = {
+            limit = { 4217 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4217_tt
+        }
+        if = {
+            limit = { 4218 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4218_tt
+        }
+        if = {
+            limit = { 4236 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4236_tt
+        }
+        if = {
+            limit = { 4238 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4238_tt
+        }
+        if = {
+            limit = { 4247 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4247_tt
+        }
+        if = {
+            limit = { 4265 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4265_tt
+        }
+        if = {
+            limit = { 4266 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4266_tt
+        }
+        if = {
+            limit = { 4284 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4284_tt
+        }
+        if = {
+            limit = { 4311 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4311_tt
+        }
+        if = {
+            limit = { 4313 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4313_tt
+        }
+        if = {
+            limit = { 4323 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4323_tt
+        }
+        if = {
+            limit = { 4350 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_4350_tt
+        }
+        if = {
+            limit = { 5424 = { owned_by = ROOT has_seat_in_parliament = yes NOT = { OR = { has_province_modifier = anbexp_hold_restless has_province_modifier = anbexp_hold_watchful has_province_modifier = anbexp_hold_content } } } }
+            custom_tooltip = anbexp_roll_5424_tt
+        }
+    }
+    after = {
+        hidden_effect = {
+        set_variable = { which = anbexp_count_restless value = 0 }
+        set_variable = { which = anbexp_count_watchful value = 0 }
+        set_variable = { which = anbexp_count_content value = 0 }
+        set_variable = { which = anbexp_count_pending value = 0 }
+        }
+    }
+}

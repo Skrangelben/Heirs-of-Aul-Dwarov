@@ -1,0 +1,146 @@
+#Goblinslayer Academy
+mithradhum_academy = {
+	start = 4236
+	date = 01.01.01
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = {	
+	}
+	on_built = {		
+	}
+	on_destroyed = {	
+	}
+	can_use_modifiers_trigger = {
+		AND = {
+			custom_trigger_tooltip = {
+				tooltip = h46_school_can_use_tooltip_dig_level_2_or_higher
+				h46_school_has_dig_level_2_or_higher = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = h46_school_can_use_tooltip
+					h46_school_has_acceptable_culture_or_race = yes
+			}
+			province_is_or_accepts_culture = yes
+		}
+	}
+	can_upgrade_trigger = {
+		AND = {
+			custom_trigger_tooltip = {
+				tooltip = h46_school_can_use_tooltip_dig_level_2_or_higher
+					h46_school_has_dig_level_2_or_higher = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = h46_school_can_use_tooltip
+					h46_school_has_acceptable_culture_or_race = yes
+			}
+			province_is_or_accepts_culture = yes
+		}
+	}
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {			
+		}
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 1000
+		}
+		province_modifiers = {
+			local_institution_spread = 0.1
+			trade_goods_size = 0.25
+		}
+		area_modifier = {		
+		}
+		country_modifiers = {
+			army_tradition_decay = -0.001
+			yearly_army_professionalism = 0.001
+		}
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 3500
+		}
+		province_modifiers = {
+			local_institution_spread = 0.2
+			trade_goods_size = 0.5
+		}
+		area_modifier = {		
+		}
+		country_modifiers = {
+			army_tradition_decay = -0.003
+			yearly_army_professionalism = 0.003
+		}
+		on_upgraded = {
+			owner = {
+				add_country_modifier = {
+					name = wargames
+					duration = 1825
+				}
+			}
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 7000
+		}
+		province_modifiers = {
+			local_institution_spread = 0.33
+			trade_goods_size = 1
+		}
+		area_modifier = {			
+		}
+		country_modifiers = {
+			army_tradition_decay = -0.005
+			yearly_army_professionalism = 0.005
+		}
+		on_upgraded = {
+			add_building = university
+			owner = {
+				random_list = {
+					50 = {
+						add_mil_power = 100
+					}
+					30 = {
+						change_ruler_stat = {
+							type = mil
+							amount = 2
+						}
+					}
+					20 = {
+						add_mil_tech = 1
+					}
+				}
+			}
+		}
+	}
+}

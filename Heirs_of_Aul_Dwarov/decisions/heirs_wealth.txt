@@ -1,0 +1,9 @@
+country_decisions = {
+    hw87_read = {
+        major = no
+        potential = { hp86_realm = yes }
+        allow = { always = yes }
+        effect = { custom_tooltip = hw87_read_tt hidden_effect = { country_event = { id = hw87.1 } } }
+        ai_will_do = { factor = 0 }
+    }
+}

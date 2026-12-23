@@ -1,0 +1,293 @@
+hp86_settle_gnomish = {
+    if = { limit = { hp86_invite_gnomish = yes }
+        if = { limit = { has_gnomish_minority_trigger = no } add_gnomish_minority_size_effect = yes }
+        if = { limit = { has_gnomish_minority_trigger = yes } add_province_modifier = { name = hp86_family_gnomish duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_settle_elven = {
+    if = { limit = { hp86_invite_elven = yes }
+        if = { limit = { has_elven_minority_trigger = no } add_elven_minority_size_effect = yes }
+        if = { limit = { has_elven_minority_trigger = yes } add_province_modifier = { name = hp86_family_elven duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_settle_human = {
+    if = { limit = { hp86_invite_human = yes }
+        if = { limit = { has_human_minority_trigger = no } add_human_minority_size_effect = yes }
+        if = { limit = { has_human_minority_trigger = yes } add_province_modifier = { name = hp86_family_human duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_settle_halfling = {
+    if = { limit = { hp86_invite_halfling = yes }
+        if = { limit = { has_halfling_minority_trigger = no } add_halfling_minority_size_effect = yes }
+        if = { limit = { has_halfling_minority_trigger = yes } add_province_modifier = { name = hp86_family_halfling duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_settle_goblin = {
+    if = { limit = { hp86_invite_goblin = yes }
+        if = { limit = { has_goblin_minority_trigger = no } add_goblin_minority_size_effect = yes }
+        if = { limit = { has_goblin_minority_trigger = yes } add_province_modifier = { name = hp86_family_goblin duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_settle_kobold = {
+    if = { limit = { hp86_invite_kobold = yes }
+        if = { limit = { has_kobold_minority_trigger = no } add_kobold_minority_size_effect = yes }
+        if = { limit = { has_kobold_minority_trigger = yes } add_province_modifier = { name = hp86_family_kobold duration = -1 } add_province_modifier = { name = hp86_relief duration = 1825 } }
+    }
+}
+
+hp86_restore_people = {
+    if = { limit = { has_no_majority_trigger = yes } add_majority_of_current_culture = yes }
+    if = {
+        limit = { has_elven_majority_trigger = no has_elven_minority_trigger = no }
+        if = { limit = { has_province_flag = elven_minority_large } add_minority_with_correct_tolerance = { race = elven size = large } }
+        else_if = { limit = { has_province_flag = elven_minority_small } add_minority_with_correct_tolerance = { race = elven size = small } }
+    }
+    if = {
+        limit = { has_dwarven_majority_trigger = no has_dwarven_minority_trigger = no }
+        if = { limit = { has_province_flag = dwarven_minority_large } add_minority_with_correct_tolerance = { race = dwarven size = large } }
+        else_if = { limit = { has_province_flag = dwarven_minority_small } add_minority_with_correct_tolerance = { race = dwarven size = small } }
+    }
+    if = {
+        limit = { has_halfling_majority_trigger = no has_halfling_minority_trigger = no }
+        if = { limit = { has_province_flag = halfling_minority_large } add_minority_with_correct_tolerance = { race = halfling size = large } }
+        else_if = { limit = { has_province_flag = halfling_minority_small } add_minority_with_correct_tolerance = { race = halfling size = small } }
+    }
+    if = {
+        limit = { has_gnomish_majority_trigger = no has_gnomish_minority_trigger = no }
+        if = { limit = { has_province_flag = gnomish_minority_large } add_minority_with_correct_tolerance = { race = gnomish size = large } }
+        else_if = { limit = { has_province_flag = gnomish_minority_small } add_minority_with_correct_tolerance = { race = gnomish size = small } }
+    }
+    if = {
+        limit = { has_half_orcish_majority_trigger = no has_half_orcish_minority_trigger = no }
+        if = { limit = { has_province_flag = half_orcish_minority_large } add_minority_with_correct_tolerance = { race = half_orcish size = large } }
+        else_if = { limit = { has_province_flag = half_orcish_minority_small } add_minority_with_correct_tolerance = { race = half_orcish size = small } }
+    }
+    if = {
+        limit = { has_kobold_majority_trigger = no has_kobold_minority_trigger = no }
+        if = { limit = { has_province_flag = kobold_minority_large } add_minority_with_correct_tolerance = { race = kobold size = large } }
+        else_if = { limit = { has_province_flag = kobold_minority_small } add_minority_with_correct_tolerance = { race = kobold size = small } }
+    }
+    if = {
+        limit = { has_orcish_majority_trigger = no has_orcish_minority_trigger = no }
+        if = { limit = { has_province_flag = orcish_minority_large } add_minority_with_correct_tolerance = { race = orcish size = large } }
+        else_if = { limit = { has_province_flag = orcish_minority_small } add_minority_with_correct_tolerance = { race = orcish size = small } }
+    }
+    if = {
+        limit = { has_human_majority_trigger = no has_human_minority_trigger = no }
+        if = { limit = { has_province_flag = human_minority_large } add_minority_with_correct_tolerance = { race = human size = large } }
+        else_if = { limit = { has_province_flag = human_minority_small } add_minority_with_correct_tolerance = { race = human size = small } }
+    }
+    if = {
+        limit = { has_gnollish_majority_trigger = no has_gnollish_minority_trigger = no }
+        if = { limit = { has_province_flag = gnollish_minority_large } add_minority_with_correct_tolerance = { race = gnollish size = large } }
+        else_if = { limit = { has_province_flag = gnollish_minority_small } add_minority_with_correct_tolerance = { race = gnollish size = small } }
+    }
+    if = {
+        limit = { has_ruinborn_majority_trigger = no has_ruinborn_minority_trigger = no }
+        if = { limit = { has_province_flag = ruinborn_minority_large } add_minority_with_correct_tolerance = { race = ruinborn size = large } }
+        else_if = { limit = { has_province_flag = ruinborn_minority_small } add_minority_with_correct_tolerance = { race = ruinborn size = small } }
+    }
+    if = {
+        limit = { has_goblin_majority_trigger = no has_goblin_minority_trigger = no }
+        if = { limit = { has_province_flag = goblin_minority_large } add_minority_with_correct_tolerance = { race = goblin size = large } }
+        else_if = { limit = { has_province_flag = goblin_minority_small } add_minority_with_correct_tolerance = { race = goblin size = small } }
+    }
+    if = {
+        limit = { has_harpy_majority_trigger = no has_harpy_minority_trigger = no }
+        if = { limit = { has_province_flag = harpy_minority_large } add_minority_with_correct_tolerance = { race = harpy size = large } }
+        else_if = { limit = { has_province_flag = harpy_minority_small } add_minority_with_correct_tolerance = { race = harpy size = small } }
+    }
+    if = {
+        limit = { has_troll_majority_trigger = no has_troll_minority_trigger = no }
+        if = { limit = { has_province_flag = troll_minority_large } add_minority_with_correct_tolerance = { race = troll size = large } }
+        else_if = { limit = { has_province_flag = troll_minority_small } add_minority_with_correct_tolerance = { race = troll size = small } }
+    }
+    if = {
+        limit = { has_half_elven_majority_trigger = no has_half_elven_minority_trigger = no }
+        if = { limit = { has_province_flag = half_elven_minority_large } add_minority_with_correct_tolerance = { race = half_elven size = large } }
+        else_if = { limit = { has_province_flag = half_elven_minority_small } add_minority_with_correct_tolerance = { race = half_elven size = small } }
+    }
+    if = {
+        limit = { has_harimari_majority_trigger = no has_harimari_minority_trigger = no }
+        if = { limit = { has_province_flag = harimari_minority_large } add_minority_with_correct_tolerance = { race = harimari size = large } }
+        else_if = { limit = { has_province_flag = harimari_minority_small } add_minority_with_correct_tolerance = { race = harimari size = small } }
+    }
+    if = {
+        limit = { has_hobgoblin_majority_trigger = no has_hobgoblin_minority_trigger = no }
+        if = { limit = { has_province_flag = hobgoblin_minority_large } add_minority_with_correct_tolerance = { race = hobgoblin size = large } }
+        else_if = { limit = { has_province_flag = hobgoblin_minority_small } add_minority_with_correct_tolerance = { race = hobgoblin size = small } }
+    }
+    if = {
+        limit = { has_centaur_majority_trigger = no has_centaur_minority_trigger = no }
+        if = { limit = { has_province_flag = centaur_minority_large } add_minority_with_correct_tolerance = { race = centaur size = large } }
+        else_if = { limit = { has_province_flag = centaur_minority_small } add_minority_with_correct_tolerance = { race = centaur size = small } }
+    }
+    if = {
+        limit = { has_ogre_majority_trigger = no has_ogre_minority_trigger = no }
+        if = { limit = { has_province_flag = ogre_minority_large } add_minority_with_correct_tolerance = { race = ogre size = large } }
+        else_if = { limit = { has_province_flag = ogre_minority_small } add_minority_with_correct_tolerance = { race = ogre size = small } }
+    }
+    if = {
+        limit = { has_lizardfolk_majority_trigger = no has_lizardfolk_minority_trigger = no }
+        if = { limit = { has_province_flag = lizardfolk_minority_large } add_minority_with_correct_tolerance = { race = lizardfolk size = large } }
+        else_if = { limit = { has_province_flag = lizardfolk_minority_small } add_minority_with_correct_tolerance = { race = lizardfolk size = small } }
+    }
+    if = {
+        limit = { has_mechanim_majority_trigger = no has_mechanim_minority_trigger = no }
+        if = { limit = { has_province_flag = mechanim_minority_large } add_minority_with_correct_tolerance = { race = mechanim size = large } }
+        else_if = { limit = { has_province_flag = mechanim_minority_small } add_minority_with_correct_tolerance = { race = mechanim size = small } }
+    }
+    update_racial_province_modifier_tolerance = yes
+}
+
+hp86_cancel = {
+    if = { limit = { has_province_modifier = hp86_family_gnomish } remove_province_modifier = hp86_family_gnomish }
+    if = { limit = { has_province_modifier = hp86_family_elven } remove_province_modifier = hp86_family_elven }
+    if = { limit = { has_province_modifier = hp86_family_human } remove_province_modifier = hp86_family_human }
+    if = { limit = { has_province_modifier = hp86_family_halfling } remove_province_modifier = hp86_family_halfling }
+    if = { limit = { has_province_modifier = hp86_family_goblin } remove_province_modifier = hp86_family_goblin }
+    if = { limit = { has_province_modifier = hp86_family_kobold } remove_province_modifier = hp86_family_kobold }
+    if = { limit = { has_province_modifier = hp86_sore } remove_province_modifier = hp86_sore }
+    if = { limit = { has_province_modifier = hp86_service } remove_province_modifier = hp86_service }
+    if = { limit = { has_province_modifier = hp86_relief } remove_province_modifier = hp86_relief }
+    if = { limit = { has_province_modifier = hp86_agreement } remove_province_modifier = hp86_agreement }
+}
+
+hp86_transfer = {
+    if = { limit = { hp86_lease = yes } hp86_cancel = yes }
+    if = { limit = { has_province_modifier = hp86_hall_masons } remove_province_modifier = hp86_hall_masons }
+    if = { limit = { has_province_modifier = hp86_hall_anvil } remove_province_modifier = hp86_hall_anvil }
+    if = { limit = { has_province_modifier = hp86_hall_estate } remove_province_modifier = hp86_hall_estate }
+    if = { limit = { has_province_modifier = hp86_hall_stars } remove_province_modifier = hp86_hall_stars }
+    if = { limit = { has_province_modifier = hp86_hall_pipe } remove_province_modifier = hp86_hall_pipe }
+    if = { limit = { has_province_modifier = hp86_hall_ram } remove_province_modifier = hp86_hall_ram }
+    if = { limit = { has_province_modifier = hp86_hall_wheel } remove_province_modifier = hp86_hall_wheel }
+    if = { limit = { has_province_modifier = hp86_hall_key } remove_province_modifier = hp86_hall_key }
+    if = { limit = { has_province_modifier = hp86_hall_coin } remove_province_modifier = hp86_hall_coin }
+    if = { limit = { has_province_modifier = hp86_hall_ice } remove_province_modifier = hp86_hall_ice }
+}
+
+hp86_reconcile = {
+    if = { limit = { has_province_modifier = hp86_family_gnomish NOT = { AND = { has_gnomish_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } } } } }
+        hp86_cancel = yes
+    }
+    if = { limit = { has_province_modifier = hp86_family_elven NOT = { AND = { has_elven_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } } } } }
+        hp86_cancel = yes
+    }
+    if = { limit = { has_province_modifier = hp86_family_human NOT = { AND = { has_human_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } } } } }
+        hp86_cancel = yes
+    }
+    if = { limit = { has_province_modifier = hp86_family_halfling NOT = { AND = { has_halfling_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } } } } }
+        hp86_cancel = yes
+    }
+    if = { limit = { has_province_modifier = hp86_family_goblin NOT = { AND = { has_goblin_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_goblin_expulsion } NOT = { has_country_modifier = racial_pop_goblin_purge } } } } }
+        hp86_cancel = yes
+    }
+    if = { limit = { has_province_modifier = hp86_family_kobold NOT = { AND = { has_kobold_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_kobold_expulsion } NOT = { has_country_modifier = racial_pop_kobold_purge } } } } }
+        hp86_cancel = yes
+    }
+}
+
+hp86_halls = {
+    if = {
+        limit = { mission_completed = amld_capital_restoration 4119 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_masons } } }
+        4119 = { add_province_modifier = { name = hp86_hall_masons duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = I01_the_mithril_forges 4236 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_anvil } } }
+        4236 = { add_province_modifier = { name = hp86_hall_anvil duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_orl_lords 2868 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_estate } } }
+        2868 = { add_province_modifier = { name = hp86_hall_estate duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_vaz_setzunkhupa 4020 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_stars } } }
+        4020 = { add_province_modifier = { name = hp86_hall_stars duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_jor_plumbing 2963 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_pipe } } }
+        2963 = { add_province_modifier = { name = hp86_hall_pipe duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_ram_saddle 4147 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_ram } } }
+        4147 = { add_province_modifier = { name = hp86_hall_ram duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_rail_yard 2931 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_wheel } } }
+        2931 = { add_province_modifier = { name = hp86_hall_wheel duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_koz_registry 4056 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_key } } }
+        4056 = { add_province_modifier = { name = hp86_hall_key duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_khu_bank 2863 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_coin } } }
+        2863 = { add_province_modifier = { name = hp86_hall_coin duration = -1 } }
+    }
+    if = {
+        limit = { mission_completed = anbexp_frost_smiths 4208 = { owned_by = ROOT hp86_site = yes NOT = { has_province_modifier = hp86_hall_ice } } }
+        4208 = { add_province_modifier = { name = hp86_hall_ice duration = -1 } }
+    }
+}
+
+hp86_hear = {
+    if = { limit = { has_province_modifier = hp86_family_gnomish has_gnomish_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } } } province_event = { id = hp86.30 } }
+    else_if = { limit = { has_province_modifier = hp86_family_elven has_elven_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } } } province_event = { id = hp86.31 } }
+    else_if = { limit = { has_province_modifier = hp86_family_human has_human_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } } } province_event = { id = hp86.32 } }
+    else_if = { limit = { has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } } } province_event = { id = hp86.33 } }
+    else_if = { limit = { has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_goblin_expulsion } NOT = { has_country_modifier = racial_pop_goblin_purge } } } province_event = { id = hp86.34 } }
+    else_if = { limit = { has_province_modifier = hp86_family_kobold has_kobold_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_kobold_expulsion } NOT = { has_country_modifier = racial_pop_kobold_purge } } } province_event = { id = hp86.35 } }
+}
+
+hp86_year = {
+    hp86_halls = yes
+    every_owned_province = { limit = { hp86_lease = yes } hp86_reconcile = yes }
+    if = {
+        limit = { NOT = { has_country_modifier = hp86_recess } }
+        if = {
+            limit = { any_owned_province = { hp86_ward_ready = yes hp86_distress = yes } }
+            random_owned_province = { limit = { hp86_ward_ready = yes hp86_distress = yes } hp86_hear = yes }
+        }
+        else = { random_owned_province = { limit = { hp86_ward_ready = yes } hp86_hear = yes } }
+    }
+}
+
+hp86_canals = {
+    if = {
+        limit = { hp86_realm = yes NOT = { check_variable = { which = hp86_vale value = 1 } } NOT = { has_global_flag = serpent_vale_irrigation } }
+        set_variable = { which = hp86_vale value = 1 }
+        country_event = { id = hp86.10 }
+    }
+}
+
+hp86_north = {
+    random_owned_province = { limit = { area = castle_hill_area hp86_vale_site = yes hp86_lease = no NOT = { province_id = 4120 } } province_event = { id = hp86.11 } }
+}
+
+hp86_south = {
+    random_owned_province = { limit = { area = royal_terrace_area hp86_vale_site = yes hp86_lease = no NOT = { province_id = 4121 } } province_event = { id = hp86.12 } }
+}
+
+hp86_west = {
+    random_owned_province = { limit = { area = assembly_terrace_area hp86_vale_site = yes hp86_lease = no } province_event = { id = hp86.13 } }
+}
+
+hp86_east = {
+    random_owned_province = { limit = { area = common_terrace_area hp86_vale_site = yes hp86_lease = no } province_event = { id = hp86.14 } }
+}
+
+hp86_bread = {
+    if = {
+        limit = { hp86_realm = yes has_global_flag = serpent_vale_irrigation
+            NOT = { check_variable = { which = hp86_vale value = 2 } }
+            any_owned_province = { hp86_vale_site = yes } }
+        set_variable = { which = hp86_vale value = 2 }
+        country_event = { id = hp86.15 days = 12 }
+    }
+}

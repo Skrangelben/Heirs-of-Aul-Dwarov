@@ -1,0 +1,5 @@
+spriteTypes = {
+    spriteType = { name = "anbexp_icon_restless" texturefile = "gfx/interface/anbexp/anbexp_icon_restless.dds" }
+    spriteType = { name = "anbexp_icon_watchful" texturefile = "gfx/interface/anbexp/anbexp_icon_watchful.dds" }
+    spriteType = { name = "anbexp_icon_content" texturefile = "gfx/interface/anbexp/anbexp_icon_content.dds" }
+}

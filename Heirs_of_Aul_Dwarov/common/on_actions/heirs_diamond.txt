@@ -1,0 +1,52 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h22_home } h22_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4093 } anbexp_page_14_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { NOT = { mission_completed = h22_home } } h22_month = yes }
+        else = {
+            h22_sync = yes
+            if = { limit = { is_variable_equal = { which = h22_grade value = 7 } h22_guild_ready = yes } h22_open_guild = yes }
+            if = { limit = { is_variable_equal = { which = h22_law value = 2 } NOT = { current_debate = h22_dissent_bill } } h22_adjourn = yes }
+            if = { limit = { is_variable_equal = { which = h22_law value = 8 } OR = { h12_free = yes has_parliament = no } } h22_adjourn = yes }
+            if = { limit = { is_variable_equal = { which = h22_law value = 7 } h22_hearing = yes } h22_summon = yes }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { province_id = 4093 }
+        if = { limit = { has_province_modifier = h22_memory } remove_province_modifier = h22_memory } if = { limit = { has_province_modifier = h22_watch } remove_province_modifier = h22_watch } if = { limit = { has_province_modifier = h22_courts } remove_province_modifier = h22_courts } if = { limit = { has_province_modifier = h22_inspectors } remove_province_modifier = h22_inspectors }
+        2948 = { if = { limit = { has_province_modifier = h22_work_quarry } remove_province_modifier = h22_work_quarry } } 2947 = { if = { limit = { has_province_modifier = h22_work_greater } remove_province_modifier = h22_work_greater } } 2950 = { if = { limit = { has_province_modifier = h22_work_lesser } remove_province_modifier = h22_work_lesser } } 4093 = { if = { limit = { has_province_modifier = h22_work_assay } remove_province_modifier = h22_work_assay } }
+        owner = {
+            if = { limit = { heirs_vault_realm = yes NOT = { mission_completed = h22_home } }
+                set_variable = { which = h22_entry value = 0 }
+                if = { limit = { FROM = { tag = H76 } NOT = { is_variable_equal = { which = h22_answer value = 3 } } }
+                    set_variable = { which = h22_entry value = 2 }
+                    4093 = { add_province_modifier = { name = h22_memory duration = 7300 } h22_restless = yes }
+                }
+            }
+        }
+        FROM = {
+            if = { limit = { heirs_vault_realm = yes }
+                set_variable = { which = h22_entry value = 0 }
+                set_variable = { which = h22_months value = 0 }
+                h22_close = yes
+                if = { limit = { is_variable_equal = { which = h22_law value = 2 } } h22_adjourn = yes }
+            }
+        }
+    }
+    if = { limit = { province_id = 2948 } if = { limit = { has_province_modifier = h22_licence } remove_province_modifier = h22_licence } }
+    if = { limit = { province_id = 2948 } if = { limit = { has_province_modifier = h22_work_quarry } remove_province_modifier = h22_work_quarry } }
+    if = { limit = { province_id = 2947 } if = { limit = { has_province_modifier = h22_work_greater } remove_province_modifier = h22_work_greater } }
+    if = { limit = { province_id = 2950 } if = { limit = { has_province_modifier = h22_work_lesser } remove_province_modifier = h22_work_lesser } }
+    if = { limit = { OR = { province_id = 4093 province_id = 4238 province_id = 2942 } } 4093 = { if = { limit = { has_province_modifier = h22_exchange } remove_province_modifier = h22_exchange } } 4238 = { if = { limit = { has_province_modifier = h22_exchange } remove_province_modifier = h22_exchange } } 2942 = { if = { limit = { has_province_modifier = h22_exchange } remove_province_modifier = h22_exchange } } }
+}
+on_parliament_debate_failed = {
+    if = { limit = { is_variable_equal = { which = h22_law value = 2 } OR = { current_debate = h22_dissent_bill has_active_debate = no } } h22_fail = yes }
+}
+on_parliament_debate_reset = {
+    if = { limit = { is_variable_equal = { which = h22_law value = 2 } } h22_adjourn = yes }
+}

@@ -1,0 +1,24 @@
+h25_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h25_site = { h25_town = yes is_core = ROOT hw_sound = yes }
+h25_safe = { heirs_vault_realm = yes 4100 = { h25_site = yes } }
+h25_diamonds = { h22_safe = yes 2948 = { h25_town = yes has_province_modifier = h22_work_quarry } }
+h25_glass = { 4238 = { h25_site = yes has_province_modifier = h24_academy } }
+h25_lattice = { has_country_flag = DA_RS_HOLD_Verkal_Skomdihr_enabled }
+h25_contacts = { OR = { mission_completed = h21_woods h21_woods_friend = yes } }
+h25_driven = { 4100 = { has_province_flag = DA_Guest_done } }
+h25_sealed = { 4100 = { has_province_modifier = DA_LE_contained_maze_guest } }
+h25_traded = {
+    OR = {
+        has_country_flag = DA_Guest_bargain_captain
+        has_country_flag = DA_Guest_bargain_harvest
+        has_country_flag = DA_Guest_bargain_wood
+    }
+}
+h25_account = { OR = { h25_driven = yes h25_sealed = yes h25_traded = yes } }
+h25_open = { h25_safe = yes is_variable_equal = { which = h25_verdict value = 1 } }
+h25_line = { DA_RW_working_7 = yes 2944 = { h25_town = yes } 2945 = { h25_town = yes } 2946 = { h25_town = yes } 2962 = { h25_town = yes } 4240 = { h25_town = yes } 2969 = { h25_town = yes } 2968 = { h25_town = yes } 2970 = { h25_town = yes } 2979 = { h25_town = yes } }
+h25_read_1 = { check_variable = { which = h25_chapter value = 1 } }
+h25_read_2 = { check_variable = { which = h25_chapter value = 2 } }
+h25_read_3 = { check_variable = { which = h25_chapter value = 3 } }
+h25_read_4 = { check_variable = { which = h25_chapter value = 4 } }
+h25_read_5 = { check_variable = { which = h25_chapter value = 5 } }

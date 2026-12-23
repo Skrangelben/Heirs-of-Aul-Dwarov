@@ -1,0 +1,40 @@
+# Taken unchanged from ACE (common/ideas/aa_extended_country_ideas.txt)
+AC5_ideas = { #magmascale
+	start = {
+		fire_damage = 0.1
+		core_creation = -0.1
+	}
+	bonus = {
+		province_warscore_cost = -0.1
+	}
+	trigger = {
+		tag = AC5
+	}
+
+	free = yes
+
+	AC5_remember_the_fall = {
+		army_tradition = 0.5
+	}
+	AC5_heated_home = {
+		defensiveness = 0.2
+	}
+	AC5_river_of_lava = {
+		prestige = 1
+		build_time = -0.1
+	}
+	AC5_industrial_lavaforge = {
+		production_efficiency = 0.15
+	}
+	AC5_giant_anger = {
+		shock_damage_received = -0.10
+	}
+	AC5_obsidian_cities = {
+		development_cost_in_primary_culture = -0.05
+		build_cost = -0.1
+	}
+	AC5_firegrown_plants = {
+		land_attrition = -0.1
+		manpower_recovery_speed = 0.10
+	}
+}

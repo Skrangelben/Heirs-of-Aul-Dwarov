@@ -1,0 +1,93 @@
+hp86_realm = {
+    ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+}
+
+hp86_site = {
+    owner = { hp86_realm = yes } is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold }
+}
+
+hp86_vale_site = {
+    hp86_site = yes region = serpents_vale_region has_province_modifier = efficient_irrigation NOT = { has_terrain = dwarven_road }
+}
+
+hp86_lease = {
+    OR = {
+        has_province_modifier = hp86_family_gnomish
+        has_province_modifier = hp86_family_elven
+        has_province_modifier = hp86_family_human
+        has_province_modifier = hp86_family_halfling
+        has_province_modifier = hp86_family_goblin
+        has_province_modifier = hp86_family_kobold
+    }
+}
+
+hp86_ward_ready = {
+    hp86_site = yes hp86_lease = yes controlled_by = owner NOT = { has_province_modifier = hp86_relief } NOT = { has_province_modifier = hp86_sore } NOT = { has_province_modifier = hp86_service }
+}
+
+hp86_ogre_council = {
+    OR = { has_global_flag = amld_ogre_vale has_ogre_minority_trigger = yes culture = mossmouth_ogre }
+}
+
+hp86_local_lenses = {
+    owned_by = ROOT owner = { hp86_permit_gnomish = yes } OR = { has_building = gnomish_communities has_gnomish_minority_trigger = yes has_gnomish_majority_trigger = yes }
+}
+
+hp86_permit_gnomish = {
+    NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } OR = { medium_tolerance_gnomish_race_trigger = yes high_tolerance_gnomish_race_trigger = yes }
+}
+
+hp86_invite_gnomish = {
+    hp86_site = yes hp86_lease = no has_gnomish_majority_trigger = no owner = { hp86_realm = yes hp86_permit_gnomish = yes }
+}
+
+hp86_permit_elven = {
+    NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } OR = { medium_tolerance_elven_race_trigger = yes high_tolerance_elven_race_trigger = yes }
+}
+
+hp86_invite_elven = {
+    hp86_site = yes hp86_lease = no has_elven_majority_trigger = no owner = { hp86_realm = yes hp86_permit_elven = yes }
+}
+
+hp86_permit_human = {
+    NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } OR = { medium_tolerance_human_race_trigger = yes high_tolerance_human_race_trigger = yes }
+}
+
+hp86_invite_human = {
+    hp86_site = yes hp86_lease = no has_human_majority_trigger = no owner = { hp86_realm = yes hp86_permit_human = yes }
+}
+
+hp86_permit_halfling = {
+    NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } OR = { medium_tolerance_halfling_race_trigger = yes high_tolerance_halfling_race_trigger = yes }
+}
+
+hp86_invite_halfling = {
+    hp86_site = yes hp86_lease = no has_halfling_majority_trigger = no owner = { hp86_realm = yes hp86_permit_halfling = yes }
+}
+
+hp86_permit_goblin = {
+    NOT = { has_country_modifier = racial_pop_goblin_expulsion } NOT = { has_country_modifier = racial_pop_goblin_purge } OR = { medium_tolerance_goblin_race_trigger = yes high_tolerance_goblin_race_trigger = yes }
+}
+
+hp86_invite_goblin = {
+    hp86_site = yes hp86_lease = no has_goblin_majority_trigger = no owner = { hp86_realm = yes hp86_permit_goblin = yes }
+}
+
+hp86_permit_kobold = {
+    NOT = { has_country_modifier = racial_pop_kobold_expulsion } NOT = { has_country_modifier = racial_pop_kobold_purge } OR = { medium_tolerance_kobold_race_trigger = yes high_tolerance_kobold_race_trigger = yes }
+}
+
+hp86_invite_kobold = {
+    hp86_site = yes hp86_lease = no has_kobold_majority_trigger = no owner = { hp86_realm = yes hp86_permit_kobold = yes }
+}
+
+hp86_distress = {
+    OR = {
+        AND = { has_province_modifier = hp86_family_gnomish owner = { low_tolerance_gnomish_race_trigger = yes } }
+        AND = { has_province_modifier = hp86_family_elven owner = { low_tolerance_elven_race_trigger = yes } }
+        AND = { has_province_modifier = hp86_family_human owner = { low_tolerance_human_race_trigger = yes } }
+        AND = { has_province_modifier = hp86_family_halfling owner = { low_tolerance_halfling_race_trigger = yes } }
+        AND = { has_province_modifier = hp86_family_goblin owner = { low_tolerance_goblin_race_trigger = yes } }
+        AND = { has_province_modifier = hp86_family_kobold owner = { low_tolerance_kobold_race_trigger = yes } }
+    }
+}

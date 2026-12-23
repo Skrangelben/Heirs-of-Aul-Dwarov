@@ -1,0 +1,32 @@
+on_parliament_debate_failed = {
+	if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 8 } OR = { AND = { current_debate = anbexp_rail_bill } AND = { has_active_debate = no } } }
+		if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2931 has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } 2931 = { anbexp_sund_seat = yes } }
+			set_variable = { which = anbexp_rail_law value = 9 }
+			add_country_modifier = { name = anbexp_rail_tax duration = 3650 }
+			2931 = { anbexp_hold_mood_down = yes }
+			add_prestige = -5
+		}
+		else = { set_variable = { which = anbexp_rail_law value = 7 } }
+	}
+}
+
+on_parliament_debate_reset = {
+	if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 8 } }
+		set_variable = { which = anbexp_rail_law value = 7 }
+	}
+}
+
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { is_variable_equal = { which = anbexp_rail_law value = 8 } NOT = { current_debate = anbexp_rail_bill } }
+			set_variable = { which = anbexp_rail_law value = 7 }
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_rail_phase value = 2 } }
+			anbexp_rail_dispatch = yes
+		}
+		if = { limit = { is_variable_equal = { which = anbexp_rail_arrival value = 1 } }
+			anbexp_rail_mail = yes
+		}
+	}
+}
+

@@ -1,0 +1,27 @@
+anbexp_open_records = {
+	category = 2
+	allow = { anbexp_stars_quorum = yes NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } OR = { is_variable_equal = { which = anbexp_jor_records value = 7 } is_variable_equal = { which = anbexp_jor_records value = 8 } } }
+	on_issue_taken = { hidden_effect = { if = { limit = { is_variable_equal = { which = anbexp_jor_records value = 7 } anbexp_stars_quorum = yes NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } } set_variable = { which = anbexp_jor_records value = 8 } } } }
+	effect = {
+		custom_tooltip = anbexp_stars_verdict_tt
+		if = { limit = { OR = { is_variable_equal = { which = anbexp_jor_records value = 8 } is_variable_equal = { which = anbexp_jor_records value = 7 } } }
+			if = { limit = { anbexp_stars_quorum = yes }
+				set_variable = { which = anbexp_jor_records value = 4 }
+				change_innovativeness = 2
+				if = { limit = { OR = { is_variable_equal = { which = anbexp_jor_stone value = 3 } is_variable_equal = { which = anbexp_jor_stone value = 4 } } }
+					custom_tooltip = anbexp_stars_ready_tt
+				}
+				else = {
+					2963 = { add_province_modifier = { name = anbexp_stars_uproar duration = 1825 } }
+				}
+				country_event = { id = anbexp_stars.12 }
+			}
+			else = {
+				set_variable = { which = anbexp_jor_records value = 7 }
+			}
+		}
+	}
+	chance = { factor = 100 }
+	ai_will_do = { factor = 0 }
+}
+

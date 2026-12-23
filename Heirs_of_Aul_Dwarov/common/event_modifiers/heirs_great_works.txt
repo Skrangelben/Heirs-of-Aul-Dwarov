@@ -1,0 +1,61 @@
+hw_water_train = { supply_limit_modifier = 0.15 }
+hw_return_cars = { local_production_efficiency = 0.10 }
+hw_free_wages = { local_unrest = -2 }
+hw_parole = { local_manpower_modifier = 0.10 }
+hw_debt = { local_production_efficiency = 0.15 local_unrest = 2 }
+hw_grant_1 = { local_unrest = -2 local_tax_modifier = 0.10 }
+hw_grant_5 = { local_friendly_movement_speed = 0.20 supply_limit_modifier = 0.25 }
+hw_grant_6 = { local_unrest = -2 local_institution_spread = 0.15 }
+hw_grant_8 = { local_tax_modifier = 0.15 local_manpower_modifier = 0.10 }
+hw_grant_10 = { supply_limit_modifier = 0.35 local_garrison_size = 0.15 }
+hw_grant_11 = { trade_goods_size = 0.40 local_production_efficiency = 0.10 }
+hw_grant_13 = { local_defensiveness = 0.20 local_unrest = -1 }
+hw_grant_14 = { local_production_efficiency = 0.15 supply_limit_modifier = 0.25 }
+hw_grant_15 = { local_build_time = -0.15 local_development_cost = -0.08 }
+hw_grant_16 = { trade_goods_size = 0.150 local_production_efficiency = 0.050 }
+hw_grant_17 = { local_defensiveness = 0.120 local_garrison_size = 0.040 }
+hw_grant_18 = { local_tax_modifier = 0.050 local_unrest = -1.000 }
+hw_grant_19 = { trade_goods_size = 0.200 local_production_efficiency = 0.040 }
+hw_grant_20 = { local_production_efficiency = 0.080 local_build_time = -0.040 }
+hw_grant_21 = { local_defensiveness = 0.080 local_tax_modifier = 0.050 }
+hw_grant_22 = { local_manpower_modifier = 0.060 local_build_cost = -0.040 }
+hw_grant_23 = { supply_limit_modifier = 0.120 local_friendly_movement_speed = 0.050 }
+hw_grant_24 = { local_build_cost = -0.050 local_build_time = -0.080 }
+hw_grant_25 = { local_defensiveness = 0.15 local_unrest = -1 }
+hw_grant_26 = { local_tax_modifier = 0.070 local_unrest = -1.000 }
+hw_grant_27 = { supply_limit_modifier = 0.120 local_development_cost = -0.020 }
+hw_grant_28 = { local_regiment_cost = -0.040 local_production_efficiency = 0.060 }
+hw_grant_29 = { local_defensiveness = 0.080 supply_limit_modifier = 0.120 }
+hw_grant_30 = { local_tax_modifier = 0.060 local_institution_spread = 0.100 }
+hw_grant_31 = { local_production_efficiency = 0.15 local_tax_modifier = 0.10 }
+hw_grant_32 = { supply_limit_modifier = 0.100 local_production_efficiency = 0.050 }
+hw_grant_33 = { local_tax_modifier = 0.080 local_production_efficiency = 0.040 }
+hw_grant_34 = { local_institution_spread = 0.150 local_development_cost = -0.020 }
+hw_grant_35 = { local_defensiveness = 0.100 local_garrison_size = 0.080 }
+hw_grant_36 = { trade_goods_size = 0.150 local_tax_modifier = 0.060 }
+
+h17_steel_1 = { local_great_project_upgrade_time = -0.05 }
+h17_steel_2 = { local_great_project_upgrade_time = -0.10 }
+h17_steel_3 = { local_great_project_upgrade_time = -0.15 }
+h17_materials = {
+    DA_fake_arcane_metal_adder = 1
+    DA_fake_enchanted_building_material_adder = 1
+}
+
+# Upgrade rewards. The original ids support existing province modifiers.
+arg_ordstun_great_clast_shafts_development = { development_cost = -0.1 }
+earthseed_missionaries = { missionaries = 1 global_missionary_strength = 0.02 church_loyalty_modifier = 0.15 }
+emerald_spire_emerald_deposit_beneath_the_spire = { trade_goods_size_modifier = 0.25 trade_goods_size = 0.5 }
+grozumdhir_green_gate_friendlier_relations = { improve_relation_modifier = 0.3 promote_culture_cost = -0.5 }
+haraz_orldhum_nobles_pleased_with_hold_improvements = { nobles_loyalty_modifier = 0.1 nobles_influence_modifier = 0.05 stability_cost_modifier = -0.2 }
+kozenad_brothel_new_ladies_of_the_opal_calling = { global_unrest = -2 global_tax_modifier = 0.33 development_cost = -0.2 }
+ovdal_az_an_display_of_state_power = { global_autonomy = -0.1 diplomatic_reputation = 2 }
+ovdal_kanzad_cannon_foundry_experimental_artillery = { backrow_artillery_damage = 0.1 siege_ability = 0.15 }
+ovdal_lodhum_tunnel_of_love_colonizing_the_serpentspine = { colonists = 1 colony_cost_modifier = -0.5 }
+sedadhum_discovery_of_mithril_large = { trade_goods_size = 1 trade_goods_size_modifier = 0.33 }
+sedadhum_discovery_of_mithril_medium = { trade_goods_size_modifier = -0.1 }
+sedadhum_discovery_of_mithril_small = { trade_goods_size_modifier = -0.33 }
+seghdihr_home_of_the_seg_band_warriors_of_the_segbandal = { fire_damage = 0.1 artillery_fire = 0.25 }
+tuwad_dhumakon_gardens_prosperity = { global_prosperity_growth = 0.5 global_monthly_devastation = -0.25 development_cost = -0.1 }
+verkal_dromak_mage_academy_mages_summon_large_damestear_meteor = { trade_goods_size = 1 }
+verkal_skomdihr_warding_gate_extra_firepower = { fire_damage = 0.15 }

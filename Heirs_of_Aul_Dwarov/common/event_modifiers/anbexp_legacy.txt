@@ -1,0 +1,20 @@
+anbexp_legacy_mith_1 = { manpower_recovery_speed = 0.05 }
+
+anbexp_legacy_mith_2 = { merc_maintenance_modifier = -0.10 }
+
+anbexp_legacy_vaz_1 = { trade_efficiency = 0.05 }
+
+anbexp_legacy_vaz_2 = { technology_cost = -0.025 }
+
+anbexp_legacy_orl_1 = { production_efficiency = 0.05 }
+
+anbexp_legacy_orl_2 = { infantry_power = 0.05 }
+
+anbexp_legacy_jor_1 = { global_unrest = -1 }
+
+anbexp_legacy_jor_2 = { artillery_power = 0.05 }
+
+anbexp_legacy_ram_1 = { land_attrition = -0.10 }
+
+anbexp_legacy_ram_2 = { cavalry_power = 0.075 }
+

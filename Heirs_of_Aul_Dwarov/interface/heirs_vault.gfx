@@ -1,0 +1,27 @@
+spriteTypes = {
+	spriteType = { name = "GFX_heirs_case_agate_384" texturefile = "gfx/interface/anbexp/archives/hv_agate_384.dds" }
+	spriteType = { name = "GFX_heirs_case_agate_72" texturefile = "gfx/interface/anbexp/archives/hv_agate_72.dds" }
+	spriteType = { name = "GFX_heirs_case_blade_384" texturefile = "gfx/interface/anbexp/archives/hv_blade_384.dds" }
+	spriteType = { name = "GFX_heirs_case_blade_72" texturefile = "gfx/interface/anbexp/archives/hv_blade_72.dds" }
+	spriteType = { name = "GFX_heirs_case_bound_384" texturefile = "gfx/interface/anbexp/archives/hv_bound_384.dds" }
+	spriteType = { name = "GFX_heirs_case_bound_72" texturefile = "gfx/interface/anbexp/archives/hv_bound_72.dds" }
+	spriteType = { name = "GFX_heirs_case_copy_384" texturefile = "gfx/interface/anbexp/archives/hv_copy_384.dds" }
+	spriteType = { name = "GFX_heirs_case_copy_72" texturefile = "gfx/interface/anbexp/archives/hv_copy_72.dds" }
+	spriteType = { name = "GFX_heirs_case_rind_384" texturefile = "gfx/interface/anbexp/archives/hv_rind_384.dds" }
+	spriteType = { name = "GFX_heirs_case_rind_72" texturefile = "gfx/interface/anbexp/archives/hv_rind_72.dds" }
+	spriteType = { name = "GFX_heirs_case_shade0_384" texturefile = "gfx/interface/anbexp/archives/hv_shade0_384.dds" }
+	spriteType = { name = "GFX_heirs_case_shade0_72" texturefile = "gfx/interface/anbexp/archives/hv_shade0_72.dds" }
+	spriteType = { name = "GFX_heirs_case_shade1_384" texturefile = "gfx/interface/anbexp/archives/hv_shade1_384.dds" }
+	spriteType = { name = "GFX_heirs_case_shade1_72" texturefile = "gfx/interface/anbexp/archives/hv_shade1_72.dds" }
+	spriteType = { name = "GFX_heirs_case_shade2_384" texturefile = "gfx/interface/anbexp/archives/hv_shade2_384.dds" }
+	spriteType = { name = "GFX_heirs_case_shade2_72" texturefile = "gfx/interface/anbexp/archives/hv_shade2_72.dds" }
+	spriteType = { name = "GFX_heirs_case_shade3_384" texturefile = "gfx/interface/anbexp/archives/hv_shade3_384.dds" }
+	spriteType = { name = "GFX_heirs_case_shade3_72" texturefile = "gfx/interface/anbexp/archives/hv_shade3_72.dds" }
+	spriteType = { name = "GFX_heirs_case_staff_384" texturefile = "gfx/interface/anbexp/archives/hv_staff_384.dds" }
+	spriteType = { name = "GFX_heirs_case_staff_72" texturefile = "gfx/interface/anbexp/archives/hv_staff_72.dds" }
+	spriteType = { name = "GFX_heirs_case_tablet" texturefile = "gfx/interface/anbexp/archives/hv_tablet.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_heirs_case_vacant_384" texturefile = "gfx/interface/anbexp/archives/hv_vacant_384.dds" }
+	spriteType = { name = "GFX_heirs_case_vacant_72" texturefile = "gfx/interface/anbexp/archives/hv_vacant_72.dds" }
+	spriteType = { name = "GFX_heirs_case_wheel_384" texturefile = "gfx/interface/anbexp/archives/hv_wheel_384.dds" }
+	spriteType = { name = "GFX_heirs_case_wheel_72" texturefile = "gfx/interface/anbexp/archives/hv_wheel_72.dds" }
+}

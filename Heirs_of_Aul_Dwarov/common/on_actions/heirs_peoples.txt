@@ -1,0 +1,10 @@
+on_startup = {
+    country_event = { id = guisubmod.1 days = 2 }
+}
+on_province_owner_change = {
+    hp86_transfer = yes
+    if = { limit = { is_empty = no } hp86_restore_people = yes }
+}
+on_yearly_pulse = {
+    if = { limit = { hp86_realm = yes } hp86_year = yes }
+}

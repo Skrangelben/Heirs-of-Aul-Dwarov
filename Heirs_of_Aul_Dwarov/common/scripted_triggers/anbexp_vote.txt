@@ -1,0 +1,14 @@
+anbexp_vote_parties = {
+	OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+	ai = no
+	has_parliament = yes
+	NOT = { has_country_flag = anbexp_sund_king }
+	NOT = { has_disaster = anbexp_sundering }
+	4236 = { owned_by = ROOT anbexp_sund_seat = yes }
+	2868 = { owned_by = ROOT anbexp_sund_seat = yes }
+}
+
+anbexp_vote_settled = {
+	OR = { is_variable_equal = { which = anbexp_vote_judgement value = 1 } is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 3 } is_variable_equal = { which = anbexp_vote_judgement value = 4 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } }
+}
+

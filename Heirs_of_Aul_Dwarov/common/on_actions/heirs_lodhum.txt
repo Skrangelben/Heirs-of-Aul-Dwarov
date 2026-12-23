@@ -1,0 +1,34 @@
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { mission_completed = h21_home } } h21_month = yes }
+        if = { limit = { NOT = { owns = 2973 } anbexp_page_13_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { province_id = 2973 }
+        if = { limit = { has_province_modifier = h21_rights } remove_province_modifier = h21_rights } if = { limit = { has_province_modifier = h21_inn } remove_province_modifier = h21_inn } if = { limit = { has_province_modifier = h21_watch } remove_province_modifier = h21_watch } if = { limit = { has_province_modifier = h21_bread } remove_province_modifier = h21_bread } if = { limit = { has_province_modifier = h21_passage } remove_province_modifier = h21_passage }
+        owner = {
+            if = { limit = { heirs_vault_realm = yes NOT = { mission_completed = h21_home } }
+                set_variable = { which = h21_entry value = 0 }
+                if = { limit = { FROM = { tag = H77 } NOT = { is_variable_equal = { which = h21_answer value = 2 } } }
+                    set_variable = { which = h21_entry value = 2 }
+                }
+            }
+        }
+        FROM = {
+            if = { limit = { heirs_vault_realm = yes }
+                set_variable = { which = h21_entry value = 0 }
+                set_variable = { which = h21_months value = 0 }
+                h21_close = yes
+            }
+        }
+    }
+    if = { limit = { OR = { province_id = 2971 province_id = 2972 province_id = 2976 } }
+        if = { limit = { has_province_modifier = h21_perch } remove_province_modifier = h21_perch } if = { limit = { has_province_modifier = h21_pass } remove_province_modifier = h21_pass } if = { limit = { has_province_modifier = h21_season } remove_province_modifier = h21_season } if = { limit = { has_province_modifier = h21_vines } remove_province_modifier = h21_vines }
+        if = { limit = { province_id = 2971 is_city = yes h21_cellar = no owner = { heirs_vault_realm = yes mission_completed = h21_earth } } add_province_modifier = { name = h21_vines duration = -1 } }
+        if = { limit = { province_id = 2972 is_city = yes h21_cellar = no owner = { heirs_vault_realm = yes mission_completed = h21_nook } } add_province_modifier = { name = h21_vines duration = -1 } }
+        if = { limit = { province_id = 2976 is_city = yes h21_cellar = no owner = { heirs_vault_realm = yes mission_completed = h21_heart } } add_province_modifier = { name = h21_vines duration = -1 } }
+    }
+}

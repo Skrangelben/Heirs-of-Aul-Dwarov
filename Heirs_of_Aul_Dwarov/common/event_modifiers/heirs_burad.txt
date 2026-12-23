@@ -1,0 +1,11 @@
+h20_fields = { trade_goods_size = 1 local_production_efficiency = 0.20 supply_limit_modifier = 0.15 }
+h20_stone = { local_build_cost = -0.10 local_build_time = -0.15 local_development_cost = -0.05 }
+h20_shelter = { local_monthly_devastation = -0.10 local_unrest = -1 }
+h20_guard = { local_monthly_devastation = -0.15 }
+h20_concession = { local_production_efficiency = 0.20 trade_goods_size_modifier = 0.10 }
+h20_arms = { local_build_cost = -0.15 local_manpower_modifier = 0.20 }
+h20_influence = { burghers_influence_modifier = 0.10 }
+h20_assent = { holds_loyalty_modifier = 0.05 }
+h20_joints = { local_production_efficiency = 0.10 }
+h20_delivery = { local_unrest = -1 local_monthly_devastation = -0.10 }
+h20_covenant = { global_supply_limit_modifier = 0.05 land_attrition = -0.05 }

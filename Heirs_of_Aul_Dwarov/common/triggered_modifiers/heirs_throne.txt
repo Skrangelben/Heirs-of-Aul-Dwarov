@@ -1,0 +1,40 @@
+h13_monarchy1 = {
+    potential = { owns = 4119 government = monarchy }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 1 } NOT = { has_great_project = { type = kronium_throne tier = 2 } } } }
+    legitimacy = 0.25
+}
+h13_republic1 = {
+    potential = { owns = 4119 government = republic }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 1 } NOT = { has_great_project = { type = kronium_throne tier = 2 } } } }
+    republican_tradition = 0.05
+}
+h13_monarchy2 = {
+    potential = { owns = 4119 government = monarchy }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 2 } NOT = { has_great_project = { type = kronium_throne tier = 3 } } } }
+    legitimacy = 0.50
+}
+h13_republic2 = {
+    potential = { owns = 4119 government = republic }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 2 } NOT = { has_great_project = { type = kronium_throne tier = 3 } } } }
+    republican_tradition = 0.10
+}
+h13_monarchy3 = {
+    potential = { owns = 4119 government = monarchy }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 3 } } }
+    legitimacy = 1.00
+}
+h13_republic3 = {
+    potential = { owns = 4119 government = republic }
+    trigger = { controls = 4119 4119 = { hw_working_site = yes has_great_project = { type = kronium_throne tier = 3 } } }
+    republican_tradition = 0.20
+}
+h13_benches_law = {
+    potential = { heirs_vault_realm = yes h13_benches_signed = yes }
+    trigger = { h13_benches_active = yes }
+    holds_loyalty_modifier = 0.05
+}
+h13_herald_law = {
+    potential = { heirs_vault_realm = yes h13_herald_signed = yes }
+    trigger = { h13_herald_active = yes }
+    advisor_cost = -0.10
+}

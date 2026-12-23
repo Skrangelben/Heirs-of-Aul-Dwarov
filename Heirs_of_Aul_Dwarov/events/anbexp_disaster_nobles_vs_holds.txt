@@ -1,0 +1,313 @@
+namespace = disaster_nobles_vs_holds
+
+# Start Event
+country_event = {
+	id = disaster_nobles_vs_holds.1
+	title = disaster_nobles_vs_holds.1.t
+	desc = disaster_nobles_vs_holds.1.d
+		
+	picture = WAR_OF_THE_ROSES_eventPicture
+	major = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		set_country_flag = amld_nobles_vs_holds
+	}
+	option = {		# Support the House of Lancaster
+		name = disaster_nobles_vs_holds.1.a
+		add_stability = -2
+	}
+}
+country_event = {
+	id = disaster_nobles_vs_holds.2
+	title = disaster_nobles_vs_holds.2.t
+	desc = disaster_nobles_vs_holds.2.d
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		on_non_estate_disaster_end = yes
+		hidden_effect = {
+			set_country_flag = had_nobles_vs_holds
+			clr_country_flag = amld_nobles_vs_holds
+		}
+	}
+	
+	option = {		# Order has finally been restored
+		name = disaster_nobles_vs_holds.2.a
+		add_stability_or_adm_power = yes
+		add_prestige = 50
+		add_country_modifier = {
+			name = amld_reorganizing
+			duration = 3650
+		}
+		if = {
+			limit = { 
+				has_country_flag = amld_commited_to_nobles
+			}
+			custom_tooltip = amld_buff_nobility_tt
+		}
+		
+		if = {
+			limit = { 
+				has_country_flag = amld_commited_to_holds
+			}
+			if = {
+				limit = {
+					has_estate_privilege = estate_nobles_nobility_primacy
+				}
+				hidden_effect = {
+					remove_estate_privilege = estate_nobles_nobility_primacy
+					change_estate_land_share = {
+						estate = estate_nobles
+						share = -10
+					}
+				}
+			}
+			custom_tooltip = amld_buff_holds_tt
+		}
+	}
+}
+# Rebels rise up
+country_event = {
+	id = disaster_nobles_vs_holds.3
+	title = disaster_nobles_vs_holds.3.t
+	desc = disaster_nobles_vs_holds.3.d
+	
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {		# Rebels
+		name = disaster_nobles_vs_holds.3.a
+		random_owned_province = {
+			random_list = {
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 3
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 3
+					}
+				}
+			}
+		}		
+	}
+}
+# Rebels rise up
+country_event = {
+	id = disaster_nobles_vs_holds.4
+	title = disaster_nobles_vs_holds.4.t
+	desc = disaster_nobles_vs_holds.4.d
+	
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {		# Rebels
+		name = disaster_nobles_vs_holds.4.a
+		random_owned_province = {
+			random_list = {
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 3
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 3
+					}
+				}
+			}
+		}		
+	}
+}
+# Rebels rise up
+country_event = {
+	id = disaster_nobles_vs_holds.5
+	title = disaster_nobles_vs_holds.5.t
+	desc = disaster_nobles_vs_holds.5.d
+	
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {		# Rebels
+		name = disaster_nobles_vs_holds.5.a
+		random_owned_province = {
+			random_list = {
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 3
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 3
+					}
+				}
+			}
+		}		
+	}
+}
+# Rebels rise up
+country_event = {
+	id = disaster_nobles_vs_holds.6
+	title = disaster_nobles_vs_holds.6.t
+	desc = disaster_nobles_vs_holds.6.d
+	
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {		# Rebels
+		name = disaster_nobles_vs_holds.6.a
+		random_owned_province = {
+			random_list = {
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 1
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 2
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = noble_rebels
+						size = 3
+					}
+				}
+				1 = {
+					spawn_rebels = {
+						type = holds_rebels
+						size = 3
+					}
+				}
+			}
+		}		
+	}
+}

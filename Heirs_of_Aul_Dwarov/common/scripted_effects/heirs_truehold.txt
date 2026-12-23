@@ -1,0 +1,164 @@
+# Contents is page zero. It never consumes the pending reading list.
+h46_queue = {
+    if = { limit = { check_variable = { which = h46_new1 value = 1 } } set_variable = { which = h46_pending value = 1 } }
+    else_if = { limit = { check_variable = { which = h46_new2 value = 1 } } set_variable = { which = h46_pending value = 2 } }
+    else_if = { limit = { check_variable = { which = h46_new3 value = 1 } } set_variable = { which = h46_pending value = 3 } }
+    else_if = { limit = { check_variable = { which = h46_new4 value = 1 } } set_variable = { which = h46_pending value = 4 } }
+    else_if = { limit = { check_variable = { which = h46_new5 value = 1 } } set_variable = { which = h46_pending value = 5 } }
+    else_if = { limit = { check_variable = { which = h46_new6 value = 1 } } set_variable = { which = h46_pending value = 6 } }
+    else_if = { limit = { check_variable = { which = h46_new7 value = 1 } } set_variable = { which = h46_pending value = 7 } }
+    else_if = { limit = { check_variable = { which = h46_new8 value = 1 } } set_variable = { which = h46_pending value = 8 } }
+    else_if = { limit = { check_variable = { which = h46_new9 value = 1 } } set_variable = { which = h46_pending value = 9 } }
+    else_if = { limit = { check_variable = { which = h46_new10 value = 1 } } set_variable = { which = h46_pending value = 10 } }
+    else_if = { limit = { check_variable = { which = h46_new11 value = 1 } } set_variable = { which = h46_pending value = 11 } }
+    else_if = { limit = { check_variable = { which = h46_new12 value = 1 } } set_variable = { which = h46_pending value = 12 } }
+    else = { set_variable = { which = h46_pending value = 0 } }
+}
+h46_seen = {
+    if = {
+        limit = { h46_reading = yes check_variable = { which = h46_leaf value = 1 } NOT = { check_variable = { which = h46_leaf value = 13 } } }
+        set_variable = { which = h46_mark which = h46_leaf }
+        if = { limit = { is_variable_equal = { which = h46_leaf value = 1 } } set_variable = { which = h46_new1 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 2 } } set_variable = { which = h46_new2 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 3 } } set_variable = { which = h46_new3 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 4 } } set_variable = { which = h46_new4 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 5 } } set_variable = { which = h46_new5 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 6 } } set_variable = { which = h46_new6 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 7 } } set_variable = { which = h46_new7 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 8 } } set_variable = { which = h46_new8 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 9 } } set_variable = { which = h46_new9 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 10 } } set_variable = { which = h46_new10 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 11 } } set_variable = { which = h46_new11 value = 0 } }
+        else_if = { limit = { is_variable_equal = { which = h46_leaf value = 12 } } set_variable = { which = h46_new12 value = 0 } }
+        h46_queue = yes
+    }
+}
+h46_scan = {
+    if = {
+        limit = { NOT = { check_variable = { which = h46_bound value = 1 } } }
+        set_variable = { which = h46_bound value = 1 } set_variable = { which = h46_big value = 0 } set_variable = { which = h46_mark value = 0 }
+        set_variable = { which = h46_master value = 0 }
+        set_variable = { which = h46_lift value = 0 }
+        set_variable = { which = h46_vow value = 0 }
+        set_variable = { which = h46_brothers value = 0 }
+        set_variable = { which = h46_school value = 0 }
+        set_variable = { which = h46_excised value = 0 }
+        set_variable = { which = h46_weight value = 0 }
+        set_variable = { which = h46_siege value = 0 }
+        set_variable = { which = h46_yards value = 0 }
+        set_variable = { which = h46_posted value = 0 }
+        set_variable = { which = h46_manual value = 0 }
+        set_variable = { which = h46_proof value = 0 }
+        set_variable = { which = h46_orders value = 0 }
+        set_variable = { which = h46_course value = 0 }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_vow value = 1 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_vow value = 1 } } mission_completed = anbexp_mith_home } set_variable = { which = h46_vow value = 1 } set_variable = { which = h46_new1 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_brothers value = 1 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_brothers value = 1 } } owns = 4236 4236 = { has_province_flag = DA_Mithradhum_exp2 } } set_variable = { which = h46_brothers value = 1 } set_variable = { which = h46_new2 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_school value = 3 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_school value = 3 } } owns = 4236 4236 = { has_great_project = { type = mithradhum_academy tier = 3 } } } set_variable = { which = h46_school value = 3 } set_variable = { which = h46_new3 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_school value = 2 } } owns = 4236 4236 = { has_great_project = { type = mithradhum_academy tier = 2 } } } set_variable = { which = h46_school value = 2 } set_variable = { which = h46_new3 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_school value = 1 } } owns = 4236 4236 = { has_great_project = { type = mithradhum_academy tier = 1 } } } set_variable = { which = h46_school value = 1 } set_variable = { which = h46_new3 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_excised value = 1 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_excised value = 1 } } OR = { AND = { heirs_vault_access = yes } AND = { mission_completed = amld_hall_of_ancestors_restoration } AND = { mission_completed = amld_amalhaz_restoration } AND = { owns = 4149 4149 = { has_province_flag = DA_Amlharaz_exp2 } } } } set_variable = { which = h46_excised value = 1 } set_variable = { which = h46_new4 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_weight value = 2 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_weight value = 2 } } OR = { AND = { heirs_vault_access = yes } AND = { mission_completed = amld_capital_restoration } AND = { owns = 4149 4149 = { has_province_flag = DA_Amlharaz_exp2 } } } mission_completed = anbexp_mith_foundry } set_variable = { which = h46_weight value = 2 } set_variable = { which = h46_new5 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_weight value = 1 } } OR = { AND = { heirs_vault_access = yes } AND = { mission_completed = amld_capital_restoration } AND = { owns = 4149 4149 = { has_province_flag = DA_Amlharaz_exp2 } } } } set_variable = { which = h46_weight value = 1 } set_variable = { which = h46_new5 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_siege value = 3 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_siege value = 3 } } OR = { AND = { heirs_vault_access = yes } AND = { mission_completed = anbexp_mith_home } } } set_variable = { which = h46_siege value = 3 } set_variable = { which = h46_new6 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_siege value = 2 } } owns = 4236 } set_variable = { which = h46_siege value = 2 } set_variable = { which = h46_new6 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_siege value = 1 } } OR = { AND = { OR = { AND = { heirs_vault_access = yes } AND = { mission_completed = amld_hall_of_ancestors_restoration } AND = { mission_completed = amld_amalhaz_restoration } AND = { owns = 4149 4149 = { has_province_flag = DA_Amlharaz_exp2 } } } } AND = { mission_completed = amld_citadel_hold_restoration } } } set_variable = { which = h46_siege value = 1 } set_variable = { which = h46_new6 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_yards value = 5 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_yards value = 5 } } owns = 4236 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 3 } } } set_variable = { which = h46_yards value = 5 } set_variable = { which = h46_new7 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_yards value = 4 } } owns = 4236 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 2 } } } set_variable = { which = h46_yards value = 4 } set_variable = { which = h46_new7 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_yards value = 3 } } owns = 4236 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 1 } } } set_variable = { which = h46_yards value = 3 } set_variable = { which = h46_new7 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_yards value = 2 } } owns = 4236 4236 = { has_province_flag = DA_Mithril_workshop_found } } set_variable = { which = h46_yards value = 2 } set_variable = { which = h46_new7 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_yards value = 1 } } mission_completed = anbexp_mith_yards } set_variable = { which = h46_yards value = 1 } set_variable = { which = h46_new7 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_posted value = 3 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_posted value = 3 } } OR = { AND = { OR = { AND = { check_variable = { which = h45_names value = 1 } } AND = { mission_completed = amld_hall_of_ancestors_restoration } AND = { heirs_vault_access = yes } AND = { owns = 4128 4128 = { has_province_flag = DA_Hall_Ancestors_exp1 } } AND = { owns = 4128 4128 = { has_province_modifier = DA_RH_names_cleaned } } AND = { owns = 4128 4128 = { has_province_modifier = DA_RH_names_kept_both } } } } AND = { is_variable_equal = { which = h46_posted value = 1 } } } OR = { AND = { owns = 4236 4236 = { has_province_flag = DA_Mithradhum_exp2 } } AND = { check_variable = { which = h46_brothers value = 1 } } } } set_variable = { which = h46_posted value = 3 } set_variable = { which = h46_new8 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_posted value = 2 } } OR = { AND = { owns = 4236 4236 = { has_province_flag = DA_Mithradhum_exp2 } } AND = { check_variable = { which = h46_brothers value = 1 } } } } set_variable = { which = h46_posted value = 2 } set_variable = { which = h46_new8 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_posted value = 1 } } OR = { AND = { OR = { AND = { check_variable = { which = h45_names value = 1 } } AND = { mission_completed = amld_hall_of_ancestors_restoration } AND = { heirs_vault_access = yes } AND = { owns = 4128 4128 = { has_province_flag = DA_Hall_Ancestors_exp1 } } AND = { owns = 4128 4128 = { has_province_modifier = DA_RH_names_cleaned } } AND = { owns = 4128 4128 = { has_province_modifier = DA_RH_names_kept_both } } } } AND = { is_variable_equal = { which = h46_posted value = 1 } } } } set_variable = { which = h46_posted value = 1 } set_variable = { which = h46_new8 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_manual value = 2 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_manual value = 3 } } owns = 4236 4236 = { has_province_flag = DA_AT_name_struck } } set_variable = { which = h46_manual value = 3 } set_variable = { which = h46_new9 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_manual value = 2 } } owns = 4236 4236 = { has_province_flag = DA_AT_book_taught } } set_variable = { which = h46_manual value = 2 } set_variable = { which = h46_new9 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_manual value = 1 } } owns = 4236 4236 = { has_province_flag = DA_Mithradhum_exp3 } } set_variable = { which = h46_manual value = 1 } set_variable = { which = h46_new9 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_proof value = 5 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_proof value = 6 } } is_variable_equal = { which = anbexp_legacy_mith value = 2 } } set_variable = { which = h46_proof value = 6 } set_variable = { which = h46_new10 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_proof value = 5 } } is_variable_equal = { which = anbexp_legacy_mith value = 1 } } set_variable = { which = h46_proof value = 5 } set_variable = { which = h46_new10 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_proof value = 4 } } mission_completed = anbexp_legacy_mith_drill } set_variable = { which = h46_proof value = 4 } set_variable = { which = h46_new10 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_proof value = 3 } } mission_completed = anbexp_legacy_mith_gauges } set_variable = { which = h46_proof value = 3 } set_variable = { which = h46_new10 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_proof value = 2 } } mission_completed = anbexp_legacy_mith_proof } set_variable = { which = h46_proof value = 2 } set_variable = { which = h46_new10 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_proof value = 1 } } mission_completed = anbexp_mith_foundry } set_variable = { which = h46_proof value = 1 } set_variable = { which = h46_new10 value = 1 } }
+    }
+    if = {
+        limit = { OR = { AND = { NOT = { check_variable = { which = h46_orders value = 2 } } } AND = { is_variable_equal = { which = h46_orders value = 5 } } } }
+        if = { limit = { NOT = { check_variable = { which = h46_orders value = 6 } } is_variable_equal = { which = anbexp_metal_roll value = 4 } OR = { AND = { check_variable = { which = h46_manual value = 1 } } AND = { owns = 4236 4236 = { has_province_flag = DA_Mithradhum_exp3 } } } } set_variable = { which = h46_orders value = 6 } set_variable = { which = h46_new11 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_orders value = 5 } } is_variable_equal = { which = anbexp_metal_roll value = 4 } } set_variable = { which = h46_orders value = 5 } set_variable = { which = h46_new11 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_orders value = 4 } } NOT = { check_variable = { which = h46_orders value = 2 } } is_variable_equal = { which = anbexp_metal_roll value = 3 } } set_variable = { which = h46_orders value = 4 } set_variable = { which = h46_new11 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_orders value = 3 } } NOT = { check_variable = { which = h46_orders value = 2 } } is_variable_equal = { which = anbexp_metal_roll value = 2 } } set_variable = { which = h46_orders value = 3 } set_variable = { which = h46_new11 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_orders value = 2 } } NOT = { check_variable = { which = h46_orders value = 2 } } is_variable_equal = { which = anbexp_metal_roll value = 1 } } set_variable = { which = h46_orders value = 2 } set_variable = { which = h46_new11 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_orders value = 1 } } NOT = { check_variable = { which = h46_orders value = 2 } } OR = { AND = { mission_completed = anbexp_mith_search } AND = { is_variable_equal = { which = anbexp_metal_roll value = 5 } } } } set_variable = { which = h46_orders value = 1 } set_variable = { which = h46_new11 value = 1 } }
+    }
+    if = {
+        limit = { NOT = { check_variable = { which = h46_course value = 3 } } }
+        if = { limit = { NOT = { check_variable = { which = h46_course value = 3 } } check_variable = { which = h46_months value = 121 } } set_variable = { which = h46_course value = 3 } set_variable = { which = h46_new12 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_course value = 2 } } owns = 4236 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 3 } } } set_variable = { which = h46_course value = 2 } set_variable = { which = h46_new12 value = 1 } }
+        else_if = { limit = { NOT = { check_variable = { which = h46_course value = 1 } } mission_completed = anbexp_mith_shields } set_variable = { which = h46_course value = 1 } set_variable = { which = h46_new12 value = 1 } }
+    }
+    if = { limit = { check_variable = { which = h46_proof value = 3 } NOT = { check_variable = { which = h46_master value = 1 } } owns = 4236 DA_AT_armoury_step_1 = yes } set_variable = { which = h46_master value = 1 } set_variable = { which = h46_new10 value = 1 } }
+    h46_queue = yes
+    if = { limit = { h46_reading = yes } h46_seen = yes }
+}
+h46_take = {
+    set_variable = { which = h46_lift value = 0 }
+    set_variable = { which = anbexp_arc_page value = 0 }
+    set_variable = { which = h12_view value = -46 }
+    set_variable = { which = h46_back value = 0 }
+}
+h46_read = {
+    if = {
+        limit = { h46_keeper = yes }
+        h46_scan = yes
+        h46_take = yes
+        set_variable = { which = h46_leaf which = h46_mark }
+        h46_seen = yes
+    }
+}
+h46_news = {
+    if = {
+        limit = { h46_keeper = yes h46_reading = no check_variable = { which = h46_pending value = 1 } NOT = { check_variable = { which = h46_pending value = 13 } } }
+        h46_scan = yes
+        h46_take = yes
+        set_variable = { which = h46_leaf which = h46_pending }
+        h46_seen = yes
+    }
+}
+h46_close = {
+    if = {
+        limit = { h46_reading = yes }
+        set_variable = { which = h46_lift value = 0 }
+        set_variable = { which = h12_view value = 0 }
+        if = { limit = { heirs_vault_realm = yes is_variable_equal = { which = h46_back value = 1 } } set_variable = { which = anbexp_arc_page value = 2 } }
+        set_variable = { which = h46_back value = 0 }
+    }
+}

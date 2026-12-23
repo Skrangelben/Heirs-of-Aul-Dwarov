@@ -1,0 +1,187 @@
+on_province_owner_change = {
+	if = { limit = { province_id = 4208 }
+		owner = {
+			if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_frost_home } }
+				set_variable = { which = anbexp_frost_entry value = 0 }
+				set_variable = { which = anbexp_frost_transfer value = 0 }
+				if = { limit = { FROM = { tag = I02 } }
+					set_variable = { which = anbexp_frost_transfer value = 1 }
+					if = { limit = { war_with = I02 NOT = { check_variable = { which = anbexp_frost_witness value = 2 } } }
+						set_variable = { which = anbexp_frost_witness value = 1 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 3 } }
+						set_variable = { which = anbexp_frost_entry value = 3 }
+					}
+					else = {
+						if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 2 } }
+							set_variable = { which = anbexp_frost_entry value = 2 }
+						}
+						else = {
+							if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 1 } }
+								set_variable = { which = anbexp_frost_entry value = 1 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+on_war_won = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_frost_home } FROM = { tag = I02 } OR = { I02 = { owns = 4208 } AND = { owns = 4208 check_variable = { which = anbexp_frost_transfer value = 1 } } } NOT = { check_variable = { which = anbexp_frost_witness value = 2 } } }
+		set_variable = { which = anbexp_frost_witness value = 1 }
+		if = { limit = { check_variable = { which = anbexp_frost_transfer value = 1 } owns = 4208 }
+			if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 3 } }
+				set_variable = { which = anbexp_frost_entry value = 3 }
+			}
+			else = {
+				if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 2 } }
+					set_variable = { which = anbexp_frost_entry value = 2 }
+				}
+				else = {
+					if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 1 } }
+						set_variable = { which = anbexp_frost_entry value = 1 }
+					}
+				}
+			}
+		}
+	}
+}
+
+on_diplomatic_annex = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_frost_home } FROM = { tag = I02 } OR = { I02 = { owns = 4208 } AND = { owns = 4208 check_variable = { which = anbexp_frost_transfer value = 1 } } } }
+		if = { limit = { check_variable = { which = anbexp_frost_pledge value = 1 } }
+			set_variable = { which = anbexp_frost_witness value = 3 }
+		}
+		else = {
+			set_variable = { which = anbexp_frost_witness value = 2 }
+		}
+		if = { limit = { check_variable = { which = anbexp_frost_transfer value = 1 } owns = 4208 }
+			if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 3 } }
+				set_variable = { which = anbexp_frost_entry value = 3 }
+			}
+			else = {
+				if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 2 } }
+					set_variable = { which = anbexp_frost_entry value = 2 }
+				}
+				else = {
+					if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 1 } }
+						set_variable = { which = anbexp_frost_entry value = 1 }
+					}
+				}
+			}
+		}
+	}
+}
+
+on_integrate = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_frost_home } FROM = { tag = I02 } OR = { I02 = { owns = 4208 } AND = { owns = 4208 check_variable = { which = anbexp_frost_transfer value = 1 } } } }
+		if = { limit = { check_variable = { which = anbexp_frost_pledge value = 1 } }
+			set_variable = { which = anbexp_frost_witness value = 3 }
+		}
+		else = {
+			set_variable = { which = anbexp_frost_witness value = 2 }
+		}
+		if = { limit = { check_variable = { which = anbexp_frost_transfer value = 1 } owns = 4208 }
+			if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 3 } }
+				set_variable = { which = anbexp_frost_entry value = 3 }
+			}
+			else = {
+				if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 2 } }
+					set_variable = { which = anbexp_frost_entry value = 2 }
+				}
+				else = {
+					if = { limit = { is_variable_equal = { which = anbexp_frost_witness value = 1 } }
+						set_variable = { which = anbexp_frost_entry value = 1 }
+					}
+				}
+			}
+		}
+	}
+}
+
+on_monthly_pulse = {
+	if = { limit = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } }
+		if = { limit = { NOT = { owns = 4208 } anbexp_page_11_shown = yes }
+			anbexp_clear_pages = yes
+			swap_non_generic_missions = yes
+		}
+		if = { limit = { NOT = { mission_completed = anbexp_frost_home } }
+			if = { limit = { check_variable = { which = anbexp_frost_transfer value = 1 } }
+				set_variable = { which = anbexp_frost_transfer value = 0 }
+			}
+			if = { limit = { check_variable = { which = anbexp_frost_witness value = 1 } }
+				set_variable = { which = anbexp_frost_witness value = 0 }
+			}
+			if = { limit = { check_variable = { which = anbexp_frost_pledge value = 1 } NOT = { AND = { exists = I02 I02 = { is_subject_of = ROOT owns = 4208 } } } }
+				set_variable = { which = anbexp_frost_pledge value = 0 }
+			}
+			if = { limit = { NOT = { owns = 4208 } check_variable = { which = anbexp_frost_entry value = 1 } }
+				set_variable = { which = anbexp_frost_entry value = 0 }
+			}
+		}
+		if = { limit = { mission_completed = anbexp_frost_home }
+			if = { limit = { anbexp_frost_safe = yes check_variable = { which = anbexp_frost_trip value = 1 } }
+				change_variable = { which = anbexp_frost_months value = -1 }
+				if = { limit = { NOT = { check_variable = { which = anbexp_frost_months value = 1 } } }
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 1 } is_variable_equal = { which = anbexp_frost_outfit1 value = 1 } }
+						add_prestige = 2
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 1 } is_variable_equal = { which = anbexp_frost_outfit1 value = 2 } }
+						change_variable = { which = krak_discount_spell value = 1 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 1 } is_variable_equal = { which = anbexp_frost_outfit1 value = 3 } }
+						DA_gain_adk_effect = { add = 2 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 1 } is_variable_equal = { which = anbexp_frost_outfit1 value = 4 } }
+						add_army_tradition = 3
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 1 } }
+						set_variable = { which = anbexp_frost_back value = 1 }
+						set_variable = { which = anbexp_frost_trip value = 0 }
+						country_event = { id = anbexp_frost.16 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 2 } is_variable_equal = { which = anbexp_frost_outfit2 value = 1 } }
+						add_prestige = 2
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 2 } is_variable_equal = { which = anbexp_frost_outfit2 value = 2 } }
+						change_variable = { which = krak_discount_spell value = 1 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 2 } is_variable_equal = { which = anbexp_frost_outfit2 value = 3 } }
+						DA_gain_adk_effect = { add = 2 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 2 } is_variable_equal = { which = anbexp_frost_outfit2 value = 4 } }
+						add_army_tradition = 3
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 2 } }
+						set_variable = { which = anbexp_frost_back value = 2 }
+						set_variable = { which = anbexp_frost_trip value = 0 }
+						country_event = { id = anbexp_frost.17 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 3 } is_variable_equal = { which = anbexp_frost_outfit3 value = 1 } }
+						add_prestige = 2
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 3 } is_variable_equal = { which = anbexp_frost_outfit3 value = 2 } }
+						change_variable = { which = krak_discount_spell value = 1 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 3 } is_variable_equal = { which = anbexp_frost_outfit3 value = 3 } }
+						DA_gain_adk_effect = { add = 2 }
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 3 } is_variable_equal = { which = anbexp_frost_outfit3 value = 4 } }
+						add_army_tradition = 3
+					}
+					if = { limit = { is_variable_equal = { which = anbexp_frost_trip value = 3 } }
+						set_variable = { which = anbexp_frost_back value = 3 }
+						set_variable = { which = anbexp_frost_trip value = 0 }
+						country_event = { id = anbexp_frost.18 }
+					}
+				}
+			}
+			if = { limit = { check_variable = { which = anbexp_frost_future value = 1 } NOT = { check_variable = { which = anbexp_frost_future value = 4 } } }
+				anbexp_frost_sync = yes
+			}
+		}
+	}
+}
+

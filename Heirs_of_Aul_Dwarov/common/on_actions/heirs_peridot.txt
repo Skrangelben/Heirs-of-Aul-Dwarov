@@ -1,0 +1,20 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h31_home } h31_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4265 } anbexp_page_23_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h31_home }
+            h31_sync = yes
+            if = { limit = { mission_completed = h31_seal is_variable_equal = { which = h31_authority value = 4 } } h31_offer = yes }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { area = grozumdihr_area }
+        if = { limit = { has_province_flag = anbexp_home_settled } clr_province_flag = anbexp_home_settled }
+        if = { limit = { province_id = 4265 has_province_modifier = h31_welcome } remove_province_modifier = h31_welcome }
+    }
+}

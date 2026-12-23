@@ -1,0 +1,60 @@
+defined_text = {
+    name = h32_haft_get
+    random = no
+    text = { localisation_key = h32_line_haft_0 trigger = { heirs_vault_access = yes mission_completed = h32_final h32_paid = yes h32_receipt = yes mission_completed = h31_final } }
+    text = { localisation_key = h32_line_haft_1 trigger = { heirs_vault_access = yes mission_completed = h32_final h32_paid = yes h32_receipt = yes  } }
+    text = { localisation_key = h32_line_haft_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_brewery_get
+    random = no
+    text = { localisation_key = h32_line_brewery_0 trigger = { h32_known = yes } }
+    text = { localisation_key = h32_line_brewery_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_cellar_get
+    random = no
+    text = { localisation_key = h32_line_cellar_0 trigger = { heirs_vault_access = yes owns = 4266 mission_completed = h32_nine h32_casks = yes h32_tapped = yes } }
+    text = { localisation_key = h32_line_cellar_1 trigger = { heirs_vault_access = yes owns = 4266 mission_completed = h32_nine h32_casks = yes h32_mother = yes } }
+    text = { localisation_key = h32_line_cellar_2 trigger = { heirs_vault_access = yes owns = 4266 mission_completed = h32_nine h32_casks = yes  } }
+    text = { localisation_key = h32_line_cellar_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_rescue_get
+    random = no
+    text = { localisation_key = h32_line_rescue_0 trigger = { is_variable_equal = { which = h32_outfit value = 1 } } }
+    text = { localisation_key = h32_line_rescue_1 trigger = { is_variable_equal = { which = h32_outfit value = 2 } } }
+    text = { localisation_key = h32_line_rescue_2 trigger = { is_variable_equal = { which = h32_outfit value = 3 } } }
+    text = { localisation_key = h32_line_rescue_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_peridot_get
+    random = no
+    text = { localisation_key = h32_line_peridot_0 trigger = { h32_prior = yes } }
+    text = { localisation_key = h32_line_peridot_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_nine_get
+    random = no
+    text = { localisation_key = h32_line_nine_0 trigger = { h32_tapped = yes } }
+    text = { localisation_key = h32_line_nine_1 trigger = { h32_mother = yes } }
+    text = { localisation_key = h32_line_nine_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_keg_get
+    random = no
+    text = { localisation_key = h32_line_keg_0 trigger = { h32_keg = yes } }
+    text = { localisation_key = h32_line_keg_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_bearers_get
+    random = no
+    text = { localisation_key = h32_line_bearers_0 trigger = { h32_bearers = yes } }
+    text = { localisation_key = h32_line_bearers_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h32_guard_get
+    random = no
+    text = { localisation_key = h32_line_guard_0 trigger = { h32_guard = yes } }
+    text = { localisation_key = h32_line_guard_1 trigger = { always = yes } }
+}

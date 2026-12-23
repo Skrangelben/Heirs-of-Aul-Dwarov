@@ -1,0 +1,23 @@
+country_decisions = {
+    h24_fund_royal = {
+        major = no
+        potential = { h24_offer_royal = yes }
+        allow = { custom_trigger_tooltip = { tooltip = h24_fund_royal_need_tt h24_buy_royal = yes } }
+        effect = { custom_tooltip = h24_fund_royal_gain_tt hidden_effect = { h24_pay_royal = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    h24_fund_academy = {
+        major = no
+        potential = { h24_offer_academy = yes }
+        allow = { custom_trigger_tooltip = { tooltip = h24_fund_academy_need_tt h24_buy_academy = yes } }
+        effect = { custom_tooltip = h24_fund_academy_gain_tt hidden_effect = { h24_pay_academy = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    h24_fund_justice = {
+        major = no
+        potential = { h24_offer_justice = yes }
+        allow = { custom_trigger_tooltip = { tooltip = h24_fund_justice_need_tt h24_buy_justice = yes } }
+        effect = { custom_tooltip = h24_fund_justice_gain_tt hidden_effect = { h24_pay_justice = yes } }
+        ai_will_do = { factor = 0 }
+    }
+}

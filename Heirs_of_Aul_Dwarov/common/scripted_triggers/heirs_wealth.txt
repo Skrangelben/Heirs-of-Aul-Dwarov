@@ -1,0 +1,94 @@
+has_metal_goods = { OR = { trade_goods = tin trade_goods = iron trade_goods = lead trade_goods = zinc trade_goods = copper } }
+has_gem_type_goods = { OR = { trade_goods = gems trade_goods = jade } }
+has_foundry_district_goods = { OR = { trade_goods = tin trade_goods = iron trade_goods = lead trade_goods = zinc trade_goods = copper trade_goods = mercury trade_goods = coal trade_goods = damestear trade_goods = mithril trade_goods = silver trade_goods = sulfur } }
+has_city_hub_district_goods = { OR = { trade_goods = beer trade_goods = silver trade_goods = jade } }
+has_artisan_district_goods = { OR = { trade_goods = jade trade_goods = marble trade_goods = silver trade_goods = tin trade_goods = zinc } }
+has_vertical_farm_district_goods = { OR = { trade_goods = beer trade_goods = grain trade_goods = livestock trade_goods = fungi } }
+has_military_district_goods = { OR = { trade_goods = tin trade_goods = iron trade_goods = lead trade_goods = zinc trade_goods = copper trade_goods = mithril trade_goods = sulfur } }
+hw87_ore = { OR = { trade_goods = tin trade_goods = iron trade_goods = lead trade_goods = zinc trade_goods = copper trade_goods = mercury trade_goods = coal trade_goods = mithril trade_goods = silver trade_goods = sulfur trade_goods = gold trade_goods = marble trade_goods = gems trade_goods = jade } }
+hw87_open = {
+    is_city = yes
+    controlled_by = owner
+    NOT = { has_province_modifier = ruined_hold }
+    NOT = { has_province_modifier = infested_hold }
+}
+hw87_site = {
+    continent = serpentspine
+    hw87_open = yes
+    owner = { hp86_realm = yes }
+}
+hw87_masons = { owns = 2942 2942 = { hw87_open = yes trade_goods = marble } }
+hw87_metalworking_workshop_supply = { any_owned_province = { hw87_open = yes OR = { trade_goods = iron trade_goods = copper trade_goods = tin trade_goods = zinc trade_goods = mithril }  } }
+hw87_metalworking_workshop_route = { owns = 2931 2931 = { hw87_open = yes  } owns = 4147 4147 = { hw87_open = yes  } }
+hw87_metalworking_workshop_operating = { hw87_site = yes has_building = metalworking_workshop has_production_building_trigger = yes owner = { hw87_metalworking_workshop_supply = yes } }
+hw87_cannon_foundry_supply = { any_owned_province = { hw87_open = yes OR = { trade_goods = iron trade_goods = copper trade_goods = mithril }  } }
+hw87_cannon_foundry_route = { owns = 4236 4236 = { hw87_open = yes trade_goods = mithril } }
+hw87_cannon_foundry_operating = { hw87_site = yes has_building = cannon_foundry has_production_building_trigger = yes owner = { hw87_cannon_foundry_supply = yes } }
+hw87_munition_factory_supply = { any_owned_province = { hw87_open = yes OR = { trade_goods = lead trade_goods = sulfur trade_goods = iron }  } }
+hw87_munition_factory_route = { owns = 2963 2963 = { hw87_open = yes trade_goods = lead } owns = 4039 4039 = { hw87_open = yes  } any_owned_province = { hw87_open = yes OR = { trade_goods = sulfur } OR = { area = gor_burad_area area = buradforge_area } } }
+hw87_munition_factory_operating = { hw87_site = yes has_building = munition_factory has_production_building_trigger = yes owner = { hw87_munition_factory_supply = yes } }
+hw87_spectacle_factory_supply = { any_owned_province = { hw87_open = yes OR = { trade_goods = glass trade_goods = gems }  } }
+hw87_spectacle_factory_route = { owns = 4238 4238 = { hw87_open = yes trade_goods = glass } owns = 4020 4020 = { hw87_open = yes  } }
+hw87_spectacle_factory_operating = { hw87_site = yes has_building = spectacle_factory has_production_building_trigger = yes owner = { hw87_spectacle_factory_supply = yes } }
+hw87_jewellery_workshop_supply = { any_owned_province = { hw87_open = yes OR = { trade_goods = silver trade_goods = gold trade_goods = gems trade_goods = jade }  } }
+hw87_jewellery_workshop_route = { owns = 2863 2863 = { hw87_open = yes  } any_owned_province = { hw87_open = yes OR = { trade_goods = silver trade_goods = jade }  } }
+hw87_jewellery_workshop_operating = { hw87_site = yes has_building = jewellery_workshop has_production_building_trigger = yes owner = { hw87_jewellery_workshop_supply = yes } }
+hw87_gnomish_work = { has_gnomish_minority_trigger = yes OR = { has_building = spectacle_factory has_building = metalworking_workshop } }
+hw87_gnomish_skill = { hw87_gnomish_work = yes owner = { hp86_permit_gnomish = yes }
+    OR = {
+        owner = { high_tolerance_gnomish_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_gnomish has_province_modifier = hp86_relief }
+    }
+}
+hw87_goblin_work = { has_goblin_minority_trigger = yes OR = { has_building = metalworking_workshop has_building = munition_factory has_building = DA_Mine_Expansion } }
+hw87_goblin_skill = { hw87_goblin_work = yes owner = { hp86_permit_goblin = yes }
+    OR = {
+        owner = { high_tolerance_goblin_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_goblin has_province_modifier = hp86_relief }
+    }
+}
+hw87_kobold_work = { has_kobold_minority_trigger = yes OR = { has_building = DA_Mine_Expansion has_building = munition_factory AND = { has_production_building_trigger = yes hw87_ore = yes } } }
+hw87_kobold_skill = { hw87_kobold_work = yes owner = { hp86_permit_kobold = yes }
+    OR = {
+        owner = { high_tolerance_kobold_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_kobold has_province_modifier = hp86_relief }
+    }
+}
+hw87_human_work = { has_human_minority_trigger = yes OR = { has_building = cannon_foundry has_building = metalworking_workshop has_trade_building_trigger = yes } }
+hw87_human_skill = { hw87_human_work = yes owner = { hp86_permit_human = yes }
+    OR = {
+        owner = { high_tolerance_human_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_human has_province_modifier = hp86_relief }
+    }
+}
+hw87_halfling_work = { has_halfling_minority_trigger = yes OR = { trade_goods = beer has_building = farm_estate AND = { has_province_modifier = efficient_irrigation OR = { trade_goods = grain trade_goods = livestock trade_goods = fungi } } } }
+hw87_halfling_skill = { hw87_halfling_work = yes owner = { hp86_permit_halfling = yes }
+    OR = {
+        owner = { high_tolerance_halfling_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_halfling has_province_modifier = hp86_relief }
+    }
+}
+hw87_elven_work = { has_elven_minority_trigger = yes OR = { has_building = jewellery_workshop has_building = spectacle_factory } }
+hw87_elven_skill = { hw87_elven_work = yes owner = { hp86_permit_elven = yes }
+    OR = {
+        owner = { high_tolerance_elven_race_trigger = yes }
+        AND = { has_province_modifier = hp86_family_elven has_province_modifier = hp86_relief }
+    }
+}
+hw87_trade = { OR = { hw87_gnomish_work = yes hw87_goblin_work = yes hw87_kobold_work = yes hw87_human_work = yes hw87_halfling_work = yes hw87_elven_work = yes } }
+hw87_skilled = { hw87_site = yes NOT = { has_province_modifier = hp86_sore } NOT = { has_province_modifier = hp86_service } OR = {
+    hw87_gnomish_skill = yes
+    hw87_goblin_skill = yes
+    hw87_kobold_skill = yes
+    hw87_human_skill = yes
+    hw87_halfling_skill = yes
+    hw87_elven_skill = yes
+} }
+hw87_dispute = { hw87_site = yes has_province_modifier = hp86_sore OR = {
+    AND = { has_province_modifier = hp86_family_gnomish hw87_gnomish_work = yes owner = { hp86_permit_gnomish = yes } }
+    AND = { has_province_modifier = hp86_family_goblin hw87_goblin_work = yes owner = { hp86_permit_goblin = yes } }
+    AND = { has_province_modifier = hp86_family_kobold hw87_kobold_work = yes owner = { hp86_permit_kobold = yes } }
+    AND = { has_province_modifier = hp86_family_human hw87_human_work = yes owner = { hp86_permit_human = yes } }
+    AND = { has_province_modifier = hp86_family_halfling hw87_halfling_work = yes owner = { hp86_permit_halfling = yes } }
+    AND = { has_province_modifier = hp86_family_elven hw87_elven_work = yes owner = { hp86_permit_elven = yes } }
+} }

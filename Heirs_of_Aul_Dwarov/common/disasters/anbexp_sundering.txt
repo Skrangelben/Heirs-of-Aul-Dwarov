@@ -1,0 +1,242 @@
+anbexp_sundering = {
+	ended_by_country_breaking_to_rebels = no
+	potential = {
+		OR = {
+			has_country_flag = anbexp_sund_king
+			AND = {
+				OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+				ai = no
+				owns = 4119
+				is_subject = no
+				government = monarchy
+				has_parliament = yes
+				NOT = { has_country_modifier = anbexp_sund_peace }
+			}
+		}
+	}
+	can_start = {
+		has_any_disaster = no
+		anbexp_sund_at_risk = yes
+	}
+	can_stop = {
+		OR = {
+			has_any_disaster = yes
+			AND = { NOT = { anbexp_sund_at_risk = yes } NOT = { has_disaster_progress = { disaster = anbexp_sundering value = 1 } } }
+		}
+	}
+    progress = {
+        # Only the existing crisis may progress. Neither ruling supplies a new start condition.
+        modifier = { factor = -0.25 anbexp_sund_at_risk = yes h22_rights = yes owns = 4093
+            4093 = { anbexp_sund_seat = yes NOT = { has_province_modifier = anbexp_hold_restless } }
+        }
+        modifier = { factor = 0.25 anbexp_sund_at_risk = yes h22_crown = yes owns = 4093
+            4093 = { anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+        }
+        modifier = { factor = 0.25 anbexp_sund_at_risk = yes h24_resentment = yes }
+        modifier = { factor = 0.25 anbexp_sund_at_risk = yes has_idea = ha88_crown_1 }
+        modifier = { factor = -0.25 anbexp_sund_at_risk = yes has_idea = ha88_charters_1 }
+        modifier = {
+            factor = 1
+            anbexp_sund_at_risk = yes
+            has_country_modifier = heirs_blade_drawn
+            is_variable_equal = { which = heirs_blade value = 4 }
+        }
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 1 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 2 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 3 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 4 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 5 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 6 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 7 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 8 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 9 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 10 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 11 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 12 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 13 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 14 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 15 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 16 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 17 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 18 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 19 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 20 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 21 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 22 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 23 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 24 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 25 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 26 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 27 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 28 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 29 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 30 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 31 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 32 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes num_of_owned_provinces_with = { value = 33 anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes 4236 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 2868 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } NOT = { has_country_modifier = anbexp_metal_peace }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes 4208 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4147 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes 4093 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4039 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes 4039 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 2973 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes 4208 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless } 4093 = { owned_by = ROOT anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes NOT = { legitimacy = 60 }
+		}
+		modifier = {
+			factor = 0.25
+			anbexp_sund_at_risk = yes war_exhaustion = 5.01
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes NOT = { stability = 0 }
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes has_country_modifier = anbexp_sund_debate
+		}
+		modifier = {
+			factor = 0.5
+			anbexp_sund_at_risk = yes has_country_modifier = anbexp_metal_writs
+		}
+		modifier = {
+			factor = 0.25
+			anbexp_sund_at_risk = yes owns = 2868 is_variable_equal = { which = anbexp_orl_chains value = 3 }
+		}
+		modifier = {
+			factor = -0.25
+			anbexp_sund_at_risk = yes stability = 2
+		}
+		modifier = {
+			factor = -0.25
+			anbexp_sund_at_risk = yes legitimacy = 90
+		}
+		modifier = {
+			factor = -0.5
+			anbexp_sund_at_risk = yes owns = 4236 mission_completed = anbexp_mith_shields
+		}
+		modifier = {
+			factor = -2
+			NOT = { anbexp_sund_at_risk = yes }
+		}
+	}
+	can_end = { check_variable = { which = anbexp_sund_result value = 1 } }
+	modifier = { global_unrest = 2 war_exhaustion = 0.03 stability_cost_modifier = 0.25 }
+	on_start = anbexp_sund.10
+	on_end = anbexp_sund.19
+}
+

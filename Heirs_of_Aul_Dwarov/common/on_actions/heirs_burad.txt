@@ -1,0 +1,45 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h20_home } h20_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4039 } anbexp_page_12_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h20_home }
+            h20_sync = yes
+            h20_lift = yes
+            h20_convoy_tick = yes
+            if = { limit = { is_variable_equal = { which = h20_charter value = 2 } NOT = { current_debate = h20_barons_bill } }
+                h20_adjourn = yes
+            }
+            h20_convene = yes
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { OR = { province_id = 4039 province_id = 4119 province_id = 2963 area = buradforge_area } }
+        h20_strip = yes
+        # ROOT is a province here. Only the monthly country pulse may reactivate industry.
+        if = { limit = { OR = { province_id = 4039 province_id = 4040 } }
+            FROM = { if = { limit = { check_variable = { which = h20_quarter value = 1 } }
+                set_variable = { which = h20_quarter value = 0 }
+            } }
+        }
+        if = { limit = { OR = { province_id = 4039 province_id = 4041 } FROM = { heirs_vault_realm = yes mission_completed = h20_home } }
+            FROM = { if = { limit = { has_country_modifier = h20_influence } remove_country_modifier = h20_influence } }
+            buradforge_area = {
+                limit = { owned_by = FROM }
+                if = { limit = { has_province_modifier = h20_stone } remove_province_modifier = h20_stone }
+                if = { limit = { has_province_modifier = h20_arms } remove_province_modifier = h20_arms }
+                if = { limit = { has_province_modifier = h20_concession } remove_province_modifier = h20_concession }
+            }
+        }
+    }
+}
+on_parliament_debate_failed = {
+    if = { limit = { is_variable_equal = { which = h20_charter value = 2 } OR = { current_debate = h20_barons_bill has_active_debate = no } } h20_defeat = yes }
+}
+on_parliament_debate_reset = {
+    if = { limit = { is_variable_equal = { which = h20_charter value = 2 } } h20_adjourn = yes }
+}

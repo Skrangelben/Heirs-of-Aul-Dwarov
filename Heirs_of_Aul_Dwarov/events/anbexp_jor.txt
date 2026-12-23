@@ -1,0 +1,287 @@
+# ANBEXP 0.7.25, 0.7.26 (2026-12-20): own events on the tab Hul-Jorkad (claude/HOLD_HUL_JORKAD_FORSLAG.md, missions 4 and 6). Texts by ChatGPT.
+# .1 A Tale of Lead and Gold: let the alchemists try (the price shows in .2 three to five years later) or lead is lead.
+# .10 Remembering the Fallen: what is carved on the stone; the third answer only with Ducaniel's Laboratory at its second stage.
+# 0.7.26 (ChatGPT's review of v0.7.25, A2 and B1):
+# - each answer is kept in a country variable of the country that gave it: anbexp_jor_gold (1 tried for gold, 2 lead is lead) and
+#   anbexp_jor_stone (1 greed, 2 dug too deep, 3 made here, 4 all the tales); 0 = never asked, 5 = asked and not answered, 6 = answered
+#   while the hold was not ours (asked again when it is: common/scripted_effects/anbexp_hold_pages_effects.txt). The province flags of
+#   0.7.25 on 2963 (anbexp_jor_tried_gold, anbexp_jor_ins_greed, _deep, _made) are still set for readers that look at the hold.
+# - an answer counts only while we own 2963 and the question is open; a second copy of the box does nothing.
+# - the inscription 'greed' and the alchemists' answer are weighed together once, when the second of the two is given, whichever
+#   comes first: gold tried -10 prestige, lead +10; until then the inscription gives no prestige (anbexp_jor_settled = 1 when paid).
+# - .2: the inflation falls on the country that chose; the hold's mood only changes if the hold is still ours.
+# - .10 c: the unrest of 'made here' lies for ten years on our provinces with orc people (the base's has_any_orcish_pop_trigger; the
+#   inscription line of the proposal names orcs), not on the whole realm as in 0.7.25. The provinces are picked once, at the answer.
+# Not built: the more careful tone towards the deep in the main tree.
+namespace = anbexp_jor
+
+country_event = {
+	id = anbexp_jor.1
+	title = anbexp_jor.1.t
+	desc = anbexp_jor.1.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_jor.1.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_gold value = 5 }
+			}
+			add_treasury = 200
+			add_inflation = 2
+			add_country_modifier = {
+				name = anbexp_jor_gold_work
+				duration = 7300
+			}
+			custom_tooltip = anbexp_later_tt
+			if = {
+				limit = {
+					is_variable_equal = { which = anbexp_jor_stone value = 1 }
+					NOT = { is_variable_equal = { which = anbexp_jor_settled value = 1 } }
+				}
+				custom_tooltip = anbexp_jor_settle_gold_tt
+				add_prestige = -10
+				hidden_effect = {
+					set_variable = { which = anbexp_jor_settled value = 1 }
+				}
+			}
+			else_if = {
+				limit = { NOT = { OR = { is_variable_equal = { which = anbexp_jor_stone value = 1 } is_variable_equal = { which = anbexp_jor_stone value = 2 } is_variable_equal = { which = anbexp_jor_stone value = 3 } is_variable_equal = { which = anbexp_jor_stone value = 4 } } } }
+				custom_tooltip = anbexp_jor_stone_later_tt
+			}
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_gold value = 1 }
+				2963 = { set_province_flag = anbexp_jor_tried_gold }
+				country_event = { id = anbexp_jor.2 days = 1095 random = 730 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_gold value = 5 } }
+					set_variable = { which = anbexp_jor_gold value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_jor.1.b
+		ai_chance = { factor = 50 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_gold value = 5 }
+			}
+			add_country_modifier = {
+				name = anbexp_jor_lead_is_lead
+				duration = 7300
+			}
+			2963 = { anbexp_hold_mood_up = yes }
+			if = { limit = { 2963 = { has_building = munition_factory } } custom_tooltip = anbexp_jor_shot_tt }
+			if = {
+				limit = {
+					is_variable_equal = { which = anbexp_jor_stone value = 1 }
+					NOT = { is_variable_equal = { which = anbexp_jor_settled value = 1 } }
+				}
+				custom_tooltip = anbexp_jor_settle_lead_tt
+				add_prestige = 10
+				hidden_effect = {
+					set_variable = { which = anbexp_jor_settled value = 1 }
+				}
+			}
+			else_if = {
+				limit = { NOT = { OR = { is_variable_equal = { which = anbexp_jor_stone value = 1 } is_variable_equal = { which = anbexp_jor_stone value = 2 } is_variable_equal = { which = anbexp_jor_stone value = 3 } is_variable_equal = { which = anbexp_jor_stone value = 4 } } } }
+				custom_tooltip = anbexp_jor_stone_later_tt
+			}
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_gold value = 2 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_gold value = 5 } }
+					set_variable = { which = anbexp_jor_gold value = 6 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_jor.2
+	title = anbexp_jor.2.t
+	desc = anbexp_jor.2.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_jor.2.a
+		add_inflation = 2
+		if = {
+			limit = { owns = 2963 }
+			2963 = { anbexp_hold_mood_down = yes }
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_jor.10
+	title = anbexp_jor.10.t
+	desc = anbexp_jor.10.ds
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_jor.10.a
+		ai_chance = { factor = 25 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_stone value = 5 }
+			}
+			if = {
+				limit = { has_estate = estate_church }
+				add_estate_loyalty = {
+					estate = estate_church
+					loyalty = 10
+				}
+			}
+			add_country_modifier = {
+				name = anbexp_jor_ins_greed
+				duration = 7300
+			}
+			if = {
+				limit = {
+					is_variable_equal = { which = anbexp_jor_gold value = 1 }
+					NOT = { is_variable_equal = { which = anbexp_jor_settled value = 1 } }
+				}
+				custom_tooltip = anbexp_jor_greed_tried_tt
+				add_prestige = -10
+				hidden_effect = {
+					set_variable = { which = anbexp_jor_settled value = 1 }
+				}
+			}
+			else_if = {
+				limit = {
+					is_variable_equal = { which = anbexp_jor_gold value = 2 }
+					NOT = { is_variable_equal = { which = anbexp_jor_settled value = 1 } }
+				}
+				custom_tooltip = anbexp_jor_greed_lead_tt
+				add_prestige = 10
+				hidden_effect = {
+					set_variable = { which = anbexp_jor_settled value = 1 }
+				}
+			}
+			else_if = {
+				limit = { NOT = { is_variable_equal = { which = anbexp_jor_settled value = 1 } } }
+				custom_tooltip = anbexp_jor_greed_waits_tt
+			}
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_stone value = 1 }
+				2963 = { set_province_flag = anbexp_jor_ins_greed }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_stone value = 5 } }
+					set_variable = { which = anbexp_jor_stone value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_jor.10.b
+		ai_chance = { factor = 25 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_stone value = 5 }
+			}
+			if = {
+				limit = { has_estate = estate_artificers }
+				add_estate_loyalty = {
+					estate = estate_artificers
+					loyalty = 10
+				}
+			}
+			2963 = { anbexp_hold_mood_up = yes }
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_stone value = 2 }
+				2963 = { set_province_flag = anbexp_jor_ins_deep }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_stone value = 5 } }
+					set_variable = { which = anbexp_jor_stone value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_jor.10.c
+		trigger = { DA_DL_lab_tier_2 = yes }
+		ai_chance = { factor = 25 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_stone value = 5 }
+			}
+			every_owned_province = {
+				limit = { has_any_orcish_pop_trigger = yes }
+				add_province_modifier = {
+					name = anbexp_jor_ins_made
+					duration = 3650
+				}
+			}
+			change_innovativeness = 5
+			2963 = { anbexp_hold_mood_up = yes }
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_stone value = 3 }
+				2963 = { set_province_flag = anbexp_jor_ins_made }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_stone value = 5 } }
+					set_variable = { which = anbexp_jor_stone value = 6 }
+				}
+			}
+		}
+	}
+	option = {
+		name = anbexp_jor.10.d
+		ai_chance = { factor = 25 }
+		if = {
+			limit = {
+				owns = 2963
+				is_variable_equal = { which = anbexp_jor_stone value = 5 }
+			}
+			custom_tooltip = anbexp_jor_all_tales_tt
+			hidden_effect = {
+				set_variable = { which = anbexp_jor_stone value = 4 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_lapsed_tt
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = anbexp_jor_stone value = 5 } }
+					set_variable = { which = anbexp_jor_stone value = 6 }
+				}
+			}
+		}
+	}
+}

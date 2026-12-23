@@ -1,0 +1,93 @@
+# Country scope throughout. A cistern is not an AKT project or the hired bypass.
+h15_pressure = {
+    heirs_vault_realm = yes
+    check_variable = { which = anbexp_water_works value = 4 }
+    anbexp_water_full = yes
+}
+h15_site = {
+    heirs_vault_realm = yes
+    anbexp_water_sound = yes
+    2963 = { hw_working_site = yes }
+}
+h15_tier1 = { h15_site = yes 2963 = { has_great_project = { type = jorkad_aqueduct tier = 1 } } }
+h15_tier2 = { h15_site = yes 2963 = { has_great_project = { type = jorkad_aqueduct tier = 2 } } }
+h15_tier3 = { h15_site = yes 2963 = { has_great_project = { type = jorkad_aqueduct tier = 3 } } }
+h15_open = {
+    h15_tier3 = yes
+    2963 = { NOT = { has_province_modifier = hw_grant_14 } }
+}
+h15_running = { h15_pressure = yes h15_open = yes }
+h15_first = {
+    heirs_vault_access = yes
+    NOT = { check_variable = { which = h15_policy value = 1 } }
+    h15_running = yes
+}
+h15_change = {
+    heirs_vault_access = yes
+    check_variable = { which = h15_policy value = 1 }
+    NOT = { has_country_modifier = h15_writ }
+    treasury = 200
+    h15_running = yes
+}
+h15_fare = {
+    is_variable_equal = { which = h15_policy value = 3 }
+    h15_running = yes
+}
+h15_afford = { OR = { treasury = 100 AND = { treasury = 50 h15_fare = yes } } }
+h15_emergency = {
+    anbexp_water_sound = yes
+    anbexp_water_fault = yes
+    NOT = { check_variable = { which = anbexp_water_reserve value = 1 } }
+}
+h15_protected = {
+    check_variable = { which = h15_capacity value = 1 }
+    OR = {
+        check_variable = { which = h15_store value = 1 }
+        is_variable_equal = { which = h15_cover value = 1 }
+    }
+    h15_emergency = yes
+}
+
+h15_double = { is_variable_equal = { which = h15_policy value = 2 } h15_open = yes }
+h15_empty = {
+    OR = {
+        NOT = { h15_tier1 = yes }
+        NOT = { check_variable = { which = h15_store value = 1 } }
+    }
+}
+h15_last_measure = {
+    OR = {
+        h15_empty = yes
+        NOT = { check_variable = { which = h15_store value = 2 } }
+        AND = { h15_double = yes NOT = { check_variable = { which = h15_store value = 3 } } }
+    }
+}
+h15_two_measures = {
+    OR = {
+        h15_empty = yes
+        NOT = { check_variable = { which = h15_store value = 3 } }
+        AND = { h15_double = yes NOT = { check_variable = { which = h15_store value = 5 } } }
+    }
+}
+h15_urgent = {
+    OR = {
+        NOT = { anbexp_water_sound = yes }
+        AND = { h15_empty = yes NOT = { check_variable = { which = anbexp_water_reserve value = 2 } } }
+    }
+}
+h15_alarm = {
+    heirs_vault_realm = yes
+    check_variable = { which = anbexp_water_works value = 1 }
+    NOT = { is_variable_equal = { which = h12_view value = 5 } }
+    OR = {
+        NOT = { anbexp_water_sound = yes }
+        AND = {
+            anbexp_water_fault = yes
+            OR = {
+                AND = { NOT = { check_variable = { which = anbexp_water_reserve value = 2 } } h15_two_measures = yes }
+                AND = { is_variable_equal = { which = anbexp_water_reserve value = 2 } h15_last_measure = yes }
+                AND = { is_variable_equal = { which = anbexp_water_reserve value = 3 } h15_empty = yes }
+            }
+        }
+    }
+}

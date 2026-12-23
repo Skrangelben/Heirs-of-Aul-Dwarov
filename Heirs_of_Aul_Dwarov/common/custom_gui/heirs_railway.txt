@@ -1,0 +1,944 @@
+custom_button = {
+    name = h14_enter
+    potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+    tooltip = h14_enter_tip
+    frame = { number = 2 trigger = { always = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 }  } set_variable = { which = anbexp_arc_page value = 0 } set_variable = { which = h12_view value = 4 } set_variable = { which = h14_sheet value = 0 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h14_enter_label
+    potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+    name = h14_book
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_book_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h14_sheet value = 0 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_sheet value = 0 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h14_book_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_routes
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_routes_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h14_sheet value = 1 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_sheet value = 1 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h14_routes_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_register2
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_register2_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h14_sheet value = 2 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_sheet value = 2 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h14_register2_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_register3
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_register3_tip
+    frame = { number = 2 trigger = { is_variable_equal = { which = h14_sheet value = 3 } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_sheet value = 3 } set_variable = { which = h14_target value = 0 } h12_network = yes } } }
+}
+
+custom_text_box = {
+    name = h14_register3_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_review
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_review_tip
+    frame = { number = 2 trigger = { OR = { hw_can_5 = yes h14_change = yes } } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes OR = { hw_can_5 = yes h14_change = yes } heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } if = { limit = { hw_can_5 = yes } country_event = { id = heirs_work.105 } } else_if = { limit = { h14_change = yes } country_event = { id = heirs_rail.1 } } } } }
+}
+
+custom_text_box = {
+    name = h14_review_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_water_train
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_water_train_tip
+    frame = { number = 2 trigger = { h14_dispatchable = yes } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes h14_dispatchable = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } h14_dispatch = yes } } }
+}
+
+custom_text_box = {
+    name = h14_water_train_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_button = {
+    name = h14_return
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+    tooltip = h14_return_tip
+    frame = { number = 2 trigger = { always = no } }
+    frame = { number = 1 trigger = { always = yes } }
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes always = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h12_view value = 0 } set_variable = { which = hw_site value = 5 } set_variable = { which = hw_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 39 } } } }
+}
+
+custom_text_box = {
+    name = h14_return_caption
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes }
+}
+
+custom_text_box = {
+    name = h14_note
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_key
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_water_advice
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes check_variable = { which = h14_sheet value = 2 } }
+}
+
+custom_icon = {
+    name = h14_rail_image
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } owns = 2931 }
+}
+
+custom_icon = {
+    name = h14_rail_empty
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } NOT = { owns = 2931 } }
+}
+
+custom_text_box = {
+    name = h14_yard
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_totals
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_priority
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_service_details
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } h14_serving = yes }
+}
+
+custom_icon = {
+    name = h14_band0
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_side0
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_values0
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_icon = {
+    name = h14_band1
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_side1
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_values1
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_icon = {
+    name = h14_band2
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_side2
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_values2
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 0 } }
+}
+
+custom_text_box = {
+    name = h14_line_label1
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label2
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label3
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label4
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label5
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label6
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label7
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label8
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label9
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label10
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label11
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label12
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label13
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label14
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label15
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label16
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label17
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label18
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label19
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label20
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label21
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label22
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label23
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label24
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label25
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label26
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label27
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label28
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label29
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label30
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_line_label31
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_text_box = {
+    name = h14_count
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 1 } }
+}
+
+custom_button = {
+    name = h14_stop4119
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4119_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4119 4119 = { has_province_modifier = h14_connected } h14_gate_4119 = yes hf_water_4119 = yes 4119 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4119 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4119_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4119_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4236
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4236_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4236 4236 = { has_province_modifier = h14_connected } h14_gate_4236 = yes hf_water_4236 = yes 4236 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4236 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4236_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4236_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4020
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4020_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4020 4020 = { has_province_modifier = h14_connected } h14_gate_4020 = yes hf_water_4020 = yes 4020 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4020 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4020_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4020_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop2868
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop2868_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 2868 2868 = { has_province_modifier = h14_connected } h14_gate_2868 = yes hf_water_2868 = yes 2868 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2868 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2868_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop2868_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop2963
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop2963_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } always = no heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2963 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2963_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop2963_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4147
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4147_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4147 4147 = { has_province_modifier = h14_connected } h14_gate_4147 = yes hf_water_4147 = yes 4147 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4147 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4147_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4147_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop2931
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop2931_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 2931 2931 = { has_province_modifier = h14_connected } h14_gate_2931 = yes hf_water_2931 = yes 2931 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2931 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2931_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop2931_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4056
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4056_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4056 4056 = { has_province_modifier = h14_connected } h14_gate_4056 = yes hf_water_4056 = yes 4056 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4056 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4056_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4056_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4208
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4208_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4208 4208 = { has_province_modifier = h14_connected } h14_gate_4208 = yes hf_water_4208 = yes 4208 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4208 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4208_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4208_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop526
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop526_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 526 526 = { has_province_modifier = h14_connected } h14_gate_526 = yes hf_water_526 = yes 526 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 526 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop526_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop526_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4149
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4149_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4149 4149 = { has_province_modifier = h14_connected } h14_gate_4149 = yes hf_water_4149 = yes 4149 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4149 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4149_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4149_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4128
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4128_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4128 4128 = { has_province_modifier = h14_connected } h14_gate_4128 = yes hf_water_4128 = yes 4128 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4128 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4128_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4128_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4122
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4122_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4122 4122 = { has_province_modifier = h14_connected } h14_gate_4122 = yes hf_water_4122 = yes 4122 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4122 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4122_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4122_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4039
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4039_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4039 4039 = { has_province_modifier = h14_connected } h14_gate_4039 = yes hf_water_4039 = yes 4039 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4039 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4039_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4039_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop2973
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop2973_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 2973 2973 = { has_province_modifier = h14_connected } h14_gate_2973 = yes hf_water_2973 = yes 2973 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2973 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2973_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop2973_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4093
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4093_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4093 4093 = { has_province_modifier = h14_connected } h14_gate_4093 = yes hf_water_4093 = yes 4093 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4093 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4093_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4093_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4217
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+    tooltip = h14_stop4217_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } owns = 4217 4217 = { has_province_modifier = h14_connected } h14_gate_4217 = yes hf_water_4217 = yes 4217 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4217 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4217_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_text_box = {
+    name = h14_stop4217_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 2 } }
+}
+
+custom_button = {
+    name = h14_stop4218
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4218_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4218 4218 = { has_province_modifier = h14_connected } h14_gate_4218 = yes hf_water_4218 = yes 4218 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4218 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4218_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4218_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4078
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4078_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4078 4078 = { has_province_modifier = h14_connected } h14_gate_4078 = yes hf_water_4078 = yes 4078 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4078 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4078_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4078_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4247
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4247_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4247 4247 = { has_province_modifier = h14_connected } h14_gate_4247 = yes hf_water_4247 = yes 4247 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4247 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4247_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4247_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4284
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4284_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4284 4284 = { has_province_modifier = h14_connected } h14_gate_4284 = yes hf_water_4284 = yes 4284 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4284 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4284_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4284_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4350
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4350_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4350 4350 = { has_province_modifier = h14_connected } h14_gate_4350 = yes hf_water_4350 = yes 4350 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4350 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4350_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4350_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4311
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4311_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4311 4311 = { has_province_modifier = h14_connected } h14_gate_4311 = yes hf_water_4311 = yes 4311 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4311 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4311_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4311_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4313
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4313_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4313 4313 = { has_province_modifier = h14_connected } h14_gate_4313 = yes hf_water_4313 = yes 4313 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4313 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4313_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4313_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4265
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4265_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4265 4265 = { has_province_modifier = h14_connected } h14_gate_4265 = yes hf_water_4265 = yes 4265 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4265 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4265_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4265_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4266
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4266_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4266 4266 = { has_province_modifier = h14_connected } h14_gate_4266 = yes hf_water_4266 = yes 4266 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4266 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4266_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4266_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4323
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4323_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4323 4323 = { has_province_modifier = h14_connected } h14_gate_4323 = yes hf_water_4323 = yes 4323 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4323 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4323_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4323_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop2863
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop2863_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 2863 2863 = { has_province_modifier = h14_connected } h14_gate_2863 = yes hf_water_2863 = yes 2863 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2863 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2863_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop2863_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4097
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4097_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4097 4097 = { has_province_modifier = h14_connected } h14_gate_4097 = yes hf_water_4097 = yes 4097 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4097 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4097_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4097_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4100
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4100_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4100 4100 = { has_province_modifier = h14_connected } h14_gate_4100 = yes hf_water_4100 = yes 4100 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4100 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4100_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4100_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop2942
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop2942_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 2942 2942 = { has_province_modifier = h14_connected } h14_gate_2942 = yes hf_water_2942 = yes 2942 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2942 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2942_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop2942_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4238
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4238_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4238 4238 = { has_province_modifier = h14_connected } h14_gate_4238 = yes hf_water_4238 = yes 4238 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4238 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4238_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4238_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop4124
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop4124_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 4124 4124 = { has_province_modifier = h14_connected } h14_gate_4124 = yes hf_water_4124 = yes 4124 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 4124 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop4124_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop4124_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_button = {
+    name = h14_stop2914
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+    tooltip = h14_stop2914_tip
+    effect = { hidden_effect = { if = { limit = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } owns = 2914 2914 = { has_province_modifier = h14_connected } h14_gate_2914 = yes hf_water_2914 = yes 2914 = { devastation = 5 } h14_water_ready = yes heirs_vault_realm = yes check_variable = { which = h12_view value = 1 } NOT = { check_variable = { which = anbexp_arc_page value = 1 } } } set_variable = { which = h14_target value = 2914 } } } }
+}
+
+custom_text_box = {
+    name = h14_stop2914_name
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_stop2914_state_line
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes is_variable_equal = { which = h14_sheet value = 3 } }
+}
+
+custom_text_box = {
+    name = h14_register_key
+    potential = { is_variable_equal = { which = h12_view value = 4 } heirs_vault_access = yes check_variable = { which = h14_sheet value = 2 } }
+}

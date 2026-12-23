@@ -1,0 +1,18 @@
+country_decisions = {
+    h27_rehouse = {
+        potential = {
+            heirs_vault_realm = yes mission_completed = h27_pilots owns = 4124
+            h27_residents = no
+        }
+        allow = { h27_safe = yes h27_can_host = yes treasury = 50 }
+        effect = {
+            custom_tooltip = h27_rehouse_tt
+            hidden_effect = {
+                if = { limit = { h27_safe = yes h27_can_host = yes h27_residents = no treasury = 50 }
+                    add_treasury = -50 h27_host = yes h27_pilots_up = yes
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

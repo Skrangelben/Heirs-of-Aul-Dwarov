@@ -1,0 +1,30 @@
+# ANBEXP 0.7.5 (2026-12-20): own decision. If the answer at the proclamation (amldihr.106) was 'not yet', the question can be put
+# again after ten years; the event then offers only the two forms of the empire. Stands in until the ting has its own issue for it.
+country_decisions = {
+	anbexp_raise_the_proclamation = {
+		major = yes
+		potential = {
+			has_country_flag = anbexp_proclamation_postponed
+			OR = {
+				tag = I01
+				AND = {
+					tag = I24
+					was_tag = I01
+				}
+			}
+		}
+		allow = {
+			had_country_flag = {
+				flag = anbexp_proclamation_postponed
+				days = 3650
+			}
+			is_at_war = no
+		}
+		effect = {
+			country_event = { id = amldihr.106 }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

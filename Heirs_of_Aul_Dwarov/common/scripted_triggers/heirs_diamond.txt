@@ -1,0 +1,49 @@
+h22_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h22_safe = { heirs_vault_realm = yes owns = 4093 controls = 4093 4093 = { has_siege = no is_core = ROOT hw_sound = yes } }
+h22_district = { 2947 = { h22_town = yes } 2948 = { h22_town = yes } 2950 = { h22_town = yes } }
+h22_station = { h22_town = yes is_core = ROOT hw_sound = yes }
+h22_route = {
+    h14_gate_4093 = yes
+    4093 = { h22_station = yes }
+    2942 = { h22_station = yes }
+    4238 = { h22_station = yes }
+}
+h22_original = {
+    OR = { has_country_modifier = dwarovkron_diamond has_country_modifier = dwarovkron_full has_country_modifier = H76_dwarovkron_lustrous }
+}
+# The ten years are time in alliance. Opinion is checked at the offer and at both signatures.
+h22_contact = {
+    heirs_vault_realm = yes NOT = { mission_completed = h22_home }
+    exists = H76 H76 = { owns = 4093 is_subject = no }
+}
+h22_ties = { h22_contact = yes alliance_with = H76 }
+h22_borders = {
+    H76 = {
+        controls = 4093 NOT = { num_of_subjects = 1 }
+        NOT = { any_owned_province = { NOT = { continent = serpentspine } } }
+        NOT = { any_owned_province = { province_group = hold_province NOT = { province_id = 4093 } } }
+    }
+    4093 = { hw_sound = yes has_siege = no }
+}
+h22_ready = {
+    h22_ties = yes check_variable = { which = h22_months value = 120 }
+    is_subject = no is_at_war = no h12_council = yes h12_order = yes treasury = 500
+    H76 = { is_at_war = no has_opinion = { who = PREV value = 175 } }
+    h22_borders = yes
+    NOT = { has_country_modifier = h22_refusal }
+}
+h22_offerable = { h22_ready = yes NOT = { check_variable = { which = h22_answer value = 1 } } }
+h22_ratify = { h22_ready = yes is_variable_equal = { which = h22_answer value = 2 } }
+h22_quiet = { h22_safe = yes }
+h22_guild_ready = { h22_quiet = yes 2948 = { h22_town = yes } }
+h22_guild_open = { h22_guild_ready = yes is_variable_equal = { which = h22_grade value = 1 } }
+h22_graded = { OR = { is_variable_equal = { which = h22_grade value = 2 } is_variable_equal = { which = h22_grade value = 3 } } }
+# Law 1 = hearing, 2 = native debate, 3/4 = direct rulings, 5/6 = vote results, 7 = adjourned.
+h22_hearing = { h22_quiet = yes is_at_war = no h12_order = yes }
+h22_review = { is_variable_equal = { which = h22_law value = 1 } h22_hearing = yes }
+h22_submit = { h22_review = yes h12_free = yes }
+h22_session = { is_variable_equal = { which = h22_law value = 2 } h22_quiet = yes h12_council = yes h12_order = yes }
+h22_rights = { OR = { is_variable_equal = { which = h22_law value = 3 } is_variable_equal = { which = h22_law value = 5 } } }
+h22_crown = { OR = { is_variable_equal = { which = h22_law value = 4 } is_variable_equal = { which = h22_law value = 6 } } }
+h22_settled = { OR = { h22_rights = yes h22_crown = yes } }
+h22_bright = { 4093 = { has_province_flag = DA_Arg_Ordstun_aegis_cut NOT = { has_province_flag = DA_expedition_in_progress } } }

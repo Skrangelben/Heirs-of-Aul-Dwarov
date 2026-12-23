@@ -1,0 +1,25 @@
+defined_text = {
+    name = h30_necklace_get
+    random = no
+    text = { localisation_key = h30_line_necklace_0 trigger = { heirs_vault_access = yes mission_completed = h30_token h30_receipt = yes mission_completed = h30_final is_variable_equal = { which = h30_first value = 1 } } }
+    text = { localisation_key = h30_line_necklace_1 trigger = { heirs_vault_access = yes mission_completed = h30_token h30_receipt = yes mission_completed = h30_final is_variable_equal = { which = h30_first value = 2 } } }
+    text = { localisation_key = h30_line_necklace_2 trigger = { heirs_vault_access = yes mission_completed = h30_token h30_receipt = yes mission_completed = h30_final is_variable_equal = { which = h30_first value = 3 } } }
+    text = { localisation_key = h30_line_necklace_3 trigger = { heirs_vault_access = yes mission_completed = h30_token h30_receipt = yes } }
+    text = { localisation_key = h30_line_necklace_4 trigger = { always = yes } }
+}
+defined_text = {
+    name = h30_meeting_get
+    random = no
+    text = { localisation_key = h30_line_meeting_0 trigger = { is_variable_equal = { which = h30_first value = 1 } } }
+    text = { localisation_key = h30_line_meeting_1 trigger = { is_variable_equal = { which = h30_first value = 2 } } }
+    text = { localisation_key = h30_line_meeting_2 trigger = { is_variable_equal = { which = h30_first value = 3 } } }
+    text = { localisation_key = h30_line_meeting_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h30_first_get
+    random = no
+    text = { localisation_key = h30_line_first_0 trigger = { is_variable_equal = { which = h30_first value = 1 } } }
+    text = { localisation_key = h30_line_first_1 trigger = { is_variable_equal = { which = h30_first value = 2 } } }
+    text = { localisation_key = h30_line_first_2 trigger = { is_variable_equal = { which = h30_first value = 3 } } }
+    text = { localisation_key = h30_line_first_3 trigger = { always = yes } }
+}

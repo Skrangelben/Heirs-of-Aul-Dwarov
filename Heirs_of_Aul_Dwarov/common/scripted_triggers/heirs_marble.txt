@@ -1,0 +1,29 @@
+h24_town = { owned_by = ROOT controlled_by = ROOT is_city = yes has_siege = no }
+h24_site = { h24_town = yes is_core = ROOT hw_sound = yes }
+h24_safe = { heirs_vault_realm = yes 2942 = { h24_site = yes } }
+h24_glass = { mission_completed = h23_marble 4238 = { h24_site = yes has_province_modifier = h23_bench } }
+h24_facings = { has_country_flag = DA_RS_HOLD_Shazstundihr_enabled }
+h24_guest_open = { h24_safe = yes is_variable_equal = { which = h24_guest value = 1 } }
+h24_hearing = { h24_safe = yes is_at_war = no }
+h24_open = { h24_hearing = yes is_variable_equal = { which = h24_verdict value = 1 } }
+h24_voice_hold = { 2942 = { has_province_modifier = anbexp_hold_content } }
+h24_voice_witness = { OR = { h22_rights = yes is_variable_equal = { which = anbexp_orl_chains value = 1 } } }
+h24_resentment = {
+    has_country_modifier = h24_order owns = 2942
+    2942 = { anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
+}
+h24_line = { DA_RW_working_8 = yes 2987 = { h24_town = yes } 2957 = { h24_town = yes } 2956 = { h24_town = yes } 2954 = { h24_town = yes } 2955 = { h24_town = yes } 2943 = { h24_town = yes } }
+h24_guests = { OR = { is_variable_equal = { which = h24_guest value = 2 } is_variable_equal = { which = h24_guest value = 3 } is_variable_equal = { which = h24_guest value = 4 } } }
+h24_majority = { OR = { is_variable_equal = { which = h24_roll value = 4 } is_variable_equal = { which = h24_roll value = 6 } is_variable_equal = { which = h24_roll value = 7 } is_variable_equal = { which = h24_roll value = 8 } } }
+h24_let_human = { h24_guest_open = yes treasury = 100 2942 = { hp86_invite_human = yes } }
+h24_let_elven = { h24_guest_open = yes treasury = 100 2942 = { hp86_invite_elven = yes } }
+h24_offer_royal = { heirs_vault_realm = yes mission_completed = h24_court owns = 2942 owns = 4119 NOT = { is_variable_equal = { which = h24_paid_royal value = 1 } } }
+h24_buy_royal = { h24_offer_royal = yes treasury = 150 h24_safe = yes 4119 = { h24_site = yes } }
+h24_live_royal = { is_variable_equal = { which = h24_paid_royal value = 1 } h24_safe = yes 4119 = { h24_site = yes } }
+h24_offer_academy = { heirs_vault_realm = yes mission_completed = h24_court owns = 2942 owns = 4238 NOT = { is_variable_equal = { which = h24_paid_academy value = 1 } } }
+h24_buy_academy = { h24_offer_academy = yes treasury = 150 h24_safe = yes 4238 = { h24_site = yes } }
+h24_live_academy = { is_variable_equal = { which = h24_paid_academy value = 1 } h24_safe = yes 4238 = { h24_site = yes } }
+h24_offer_justice = { heirs_vault_realm = yes mission_completed = h24_court owns = 2942 owns = 4093 NOT = { is_variable_equal = { which = h24_paid_justice value = 1 } } }
+h24_buy_justice = { h24_offer_justice = yes treasury = 150 h24_safe = yes 4093 = { h24_site = yes } }
+h24_live_justice = { is_variable_equal = { which = h24_paid_justice value = 1 } h24_safe = yes 4093 = { h24_site = yes } }
+h24_voice_work = { OR = { h24_live_royal = yes h24_live_academy = yes h24_live_justice = yes } }

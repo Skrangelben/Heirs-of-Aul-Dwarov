@@ -1,0 +1,108 @@
+# Country scope throughout. A first signature and a paid change are different transactions.
+h14_any = { OR = { DA_RW_working_1 = yes DA_RW_working_2 = yes DA_RW_working_3 = yes DA_RW_working_4 = yes DA_RW_working_5 = yes DA_RW_working_6 = yes DA_RW_working_7 = yes DA_RW_working_8 = yes DA_RW_working_9 = yes DA_RW_working_10 = yes DA_RW_working_11 = yes DA_RW_working_12 = yes DA_RW_working_13 = yes DA_RW_working_14 = yes DA_RW_working_15 = yes DA_RW_working_16 = yes DA_RW_working_17 = yes DA_RW_working_18 = yes DA_RW_working_19 = yes DA_RW_working_20 = yes DA_RW_working_21 = yes DA_RW_working_22 = yes DA_RW_working_23 = yes DA_RW_working_24 = yes DA_RW_working_25 = yes DA_RW_working_26 = yes DA_RW_working_27 = yes DA_RW_working_28 = yes DA_RW_working_29 = yes DA_RW_working_30 = yes DA_RW_working_31 = yes } }
+h14_unsigned = { NOT = { check_variable = { which = h14_service value = 1 } } }
+h14_office = {
+    heirs_vault_access = yes
+    owns = 2931
+    2931 = {
+        controlled_by = ROOT is_core = ROOT hw_working_site = yes
+        has_great_project = { type = er_natvir_railyard tier = 3 }
+        NOT = { has_province_modifier = hw_grant_5 }
+    }
+    h14_any = yes
+}
+h14_first = { h14_unsigned = yes h14_office = yes }
+h14_change = {
+    NOT = { h14_unsigned = yes }
+    NOT = { has_country_modifier = h14_timetable }
+    treasury = 200
+    h14_office = yes
+}
+h14_serving = {
+    NOT = { h14_unsigned = yes }
+    h12_yard3 = yes
+    check_variable = { which = h14_lines value = 1 }
+    2931 = { NOT = { has_province_modifier = hw_grant_5 } }
+}
+h14_water_ready = {
+    heirs_vault_access = yes
+    is_variable_equal = { which = h14_service value = 1 }
+    h14_serving = yes
+    h15_afford = yes
+    NOT = { has_country_modifier = h14_cisterns }
+    check_variable = { which = anbexp_water_works value = 4 }
+    anbexp_water_full = yes
+    h14_gate_2963 = yes
+}
+h14_gate_4119 = { owns = 4119 controls = 4119 4119 = { hw_sound = yes } OR = { h14_gate_4149 = yes h14_gate_4128 = yes h14_gate_4122 = yes } }
+h14_gate_4236 = { owns = 4236 controls = 4236 4236 = { hw_sound = yes } OR = { DA_RW_working_2 = yes } }
+h14_gate_4020 = { owns = 4020 controls = 4020 4020 = { hw_sound = yes } OR = { DA_RW_working_3 = yes DA_RW_working_14 = yes } }
+h14_gate_2868 = { owns = 2868 controls = 2868 2868 = { hw_sound = yes } OR = { DA_RW_working_1 = yes } }
+h14_gate_2963 = { owns = 2963 controls = 2963 2963 = { hw_sound = yes } OR = { DA_RW_working_5 = yes DA_RW_working_26 = yes } }
+h14_gate_4147 = { owns = 4147 controls = 4147 4147 = { hw_sound = yes } OR = { DA_RW_working_3 = yes } }
+h14_gate_2931 = { owns = 2931 controls = 2931 2931 = { hw_sound = yes } OR = { DA_RW_working_2 = yes } }
+h14_gate_4056 = { owns = 4056 controls = 4056 4056 = { hw_sound = yes } OR = { DA_RW_working_4 = yes } }
+h14_gate_4208 = { owns = 4208 controls = 4208 4208 = { hw_sound = yes } OR = { DA_RW_working_14 = yes } }
+h14_gate_526 = { owns = 526 controls = 526 526 = { hw_sound = yes } OR = { DA_RW_working_25 = yes } }
+h14_gate_4149 = { owns = 4149 controls = 4149 4149 = { hw_sound = yes } OR = { DA_RW_working_3 = yes } }
+h14_gate_4128 = { owns = 4128 controls = 4128 4128 = { hw_sound = yes } OR = { DA_RW_working_3 = yes } }
+h14_gate_4122 = { owns = 4122 controls = 4122 4122 = { hw_sound = yes } OR = { DA_RW_working_1 = yes DA_RW_working_3 = yes } }
+h14_gate_4039 = { owns = 4039 controls = 4039 4039 = { hw_sound = yes } OR = { DA_RW_working_6 = yes } }
+h14_gate_2973 = { owns = 2973 controls = 2973 2973 = { hw_sound = yes } OR = { DA_RW_working_7 = yes } }
+h14_gate_4093 = { owns = 4093 controls = 4093 4093 = { hw_sound = yes } OR = { DA_RW_working_8 = yes } }
+h14_gate_4217 = { owns = 4217 controls = 4217 4217 = { hw_sound = yes } OR = { DA_RW_working_9 = yes } }
+h14_gate_4218 = { owns = 4218 controls = 4218 4218 = { hw_sound = yes } OR = { DA_RW_working_10 = yes } }
+h14_gate_4078 = { owns = 4078 controls = 4078 4078 = { hw_sound = yes } OR = { DA_RW_working_9 = yes } }
+h14_gate_4247 = { owns = 4247 controls = 4247 4247 = { hw_sound = yes } OR = { DA_RW_working_11 = yes } }
+h14_gate_4284 = { owns = 4284 controls = 4284 4284 = { hw_sound = yes } OR = { DA_RW_working_12 = yes } }
+h14_gate_4350 = { owns = 4350 controls = 4350 4350 = { hw_sound = yes } OR = { DA_RW_working_13 = yes } }
+h14_gate_4311 = { owns = 4311 controls = 4311 4311 = { hw_sound = yes } OR = { DA_RW_working_13 = yes } }
+h14_gate_4313 = { owns = 4313 controls = 4313 4313 = { hw_sound = yes } OR = { DA_RW_working_13 = yes } }
+h14_gate_4265 = { owns = 4265 controls = 4265 4265 = { hw_sound = yes } OR = { DA_RW_working_11 = yes } }
+h14_gate_4266 = { owns = 4266 controls = 4266 4266 = { hw_sound = yes } OR = { DA_RW_working_12 = yes DA_RW_working_30 = yes } }
+h14_gate_4323 = { owns = 4323 controls = 4323 4323 = { hw_sound = yes } OR = { DA_RW_working_13 = yes DA_RW_working_31 = yes } }
+h14_gate_2863 = { owns = 2863 controls = 2863 2863 = { hw_sound = yes } OR = { DA_RW_working_1 = yes DA_RW_working_19 = yes } }
+h14_gate_4097 = { owns = 4097 controls = 4097 4097 = { hw_sound = yes } OR = { DA_RW_working_2 = yes DA_RW_working_21 = yes } }
+h14_gate_4100 = { owns = 4100 controls = 4100 4100 = { hw_sound = yes } OR = { DA_RW_working_7 = yes DA_RW_working_23 = yes } }
+h14_gate_2942 = { owns = 2942 controls = 2942 2942 = { hw_sound = yes } OR = { DA_RW_working_8 = yes DA_RW_working_25 = yes } }
+h14_gate_4238 = { owns = 4238 controls = 4238 4238 = { hw_sound = yes } OR = { DA_RW_working_8 = yes DA_RW_working_22 = yes } }
+h14_gate_4124 = { owns = 4124 controls = 4124 4124 = { hw_sound = yes } OR = { DA_RW_working_9 = yes DA_RW_working_27 = yes } }
+h14_gate_2914 = { owns = 2914 controls = 2914 2914 = { hw_sound = yes } OR = { DA_RW_working_10 = yes DA_RW_working_29 = yes } }
+h14_dispatchable = {
+    h14_water_ready = yes
+    OR = {
+        AND = { is_variable_equal = { which = h14_target value = 4119 } h14_gate_4119 = yes hf_water_4119 = yes 4119 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4236 } h14_gate_4236 = yes hf_water_4236 = yes 4236 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4020 } h14_gate_4020 = yes hf_water_4020 = yes 4020 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2868 } h14_gate_2868 = yes hf_water_2868 = yes 2868 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4147 } h14_gate_4147 = yes hf_water_4147 = yes 4147 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2931 } h14_gate_2931 = yes hf_water_2931 = yes 2931 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4056 } h14_gate_4056 = yes hf_water_4056 = yes 4056 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4208 } h14_gate_4208 = yes hf_water_4208 = yes 4208 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 526 } h14_gate_526 = yes hf_water_526 = yes 526 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4149 } h14_gate_4149 = yes hf_water_4149 = yes 4149 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4128 } h14_gate_4128 = yes hf_water_4128 = yes 4128 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4122 } h14_gate_4122 = yes hf_water_4122 = yes 4122 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4039 } h14_gate_4039 = yes hf_water_4039 = yes 4039 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2973 } h14_gate_2973 = yes hf_water_2973 = yes 2973 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4093 } h14_gate_4093 = yes hf_water_4093 = yes 4093 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4217 } h14_gate_4217 = yes hf_water_4217 = yes 4217 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4218 } h14_gate_4218 = yes hf_water_4218 = yes 4218 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4078 } h14_gate_4078 = yes hf_water_4078 = yes 4078 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4247 } h14_gate_4247 = yes hf_water_4247 = yes 4247 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4284 } h14_gate_4284 = yes hf_water_4284 = yes 4284 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4350 } h14_gate_4350 = yes hf_water_4350 = yes 4350 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4311 } h14_gate_4311 = yes hf_water_4311 = yes 4311 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4313 } h14_gate_4313 = yes hf_water_4313 = yes 4313 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4265 } h14_gate_4265 = yes hf_water_4265 = yes 4265 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4266 } h14_gate_4266 = yes hf_water_4266 = yes 4266 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4323 } h14_gate_4323 = yes hf_water_4323 = yes 4323 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2863 } h14_gate_2863 = yes hf_water_2863 = yes 2863 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4097 } h14_gate_4097 = yes hf_water_4097 = yes 4097 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4100 } h14_gate_4100 = yes hf_water_4100 = yes 4100 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2942 } h14_gate_2942 = yes hf_water_2942 = yes 2942 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4238 } h14_gate_4238 = yes hf_water_4238 = yes 4238 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 4124 } h14_gate_4124 = yes hf_water_4124 = yes 4124 = { devastation = 5 } }
+        AND = { is_variable_equal = { which = h14_target value = 2914 } h14_gate_2914 = yes hf_water_2914 = yes 2914 = { devastation = 5 } }
+    }
+}

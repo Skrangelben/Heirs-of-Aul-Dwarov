@@ -1,0 +1,428 @@
+defined_text = {
+    name = hf_status_get
+    random = no
+    text = { localisation_key = hf_status_0 trigger = { hf_signal_0 = yes } }
+    text = { localisation_key = hf_status_1 trigger = { hf_signal_1 = yes } }
+    text = { localisation_key = hf_status_2 trigger = { hf_signal_2 = yes } }
+    text = { localisation_key = hf_status_3 trigger = { hf_signal_3 = yes } }
+    text = { localisation_key = hf_status_4 trigger = { hf_signal_4 = yes } }
+    text = { localisation_key = hf_status_5 trigger = { hf_signal_5 = yes } }
+    text = { localisation_key = hf_status_6 trigger = { hf_signal_6 = yes } }
+    text = { localisation_key = hf_status_7 trigger = { hf_pick = yes } }
+    text = { localisation_key = hf_status_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_title_get
+    random = no
+    text = { localisation_key = hf_title_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_title_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_title_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_title_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_title_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_title_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_title_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_title_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_title_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_title_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_title_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_title_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_title_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_title_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_title_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_title_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_title_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_title_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_title_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_title_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_title_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_title_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_title_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_title_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_title_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_title_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_title_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_title_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_title_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_title_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_title_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_title_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_hold_get
+    random = no
+    text = { localisation_key = hf_hold_0 trigger = { is_variable_equal = { which = hf_depot value = 4149 } owns = 4149 } }
+    text = { localisation_key = hf_hold_1 trigger = { is_variable_equal = { which = hf_depot value = 4128 } owns = 4128 } }
+    text = { localisation_key = hf_hold_2 trigger = { is_variable_equal = { which = hf_depot value = 4122 } owns = 4122 } }
+    text = { localisation_key = hf_hold_3 trigger = { is_variable_equal = { which = hf_depot value = 4313 } owns = 4313 } }
+    text = { localisation_key = hf_hold_4 trigger = { is_variable_equal = { which = hf_depot value = 526 } owns = 526 } }
+    text = { localisation_key = hf_hold_5 trigger = { is_variable_equal = { which = hf_depot value = 4097 } owns = 4097 } }
+    text = { localisation_key = hf_hold_6 trigger = { is_variable_equal = { which = hf_depot value = 2963 } owns = 2963 } }
+    text = { localisation_key = hf_hold_7 trigger = { is_variable_equal = { which = hf_depot value = 2931 } owns = 2931 } }
+    text = { localisation_key = hf_hold_8 trigger = { is_variable_equal = { which = hf_depot value = 4119 } owns = 4119 } }
+    text = { localisation_key = hf_hold_9 trigger = { is_variable_equal = { which = hf_depot value = 4147 } owns = 4147 } }
+    text = { localisation_key = hf_hold_10 trigger = { is_variable_equal = { which = hf_depot value = 2868 } owns = 2868 } }
+    text = { localisation_key = hf_hold_11 trigger = { is_variable_equal = { which = hf_depot value = 4236 } owns = 4236 } }
+    text = { localisation_key = hf_hold_12 trigger = { is_variable_equal = { which = hf_depot value = 4020 } owns = 4020 } }
+    text = { localisation_key = hf_hold_13 trigger = { is_variable_equal = { which = hf_depot value = 4056 } owns = 4056 } }
+    text = { localisation_key = hf_hold_14 trigger = { is_variable_equal = { which = hf_depot value = 4208 } owns = 4208 } }
+    text = { localisation_key = hf_hold_15 trigger = { is_variable_equal = { which = hf_depot value = 4039 } owns = 4039 } }
+    text = { localisation_key = hf_hold_16 trigger = { is_variable_equal = { which = hf_depot value = 2973 } owns = 2973 } }
+    text = { localisation_key = hf_hold_17 trigger = { is_variable_equal = { which = hf_depot value = 4093 } owns = 4093 } }
+    text = { localisation_key = hf_hold_18 trigger = { is_variable_equal = { which = hf_depot value = 4217 } owns = 4217 } }
+    text = { localisation_key = hf_hold_19 trigger = { is_variable_equal = { which = hf_depot value = 4218 } owns = 4218 } }
+    text = { localisation_key = hf_hold_20 trigger = { is_variable_equal = { which = hf_depot value = 4078 } owns = 4078 } }
+    text = { localisation_key = hf_hold_21 trigger = { is_variable_equal = { which = hf_depot value = 4247 } owns = 4247 } }
+    text = { localisation_key = hf_hold_22 trigger = { is_variable_equal = { which = hf_depot value = 4284 } owns = 4284 } }
+    text = { localisation_key = hf_hold_23 trigger = { is_variable_equal = { which = hf_depot value = 4350 } owns = 4350 } }
+    text = { localisation_key = hf_hold_24 trigger = { is_variable_equal = { which = hf_depot value = 4311 } owns = 4311 } }
+    text = { localisation_key = hf_hold_25 trigger = { is_variable_equal = { which = hf_depot value = 4265 } owns = 4265 } }
+    text = { localisation_key = hf_hold_26 trigger = { is_variable_equal = { which = hf_depot value = 4266 } owns = 4266 } }
+    text = { localisation_key = hf_hold_27 trigger = { is_variable_equal = { which = hf_depot value = 4323 } owns = 4323 } }
+    text = { localisation_key = hf_hold_28 trigger = { is_variable_equal = { which = hf_depot value = 2863 } owns = 2863 } }
+    text = { localisation_key = hf_hold_29 trigger = { is_variable_equal = { which = hf_depot value = 4100 } owns = 4100 } }
+    text = { localisation_key = hf_hold_30 trigger = { is_variable_equal = { which = hf_depot value = 2942 } owns = 2942 } }
+    text = { localisation_key = hf_hold_31 trigger = { is_variable_equal = { which = hf_depot value = 4238 } owns = 4238 } }
+    text = { localisation_key = hf_hold_32 trigger = { is_variable_equal = { which = hf_depot value = 4124 } owns = 4124 } }
+    text = { localisation_key = hf_hold_33 trigger = { is_variable_equal = { which = hf_depot value = 2914 } owns = 2914 } }
+    text = { localisation_key = hf_hold_34 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_food_get
+    random = no
+    text = { localisation_key = hf_food_0 trigger = { hf_slot0 = yes } }
+    text = { localisation_key = hf_food_1 trigger = { hf_slot1 = yes } }
+    text = { localisation_key = hf_food_2 trigger = { hf_slot2 = yes } }
+    text = { localisation_key = hf_food_3 trigger = { hf_slot3 = yes } }
+    text = { localisation_key = hf_food_4 trigger = { hf_slot4 = yes } }
+    text = { localisation_key = hf_food_5 trigger = { hf_slot5 = yes } }
+    text = { localisation_key = hf_food_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_water_get
+    random = no
+    text = { localisation_key = hf_water_0 trigger = { check_variable = { which = h15_capacity value = 1 } } }
+    text = { localisation_key = hf_water_1 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_reach_get
+    random = no
+    text = { localisation_key = hf_reach_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_reach_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_reach_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_reach_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_reach_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_reach_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_reach_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_reach_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_reach_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_reach_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_reach_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_reach_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_reach_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_reach_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_reach_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_reach_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_reach_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_reach_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_reach_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_reach_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_reach_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_reach_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_reach_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_reach_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_reach_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_reach_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_reach_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_reach_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_reach_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_reach_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_reach_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_reach_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_advice_get
+    random = no
+    text = { localisation_key = hf_advice_0 trigger = { hf_signal_0 = yes } }
+    text = { localisation_key = hf_advice_1 trigger = { hf_signal_1 = yes } }
+    text = { localisation_key = hf_advice_2 trigger = { hf_signal_2 = yes } }
+    text = { localisation_key = hf_advice_3 trigger = { hf_signal_3 = yes } }
+    text = { localisation_key = hf_advice_4 trigger = { hf_signal_4 = yes } }
+    text = { localisation_key = hf_advice_5 trigger = { hf_signal_5 = yes } }
+    text = { localisation_key = hf_advice_6 trigger = { hf_signal_6 = yes } }
+    text = { localisation_key = hf_advice_7 trigger = { hf_pick = yes } }
+    text = { localisation_key = hf_advice_8 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_context_get
+    random = no
+    text = { localisation_key = hf_context_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_context_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_context_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_context_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_context_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_context_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_context_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_context_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_context_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_context_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_context_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_context_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_context_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_context_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_context_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_context_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_context_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_context_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_context_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_context_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_context_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_context_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_context_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_context_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_context_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_context_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_context_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_context_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_context_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_context_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_context_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_context_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_readout_get
+    random = no
+    text = { localisation_key = hf_readout_0 trigger = { hf_slot0 = yes } }
+    text = { localisation_key = hf_readout_1 trigger = { hf_slot1 = yes } }
+    text = { localisation_key = hf_readout_2 trigger = { hf_slot2 = yes } }
+    text = { localisation_key = hf_readout_3 trigger = { hf_slot3 = yes } }
+    text = { localisation_key = hf_readout_4 trigger = { hf_slot4 = yes } }
+    text = { localisation_key = hf_readout_5 trigger = { hf_slot5 = yes } }
+    text = { localisation_key = hf_readout_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_order_grain_get
+    random = no
+    text = { localisation_key = hf_order_grain_0 trigger = { NOT = { AND = { hf_stocked = yes } } } }
+    text = { localisation_key = hf_order_grain_1 trigger = { OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } 4149 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4128 } 4128 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4122 } 4122 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4313 } 4313 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 526 } 526 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4097 } 4097 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2963 } 2963 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2931 } 2931 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4119 } 4119 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4147 } 4147 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2868 } 2868 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4236 } 4236 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4020 } 4020 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4056 } 4056 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4208 } 4208 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4039 } 4039 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2973 } 2973 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4093 } 4093 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4217 } 4217 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4218 } 4218 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4078 } 4078 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4247 } 4247 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4284 } 4284 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4350 } 4350 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4311 } 4311 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4265 } 4265 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4266 } 4266 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4323 } 4323 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2863 } 2863 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4100 } 4100 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2942 } 2942 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4238 } 4238 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4124 } 4124 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2914 } 2914 = { has_siege = yes } } } } }
+    text = { localisation_key = hf_order_grain_2 trigger = { is_variable_equal = { which = hf_depot value = 4147 } hf_to_grain = yes } }
+    text = { localisation_key = hf_order_grain_3 trigger = { hf_grain_live = yes } }
+    text = { localisation_key = hf_order_grain_4 trigger = { hf_local_grain = yes } }
+    text = { localisation_key = hf_order_grain_5 trigger = { OR = { AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 5 } always = yes } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 5 } always = yes } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 5 } always = yes } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 5 } always = yes } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 5 } always = yes } } } }
+    text = { localisation_key = hf_order_grain_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_load_grain_get
+    random = no
+    text = { localisation_key = hf_load_grain_0 trigger = { NOT = { AND = { hf_via_grain = yes } } } }
+    text = { localisation_key = hf_load_grain_1 trigger = { NOT = { AND = { hf_stocked = yes } } } }
+    text = { localisation_key = hf_load_grain_2 trigger = { OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } 4149 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4128 } 4128 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4122 } 4122 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4313 } 4313 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 526 } 526 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4097 } 4097 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2963 } 2963 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2931 } 2931 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4119 } 4119 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4147 } 4147 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2868 } 2868 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4236 } 4236 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4020 } 4020 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4056 } 4056 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4208 } 4208 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4039 } 4039 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2973 } 2973 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4093 } 4093 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4217 } 4217 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4218 } 4218 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4078 } 4078 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4247 } 4247 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4284 } 4284 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4350 } 4350 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4311 } 4311 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4265 } 4265 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4266 } 4266 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4323 } 4323 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2863 } 2863 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4100 } 4100 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2942 } 2942 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4238 } 4238 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4124 } 4124 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2914 } 2914 = { has_siege = yes } } } } }
+    text = { localisation_key = hf_load_grain_3 trigger = { is_variable_equal = { which = hf_depot value = 4147 } hf_to_grain = yes } }
+    text = { localisation_key = hf_load_grain_4 trigger = { hf_grain_live = yes } }
+    text = { localisation_key = hf_load_grain_5 trigger = { hf_local_grain = yes } }
+    text = { localisation_key = hf_load_grain_6 trigger = { OR = { AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 5 } always = yes } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 5 } always = yes } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 5 } always = yes } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 5 } always = yes } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 5 } always = yes } } } }
+    text = { localisation_key = hf_load_grain_7 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_order_water_get
+    random = no
+    text = { localisation_key = hf_order_water_0 trigger = { NOT = { AND = { owns = 2963 } } } }
+    text = { localisation_key = hf_order_water_1 trigger = { NOT = { AND = { h15_pressure = yes } } } }
+    text = { localisation_key = hf_order_water_2 trigger = { is_variable_equal = { which = hf_depot value = 2963 } hf_to_water = yes } }
+    text = { localisation_key = hf_order_water_3 trigger = { NOT = { AND = { is_variable_equal = { which = h14_service value = 1 } } } } }
+    text = { localisation_key = hf_order_water_4 trigger = { hf_water_live = yes has_country_modifier = h14_cisterns } }
+    text = { localisation_key = hf_order_water_5 trigger = { hf_water_live = yes } }
+    text = { localisation_key = hf_order_water_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_load_water_get
+    random = no
+    text = { localisation_key = hf_load_water_0 trigger = { NOT = { AND = { hf_via_water = yes } } } }
+    text = { localisation_key = hf_load_water_1 trigger = { NOT = { AND = { owns = 2963 } } } }
+    text = { localisation_key = hf_load_water_2 trigger = { NOT = { AND = { h15_pressure = yes } } } }
+    text = { localisation_key = hf_load_water_3 trigger = { is_variable_equal = { which = hf_depot value = 2963 } hf_to_water = yes } }
+    text = { localisation_key = hf_load_water_4 trigger = { NOT = { AND = { is_variable_equal = { which = h14_service value = 1 } } } } }
+    text = { localisation_key = hf_load_water_5 trigger = { hf_water_live = yes has_country_modifier = h14_cisterns } }
+    text = { localisation_key = hf_load_water_6 trigger = { hf_water_live = yes } }
+    text = { localisation_key = hf_load_water_7 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_order_iron_get
+    random = no
+    text = { localisation_key = hf_order_iron_0 trigger = { NOT = { AND = { is_variable_equal = { which = h14_service value = 2 } } } } }
+    text = { localisation_key = hf_order_iron_1 trigger = { hf_iron_live = yes } }
+    text = { localisation_key = hf_order_iron_2 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_load_iron_get
+    random = no
+    text = { localisation_key = hf_load_iron_0 trigger = { NOT = { AND = { hf_via_iron = yes } } } }
+    text = { localisation_key = hf_load_iron_1 trigger = { NOT = { AND = { is_variable_equal = { which = h14_service value = 2 } } } } }
+    text = { localisation_key = hf_load_iron_2 trigger = { hf_iron_live = yes } }
+    text = { localisation_key = hf_load_iron_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_grain_report_get
+    random = no
+    text = { localisation_key = hf_grain_report_0 trigger = { NOT = { AND = { hf_stocked = yes } } } }
+    text = { localisation_key = hf_grain_report_1 trigger = { OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } 4149 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4128 } 4128 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4122 } 4122 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4313 } 4313 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 526 } 526 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4097 } 4097 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2963 } 2963 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2931 } 2931 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4119 } 4119 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4147 } 4147 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2868 } 2868 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4236 } 4236 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4020 } 4020 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4056 } 4056 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4208 } 4208 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4039 } 4039 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2973 } 2973 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4093 } 4093 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4217 } 4217 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4218 } 4218 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4078 } 4078 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4247 } 4247 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4284 } 4284 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4350 } 4350 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4311 } 4311 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4265 } 4265 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4266 } 4266 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4323 } 4323 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2863 } 2863 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4100 } 4100 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2942 } 2942 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4238 } 4238 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4124 } 4124 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2914 } 2914 = { has_siege = yes } } } } }
+    text = { localisation_key = hf_grain_report_2 trigger = { is_variable_equal = { which = hf_depot value = 4147 } hf_to_grain = yes } }
+    text = { localisation_key = hf_grain_report_3 trigger = { hf_grain_live = yes } }
+    text = { localisation_key = hf_grain_report_4 trigger = { hf_local_grain = yes } }
+    text = { localisation_key = hf_grain_report_5 trigger = { OR = { AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot1 = yes hl_ndraw1 = yes check_variable = { which = hf_cut1 value = 5 } always = yes } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot2 = yes hl_ndraw2 = yes check_variable = { which = hf_cut2 value = 5 } always = yes } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot3 = yes hl_ndraw3 = yes check_variable = { which = hf_cut3 value = 5 } always = yes } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot4 = yes hl_ndraw4 = yes check_variable = { which = hf_cut4 value = 5 } always = yes } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 3 } NOT = { AND = { hf_traps1 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 4 } NOT = { AND = { hf_traps2 = yes } } } AND = { hf_slot5 = yes hl_ndraw5 = yes check_variable = { which = hf_cut5 value = 5 } always = yes } } } }
+    text = { localisation_key = hf_grain_report_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_flow_report_get
+    random = no
+    text = { localisation_key = hf_flow_report_0 trigger = { NOT = { AND = { owns = 2963 } } } }
+    text = { localisation_key = hf_flow_report_1 trigger = { h15_pressure = yes } }
+    text = { localisation_key = hf_flow_report_2 trigger = { check_variable = { which = h15_store value = 1 } } }
+    text = { localisation_key = hf_flow_report_3 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_reason_get
+    random = no
+    text = { localisation_key = hf_reason_0 trigger = { OR = { AND = { is_variable_equal = { which = hf_depot value = 4149 } 4149 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4128 } 4128 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4122 } 4122 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4313 } 4313 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 526 } 526 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4097 } 4097 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2963 } 2963 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2931 } 2931 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4119 } 4119 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4147 } 4147 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2868 } 2868 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4236 } 4236 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4020 } 4020 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4056 } 4056 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4208 } 4208 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4039 } 4039 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2973 } 2973 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4093 } 4093 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4217 } 4217 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4218 } 4218 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4078 } 4078 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4247 } 4247 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4284 } 4284 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4350 } 4350 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4311 } 4311 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4265 } 4265 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4266 } 4266 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4323 } 4323 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2863 } 2863 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4100 } 4100 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2942 } 2942 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4238 } 4238 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 4124 } 4124 = { has_siege = yes } } AND = { is_variable_equal = { which = hf_depot value = 2914 } 2914 = { has_siege = yes } } } } }
+    text = { localisation_key = hf_reason_1 trigger = { hf_stocked = yes NOT = { AND = { hf_to_grain = yes } } } }
+    text = { localisation_key = hf_reason_2 trigger = { hf_stocked = yes NOT = { AND = { hf_grain_live = yes } } } }
+    text = { localisation_key = hf_reason_3 trigger = { is_variable_equal = { which = h14_service value = 1 } NOT = { AND = { hf_water_live = yes } } } }
+    text = { localisation_key = hf_reason_4 trigger = { is_variable_equal = { which = h14_service value = 2 } NOT = { AND = { hf_iron_live = yes } } } }
+    text = { localisation_key = hf_reason_5 trigger = { hf_grain_live = yes } }
+    text = { localisation_key = hf_reason_6 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_way0_get
+    random = no
+    text = { localisation_key = hf_way0_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_way0_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_way0_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_way0_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_way0_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_way0_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_way0_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_way0_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_way0_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_way0_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_way0_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_way0_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_way0_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_way0_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_way0_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_way0_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_way0_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_way0_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_way0_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_way0_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_way0_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_way0_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_way0_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_way0_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_way0_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_way0_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_way0_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_way0_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_way0_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_way0_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_way0_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_way0_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_way1_get
+    random = no
+    text = { localisation_key = hf_way1_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_way1_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_way1_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_way1_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_way1_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_way1_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_way1_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_way1_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_way1_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_way1_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_way1_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_way1_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_way1_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_way1_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_way1_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_way1_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_way1_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_way1_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_way1_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_way1_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_way1_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_way1_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_way1_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_way1_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_way1_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_way1_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_way1_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_way1_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_way1_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_way1_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_way1_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_way1_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_way2_get
+    random = no
+    text = { localisation_key = hf_way2_0 trigger = { has_country_flag = DA_RW_sel_1 } }
+    text = { localisation_key = hf_way2_1 trigger = { has_country_flag = DA_RW_sel_2 } }
+    text = { localisation_key = hf_way2_2 trigger = { has_country_flag = DA_RW_sel_3 } }
+    text = { localisation_key = hf_way2_3 trigger = { has_country_flag = DA_RW_sel_4 } }
+    text = { localisation_key = hf_way2_4 trigger = { has_country_flag = DA_RW_sel_5 } }
+    text = { localisation_key = hf_way2_5 trigger = { has_country_flag = DA_RW_sel_6 } }
+    text = { localisation_key = hf_way2_6 trigger = { has_country_flag = DA_RW_sel_7 } }
+    text = { localisation_key = hf_way2_7 trigger = { has_country_flag = DA_RW_sel_8 } }
+    text = { localisation_key = hf_way2_8 trigger = { has_country_flag = DA_RW_sel_9 } }
+    text = { localisation_key = hf_way2_9 trigger = { has_country_flag = DA_RW_sel_10 } }
+    text = { localisation_key = hf_way2_10 trigger = { has_country_flag = DA_RW_sel_11 } }
+    text = { localisation_key = hf_way2_11 trigger = { has_country_flag = DA_RW_sel_12 } }
+    text = { localisation_key = hf_way2_12 trigger = { has_country_flag = DA_RW_sel_13 } }
+    text = { localisation_key = hf_way2_13 trigger = { has_country_flag = DA_RW_sel_14 } }
+    text = { localisation_key = hf_way2_14 trigger = { has_country_flag = DA_RW_sel_15 } }
+    text = { localisation_key = hf_way2_15 trigger = { has_country_flag = DA_RW_sel_16 } }
+    text = { localisation_key = hf_way2_16 trigger = { has_country_flag = DA_RW_sel_17 } }
+    text = { localisation_key = hf_way2_17 trigger = { has_country_flag = DA_RW_sel_18 } }
+    text = { localisation_key = hf_way2_18 trigger = { has_country_flag = DA_RW_sel_19 } }
+    text = { localisation_key = hf_way2_19 trigger = { has_country_flag = DA_RW_sel_20 } }
+    text = { localisation_key = hf_way2_20 trigger = { has_country_flag = DA_RW_sel_21 } }
+    text = { localisation_key = hf_way2_21 trigger = { has_country_flag = DA_RW_sel_22 } }
+    text = { localisation_key = hf_way2_22 trigger = { has_country_flag = DA_RW_sel_23 } }
+    text = { localisation_key = hf_way2_23 trigger = { has_country_flag = DA_RW_sel_24 } }
+    text = { localisation_key = hf_way2_24 trigger = { has_country_flag = DA_RW_sel_25 } }
+    text = { localisation_key = hf_way2_25 trigger = { has_country_flag = DA_RW_sel_26 } }
+    text = { localisation_key = hf_way2_26 trigger = { has_country_flag = DA_RW_sel_27 } }
+    text = { localisation_key = hf_way2_27 trigger = { has_country_flag = DA_RW_sel_28 } }
+    text = { localisation_key = hf_way2_28 trigger = { has_country_flag = DA_RW_sel_29 } }
+    text = { localisation_key = hf_way2_29 trigger = { has_country_flag = DA_RW_sel_30 } }
+    text = { localisation_key = hf_way2_30 trigger = { has_country_flag = DA_RW_sel_31 } }
+    text = { localisation_key = hf_way2_31 trigger = { always = yes } }
+}
+
+defined_text = {
+    name = hf_previous_get
+    random = no
+    text = { localisation_key = hf_previous_0 trigger = { is_variable_equal = { which = hf_back value = 2 } } }
+    text = { localisation_key = hf_previous_1 trigger = { is_variable_equal = { which = hf_back value = 4 } } }
+    text = { localisation_key = hf_previous_2 trigger = { always = yes } }
+}

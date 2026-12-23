@@ -1,0 +1,27 @@
+on_startup = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = h27_home } h27_sync = yes }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes }
+        if = { limit = { NOT = { owns = 4124 } anbexp_page_19_shown = yes }
+            anbexp_clear_pages = yes swap_non_generic_missions = yes
+        }
+        if = { limit = { mission_completed = h27_home owns = 4124 }
+            h27_sync = yes
+            if = { limit = { h27_safe = yes mission_completed = h27_signature }
+                if = { limit = { is_variable_equal = { which = h27_verdict value = 5 } } h27_summon = yes }
+                h27_delivery = yes
+            }
+        }
+    }
+}
+on_province_owner_change = {
+    if = { limit = { area = seghdihr_area }
+        if = { limit = { has_province_flag = anbexp_home_settled } clr_province_flag = anbexp_home_settled }
+        if = { limit = { has_province_modifier = h27_supply } remove_province_modifier = h27_supply }
+        if = { limit = { province_id = 4124 }
+            h27_clear_local = yes
+            FROM = { if = { limit = { heirs_vault_realm = yes mission_completed = h27_home } h27_supply_down = yes } }
+        }
+    }
+}

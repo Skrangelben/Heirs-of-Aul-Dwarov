@@ -1,0 +1,855 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_h43_binding"
+        texturefile = "gfx/interface/heirs_testament/h43_binding.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_fire"
+        texturefile = "gfx/interface/heirs_testament/h43_fire.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_march"
+        texturefile = "gfx/interface/heirs_testament/h43_march.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_hand"
+        texturefile = "gfx/interface/heirs_testament/h43_hand.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_shelf"
+        texturefile = "gfx/interface/heirs_testament/h43_shelf.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_scouts"
+        texturefile = "gfx/interface/heirs_testament/h43_scouts.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_gate"
+        texturefile = "gfx/interface/heirs_testament/h43_gate.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_oath"
+        texturefile = "gfx/interface/heirs_testament/h43_oath.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_mason"
+        texturefile = "gfx/interface/heirs_testament/h43_mason.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_tab"
+        texturefile = "gfx/interface/heirs_testament/h43_tab.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_entry"
+        texturefile = "gfx/interface/heirs_testament/h43_entry.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_ribbon"
+        texturefile = "gfx/interface/heirs_testament/h43_ribbon.dds"
+    }
+    spriteType = {
+        name = "GFX_h43_shut"
+        texturefile = "gfx/interface/heirs_testament/h43_shut.dds"
+    }
+
+    spriteType = {
+        name = "GFX_h44_apprentice1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_apprentice1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_apprentice1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_apprentice1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_apprentice2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_apprentice2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_apprentice2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_apprentice2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_away1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_away1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_away1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_away1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_away2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_away2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_away2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_away2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_back1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_back1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_back1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_back1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_back2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_back2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_back2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_back2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_boy1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_boy1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_boy1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_boy1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_boy2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_boy2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_boy2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_boy2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_binding"
+        texturefile = "gfx/interface/heirs_testament/h44_c_binding.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_chronology"
+        texturefile = "gfx/interface/heirs_testament/h44_c_chronology.dds"
+        noOfFrames = 14
+    }
+    spriteType = {
+        name = "GFX_h44_c_next"
+        texturefile = "gfx/interface/heirs_testament/h44_c_next.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_prev"
+        texturefile = "gfx/interface/heirs_testament/h44_c_prev.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_ribbon"
+        texturefile = "gfx/interface/heirs_testament/h44_c_ribbon.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_41"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_41.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_42"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_42.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_43"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_43.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_44"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_44.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_45"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_45.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_more"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_more.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open1"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open10"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open10.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open11"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open11.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open12"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open12.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open2"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open3"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open4"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open5"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open6"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open6.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open7"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open7.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open8"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open8.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_c_toc_open9"
+        texturefile = "gfx/interface/heirs_testament/h44_c_toc_open9.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_captain1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_captain1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_captain1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_captain1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_captain2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_captain2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_captain2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_captain2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_dot"
+        texturefile = "gfx/interface/heirs_testament/h44_dot.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_gate1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_gate1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_gate1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_gate1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_gate2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_gate2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_gate2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_gate2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer3_l"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer3_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_hammer3_r"
+        texturefile = "gfx/interface/heirs_testament/h44_hammer3_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_home1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_home1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_home1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_home1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_home2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_home2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_home2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_home2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_index_l"
+        texturefile = "gfx/interface/heirs_testament/h44_index_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_index_r"
+        texturefile = "gfx/interface/heirs_testament/h44_index_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_binding"
+        texturefile = "gfx/interface/heirs_testament/h44_l_binding.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_chronology"
+        texturefile = "gfx/interface/heirs_testament/h44_l_chronology.dds"
+        noOfFrames = 14
+    }
+    spriteType = {
+        name = "GFX_h44_l_next"
+        texturefile = "gfx/interface/heirs_testament/h44_l_next.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_prev"
+        texturefile = "gfx/interface/heirs_testament/h44_l_prev.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_ribbon"
+        texturefile = "gfx/interface/heirs_testament/h44_l_ribbon.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_41"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_41.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_42"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_42.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_43"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_43.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_44"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_44.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_45"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_45.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_more"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_more.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open1"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open1.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open10"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open10.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open11"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open11.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open12"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open12.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open2"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open2.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open3"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open3.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open4"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open4.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open5"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open5.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open6"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open6.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open7"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open7.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open8"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open8.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_l_toc_open9"
+        texturefile = "gfx/interface/heirs_testament/h44_l_toc_open9.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v0_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v0_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v0_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v0_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose41v2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose41v2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v0_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v0_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v0_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v0_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose42v2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose42v2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v0_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v0_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v0_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v0_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose43v2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose43v2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose44v0_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose44v0_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose44v0_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose44v0_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose44v1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose44v1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose44v1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose44v1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose45v0_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose45v0_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose45v0_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose45v0_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loose_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loose_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loose_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loss1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loss1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loss1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loss1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loss2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_loss2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_loss2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_loss2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ogres1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ogres1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ogres1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ogres1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ogres2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ogres2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ogres2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ogres2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ram1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ram1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ram1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ram1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ram2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ram2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ram2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ram2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_repairs1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_repairs1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_repairs1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_repairs1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_repairs2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_repairs2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_repairs2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_repairs2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_rock1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_rock1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_rock1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_rock1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_rock2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_rock2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_rock2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_rock2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_shrink"
+        texturefile = "gfx/interface/heirs_testament/h44_shrink.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_signal"
+        texturefile = "gfx/interface/heirs_testament/h44_signal.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_stair1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_stair1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_stair1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_stair1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_stair2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_stair2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_stair2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_stair2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start10_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start10_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start10_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start10_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start11_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start11_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start11_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start11_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start12_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start12_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start12_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start12_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start3_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start3_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start3_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start3_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start4_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start4_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start4_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start4_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start5_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start5_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start5_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start5_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start6_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start6_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start6_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start6_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start7_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start7_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start7_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start7_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start8_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start8_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start8_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start8_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start9_l"
+        texturefile = "gfx/interface/heirs_testament/h44_start9_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_start9_r"
+        texturefile = "gfx/interface/heirs_testament/h44_start9_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_zoom"
+        texturefile = "gfx/interface/heirs_testament/h44_zoom.dds"
+        noOfFrames = 1
+    }
+}

@@ -1,0 +1,28 @@
+# Deposits belong to the rock. Leave all discoveries made by AKT intact.
+on_startup = {
+    every_owned_province = {
+        limit = { OR = { trade_goods = lead trade_goods = tin trade_goods = zinc trade_goods = silver trade_goods = mercury } }
+        hw87_deposit = yes
+    }
+}
+on_trade_good_changed = {
+    hw87_deposit = yes
+    if = { limit = { continent = serpentspine is_city = yes } hw87_register = yes }
+}
+on_province_owner_change = {
+    if = {
+        limit = { has_province_flag = hw87_enrolled }
+        remove_province_triggered_modifier = hw87_joint_shift
+        clr_province_flag = hw87_enrolled
+    }
+    if = { limit = { is_empty = no } hw87_deposit = yes }
+}
+on_yearly_pulse = {
+    if = {
+        limit = { hp86_realm = yes }
+        every_owned_province = {
+            limit = { continent = serpentspine is_city = yes NOT = { has_province_flag = hw87_enrolled } }
+            hw87_register = yes
+        }
+    }
+}

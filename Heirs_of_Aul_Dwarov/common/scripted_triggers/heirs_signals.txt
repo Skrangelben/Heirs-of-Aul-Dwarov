@@ -1,0 +1,10 @@
+# The conditional buttons use the same live eligibility for placement and clicks.
+h49_explore = { check_variable = { which = DA_HX_ready_count value = 1 } DA_AM_on_explore = yes }
+h49_due_1 = { h15_alarm = yes }
+h49_due_2 = { h16_alert = yes }
+h49_due_3 = { h34_alert = yes }
+h49_due_4 = { OR = { AND = { h12_notice = yes NOT = { is_variable_equal = { which = h12_view value = 2 } } } h12_unread = yes } }
+h49_due_5 = { hl_alert = yes }
+h49_due_6 = { h43_company = yes h43_reading = no check_variable = { which = h44_pending value = 1 } check_variable = { which = h44_count which = h44_pending } }
+h49_due_7 = { h45_keeper = yes h45_reading = no check_variable = { which = h45_pending value = 1 } NOT = { check_variable = { which = h45_pending value = 13 } } h43_reading = no }
+h49_due_8 = { h46_keeper = yes h46_reading = no check_variable = { which = h46_pending value = 1 } NOT = { check_variable = { which = h46_pending value = 13 } } h43_reading = no h45_reading = no }

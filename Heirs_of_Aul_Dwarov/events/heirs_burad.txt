@@ -1,0 +1,168 @@
+namespace = heirs_burad
+
+country_event = {
+    id = heirs_burad.1
+    title = heirs_burad.1.t
+    desc = heirs_burad.1.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.1.a
+    }
+}
+
+country_event = {
+    id = heirs_burad.2
+    title = heirs_burad.2.t
+    desc = heirs_burad.2.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.2.a
+        custom_tooltip = heirs_burad.2.a_tt
+    }
+}
+
+country_event = {
+    id = heirs_burad.3
+    title = heirs_burad.3.t
+    desc = heirs_burad.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.3.a
+        trigger = { h20_review = yes has_estate = estate_burghers }
+        custom_tooltip = heirs_burad.3.a_tt
+        hidden_effect = { if = { limit = { h20_review = yes has_estate = estate_burghers } set_variable = { which = h20_charter value = 3 } h20_sync = yes } else_if = { limit = { is_variable_equal = { which = h20_charter value = 1 } } h20_adjourn = yes } }
+    }
+    option = {
+        name = heirs_burad.3.b
+        trigger = { h20_review = yes }
+        custom_tooltip = heirs_burad.3.b_tt
+        hidden_effect = { if = { limit = { h20_review = yes } set_variable = { which = h20_charter value = 4 } h20_royal_cost = yes h20_sync = yes } else_if = { limit = { is_variable_equal = { which = h20_charter value = 1 } } h20_adjourn = yes } }
+    }
+    option = {
+        name = heirs_burad.3.c
+        trigger = { h20_submit = yes }
+        custom_tooltip = heirs_burad.3.c_tt
+        hidden_effect = { h20_put = yes }
+    }
+    option = {
+        name = heirs_burad.3.d
+        trigger = { h20_review = no }
+        custom_tooltip = heirs_burad.3.d_tt
+        hidden_effect = { if = { limit = { is_variable_equal = { which = h20_charter value = 1 } } h20_adjourn = yes } }
+    }
+}
+
+country_event = {
+    id = heirs_burad.4
+    title = heirs_burad.4.t
+    desc = heirs_burad.4.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.4.a
+        trigger = { is_variable_equal = { which = h20_charter value = 5 } }
+        custom_tooltip = heirs_burad.4.a_tt
+    }
+    option = {
+        name = heirs_burad.4.b
+        trigger = { is_variable_equal = { which = h20_charter value = 6 } }
+        custom_tooltip = heirs_burad.4.b_tt
+    }
+}
+
+country_event = {
+    id = heirs_burad.5
+    title = heirs_burad.5.t
+    desc = heirs_burad.5.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.5.a
+        trigger = { 4039 = { has_province_flag = DA_FG_ring_open } }
+    }
+    option = {
+        name = heirs_burad.5.b
+        trigger = { 4039 = { has_province_flag = DA_Gor_Burad_exp2 NOT = { has_province_flag = DA_FG_ring_open } } }
+    }
+    option = {
+        name = heirs_burad.5.c
+        trigger = { 4039 = { NOT = { has_province_flag = DA_Gor_Burad_exp2 } NOT = { has_province_flag = DA_FG_ring_open } } }
+    }
+}
+
+country_event = {
+    id = heirs_burad.6
+    title = heirs_burad.6.t
+    desc = heirs_burad.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.6.a
+    }
+}
+
+country_event = {
+    id = heirs_burad.7
+    title = heirs_burad.7.t
+    desc = heirs_burad.7.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.7.a
+        trigger = { 4039 = { has_province_flag = DA_FG_giant_fed } }
+        add_prestige = 5
+    }
+    option = {
+        name = heirs_burad.7.b
+        trigger = { 4039 = { has_province_flag = DA_FG_giant_sealed NOT = { has_province_flag = DA_FG_giant_fed } } }
+        add_prestige = 5
+    }
+    option = {
+        name = heirs_burad.7.c
+        trigger = { NOT = { 4039 = { OR = { has_province_flag = DA_FG_giant_fed has_province_flag = DA_FG_giant_sealed } } } }
+        add_prestige = 5
+    }
+}
+
+country_event = {
+    id = heirs_burad.8
+    title = heirs_burad.8.t
+    desc = heirs_burad.8.d
+    picture = FARMING_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.8.a
+        trigger = { is_variable_equal = { which = h20_recipient value = 7 } }
+        custom_tooltip = heirs_burad.8.a_tt
+    }
+    option = {
+        name = heirs_burad.8.b
+        trigger = { NOT = { is_variable_equal = { which = h20_recipient value = 7 } } }
+        custom_tooltip = heirs_burad.8.b_tt
+    }
+}
+
+country_event = {
+    id = heirs_burad.9
+    title = heirs_burad.9.t
+    desc = heirs_burad.9.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.9.a
+    }
+}
+
+country_event = {
+    id = heirs_burad.10
+    title = heirs_burad.10.t
+    desc = heirs_burad.10.d
+    picture = FARMING_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_burad.10.a
+    }
+}

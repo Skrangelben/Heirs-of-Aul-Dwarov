@@ -1,0 +1,243 @@
+namespace = anbexp_stars
+
+country_event = {
+	id = anbexp_stars.1
+	title = anbexp_stars.1.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.1.d
+	option = {
+		name = anbexp_stars.1.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.2
+	title = anbexp_stars.2.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.2.d
+	option = {
+		name = anbexp_stars.2.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.3
+	title = anbexp_stars.3.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.3.d
+	option = {
+		name = anbexp_stars.3.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.4
+	title = anbexp_stars.4.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.4.d
+	option = {
+		name = anbexp_stars.4.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.5
+	title = anbexp_stars.5.t
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.5.d
+	option = {
+		name = anbexp_stars.5.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.6
+	title = anbexp_stars.6.t
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+	trigger = { owns = 4020 is_variable_equal = { which = anbexp_vaz_reply value = 5 } }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vaz_after value = 1 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } } desc = anbexp_stars.6.d0 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vaz_after value = 1 } 4020 = { has_province_flag = anbexp_vaz_hushed } } desc = anbexp_stars.6.d1 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vaz_after value = 2 } } desc = anbexp_stars.6.d2 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vaz_after value = 3 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } } desc = anbexp_stars.6.d3 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_vaz_after value = 3 } 4020 = { has_province_flag = anbexp_vaz_hushed } } desc = anbexp_stars.6.d4 }
+	option = {
+		name = anbexp_stars.6.option0
+		trigger = { is_variable_equal = { which = anbexp_vaz_after value = 1 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+		if = { limit = { owns = 4020 is_variable_equal = { which = anbexp_vaz_reply value = 5 } is_variable_equal = { which = anbexp_vaz_after value = 1 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } }
+			set_variable = { which = anbexp_vaz_reply value = 1 }
+			add_prestige = 10
+			4020 = { anbexp_hold_mood_up = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.6.option1
+		trigger = { OR = { AND = { is_variable_equal = { which = anbexp_vaz_after value = 1 } 4020 = { has_province_flag = anbexp_vaz_hushed } } AND = { is_variable_equal = { which = anbexp_vaz_after value = 3 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } } is_variable_equal = { which = anbexp_vaz_after value = 2 } } }
+		if = { limit = { owns = 4020 is_variable_equal = { which = anbexp_vaz_reply value = 5 } OR = { AND = { is_variable_equal = { which = anbexp_vaz_after value = 1 } 4020 = { has_province_flag = anbexp_vaz_hushed } } AND = { is_variable_equal = { which = anbexp_vaz_after value = 3 } NOT = { 4020 = { has_province_flag = anbexp_vaz_hushed } } } is_variable_equal = { which = anbexp_vaz_after value = 2 } } }
+			set_variable = { which = anbexp_vaz_reply value = 2 }
+			vazhatun_area = { limit = { owned_by = ROOT } add_province_modifier = { name = anbexp_stars_glass duration = 3650 } }
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.6.option2
+		trigger = { is_variable_equal = { which = anbexp_vaz_after value = 3 } 4020 = { has_province_flag = anbexp_vaz_hushed } }
+		if = { limit = { owns = 4020 is_variable_equal = { which = anbexp_vaz_reply value = 5 } is_variable_equal = { which = anbexp_vaz_after value = 3 } 4020 = { has_province_flag = anbexp_vaz_hushed } }
+			set_variable = { which = anbexp_vaz_reply value = 3 }
+			vazhatun_area = { limit = { owned_by = ROOT } add_province_modifier = { name = anbexp_stars_silence duration = 7300 } }
+			4020 = { anbexp_hold_mood_down = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.6.option3
+		trigger = { has_country_flag = DA_SZ_alliance }
+		if = { limit = { owns = 4020 is_variable_equal = { which = anbexp_vaz_reply value = 5 } has_country_flag = DA_SZ_alliance }
+			set_variable = { which = anbexp_vaz_reply value = 4 }
+			custom_tooltip = anbexp_stars_interval_tt
+			vazhatun_area = { limit = { owned_by = ROOT } add_province_modifier = { name = anbexp_stars_glass duration = 1825 } }
+			DA_gain_adk_effect = { add = 5 }
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_stars.10
+	title = anbexp_stars.10.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { 2963 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_stars.10.d0 }
+	desc = { trigger = { NOT = { 2963 = { has_province_flag = anbexp_ended_without_find } } } desc = anbexp_stars.10.d1 }
+	option = {
+		name = anbexp_stars.10.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.11
+	title = anbexp_stars.11.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = { owns = 2963 is_variable_equal = { which = anbexp_jor_records value = 5 } }
+	desc = { trigger = { 2963 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_stars.11.d0 }
+	desc = { trigger = { NOT = { 2963 = { has_province_flag = anbexp_ended_without_find } } DA_GE_has_any_applied = yes } desc = anbexp_stars.11.d1 }
+	desc = { trigger = { NOT = { 2963 = { has_province_flag = anbexp_ended_without_find } } NOT = { DA_GE_has_any_applied = yes } } desc = anbexp_stars.11.d2 }
+	option = {
+		name = anbexp_stars.11.option0
+		if = { limit = { owns = 2963 is_variable_equal = { which = anbexp_jor_records value = 5 }  }
+			set_variable = { which = anbexp_jor_records value = 1 }
+			add_prestige = 10
+			2963 = { anbexp_hold_mood_up = yes }
+			if = { limit = { has_estate = estate_church }
+				add_estate_loyalty = { estate = estate_church loyalty = 10 }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.11.option1
+		if = { limit = { owns = 2963 is_variable_equal = { which = anbexp_jor_records value = 5 }  }
+			set_variable = { which = anbexp_jor_records value = 2 }
+			add_country_modifier = { name = anbexp_stars_open duration = 7300 }
+			2963 = { anbexp_hold_mood_down = yes }
+			if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 1 } }
+				custom_tooltip = anbexp_stars_greed_tt
+				if = { limit = { has_estate = estate_church }
+					add_estate_loyalty = { estate = estate_church loyalty = -10 }
+				}
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 2 } }
+				custom_tooltip = anbexp_stars_deep_tt
+				if = { limit = { has_estate = estate_da_runesmiths }
+					add_estate_loyalty = { estate = estate_da_runesmiths loyalty = 5 }
+				}
+			}
+			else = {
+				if = { limit = { has_estate = estate_da_runesmiths }
+					add_estate_loyalty = { estate = estate_da_runesmiths loyalty = 10 }
+				}
+			}
+			if = { limit = { DA_GE_has_any_applied = yes }
+				custom_tooltip = anbexp_stars_applied_tt
+				2963 = { anbexp_hold_mood_down = yes }
+			}
+			if = { limit = { is_variable_equal = { which = anbexp_jor_stone value = 4 } }
+				custom_tooltip = anbexp_stars_versions_tt
+				change_innovativeness = 1
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.11.option2
+		if = { limit = { owns = 2963 is_variable_equal = { which = anbexp_jor_records value = 5 }  }
+			set_variable = { which = anbexp_jor_records value = 3 }
+			change_innovativeness = 2
+			if = { limit = { OR = { is_variable_equal = { which = anbexp_jor_stone value = 3 } is_variable_equal = { which = anbexp_jor_stone value = 4 } } }
+				custom_tooltip = anbexp_stars_ready_tt
+			}
+			else = {
+				2963 = { add_province_modifier = { name = anbexp_stars_uproar duration = 1825 } }
+			}
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+	option = {
+		name = anbexp_stars.11.option3
+		trigger = { anbexp_stars_quorum = yes }
+		if = { limit = { owns = 2963 is_variable_equal = { which = anbexp_jor_records value = 5 } anbexp_stars_quorum = yes }
+			set_variable = { which = anbexp_jor_records value = 7 }
+			custom_tooltip = anbexp_stars_refer_tt
+			hidden_effect = { anbexp_stars_table = yes }
+		}
+		else = {
+			custom_tooltip = anbexp_stars_late_tt
+		}
+	}
+}
+
+country_event = {
+	id = anbexp_stars.12
+	title = anbexp_stars.12.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = { trigger = { OR = { is_variable_equal = { which = anbexp_jor_stone value = 1 } is_variable_equal = { which = anbexp_jor_stone value = 2 } } } desc = anbexp_stars.12.d0 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_jor_stone value = 3 } } desc = anbexp_stars.12.d1 }
+	desc = { trigger = { is_variable_equal = { which = anbexp_jor_stone value = 4 } } desc = anbexp_stars.12.d2 }
+	option = {
+		name = anbexp_stars.12.option0
+	}
+}
+
+country_event = {
+	id = anbexp_stars.13
+	title = anbexp_stars.13.t
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	desc = anbexp_stars.13.d
+	option = {
+		name = anbexp_stars.13.option0
+	}
+}
+

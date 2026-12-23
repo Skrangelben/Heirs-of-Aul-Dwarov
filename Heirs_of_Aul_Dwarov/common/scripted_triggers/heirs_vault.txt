@@ -1,0 +1,103 @@
+# All public gates are in country scope. An old regnal name alone never unlocks the archive.
+heirs_vault_realm = {
+    ai = no
+    OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+}
+heirs_vault_access = {
+    heirs_vault_realm = yes
+    OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } }
+}
+heirs_vault_open = {
+    heirs_vault_access = yes
+    OR = {
+        is_variable_equal = { which = anbexp_arc_page value = 12 }
+        is_variable_equal = { which = anbexp_arc_page value = 13 }
+        is_variable_equal = { which = anbexp_arc_page value = 14 }
+    }
+}
+heirs_vault_agate = {
+    has_country_modifier = dwarovkron_agate
+    NOT = { has_country_modifier = dwarovkron_full }
+}
+heirs_vault_bond = {
+    heirs_vault_access = yes
+    heirs_vault_agate = yes
+    anbexp_khu_open = yes
+    splendor = 100
+    NOT = { has_country_modifier = planar_relics_asra_cooldown }
+}
+heirs_vault_find = {
+    heirs_vault_realm = yes
+    NOT = { check_variable = { which = heirs_blade value = 1 } }
+    OR = {
+        has_country_modifier = artifact_owned_raqhar
+        AND = {
+            is_at_war = no
+            owns = 2963
+            2963 = { controlled_by = ROOT is_city = yes }
+            OR = {
+                mission_completed = anbexp_jor_doors
+                DA_DL_lab_tier_1 = yes
+                2963 = { development = 80 }
+            }
+        }
+    }
+}
+heirs_vault_council = {
+    heirs_vault_realm = yes
+    has_parliament = yes
+    NOT = { has_country_flag = anbexp_sund_king }
+    NOT = { has_disaster = anbexp_sundering }
+    2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes }
+}
+heirs_vault_pending = {
+    OR = {
+        is_variable_equal = { which = heirs_blade value = 5 }
+        is_variable_equal = { which = heirs_blade value = 6 }
+    }
+}
+heirs_vault_free = {
+    has_active_debate = no
+    NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } }
+    NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } }
+    NOT = { is_variable_equal = { which = anbexp_jor_records value = 8 } }
+    NOT = { is_variable_equal = { which = anbexp_rail_law value = 8 } }
+}
+heirs_vault_ask = {
+    heirs_vault_access = yes
+    is_variable_equal = { which = heirs_blade value = 1 }
+    NOT = { has_country_modifier = planar_relics_raqhar_cooldown }
+    NOT = { has_disaster = anbexp_sundering }
+    NOT = { has_country_flag = anbexp_sund_king }
+}
+heirs_vault_found_staff = {
+    4284 = { has_province_flag = DA_Argrastun_Cathedral_found_Vurodrmonir }
+}
+heirs_vault_charged = {
+    OR = {
+        has_country_modifier = DA_AC_vurodrmonir_bounty
+        has_country_modifier = DA_AC_vurodrmonir_shield
+        has_country_modifier = DA_AC_vurodrmonir_voice
+    }
+}
+heirs_vault_rite = {
+    heirs_vault_found_staff = yes
+    owns = 4284
+    4284 = { has_great_project = { type = DA_Argrastun_Cathedral tier = 3 } }
+    NOT = { has_country_flag = DA_Wonder_Argrastun_Cathedral_in_use }
+    NOT = { heirs_vault_charged = yes }
+    treasury = 500
+}
+heirs_vault_sealed = {
+    heirs_vault_access = yes
+    OR = {
+        is_variable_equal = { which = heirs_blade value = 2 }
+        is_variable_equal = { which = heirs_blade value = 8 }
+        is_variable_equal = { which = heirs_blade value = 9 }
+    }
+}
+heirs_vault_cut = {
+    heirs_vault_access = yes
+    has_country_modifier = artifact_owned_rune_cheese
+    NOT = { has_country_flag = rune_cheese_activation }
+}

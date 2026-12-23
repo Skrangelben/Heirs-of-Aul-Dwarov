@@ -1,0 +1,219 @@
+# Amldihr's government reforms, taken unchanged from ACE (99_ace_government_reforms.txt)
+amldihr_high_monarchy_reform = {
+	icon = "regionally_elected_commanders"
+	allow_convert = no
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	potential = {
+		OR = {
+			has_reform = amldihr_high_monarchy_reform
+			have_had_reform = amldihr_high_monarchy_reform
+		}
+	}
+	valid_for_nation_designer = yes
+	nation_designer_cost = 40
+	modifiers = {
+		diplomatic_reputation = 1
+		max_absolutism = 20
+		global_manpower_modifier = 0.2
+		improve_relation_modifier = 0.15
+		land_morale = 0.1
+		same_culture_advisor_cost = -0.15
+	}
+	conditional = {
+		allow = {
+			OR = {
+				has_dlc = "Common Sense"
+				has_dlc = "Domination"
+			}
+		}
+		has_parliament = yes
+	}
+	custom_attributes = {
+		anb_special_bribes = yes
+		locked_government_type = yes
+		maintain_dynasty = yes
+	}
+}
+
+amldihr_dutch_republic_reform = {
+	icon = "sacred_elven_empire"
+	allow_convert = no
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	modifiers = {
+		diplomatic_reputation = 1
+		vassal_income = 0.15
+		stability_cost_modifier = -0.15
+		max_absolutism = 20
+		global_manpower_modifier = 0.1
+		mercenary_manpower = 0.25
+		election_cycle = -16
+	}
+	valid_for_nation_designer = yes
+	nation_designer_cost = 40
+	nation_designer_trigger = {
+		technology_group = tech_west_dwarven
+		has_dlc = "Res Publica"
+	}
+	potential = {
+		OR = {
+			tag = I01
+			AND = { tag = I24 was_tag = I01 }
+			have_had_reform = amldihr_dutch_republic_reform
+		}
+	}
+	trigger = {
+		has_reform = amldihr_dutch_republic_reform
+	}
+	removed_effect = {
+		if = {
+			limit = {
+				government = monarchy
+			}
+			country_event = {
+				id = dutch_republic.33
+			}
+		}
+	}
+	royal_marriage = yes
+	queen = yes
+	duration = 10
+	conditional = {
+		allow = {
+			has_dlc = "Res Publica"
+			NOT = {
+				has_dlc = "Mare Nostrum"
+			}
+		}
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Mare Nostrum"
+			NOT = {
+				has_dlc = "Res Publica"
+			}
+		}
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Res Publica"
+			has_dlc = "Mare Nostrum"
+		}
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Res Publica"
+		}
+		states_general_mechanic = {
+			reformists = {
+				improve_relation_modifier = 0.25
+				manpower_recovery_speed = 0.15
+				republican_tradition = 1
+			}
+			clans = {
+				administrative_efficiency = 0.05
+				land_morale = 0.1
+				republican_tradition = -1
+			}
+		}
+	}
+	conditional = {
+		allow = {
+			OR = {
+				has_dlc = "Common Sense"
+				has_dlc = "Domination"
+			}
+		}
+		has_parliament = yes
+	}
+	custom_attributes = {
+		anb_special_bribes = yes
+		enables_aristocratic_idea_group = yes
+		enables_plutocratic_idea_group = no
+		is_merchant_republic = no
+		locked_government_type = yes
+	}
+}
+
+amldihr_amlavad_az_nez_sentiment_submod_reform = {
+	icon = "self_governing_colony_government"
+	potential = {
+		has_reform = amldihr_dutch_republic_reform
+	}
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = "NEEDS_REGULAR_ELECTIONS"
+			has_government_attribute = has_term_election
+		}
+	}
+	modifiers = {
+		election_cycle = -2
+		stability_cost_modifier = -0.15
+		national_focus_years = -5
+		burghers_loyalty_modifier = 0.1
+		burghers_influence_modifier = 0.05
+	}
+	custom_attributes = {
+		diet_increases_not_influence = yes
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+amldihr_clan_sentiment_submod_reform = {
+	icon = "organized_military_staff"
+	potential = {
+		has_reform = amldihr_dutch_republic_reform
+	}
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = "NEEDS_REGULAR_ELECTIONS"
+			has_government_attribute = has_term_election
+		}
+	}
+	modifiers = {
+		election_cycle = 2
+		candidate_random_bonus = 1
+		nobles_loyalty_modifier = 0.1
+		nobles_influence_modifier = 0.05
+	}
+	custom_attributes = {
+		on_fort_built_nobles_loyalty = yes
+		recruiting_generals_increases_nobles_loyalty = yes
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+amldihr_enforce_status_quo_submod_reform = {
+	icon = "house_of_lords"
+	potential = {
+		has_reform = amldihr_dutch_republic_reform
+	}
+	trigger = {
+		custom_trigger_tooltip = {
+			tooltip = "NEEDS_REGULAR_ELECTIONS"
+			has_government_attribute = has_term_election
+		}
+	}
+	modifiers = {
+		yearly_corruption = -0.1
+		num_of_parliament_issues = 2
+		all_estate_loyalty_equilibrium = 0.05
+		all_estate_influence_modifier = 0.05
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		custom_attributes = {
+			halved_parliament_bribes = yes
+		}
+	}
+	ai = {
+		factor = 1
+	}
+}

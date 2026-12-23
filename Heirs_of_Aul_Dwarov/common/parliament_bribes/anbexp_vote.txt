@@ -1,0 +1,302 @@
+anbexp_vote_price_forges = {
+	trigger = {
+		OR = { has_reform = amldihr_high_monarchy_reform has_reform = amld_t1_amalharaz_mon has_reform = amldihr_dutch_republic_reform }
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		FROM = { province_id = 4236 }
+	}
+	effect = {
+		if = { limit = { OR = { current_debate = anbexp_vote_mithril current_debate = anbexp_vote_tenth } }
+			custom_tooltip = anbexp_vote_free_tt
+		}
+		else = {
+			if = { limit = { NOT = { has_country_modifier = anbexp_metal_peace } current_debate = anbexp_sund_petition_lords }
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+					if = { limit = { NOT = { mil_power = 20 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+						FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_2 duration = 3650 } }
+					}
+					else = {
+						add_mil_power = -20
+					}
+				}
+				else = {
+					if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+						if = { limit = { NOT = { mil_power = 40 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+							FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_4 duration = 3650 } }
+						}
+						else = {
+							add_mil_power = -40
+						}
+					}
+					else = {
+						if = { limit = { NOT = { mil_power = 30 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+							FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_3 duration = 3650 } }
+						}
+						else = {
+							add_mil_power = -30
+						}
+					}
+				}
+			}
+			else = {
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+					if = { limit = { NOT = { mil_power = 10 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+						FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_1 duration = 3650 } }
+					}
+					else = {
+						add_mil_power = -10
+					}
+				}
+				else = {
+					if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+						if = { limit = { NOT = { mil_power = 30 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+							FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_3 duration = 3650 } }
+						}
+						else = {
+							add_mil_power = -30
+						}
+					}
+					else = {
+						if = { limit = { NOT = { mil_power = 20 } FROM = { NOT = { OR = { has_province_modifier = anbexp_vote_mithril_share_1 has_province_modifier = anbexp_vote_mithril_share_2 has_province_modifier = anbexp_vote_mithril_share_3 has_province_modifier = anbexp_vote_mithril_share_4 } } } }
+							FROM = { add_province_modifier = { name = anbexp_vote_mithril_share_2 duration = 3650 } }
+						}
+						else = {
+							add_mil_power = -20
+						}
+					}
+				}
+			}
+		}
+	}
+	chance = { factor = 1 }
+	ai_will_do = { factor = 1 }
+}
+
+anbexp_vote_price_rights = {
+	trigger = {
+		OR = { has_reform = amldihr_high_monarchy_reform has_reform = amld_t1_amalharaz_mon has_reform = amldihr_dutch_republic_reform }
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		FROM = { province_id = 2868 }
+	}
+	effect = {
+		if = { limit = { OR = { current_debate = anbexp_sund_petition_lords } }
+			custom_tooltip = anbexp_vote_free_tt
+		}
+		else = {
+			if = { limit = { NOT = { has_country_modifier = anbexp_metal_peace } OR = { current_debate = anbexp_vote_mithril current_debate = anbexp_vote_tenth } }
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+					if = { limit = { government = monarchy }
+						add_legitimacy = -4
+					}
+					else = {
+						if = { limit = { government = republic }
+							add_republican_tradition = -2
+						}
+						else = {
+							add_prestige = -4
+						}
+					}
+					if = { limit = { has_estate = estate_nobles }
+						add_estate_loyalty = { estate = estate_nobles loyalty = 2 }
+					}
+				}
+				else = {
+					if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+						if = { limit = { government = monarchy }
+							add_legitimacy = -8
+						}
+						else = {
+							if = { limit = { government = republic }
+								add_republican_tradition = -4
+							}
+							else = {
+								add_prestige = -8
+							}
+						}
+						if = { limit = { has_estate = estate_nobles }
+							add_estate_loyalty = { estate = estate_nobles loyalty = 4 }
+						}
+					}
+					else = {
+						if = { limit = { government = monarchy }
+							add_legitimacy = -6
+						}
+						else = {
+							if = { limit = { government = republic }
+								add_republican_tradition = -3
+							}
+							else = {
+								add_prestige = -6
+							}
+						}
+						if = { limit = { has_estate = estate_nobles }
+							add_estate_loyalty = { estate = estate_nobles loyalty = 3 }
+						}
+					}
+				}
+			}
+			else = {
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+					if = { limit = { government = monarchy }
+						add_legitimacy = -2
+					}
+					else = {
+						if = { limit = { government = republic }
+							add_republican_tradition = -1
+						}
+						else = {
+							add_prestige = -2
+						}
+					}
+					if = { limit = { has_estate = estate_nobles }
+						add_estate_loyalty = { estate = estate_nobles loyalty = 1 }
+					}
+				}
+				else = {
+					if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+						if = { limit = { government = monarchy }
+							add_legitimacy = -6
+						}
+						else = {
+							if = { limit = { government = republic }
+								add_republican_tradition = -3
+							}
+							else = {
+								add_prestige = -6
+							}
+						}
+						if = { limit = { has_estate = estate_nobles }
+							add_estate_loyalty = { estate = estate_nobles loyalty = 3 }
+						}
+					}
+					else = {
+						if = { limit = { government = monarchy }
+							add_legitimacy = -4
+						}
+						else = {
+							if = { limit = { government = republic }
+								add_republican_tradition = -2
+							}
+							else = {
+								add_prestige = -4
+							}
+						}
+						if = { limit = { has_estate = estate_nobles }
+							add_estate_loyalty = { estate = estate_nobles loyalty = 2 }
+						}
+					}
+				}
+			}
+		}
+	}
+	chance = { factor = 1 }
+	ai_will_do = { factor = 1 }
+}
+
+anbexp_vote_price_grant = {
+	trigger = {
+		OR = { has_reform = amldihr_high_monarchy_reform has_reform = amld_t1_amalharaz_mon has_reform = amldihr_dutch_republic_reform }
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		FROM = { province_id = 4020 }
+	}
+	effect = {
+		if = { limit = { OR = { current_debate = anbexp_vote_sky } }
+			custom_tooltip = anbexp_vote_free_tt
+		}
+		else = {
+			if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+				add_adm_power = -10
+			}
+			else = {
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+					add_adm_power = -30
+				}
+				else = {
+					add_adm_power = -20
+				}
+			}
+		}
+	}
+	chance = { factor = 1 }
+	ai_will_do = { factor = 1 }
+}
+
+anbexp_vote_price_pipes = {
+	trigger = {
+		OR = { has_reform = amldihr_high_monarchy_reform has_reform = amld_t1_amalharaz_mon has_reform = amldihr_dutch_republic_reform }
+		OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+		FROM = { province_id = 2963 }
+	}
+	effect = {
+		if = { limit = { OR = { current_debate = anbexp_sund_petition_water } }
+			custom_tooltip = anbexp_vote_free_tt
+		}
+		else = {
+			if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+				add_treasury = -25
+			}
+			else = {
+				if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+					add_treasury = -75
+				}
+				else = {
+					add_treasury = -50
+				}
+			}
+		}
+	}
+	chance = { factor = 1 }
+	ai_will_do = { factor = 1 }
+}
+
+anbexp_vote_price_works = {
+	trigger = {
+		OR = { has_reform = amldihr_high_monarchy_reform has_reform = amld_t1_amalharaz_mon has_reform = amldihr_dutch_republic_reform }
+		OR = { NOT = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } } FROM = { NOT = { OR = { province_id = 4236 province_id = 2868 province_id = 4020 province_id = 2963 } } } }
+	}
+	effect = {
+		if = { limit = { FROM = { has_province_modifier = anbexp_hold_content } }
+			if = { limit = { FROM = { development = 40 } }
+				add_treasury = -40
+			}
+			else = {
+				if = { limit = { FROM = { development = 20 } }
+					add_treasury = -30
+				}
+				else = {
+					add_treasury = -20
+				}
+			}
+		}
+		else = {
+			if = { limit = { FROM = { has_province_modifier = anbexp_hold_restless } }
+				if = { limit = { FROM = { development = 40 } }
+					add_treasury = -120
+				}
+				else = {
+					if = { limit = { FROM = { development = 20 } }
+						add_treasury = -90
+					}
+					else = {
+						add_treasury = -60
+					}
+				}
+			}
+			else = {
+				if = { limit = { FROM = { development = 40 } }
+					add_treasury = -80
+				}
+				else = {
+					if = { limit = { FROM = { development = 20 } }
+						add_treasury = -60
+					}
+					else = {
+						add_treasury = -40
+					}
+				}
+			}
+		}
+	}
+	chance = { factor = 1 }
+	ai_will_do = { factor = 1 }
+}
+

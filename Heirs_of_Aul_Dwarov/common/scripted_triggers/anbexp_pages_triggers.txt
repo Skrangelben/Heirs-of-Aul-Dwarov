@@ -1,0 +1,578 @@
+# ANBEXP. Six bits store page minus one. 1-9 assigned. Old page numbers are stable.
+
+anbexp_page_1_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_2_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_3_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_4_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_5_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_6_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_7_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_8_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_9_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_10_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_11_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_12_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_13_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_14_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_15_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_16_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_17_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_18_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_19_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_20_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_21_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_22_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_23_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_24_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_25_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_26_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_27_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_28_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_29_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_30_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_31_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_32_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	NOT = { has_country_flag = anbexp_pg_32 }
+}
+
+anbexp_page_33_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_34_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_35_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_36_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_37_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_38_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_39_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_40_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_41_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_42_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_43_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_44_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_45_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_46_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_47_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_48_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	NOT = { has_country_flag = anbexp_pg_16 }
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_49_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_50_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_51_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_52_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_53_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_54_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_55_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_56_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	NOT = { has_country_flag = anbexp_pg_8 }
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_57_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_58_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_59_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_60_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	NOT = { has_country_flag = anbexp_pg_4 }
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_61_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_62_shown = {
+	has_country_flag = anbexp_pg_1
+	NOT = { has_country_flag = anbexp_pg_2 }
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_63_shown = {
+	NOT = { has_country_flag = anbexp_pg_1 }
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+
+anbexp_page_64_shown = {
+	has_country_flag = anbexp_pg_1
+	has_country_flag = anbexp_pg_2
+	has_country_flag = anbexp_pg_4
+	has_country_flag = anbexp_pg_8
+	has_country_flag = anbexp_pg_16
+	has_country_flag = anbexp_pg_32
+}
+

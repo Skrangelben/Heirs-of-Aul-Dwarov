@@ -1,0 +1,48 @@
+h13_unsigned = { NOT = { check_variable = { which = h13_custom value = 1 } } }
+h13_legacy = {
+    h13_unsigned = yes heirs_vault_realm = yes owns = 4119
+    4119 = { OR = { is_variable_equal = { which = hw_commission value = 1 } is_variable_equal = { which = hw_commission value = 2 } } }
+}
+h13_confirm = { h13_legacy = yes heirs_vault_access = yes h12_throne3 = yes 4119 = { is_core = ROOT } }
+h13_session = { h12_council = yes h12_order = yes }
+h13_eligible = { h12_petitioner = yes NOT = { check_variable = { which = h13_heard value = 1 } } }
+h13_empire = { OR = { has_country_modifier = anbexp_empire_of_the_crown has_country_modifier = anbexp_empire_of_the_holds } }
+h13_dispute = {
+    OR = {
+        AND = { h13_benches_signed = yes has_country_modifier = anbexp_empire_of_the_crown }
+        AND = { h13_herald_signed = yes has_country_modifier = anbexp_empire_of_the_holds }
+    }
+}
+h13_case_open = { OR = { is_variable_equal = { which = h13_writ value = 2 } is_variable_equal = { which = h13_empty value = 2 } is_variable_equal = { which = h13_founders value = 2 } } }
+h13_can_hear = { h12_throne3 = yes h12_order = yes NOT = { h13_case_open = yes } }
+h13_bench_live = {
+    is_variable_equal = { which = h13_empty value = 2 } h13_benches_active = yes h12_order = yes
+    event_target:h13_delegate = { owned_by = ROOT h12_petitioner = yes }
+}
+h13_letter = { check_variable = { which = h13_letter_here value = 1 } anbexp_sund_can_petition = yes }
+h13_writ_live = {
+    is_variable_equal = { which = h13_writ value = 2 } h13_herald_active = yes h13_session = yes
+    event_target:h13_delegate = { owned_by = ROOT h13_letter = yes }
+}
+h13_founders_live = { is_variable_equal = { which = h13_founders value = 2 } h12_throne3 = yes h12_order = yes h13_empire = yes h13_dispute = yes }
+h13_has_mark = { h13_archive_active = yes has_ruler_flag = h13_successor has_regency = no government = monarchy }
+h13_repair = { has_terrain = dwarven_road has_province_modifier = dwarovar_rail NOT = { check_variable = { which = h13_counted value = 1 } } }
+h13_inspectable = { h12_track = yes NOT = { check_variable = { which = h13_counted value = 1 } } }
+h13_short = {
+    OR = {
+        AND = { is_variable_equal = { which = h12_steps value = 0 } NOT = { num_of_owned_provinces_with = { value = 3 h13_repair = yes } } }
+        AND = { is_variable_equal = { which = h12_steps value = 1 } NOT = { num_of_owned_provinces_with = { value = 2 h13_repair = yes } } }
+        AND = { is_variable_equal = { which = h12_steps value = 2 } NOT = { any_owned_province = { h13_repair = yes } } }
+    }
+}
+h13_need_survey = { h12_in_office = yes is_variable_equal = { which = h12_oath value = 2 } h13_short = yes any_owned_province = { h13_inspectable = yes } }
+h13_can_survey = { h13_need_survey = yes treasury = 100 }
+h13_benches_signed = { is_variable_equal = { which = h13_custom value = 1 } }
+h13_benches_active = { h13_benches_signed = yes h12_throne3 = yes has_parliament = yes }
+h13_match1 = { h13_has_mark = yes is_variable_equal = { which = h12_last value = 4 } }
+h13_herald_signed = { is_variable_equal = { which = h13_custom value = 2 } }
+h13_herald_active = { h13_herald_signed = yes h12_throne3 = yes }
+h13_match2 = { h13_has_mark = yes is_variable_equal = { which = h12_last value = 5 } }
+h13_archive_signed = { is_variable_equal = { which = h13_custom value = 3 } }
+h13_archive_active = { h13_archive_signed = yes h12_throne3 = yes }
+h13_match3 = { h13_has_mark = yes is_variable_equal = { which = h12_last value = 6 } }

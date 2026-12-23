@@ -1,0 +1,264 @@
+namespace = heirs_signature
+
+country_event = {
+    id = heirs_signature.1
+    title = heirs_signature.1.t
+    desc = heirs_signature.1.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.1.option_a
+        hidden_effect = { set_variable = { which = h27_read_heard value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.2
+    title = heirs_signature.2.t
+    desc = heirs_signature.2.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.3
+    title = heirs_signature.3.t
+    desc = heirs_signature.3.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.4
+    title = heirs_signature.4.t
+    desc = heirs_signature.4.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.4.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.5
+    title = heirs_signature.5.t
+    desc = heirs_signature.5.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.5.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.6
+    title = heirs_signature.6.t
+    desc = heirs_signature.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.7
+    title = heirs_signature.7.t
+    desc = heirs_signature.7.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.7.option_a
+        hidden_effect = { set_variable = { which = h27_read_porter value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.8
+    title = heirs_signature.8.t
+    desc = heirs_signature.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.8.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.9
+    title = heirs_signature.9.t
+    desc = heirs_signature.9.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.9.option_a
+        hidden_effect = { set_variable = { which = h27_read_escorted value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.10
+    title = heirs_signature.10.t
+    desc = heirs_signature.10.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.10.option_a
+        hidden_effect = { set_variable = { which = h27_read_minutes value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.11
+    title = heirs_signature.11.t
+    desc = heirs_signature.11.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.12
+    title = heirs_signature.12.t
+    desc = heirs_signature.12.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.13
+    title = heirs_signature.13.t
+    desc = heirs_signature.13.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.13.option_a
+        hidden_effect = { set_variable = { which = h27_read_witness value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.14
+    title = heirs_signature.14.t
+    desc = heirs_signature.14.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.15
+    title = heirs_signature.15.t
+    desc = heirs_signature.15.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.16
+    title = heirs_signature.16.t
+    desc = heirs_signature.16.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.16.option_a
+        trigger = { h27_open = yes treasury = 200 }
+        custom_tooltip = heirs_signature.16.option_a_tt
+        hidden_effect = { h27_guarantee = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_signature.16.option_b
+        trigger = { h27_open = yes }
+        custom_tooltip = heirs_signature.16.option_b_tt
+        hidden_effect = { h27_descendants = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_signature.16.option_c
+        trigger = { h27_open = yes }
+        custom_tooltip = heirs_signature.16.option_c_tt
+        hidden_effect = { h27_delegates = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_signature.16.option_d
+        trigger = { h27_open = no }
+        custom_tooltip = heirs_signature.16.option_d_tt
+        hidden_effect = { h27_wait = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.17
+    title = heirs_signature.17.t
+    desc = heirs_signature.17.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_signature.18
+    title = heirs_signature.18.t
+    desc = heirs_signature.18.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4124
+    option = {
+        name = heirs_signature.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}

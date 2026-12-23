@@ -1,0 +1,25 @@
+anbexp_metal_can_hear = {
+	OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+	ai = no
+	has_parliament = yes
+	NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering }
+	2868 = { owned_by = ROOT anbexp_sund_seat = yes }
+}
+
+anbexp_metal_mith_open = {
+	OR = { 4236 = { has_province_flag = anbexp_ended_without_find } AND = { DA_AT_facility_at_tier_3 = yes 4236 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } } }
+}
+
+anbexp_metal_orl_open = {
+	OR = { 2868 = { has_province_flag = anbexp_ended_without_find } AND = { DA_HO_foundry_at_tier_3 = yes 2868 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } } }
+}
+
+anbexp_metal_has_evidence = {
+	OR = {
+		has_country_flag = DA_HO_debts_struck
+		has_country_flag = DA_HO_ledger_kept
+		2868 = { has_province_flag = anbexp_ended_without_find }
+		AND = { DA_HO_foundry_at_tier_3 = yes NOT = { has_country_modifier = anbexp_metal_searching } }
+	}
+}
+

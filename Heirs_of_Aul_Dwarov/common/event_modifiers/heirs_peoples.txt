@@ -1,0 +1,134 @@
+hp86_hall_masons = {
+    picture = "hp86_icon_masons"
+    local_build_cost = -0.05
+}
+
+hp86_hall_anvil = {
+    picture = "hp86_icon_anvil"
+    local_production_efficiency = 0.1
+}
+
+hp86_hall_estate = {
+    picture = "hp86_icon_estate"
+    local_tax_modifier = 0.1
+}
+
+hp86_hall_stars = {
+    picture = "hp86_icon_stars"
+    local_institution_spread = 0.15
+}
+
+hp86_hall_pipe = {
+    picture = "hp86_icon_pipe"
+    local_development_cost = -0.05
+}
+
+hp86_hall_ram = {
+    picture = "hp86_icon_ram"
+    local_manpower_modifier = 0.1
+}
+
+hp86_hall_wheel = {
+    picture = "hp86_icon_wheel"
+    province_trade_power_modifier = 0.15
+}
+
+hp86_hall_key = {
+    picture = "hp86_icon_key"
+    local_defensiveness = 0.1
+}
+
+hp86_hall_coin = {
+    picture = "hp86_icon_coin"
+    province_trade_power_modifier = 0.15
+}
+
+hp86_hall_ice = {
+    picture = "hp86_icon_ice"
+    local_defensiveness = 0.1
+}
+
+hp86_relief = {
+    picture = "hp86_icon_relief"
+    local_unrest = -1
+}
+
+hp86_service = {
+    picture = "hp86_icon_task"
+    local_manpower_modifier = -0.10
+}
+
+hp86_sore = {
+    picture = "hp86_icon_sore"
+    local_unrest = 2 local_production_efficiency = -0.10
+}
+
+hp86_contract = {
+    picture = "hp86_icon_task"
+    local_production_efficiency = 0.1
+}
+
+hp86_apprentices = {
+    picture = "hp86_icon_anvil"
+    local_build_time = -0.1
+}
+
+hp86_agreement = {
+    picture = "hp86_icon_lease"
+    local_unrest = -1
+}
+
+hp86_team = {
+    picture = "hp86_icon_task"
+    local_build_cost = -0.05
+}
+
+hp86_reserve = {
+    picture = "hp86_icon_relief"
+    local_unrest = -1
+}
+
+hp86_market = {
+    picture = "hp86_icon_coin"
+    province_trade_power_modifier = 0.1
+}
+
+hp86_council = {
+    picture = "hp86_icon_estate"
+    local_tax_modifier = 0.05
+}
+
+hp86_recess = {
+    picture = "hp86_icon_lease"
+    
+}
+
+hp86_family_gnomish = {
+    picture = "hp86_icon_lease"
+    local_production_efficiency = 0.05
+}
+
+hp86_family_elven = {
+    picture = "hp86_icon_lease"
+    local_institution_spread = 0.10
+}
+
+hp86_family_human = {
+    picture = "hp86_icon_lease"
+    local_tax_modifier = 0.05
+}
+
+hp86_family_halfling = {
+    picture = "hp86_icon_lease"
+    local_production_efficiency = 0.05
+}
+
+hp86_family_goblin = {
+    picture = "hp86_icon_lease"
+    local_build_time = -0.05
+}
+
+hp86_family_kobold = {
+    picture = "hp86_icon_lease"
+    local_build_cost = -0.05
+}

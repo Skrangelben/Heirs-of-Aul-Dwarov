@@ -1,0 +1,76 @@
+anbexp_khu_safe = {
+	owns = 2863 2863 = { controlled_by = ROOT is_city = yes is_core = ROOT NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_open = {
+	mission_completed = anbexp_khu_bank anbexp_khu_safe = yes is_bankrupt = no
+}
+
+anbexp_khu_table = {
+	has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } has_active_debate = no OR = { 2863 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+}
+
+anbexp_khu_consult = {
+	anbexp_khu_safe = yes mission_completed = anbexp_khu_awaken OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } NOT = { has_country_modifier = anbexp_khu_rest }
+}
+
+anbexp_khu_firm4236 = {
+	4236 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm2868 = {
+	2868 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm4020 = {
+	4020 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm2963 = {
+	2963 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm4147 = {
+	4147 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm2931 = {
+	2931 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm4056 = {
+	4056 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_firm2863 = {
+	2863 = { owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_khu_lendZ36 = {
+	anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 } NOT = { check_variable = { which = anbexp_khu_rateZ36 value = 1 } } exists = Z36 NOT = { war_with = Z36 } Z36 = { ai = yes is_subject = no is_bankrupt = no has_opinion = { who = ROOT value = 0 } }
+}
+
+anbexp_khu_lendA73 = {
+	anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 } NOT = { check_variable = { which = anbexp_khu_rateA73 value = 1 } } exists = A73 NOT = { war_with = A73 } A73 = { ai = yes is_subject = no is_bankrupt = no has_opinion = { who = ROOT value = 0 } }
+}
+
+anbexp_khu_lendA20 = {
+	anbexp_khu_open = yes check_variable = { which = anbexp_khu_capital value = 100 } NOT = { check_variable = { which = anbexp_khu_rateA20 value = 1 } } exists = A20 NOT = { war_with = A20 } A20 = { ai = yes is_subject = no is_bankrupt = no has_opinion = { who = ROOT value = 0 } }
+}
+
+anbexp_khu_offer1 = {
+	anbexp_khu_safe = yes exists = Z36 is_subject = no is_at_war = no Z36 = { is_subject = no is_at_war = no } Z36 = { has_opinion = { who = ROOT value = 0 } }
+}
+
+anbexp_khu_offer2 = {
+	anbexp_khu_safe = yes exists = Z36 is_subject = no is_at_war = no Z36 = { is_subject = no is_at_war = no } Z36 = { has_opinion = { who = ROOT value = 75 } }
+}
+
+anbexp_khu_offer3 = {
+	anbexp_khu_safe = yes exists = Z36 is_subject = no is_at_war = no Z36 = { is_subject = no is_at_war = no } Z36 = { has_opinion = { who = ROOT value = 150 } } alliance_with = Z36 Z36 = { anbexp_legacy_external = yes NOT = { num_of_cities = 11 } }
+}
+
+anbexp_khu_offer4 = {
+	anbexp_khu_safe = yes exists = Z36 is_subject = no is_at_war = no Z36 = { is_subject = no is_at_war = no } Z36 = { has_opinion = { who = ROOT value = 175 } } alliance_with = Z36 Z36 = { anbexp_legacy_external = yes NOT = { num_of_cities = 11 } } government = monarchy Z36 = { government = monarchy }
+}
+

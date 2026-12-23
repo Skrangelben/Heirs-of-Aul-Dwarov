@@ -1,0 +1,191 @@
+# ANBEXP 0.6.8 (2026-12-20): triggers of the estate Holds.
+# From Hold of Amldihr (Workshop 3393503483), common/scripted_triggers/holds_triggers.txt
+amld_equal_privs = {
+	custom_trigger_tooltip = {
+		tooltip = amld_equal_privs_tooltip
+		or = {
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 0 }
+				num_of_estate_privileges = { estate = estate_holds	value = 0 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 1 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 1 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 1 }
+				num_of_estate_privileges = { estate = estate_holds	value = 1 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 2 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 2 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 2 }
+				num_of_estate_privileges = { estate = estate_holds	value = 2 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 3 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 3 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 3 }
+				num_of_estate_privileges = { estate = estate_holds	value = 3 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 4 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 4 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 4 }
+				num_of_estate_privileges = { estate = estate_holds	value = 4 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 5 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 5 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 5 }
+				num_of_estate_privileges = { estate = estate_holds	value = 5 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 6 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 6 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 6 }
+				num_of_estate_privileges = { estate = estate_holds	value = 6 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 7 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 7 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 7 }
+				num_of_estate_privileges = { estate = estate_holds	value = 7 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 8 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 8 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 8 }
+				num_of_estate_privileges = { estate = estate_holds	value = 8 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 9 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 9 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 9 }
+				num_of_estate_privileges = { estate = estate_holds	value = 9 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 10 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 10 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 10 }
+				num_of_estate_privileges = { estate = estate_holds	value = 10 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 11 } }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 11 } }
+			}
+		}
+	}
+}
+amld_more_nobles_privs = {
+	custom_trigger_tooltip = {
+		tooltip = amld_more_nobles_privs_tt
+		or = {
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 1 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 1 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 2 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 2 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 3 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 3 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 4 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 4 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 5 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 5 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 6 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 6 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 7 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 7 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 8 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 8 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 8 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 8 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 9 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 9 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 10 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 10 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_nobles	value = 11 }
+				not = { num_of_estate_privileges = { estate = estate_holds	value = 11 } }
+			}
+		}
+	}
+}
+amld_more_holds_privs = {
+	custom_trigger_tooltip = {
+		tooltip = amld_more_holds_privs_tt
+		or = {
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 1 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 1 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 2 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 2 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 3 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 3 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 4 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 4 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 5 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 5 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 6 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 6 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 7 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 7 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 8 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 8 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 8 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 8 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 9 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 9 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 10 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 10 } }
+			}
+			and = {
+				num_of_estate_privileges = { estate = estate_holds	value = 11 }
+				not = { num_of_estate_privileges = { estate = estate_nobles	value = 11 } }
+			}
+		}
+	}
+}
+
+# ANBEXP 0.6.9: HoA's agenda estate_holds_build_manufactory_in_y uses this trigger and never defines it (error.log).
+# The other estates' versions list the trade goods the estate cares about; the Holds get no restriction.
+has_holds_trade_good_trigger = {
+	always = yes
+}

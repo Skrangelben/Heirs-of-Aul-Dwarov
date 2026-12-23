@@ -1,0 +1,20 @@
+anbexp_koz_safe = {
+	owns = 4056 4056 = { controlled_by = ROOT is_city = yes is_core = ROOT NOT = { has_province_modifier = ruined_hold } NOT = { has_province_modifier = infested_hold } }
+}
+
+anbexp_koz_table = {
+	has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } has_active_debate = no OR = { 4056 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2931 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2963 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4236 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 2868 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4020 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } 4147 = { owned_by = ROOT controlled_by = ROOT anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_restless } } }
+}
+
+anbexp_koz_operate = {
+	mission_completed = anbexp_koz_chair anbexp_koz_safe = yes NOT = { has_country_modifier = anbexp_koz_busy } dip_power = 25 treasury = 75
+}
+
+anbexp_koz_use_secret = {
+	is_variable_equal = { which = anbexp_koz_ledger value = 2 } NOT = { check_variable = { which = anbexp_koz_spent value = 1 } } anbexp_koz_safe = yes has_parliament = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } has_active_debate = yes 4056 = { anbexp_sund_can_petition = yes is_backing_current_issue = no }
+}
+
+anbexp_koz_settled = {
+	4056 = { has_province_flag = DA_Verkal_koz_king_dead } 4056 = { has_province_flag = DA_Verkal_koz_throne_done } OR = { 4056 = { has_province_flag = DA_Verkal_koz_king_entombed } 4056 = { has_province_flag = DA_Verkal_koz_king_rendered } }
+}
+

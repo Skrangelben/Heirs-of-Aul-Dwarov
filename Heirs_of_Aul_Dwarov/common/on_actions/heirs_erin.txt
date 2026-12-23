@@ -1,0 +1,10 @@
+on_new_monarch = {
+    if = { limit = { heirs_vault_realm = yes check_variable = { which = hl_nreply value = 1 } }
+        hl_ehouse = yes
+    }
+}
+on_monthly_pulse = {
+    if = { limit = { has_country_modifier = hl_hammer_agate NOT = { hl_eunion = yes } }
+        remove_country_modifier = hl_hammer_agate
+    }
+}

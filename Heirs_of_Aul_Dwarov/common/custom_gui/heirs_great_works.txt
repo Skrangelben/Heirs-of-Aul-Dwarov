@@ -1,0 +1,2394 @@
+custom_button = {
+	name = hw_enter
+	potential = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+	tooltip = hw_tip_enter
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } } set_variable = { which = hw_site value = 1 } set_variable = { which = hw_leaf value = 0 } set_variable = { which = anbexp_arc_page value = 39 } } } }
+}
+
+custom_text_box = {
+	name = hw_enter_txt
+	potential = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } }
+}
+
+custom_button = {
+	name = hw_unopened
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { heirs_vault_access = yes } }
+	tooltip = hw_tip_unopened
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { heirs_vault_access = yes } } custom_tooltip = hw_tip_unopened } } }
+}
+
+custom_text_box = {
+	name = hw_unopened_txt
+	potential = { OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 10 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 11 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 12 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 13 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 14 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 15 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 16 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 19 } } } NOT = { heirs_vault_access = yes } }
+}
+
+custom_button = {
+	name = hw_sealed_nav
+	potential = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } owns = 4217 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 1 } } }
+	tooltip = hw_tip_sealed_nav
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } owns = 4217 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 1 } } } set_variable = { which = hw_site value = 25 } set_variable = { which = hw_leaf value = 1 } set_variable = { which = anbexp_arc_page value = 39 } } } }
+}
+
+custom_text_box = {
+	name = hw_sealed_nav_txt
+	potential = { heirs_vault_access = yes OR = { AND = { is_variable_equal = { which = anbexp_arc_page value = 30 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 31 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 32 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 33 } } AND = { is_variable_equal = { which = anbexp_arc_page value = 38 } } } owns = 4217 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 1 } } }
+}
+
+custom_button = {
+	name = hw_home
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_home
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = anbexp_arc_page value = 10 } } } }
+}
+
+custom_text_box = {
+	name = hw_home_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_text_box = {
+	name = hw_regions
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_text_box = {
+	name = hw_head
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_text_box = {
+	name = hw_hint
+	potential = { always = no heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_region0
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_region0
+	frame = { number = 2 trigger = { check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 16 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = hw_site value = 1 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_region0_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_turn1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_turn1
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 6 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_turn1_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_button = {
+	name = hw_site1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_site1
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 1 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site1_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_icon = {
+	name = hw_view1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } owns = 4119 }
+}
+
+custom_icon = {
+	name = hw_shade1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } NOT = { AND = { owns = 4119 } } }
+}
+
+custom_text_box = {
+	name = hw_title1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } }
+}
+
+custom_text_box = {
+	name = hw_rank1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } hw_can_1 = yes }
+	tooltip = hw_sign1_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } hw_can_1 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.101 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 1 } hw_can_1 = yes }
+}
+
+custom_button = {
+	name = hw_site2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_site2
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 2 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 2 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site2_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_icon = {
+	name = hw_view2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } owns = 4149 OR = { AND = { 4149 = { has_great_project = { type = amld_assembly_halls tier = 0 } } } } }
+}
+
+custom_icon = {
+	name = hw_shade2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } NOT = { AND = { owns = 4149 OR = { AND = { 4149 = { has_great_project = { type = amld_assembly_halls tier = 0 } } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } }
+}
+
+custom_text_box = {
+	name = hw_rank2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 2 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_site3
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 3 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 3 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site3_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_icon = {
+	name = hw_view3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } owns = 4122 OR = { AND = { 4122 = { has_great_project = { type = amld_citadel_hold tier = 0 } } } } }
+}
+
+custom_icon = {
+	name = hw_shade3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } NOT = { AND = { owns = 4122 OR = { AND = { 4122 = { has_great_project = { type = amld_citadel_hold tier = 0 } } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } }
+}
+
+custom_text_box = {
+	name = hw_rank3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 3 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_site4
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 4 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 4 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site4_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_icon = {
+	name = hw_view4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } owns = 4128 OR = { AND = { 4128 = { has_great_project = { type = amld_hall_of_ancestors tier = 0 } } } } }
+}
+
+custom_icon = {
+	name = hw_shade4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } NOT = { AND = { owns = 4128 OR = { AND = { 4128 = { has_great_project = { type = amld_hall_of_ancestors tier = 0 } } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } }
+}
+
+custom_text_box = {
+	name = hw_rank4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 4 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+	tooltip = hw_tip_site5
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 5 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } } set_variable = { which = hw_site value = 5 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site5_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 1 } NOT = { check_variable = { which = hw_site value = 6 } } }
+}
+
+custom_icon = {
+	name = hw_view5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } owns = 2931 }
+}
+
+custom_icon = {
+	name = hw_shade5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } NOT = { AND = { owns = 2931 } } }
+}
+
+custom_text_box = {
+	name = hw_title5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } }
+}
+
+custom_text_box = {
+	name = hw_rank5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } hw_can_5 = yes }
+	tooltip = hw_sign5_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } hw_can_5 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.105 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer5
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 5 } hw_can_5 = yes }
+}
+
+custom_button = {
+	name = hw_turn6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_turn6
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 11 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_turn6_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_button = {
+	name = hw_site6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_site6
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 6 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 6 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site6_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_icon = {
+	name = hw_view6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } owns = 4056 }
+}
+
+custom_icon = {
+	name = hw_shade6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } NOT = { AND = { owns = 4056 } } }
+}
+
+custom_text_box = {
+	name = hw_title6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } }
+}
+
+custom_text_box = {
+	name = hw_rank6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } hw_can_6 = yes }
+	tooltip = hw_sign6_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } hw_can_6 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.106 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer6
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 6 } hw_can_6 = yes }
+}
+
+custom_button = {
+	name = hw_site7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_site7
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 7 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 7 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site7_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_icon = {
+	name = hw_view7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } owns = 4236 OR = { AND = { 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 0 } } } AND = { check_variable = { which = hw_thorin value = 1 } } } }
+}
+
+custom_icon = {
+	name = hw_shade7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } NOT = { AND = { owns = 4236 OR = { AND = { 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 0 } } } AND = { check_variable = { which = hw_thorin value = 1 } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } }
+}
+
+custom_text_box = {
+	name = hw_rank7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story7
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 7 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_site8
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 8 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 8 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site8_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_icon = {
+	name = hw_view8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } owns = 2868 }
+}
+
+custom_icon = {
+	name = hw_shade8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } NOT = { AND = { owns = 2868 } } }
+}
+
+custom_text_box = {
+	name = hw_title8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } }
+}
+
+custom_text_box = {
+	name = hw_rank8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } hw_can_8 = yes }
+	tooltip = hw_sign8_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } hw_can_8 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.108 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer8
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 8 } hw_can_8 = yes }
+}
+
+custom_button = {
+	name = hw_site9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_site9
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 9 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 9 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site9_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_icon = {
+	name = hw_view9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } owns = 2863 mission_completed = anbexp_khu_bank }
+}
+
+custom_icon = {
+	name = hw_shade9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } NOT = { AND = { owns = 2863 mission_completed = anbexp_khu_bank } } }
+}
+
+custom_text_box = {
+	name = hw_title9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } }
+}
+
+custom_text_box = {
+	name = hw_rank9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story9
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 9 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+	tooltip = hw_tip_site10
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 10 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } } set_variable = { which = hw_site value = 10 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site10_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 6 } NOT = { check_variable = { which = hw_site value = 11 } } }
+}
+
+custom_icon = {
+	name = hw_view10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } owns = 4147 }
+}
+
+custom_icon = {
+	name = hw_shade10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } NOT = { AND = { owns = 4147 } } }
+}
+
+custom_text_box = {
+	name = hw_title10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } }
+}
+
+custom_text_box = {
+	name = hw_rank10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } hw_can_10 = yes }
+	tooltip = hw_sign10_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } hw_can_10 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.110 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer10
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 10 } hw_can_10 = yes }
+}
+
+custom_button = {
+	name = hw_turn11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_turn11
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 1 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_turn11_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_button = {
+	name = hw_site11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_site11
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 11 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 11 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site11_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_icon = {
+	name = hw_view11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } owns = 4130 }
+}
+
+custom_icon = {
+	name = hw_shade11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } NOT = { AND = { owns = 4130 } } }
+}
+
+custom_text_box = {
+	name = hw_title11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } }
+}
+
+custom_text_box = {
+	name = hw_rank11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+
+
+custom_text_box = {
+	name = hw_offer11
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 11 } }
+}
+
+custom_button = {
+	name = hw_site12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_site12
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 12 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 12 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site12_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_icon = {
+	name = hw_view12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } owns = 4020 OR = { AND = { 4020 = { has_great_project = { type = The_Sky_Hold tier = 0 } } } AND = { hw_lens = yes } } }
+}
+
+custom_icon = {
+	name = hw_shade12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } NOT = { AND = { owns = 4020 OR = { AND = { 4020 = { has_great_project = { type = The_Sky_Hold tier = 0 } } } AND = { hw_lens = yes } } } } }
+}
+
+custom_text_box = {
+	name = hw_title12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } }
+}
+
+custom_text_box = {
+	name = hw_rank12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story12
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 12 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_site13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_site13
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 13 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 13 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site13_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_icon = {
+	name = hw_view13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } owns = 4208 }
+}
+
+custom_icon = {
+	name = hw_shade13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } NOT = { AND = { owns = 4208 } } }
+}
+
+custom_text_box = {
+	name = hw_title13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } }
+}
+
+custom_text_box = {
+	name = hw_rank13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+
+
+custom_text_box = {
+	name = hw_offer13
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 13 } }
+}
+
+custom_button = {
+	name = hw_site14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_site14
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 14 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 14 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site14_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_icon = {
+	name = hw_view14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } owns = 2963 }
+}
+
+custom_icon = {
+	name = hw_shade14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } NOT = { AND = { owns = 2963 } } }
+}
+
+custom_text_box = {
+	name = hw_title14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } }
+}
+
+custom_text_box = {
+	name = hw_rank14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } hw_can_14 = yes }
+	tooltip = hw_sign14_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } hw_can_14 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.114 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer14
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 14 } hw_can_14 = yes }
+}
+
+custom_button = {
+	name = hw_site15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+	tooltip = hw_tip_site15
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 15 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } } set_variable = { which = hw_site value = 15 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site15_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 11 } NOT = { check_variable = { which = hw_site value = 16 } } }
+}
+
+custom_icon = {
+	name = hw_view15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } owns = 4211 }
+}
+
+custom_icon = {
+	name = hw_shade15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } NOT = { AND = { owns = 4211 } } }
+}
+
+custom_text_box = {
+	name = hw_title15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } }
+}
+
+custom_text_box = {
+	name = hw_rank15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } hw_can_15 = yes }
+	tooltip = hw_sign15_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } hw_can_15 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.115 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer15
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 15 } hw_can_15 = yes }
+}
+
+custom_button = {
+	name = hw_region1
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_region1
+	frame = { number = 2 trigger = { check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 22 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = hw_site value = 16 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_region1_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_turn16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+	tooltip = hw_tip_turn16
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } } set_variable = { which = hw_site value = 19 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_turn16_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+}
+
+custom_button = {
+	name = hw_site16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+	tooltip = hw_tip_site16
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 16 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } } set_variable = { which = hw_site value = 16 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site16_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+}
+
+custom_icon = {
+	name = hw_view16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } owns = 4039 }
+}
+
+custom_icon = {
+	name = hw_shade16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } NOT = { AND = { owns = 4039 } } }
+}
+
+custom_text_box = {
+	name = hw_title16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } }
+}
+
+custom_text_box = {
+	name = hw_rank16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } hw_can_16 = yes }
+	tooltip = hw_sign16_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } hw_can_16 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.116 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer16
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 16 } hw_can_16 = yes }
+}
+
+custom_button = {
+	name = hw_site17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+	tooltip = hw_tip_site17
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 17 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } } set_variable = { which = hw_site value = 17 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site17_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+}
+
+custom_icon = {
+	name = hw_view17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } owns = 4100 }
+}
+
+custom_icon = {
+	name = hw_shade17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } NOT = { AND = { owns = 4100 } } }
+}
+
+custom_text_box = {
+	name = hw_title17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } }
+}
+
+custom_text_box = {
+	name = hw_rank17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } hw_can_17 = yes }
+	tooltip = hw_sign17_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } hw_can_17 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.117 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer17
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 17 } hw_can_17 = yes }
+}
+
+custom_button = {
+	name = hw_site18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+	tooltip = hw_tip_site18
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 18 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } } set_variable = { which = hw_site value = 18 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site18_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 16 } NOT = { check_variable = { which = hw_site value = 19 } } }
+}
+
+custom_icon = {
+	name = hw_view18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } owns = 2973 }
+}
+
+custom_icon = {
+	name = hw_shade18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } NOT = { AND = { owns = 2973 } } }
+}
+
+custom_text_box = {
+	name = hw_title18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } }
+}
+
+custom_text_box = {
+	name = hw_rank18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } hw_can_18 = yes }
+	tooltip = hw_sign18_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } hw_can_18 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.118 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer18
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 18 } hw_can_18 = yes }
+}
+
+custom_button = {
+	name = hw_turn19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+	tooltip = hw_tip_turn19
+	frame = { number = 2 trigger = { always = no } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } } set_variable = { which = hw_site value = 16 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_turn19_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+}
+
+custom_button = {
+	name = hw_site19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+	tooltip = hw_tip_site19
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 19 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } } set_variable = { which = hw_site value = 19 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site19_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+}
+
+custom_icon = {
+	name = hw_view19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } owns = 4093 }
+}
+
+custom_icon = {
+	name = hw_shade19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } NOT = { AND = { owns = 4093 } } }
+}
+
+custom_text_box = {
+	name = hw_title19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } }
+}
+
+custom_text_box = {
+	name = hw_rank19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } hw_can_19 = yes }
+	tooltip = hw_sign19_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } hw_can_19 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.119 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer19
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 19 } hw_can_19 = yes }
+}
+
+custom_button = {
+	name = hw_site20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+	tooltip = hw_tip_site20
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 20 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } } set_variable = { which = hw_site value = 20 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site20_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+}
+
+custom_icon = {
+	name = hw_view20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } owns = 4238 }
+}
+
+custom_icon = {
+	name = hw_shade20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } NOT = { AND = { owns = 4238 } } }
+}
+
+custom_text_box = {
+	name = hw_title20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } }
+}
+
+custom_text_box = {
+	name = hw_rank20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } hw_can_20 = yes }
+	tooltip = hw_sign20_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } hw_can_20 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.120 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer20
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 20 } hw_can_20 = yes }
+}
+
+custom_button = {
+	name = hw_site21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+	tooltip = hw_tip_site21
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 21 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } } set_variable = { which = hw_site value = 21 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site21_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 19 } NOT = { check_variable = { which = hw_site value = 22 } } }
+}
+
+custom_icon = {
+	name = hw_view21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } owns = 2942 }
+}
+
+custom_icon = {
+	name = hw_shade21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } NOT = { AND = { owns = 2942 } } }
+}
+
+custom_text_box = {
+	name = hw_title21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } }
+}
+
+custom_text_box = {
+	name = hw_rank21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } hw_can_21 = yes }
+	tooltip = hw_sign21_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } hw_can_21 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.121 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer21
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 21 } hw_can_21 = yes }
+}
+
+custom_button = {
+	name = hw_region2
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_region2
+	frame = { number = 2 trigger = { check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = hw_site value = 22 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_region2_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_site22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+	tooltip = hw_tip_site22
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 22 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } set_variable = { which = hw_site value = 22 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site22_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+}
+
+custom_icon = {
+	name = hw_view22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } owns = 2914 }
+}
+
+custom_icon = {
+	name = hw_shade22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } NOT = { AND = { owns = 2914 } } }
+}
+
+custom_text_box = {
+	name = hw_title22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } }
+}
+
+custom_text_box = {
+	name = hw_rank22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } hw_can_22 = yes }
+	tooltip = hw_sign22_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } hw_can_22 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.122 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer22
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 22 } hw_can_22 = yes }
+}
+
+custom_button = {
+	name = hw_site23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+	tooltip = hw_tip_site23
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 23 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } set_variable = { which = hw_site value = 23 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site23_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+}
+
+custom_icon = {
+	name = hw_view23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } owns = 4124 }
+}
+
+custom_icon = {
+	name = hw_shade23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } NOT = { AND = { owns = 4124 } } }
+}
+
+custom_text_box = {
+	name = hw_title23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } }
+}
+
+custom_text_box = {
+	name = hw_rank23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } hw_can_23 = yes }
+	tooltip = hw_sign23_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } hw_can_23 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.123 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer23
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 23 } hw_can_23 = yes }
+}
+
+custom_button = {
+	name = hw_site24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+	tooltip = hw_tip_site24
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 24 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } set_variable = { which = hw_site value = 24 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site24_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+}
+
+custom_icon = {
+	name = hw_view24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } owns = 4078 }
+}
+
+custom_icon = {
+	name = hw_shade24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } NOT = { AND = { owns = 4078 } } }
+}
+
+custom_text_box = {
+	name = hw_title24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } }
+}
+
+custom_text_box = {
+	name = hw_rank24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } hw_can_24 = yes }
+	tooltip = hw_sign24_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } hw_can_24 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.124 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer24
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 24 } hw_can_24 = yes }
+}
+
+custom_button = {
+	name = hw_site25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+	tooltip = hw_tip_site25
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 25 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } set_variable = { which = hw_site value = 25 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site25_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+}
+
+custom_icon = {
+	name = hw_view25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } owns = 4217 OR = { AND = { 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 0 } } } } }
+}
+
+custom_icon = {
+	name = hw_shade25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } NOT = { AND = { owns = 4217 OR = { AND = { 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 0 } } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } }
+}
+
+custom_text_box = {
+	name = hw_rank25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } hw_can_25 = yes }
+	tooltip = hw_sign25_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } hw_can_25 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.125 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer25
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 25 } hw_can_25 = yes }
+}
+
+custom_button = {
+	name = hw_site26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+	tooltip = hw_tip_site26
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 26 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } } set_variable = { which = hw_site value = 26 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site26_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 22 } NOT = { check_variable = { which = hw_site value = 27 } } }
+}
+
+custom_icon = {
+	name = hw_view26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } owns = 4218 }
+}
+
+custom_icon = {
+	name = hw_shade26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } NOT = { AND = { owns = 4218 } } }
+}
+
+custom_text_box = {
+	name = hw_title26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } }
+}
+
+custom_text_box = {
+	name = hw_rank26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } hw_can_26 = yes }
+	tooltip = hw_sign26_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } hw_can_26 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.126 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer26
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 26 } hw_can_26 = yes }
+}
+
+custom_button = {
+	name = hw_region3
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_region3
+	frame = { number = 2 trigger = { check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = hw_site value = 27 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_region3_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_site27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+	tooltip = hw_tip_site27
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 27 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } set_variable = { which = hw_site value = 27 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site27_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+}
+
+custom_icon = {
+	name = hw_view27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } owns = 4269 }
+}
+
+custom_icon = {
+	name = hw_shade27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } NOT = { AND = { owns = 4269 } } }
+}
+
+custom_text_box = {
+	name = hw_title27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } }
+}
+
+custom_text_box = {
+	name = hw_rank27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } hw_can_27 = yes }
+	tooltip = hw_sign27_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } hw_can_27 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.127 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer27
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 27 } hw_can_27 = yes }
+}
+
+custom_button = {
+	name = hw_site28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+	tooltip = hw_tip_site28
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 28 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } set_variable = { which = hw_site value = 28 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site28_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+}
+
+custom_icon = {
+	name = hw_view28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } owns = 4247 }
+}
+
+custom_icon = {
+	name = hw_shade28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } NOT = { AND = { owns = 4247 } } }
+}
+
+custom_text_box = {
+	name = hw_title28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } }
+}
+
+custom_text_box = {
+	name = hw_rank28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } hw_can_28 = yes }
+	tooltip = hw_sign28_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } hw_can_28 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.128 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer28
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 28 } hw_can_28 = yes }
+}
+
+custom_button = {
+	name = hw_site29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+	tooltip = hw_tip_site29
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 29 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } set_variable = { which = hw_site value = 29 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site29_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+}
+
+custom_icon = {
+	name = hw_view29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } owns = 4265 }
+}
+
+custom_icon = {
+	name = hw_shade29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } NOT = { AND = { owns = 4265 } } }
+}
+
+custom_text_box = {
+	name = hw_title29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } }
+}
+
+custom_text_box = {
+	name = hw_rank29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } hw_can_29 = yes }
+	tooltip = hw_sign29_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } hw_can_29 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.129 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer29
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 29 } hw_can_29 = yes }
+}
+
+custom_button = {
+	name = hw_site30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+	tooltip = hw_tip_site30
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 30 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } set_variable = { which = hw_site value = 30 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site30_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+}
+
+custom_icon = {
+	name = hw_view30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } owns = 4284 }
+}
+
+custom_icon = {
+	name = hw_shade30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } NOT = { AND = { owns = 4284 } } }
+}
+
+custom_text_box = {
+	name = hw_title30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } }
+}
+
+custom_text_box = {
+	name = hw_rank30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } hw_can_30 = yes }
+	tooltip = hw_sign30_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } hw_can_30 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.130 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer30
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 30 } hw_can_30 = yes }
+}
+
+custom_button = {
+	name = hw_site31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+	tooltip = hw_tip_site31
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 31 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } } set_variable = { which = hw_site value = 31 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site31_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 27 } NOT = { check_variable = { which = hw_site value = 32 } } }
+}
+
+custom_icon = {
+	name = hw_view31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } owns = 4266 OR = { AND = { 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } } } }
+}
+
+custom_icon = {
+	name = hw_shade31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } NOT = { AND = { owns = 4266 OR = { AND = { 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } } } } } }
+}
+
+custom_text_box = {
+	name = hw_title31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } }
+}
+
+custom_text_box = {
+	name = hw_rank31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } hw_can_31 = yes }
+	tooltip = hw_sign31_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } hw_can_31 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.131 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer31
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 31 } hw_can_31 = yes }
+}
+
+custom_button = {
+	name = hw_region4
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+	tooltip = hw_tip_region4
+	frame = { number = 2 trigger = { check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } } set_variable = { which = hw_site value = 32 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_region4_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } }
+}
+
+custom_button = {
+	name = hw_site32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+	tooltip = hw_tip_site32
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 32 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } set_variable = { which = hw_site value = 32 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site32_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+}
+
+custom_icon = {
+	name = hw_view32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } owns = 4350 }
+}
+
+custom_icon = {
+	name = hw_shade32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } NOT = { AND = { owns = 4350 } } }
+}
+
+custom_text_box = {
+	name = hw_title32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } }
+}
+
+custom_text_box = {
+	name = hw_rank32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } hw_can_32 = yes }
+	tooltip = hw_sign32_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } hw_can_32 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.132 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer32
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 32 } hw_can_32 = yes }
+}
+
+custom_button = {
+	name = hw_site33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+	tooltip = hw_tip_site33
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 33 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } set_variable = { which = hw_site value = 33 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site33_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+}
+
+custom_icon = {
+	name = hw_view33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } owns = 4311 }
+}
+
+custom_icon = {
+	name = hw_shade33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } NOT = { AND = { owns = 4311 } } }
+}
+
+custom_text_box = {
+	name = hw_title33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } }
+}
+
+custom_text_box = {
+	name = hw_rank33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } hw_can_33 = yes }
+	tooltip = hw_sign33_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } hw_can_33 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.133 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer33
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 33 } hw_can_33 = yes }
+}
+
+custom_button = {
+	name = hw_site34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+	tooltip = hw_tip_site34
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 34 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } set_variable = { which = hw_site value = 34 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site34_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+}
+
+custom_icon = {
+	name = hw_view34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } owns = 4323 }
+}
+
+custom_icon = {
+	name = hw_shade34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } NOT = { AND = { owns = 4323 } } }
+}
+
+custom_text_box = {
+	name = hw_title34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } }
+}
+
+custom_text_box = {
+	name = hw_rank34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } hw_can_34 = yes }
+	tooltip = hw_sign34_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } hw_can_34 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.134 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer34
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 34 } hw_can_34 = yes }
+}
+
+custom_button = {
+	name = hw_site35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+	tooltip = hw_tip_site35
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 35 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } set_variable = { which = hw_site value = 35 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site35_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+}
+
+custom_icon = {
+	name = hw_view35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } owns = 4313 }
+}
+
+custom_icon = {
+	name = hw_shade35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } NOT = { AND = { owns = 4313 } } }
+}
+
+custom_text_box = {
+	name = hw_title35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } }
+}
+
+custom_text_box = {
+	name = hw_rank35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } hw_can_35 = yes }
+	tooltip = hw_sign35_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } hw_can_35 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.135 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer35
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 35 } hw_can_35 = yes }
+}
+
+custom_button = {
+	name = hw_site36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+	tooltip = hw_tip_site36
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_site value = 36 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } } set_variable = { which = hw_site value = 36 } set_variable = { which = hw_leaf value = 0 } } } }
+}
+
+custom_text_box = {
+	name = hw_site36_txt
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } check_variable = { which = hw_site value = 32 } NOT = { check_variable = { which = hw_site value = 37 } } }
+}
+
+custom_icon = {
+	name = hw_view36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } owns = 4338 }
+}
+
+custom_icon = {
+	name = hw_shade36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } NOT = { AND = { owns = 4338 } } }
+}
+
+custom_text_box = {
+	name = hw_title36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } }
+}
+
+custom_text_box = {
+	name = hw_rank36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_step36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_link36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } NOT = { is_variable_equal = { which = hw_leaf value = 1 } } }
+}
+
+custom_text_box = {
+	name = hw_story36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } is_variable_equal = { which = hw_leaf value = 1 } }
+}
+
+custom_button = {
+	name = hw_sign36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } hw_can_36 = yes }
+	tooltip = hw_sign36_tt
+	frame = { number = 2 trigger = { always = yes } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } hw_can_36 = yes } set_variable = { which = anbexp_arc_page value = 0 } country_event = { id = heirs_work.136 } } } }
+}
+
+custom_text_box = {
+	name = hw_offer36
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } is_variable_equal = { which = hw_site value = 36 } hw_can_36 = yes }
+}
+
+custom_button = {
+	name = hw_flip
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } OR = { is_variable_equal = { which = hw_leaf value = 1 } AND = { OR = { AND = { is_variable_equal = { which = hw_site value = 1 } owns = 4119 } AND = { is_variable_equal = { which = hw_site value = 2 } owns = 4149 OR = { AND = { 4149 = { has_great_project = { type = amld_assembly_halls tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 3 } owns = 4122 OR = { AND = { 4122 = { has_great_project = { type = amld_citadel_hold tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 4 } owns = 4128 OR = { AND = { 4128 = { has_great_project = { type = amld_hall_of_ancestors tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 5 } owns = 2931 } AND = { is_variable_equal = { which = hw_site value = 6 } owns = 4056 } AND = { is_variable_equal = { which = hw_site value = 7 } owns = 4236 OR = { AND = { 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 0 } } } AND = { check_variable = { which = hw_thorin value = 1 } } } } AND = { is_variable_equal = { which = hw_site value = 8 } owns = 2868 } AND = { is_variable_equal = { which = hw_site value = 9 } owns = 2863 mission_completed = anbexp_khu_bank } AND = { is_variable_equal = { which = hw_site value = 10 } owns = 4147 } AND = { is_variable_equal = { which = hw_site value = 11 } OR = { owns = 4130 check_variable = { which = h17_spark value = 1 } } } AND = { is_variable_equal = { which = hw_site value = 12 } owns = 4020 OR = { AND = { 4020 = { has_great_project = { type = The_Sky_Hold tier = 0 } } } AND = { hw_lens = yes } } } AND = { is_variable_equal = { which = hw_site value = 13 } OR = { owns = 4208 check_variable = { which = h18_doors value = 2 } } } AND = { is_variable_equal = { which = hw_site value = 14 } owns = 2963 } AND = { is_variable_equal = { which = hw_site value = 15 } owns = 4211 } AND = { is_variable_equal = { which = hw_site value = 16 } owns = 4039 } AND = { is_variable_equal = { which = hw_site value = 17 } owns = 4100 } AND = { is_variable_equal = { which = hw_site value = 18 } owns = 2973 } AND = { is_variable_equal = { which = hw_site value = 19 } owns = 4093 } AND = { is_variable_equal = { which = hw_site value = 20 } owns = 4238 } AND = { is_variable_equal = { which = hw_site value = 21 } owns = 2942 } AND = { is_variable_equal = { which = hw_site value = 22 } owns = 2914 } AND = { is_variable_equal = { which = hw_site value = 23 } owns = 4124 } AND = { is_variable_equal = { which = hw_site value = 24 } owns = 4078 } AND = { is_variable_equal = { which = hw_site value = 25 } owns = 4217 OR = { AND = { 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 26 } owns = 4218 } AND = { is_variable_equal = { which = hw_site value = 27 } owns = 4269 } AND = { is_variable_equal = { which = hw_site value = 28 } owns = 4247 } AND = { is_variable_equal = { which = hw_site value = 29 } owns = 4265 } AND = { is_variable_equal = { which = hw_site value = 30 } owns = 4284 } AND = { is_variable_equal = { which = hw_site value = 31 } owns = 4266 OR = { AND = { 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 32 } owns = 4350 } AND = { is_variable_equal = { which = hw_site value = 33 } owns = 4311 } AND = { is_variable_equal = { which = hw_site value = 34 } owns = 4323 } AND = { is_variable_equal = { which = hw_site value = 35 } owns = 4313 } AND = { is_variable_equal = { which = hw_site value = 36 } owns = 4338 } } } } }
+	tooltip = hw_flip_tt
+	frame = { number = 2 trigger = { is_variable_equal = { which = hw_leaf value = 1 } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { if = { limit = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } OR = { is_variable_equal = { which = hw_leaf value = 1 } AND = { OR = { AND = { is_variable_equal = { which = hw_site value = 1 } owns = 4119 } AND = { is_variable_equal = { which = hw_site value = 2 } owns = 4149 OR = { AND = { 4149 = { has_great_project = { type = amld_assembly_halls tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 3 } owns = 4122 OR = { AND = { 4122 = { has_great_project = { type = amld_citadel_hold tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 4 } owns = 4128 OR = { AND = { 4128 = { has_great_project = { type = amld_hall_of_ancestors tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 5 } owns = 2931 } AND = { is_variable_equal = { which = hw_site value = 6 } owns = 4056 } AND = { is_variable_equal = { which = hw_site value = 7 } owns = 4236 OR = { AND = { 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 0 } } } AND = { check_variable = { which = hw_thorin value = 1 } } } } AND = { is_variable_equal = { which = hw_site value = 8 } owns = 2868 } AND = { is_variable_equal = { which = hw_site value = 9 } owns = 2863 mission_completed = anbexp_khu_bank } AND = { is_variable_equal = { which = hw_site value = 10 } owns = 4147 } AND = { is_variable_equal = { which = hw_site value = 11 } OR = { owns = 4130 check_variable = { which = h17_spark value = 1 } } } AND = { is_variable_equal = { which = hw_site value = 12 } owns = 4020 OR = { AND = { 4020 = { has_great_project = { type = The_Sky_Hold tier = 0 } } } AND = { hw_lens = yes } } } AND = { is_variable_equal = { which = hw_site value = 13 } OR = { owns = 4208 check_variable = { which = h18_doors value = 2 } } } AND = { is_variable_equal = { which = hw_site value = 14 } owns = 2963 } AND = { is_variable_equal = { which = hw_site value = 15 } owns = 4211 } AND = { is_variable_equal = { which = hw_site value = 16 } owns = 4039 } AND = { is_variable_equal = { which = hw_site value = 17 } owns = 4100 } AND = { is_variable_equal = { which = hw_site value = 18 } owns = 2973 } AND = { is_variable_equal = { which = hw_site value = 19 } owns = 4093 } AND = { is_variable_equal = { which = hw_site value = 20 } owns = 4238 } AND = { is_variable_equal = { which = hw_site value = 21 } owns = 2942 } AND = { is_variable_equal = { which = hw_site value = 22 } owns = 2914 } AND = { is_variable_equal = { which = hw_site value = 23 } owns = 4124 } AND = { is_variable_equal = { which = hw_site value = 24 } owns = 4078 } AND = { is_variable_equal = { which = hw_site value = 25 } owns = 4217 OR = { AND = { 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 26 } owns = 4218 } AND = { is_variable_equal = { which = hw_site value = 27 } owns = 4269 } AND = { is_variable_equal = { which = hw_site value = 28 } owns = 4247 } AND = { is_variable_equal = { which = hw_site value = 29 } owns = 4265 } AND = { is_variable_equal = { which = hw_site value = 30 } owns = 4284 } AND = { is_variable_equal = { which = hw_site value = 31 } owns = 4266 OR = { AND = { 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 32 } owns = 4350 } AND = { is_variable_equal = { which = hw_site value = 33 } owns = 4311 } AND = { is_variable_equal = { which = hw_site value = 34 } owns = 4323 } AND = { is_variable_equal = { which = hw_site value = 35 } owns = 4313 } AND = { is_variable_equal = { which = hw_site value = 36 } owns = 4338 } } } } } if = { limit = { is_variable_equal = { which = hw_leaf value = 1 } } set_variable = { which = hw_leaf value = 0 } } else = { set_variable = { which = hw_leaf value = 1 } } } } }
+}
+
+custom_text_box = {
+	name = hw_flip_text
+	potential = { heirs_vault_access = yes is_variable_equal = { which = anbexp_arc_page value = 39 } OR = { is_variable_equal = { which = hw_leaf value = 1 } AND = { OR = { AND = { is_variable_equal = { which = hw_site value = 1 } owns = 4119 } AND = { is_variable_equal = { which = hw_site value = 2 } owns = 4149 OR = { AND = { 4149 = { has_great_project = { type = amld_assembly_halls tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 3 } owns = 4122 OR = { AND = { 4122 = { has_great_project = { type = amld_citadel_hold tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 4 } owns = 4128 OR = { AND = { 4128 = { has_great_project = { type = amld_hall_of_ancestors tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 5 } owns = 2931 } AND = { is_variable_equal = { which = hw_site value = 6 } owns = 4056 } AND = { is_variable_equal = { which = hw_site value = 7 } owns = 4236 OR = { AND = { 4236 = { has_great_project = { type = The_Dwarven_Workshop tier = 0 } } } AND = { check_variable = { which = hw_thorin value = 1 } } } } AND = { is_variable_equal = { which = hw_site value = 8 } owns = 2868 } AND = { is_variable_equal = { which = hw_site value = 9 } owns = 2863 mission_completed = anbexp_khu_bank } AND = { is_variable_equal = { which = hw_site value = 10 } owns = 4147 } AND = { is_variable_equal = { which = hw_site value = 11 } OR = { owns = 4130 check_variable = { which = h17_spark value = 1 } } } AND = { is_variable_equal = { which = hw_site value = 12 } owns = 4020 OR = { AND = { 4020 = { has_great_project = { type = The_Sky_Hold tier = 0 } } } AND = { hw_lens = yes } } } AND = { is_variable_equal = { which = hw_site value = 13 } OR = { owns = 4208 check_variable = { which = h18_doors value = 2 } } } AND = { is_variable_equal = { which = hw_site value = 14 } owns = 2963 } AND = { is_variable_equal = { which = hw_site value = 15 } owns = 4211 } AND = { is_variable_equal = { which = hw_site value = 16 } owns = 4039 } AND = { is_variable_equal = { which = hw_site value = 17 } owns = 4100 } AND = { is_variable_equal = { which = hw_site value = 18 } owns = 2973 } AND = { is_variable_equal = { which = hw_site value = 19 } owns = 4093 } AND = { is_variable_equal = { which = hw_site value = 20 } owns = 4238 } AND = { is_variable_equal = { which = hw_site value = 21 } owns = 2942 } AND = { is_variable_equal = { which = hw_site value = 22 } owns = 2914 } AND = { is_variable_equal = { which = hw_site value = 23 } owns = 4124 } AND = { is_variable_equal = { which = hw_site value = 24 } owns = 4078 } AND = { is_variable_equal = { which = hw_site value = 25 } owns = 4217 OR = { AND = { 4217 = { has_great_project = { type = DA_Titanium_Vault tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 26 } owns = 4218 } AND = { is_variable_equal = { which = hw_site value = 27 } owns = 4269 } AND = { is_variable_equal = { which = hw_site value = 28 } owns = 4247 } AND = { is_variable_equal = { which = hw_site value = 29 } owns = 4265 } AND = { is_variable_equal = { which = hw_site value = 30 } owns = 4284 } AND = { is_variable_equal = { which = hw_site value = 31 } owns = 4266 OR = { AND = { 4266 = { has_great_project = { type = DA_Stramolgiv tier = 0 } } } } } AND = { is_variable_equal = { which = hw_site value = 32 } owns = 4350 } AND = { is_variable_equal = { which = hw_site value = 33 } owns = 4311 } AND = { is_variable_equal = { which = hw_site value = 34 } owns = 4323 } AND = { is_variable_equal = { which = hw_site value = 35 } owns = 4313 } AND = { is_variable_equal = { which = hw_site value = 36 } owns = 4338 } } } } }
+}

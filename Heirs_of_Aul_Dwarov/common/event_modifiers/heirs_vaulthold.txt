@@ -1,0 +1,9 @@
+h26_shop = { local_production_efficiency = 0.15 }
+h26_hands = { local_build_time = -0.10 }
+h26_little = { local_defensiveness = 0.25 local_garrison_size = 0.20 }
+h26_road = { local_unrest = -1 }
+h26_wardens = { advisor_cost = -0.10 }
+h26_watchmen = { defensiveness = 0.10 }
+h26_people = { global_unrest = -1 }
+h26_knowledge = { technology_cost = -0.05 }
+h26_stone = { defensiveness = 0.15 army_tradition = 0.5 }

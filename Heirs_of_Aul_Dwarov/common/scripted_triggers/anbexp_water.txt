@@ -1,0 +1,49 @@
+anbexp_water_sound = {
+	owns = 2963
+	2963 = {
+		is_core = ROOT
+		is_city = yes
+		controlled_by = ROOT
+		NOT = { has_province_modifier = ruined_hold }
+		NOT = { has_province_modifier = infested_hold }
+	}
+}
+
+anbexp_water_clean = {
+	anbexp_water_sound = yes
+	2963 = {
+		NOT = { has_province_modifier = damaged_hold }
+		NOT = { has_province_modifier = partially_ruined_hold }
+		NOT = { devastation = 10 }
+	}
+}
+
+anbexp_water_dam = {
+	owns = 676
+	676 = { controlled_by = ROOT }
+	676 = { has_great_project = { type = jorkad_dam tier = 1 } }
+}
+
+anbexp_water_routes = {
+	owns = 2931
+	2931 = { controlled_by = ROOT }
+	DA_RW_working_4 = yes
+	DA_RW_working_5 = yes
+}
+
+anbexp_water_fault = {
+	OR = {
+		anbexp_ghul_shortage = yes
+		NOT = { anbexp_water_clean = yes }
+		AND = { check_variable = { which = anbexp_water_works value = 2 } NOT = { anbexp_water_dam = yes } }
+	}
+}
+
+anbexp_water_full = {
+	NOT = { anbexp_ghul_shortage = yes }
+	anbexp_water_clean = yes
+	anbexp_water_dam = yes
+	676 = { has_great_project = { type = jorkad_dam tier = 2 } }
+	anbexp_water_routes = yes
+}
+

@@ -1,0 +1,78 @@
+defined_text = {
+    name = h27_relics_get
+    random = no
+    text = { localisation_key = h27_line_relics_0 trigger = { heirs_vault_access = yes mission_completed = h27_cord mission_completed = h27_tally mission_completed = h27_table } }
+    text = { localisation_key = h27_line_relics_1 trigger = { heirs_vault_access = yes mission_completed = h27_cord mission_completed = h27_tally } }
+    text = { localisation_key = h27_line_relics_2 trigger = { heirs_vault_access = yes mission_completed = h27_cord mission_completed = h27_table } }
+    text = { localisation_key = h27_line_relics_3 trigger = { heirs_vault_access = yes mission_completed = h27_tally mission_completed = h27_table } }
+    text = { localisation_key = h27_line_relics_4 trigger = { heirs_vault_access = yes mission_completed = h27_cord } }
+    text = { localisation_key = h27_line_relics_5 trigger = { heirs_vault_access = yes mission_completed = h27_tally } }
+    text = { localisation_key = h27_line_relics_6 trigger = { heirs_vault_access = yes mission_completed = h27_table } }
+    text = { localisation_key = h27_line_relics_7 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_basin_get
+    random = no
+    text = { localisation_key = h27_line_basin_0 trigger = { 4124 = { has_province_modifier = DA_RH_river_stairs } } }
+    text = { localisation_key = h27_line_basin_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_housing_get
+    random = no
+    text = { localisation_key = h27_line_housing_0 trigger = { is_variable_equal = { which = h27_pier value = 1 } h27_permanent = yes } }
+    text = { localisation_key = h27_line_housing_1 trigger = { h27_permanent = yes } }
+    text = { localisation_key = h27_line_housing_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_bed_get
+    random = no
+    text = { localisation_key = h27_line_bed_0 trigger = { mission_completed = h26_exiles } }
+    text = { localisation_key = h27_line_bed_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_guests_get
+    random = no
+    text = { localisation_key = h27_line_guests_0 trigger = { mission_completed = h26_names } }
+    text = { localisation_key = h27_line_guests_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_address_get
+    random = no
+    text = { localisation_key = h27_line_address_0 trigger = { mission_completed = h26_address } }
+    text = { localisation_key = h27_line_address_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_proof_get
+    random = no
+    text = { localisation_key = h27_line_proof_0 trigger = { h27_published = yes } }
+    text = { localisation_key = h27_line_proof_1 trigger = { h27_burned = yes } }
+    text = { localisation_key = h27_line_proof_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_margin_get
+    random = no
+    text = { localisation_key = h27_line_margin_0 trigger = { h27_signed = yes } }
+    text = { localisation_key = h27_line_margin_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_cash_get
+    random = no
+    text = { localisation_key = h27_line_cash_0 trigger = { treasury = 200 } }
+    text = { localisation_key = h27_line_cash_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_ink_get
+    random = no
+    text = { localisation_key = h27_line_ink_0 trigger = { is_variable_equal = { which = h27_verdict value = 2 } } }
+    text = { localisation_key = h27_line_ink_1 trigger = { is_variable_equal = { which = h27_verdict value = 3 } } }
+    text = { localisation_key = h27_line_ink_2 trigger = { is_variable_equal = { which = h27_verdict value = 4 } } }
+    text = { localisation_key = h27_line_ink_3 trigger = { always = yes } }
+}
+defined_text = {
+    name = h27_arrival_get
+    random = no
+    text = { localisation_key = h27_line_arrival_0 trigger = { is_variable_equal = { which = h27_verdict value = 2 } } }
+    text = { localisation_key = h27_line_arrival_1 trigger = { is_variable_equal = { which = h27_verdict value = 3 } } }
+    text = { localisation_key = h27_line_arrival_2 trigger = { is_variable_equal = { which = h27_verdict value = 4 } } }
+    text = { localisation_key = h27_line_arrival_3 trigger = { always = yes } }
+}

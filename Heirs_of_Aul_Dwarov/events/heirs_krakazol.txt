@@ -1,0 +1,292 @@
+namespace = heirs_round
+
+country_event = {
+    id = heirs_round.1
+    title = heirs_round.1.t
+    desc = heirs_round.1.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.1.option_a
+        hidden_effect = { set_variable = { which = h32_read_open value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.2
+    title = heirs_round.2.t
+    desc = heirs_round.2.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.3
+    title = heirs_round.3.t
+    desc = heirs_round.3.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.3.option_a
+        hidden_effect = { set_variable = { which = h32_read_tasted value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.4
+    title = heirs_round.4.t
+    desc = heirs_round.4.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.4.option_a
+        hidden_effect = { set_variable = { which = h32_read_pint value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.5
+    title = heirs_round.5.t
+    desc = heirs_round.5.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.5.option_a
+        hidden_effect = { set_variable = { which = h32_read_seed value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.6
+    title = heirs_round.6.t
+    desc = heirs_round.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.6.option_a
+        hidden_effect = { set_variable = { which = h32_read_sack value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.7
+    title = heirs_round.7.t
+    desc = heirs_round.7.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.7.option_a
+        hidden_effect = { set_variable = { which = h32_read_song value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.8
+    title = heirs_round.8.t
+    desc = heirs_round.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.8.option_a
+        hidden_effect = { set_variable = { which = h32_read_bet value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.9
+    title = heirs_round.9.t
+    desc = heirs_round.9.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.9.option_a
+        hidden_effect = { set_variable = { which = h32_read_signal value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.10
+    title = heirs_round.10.t
+    desc = heirs_round.10.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.10.option_a
+        hidden_effect = { h32_report = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.11
+    title = heirs_round.11.t
+    desc = heirs_round.11.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.11.option_a
+        hidden_effect = { set_variable = { which = h32_read_receipt value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.12
+    title = heirs_round.12.t
+    desc = heirs_round.12.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.12.option_a
+        hidden_effect = { set_variable = { which = h32_rescued value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.13
+    title = heirs_round.13.t
+    desc = heirs_round.13.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.13.option_a
+        hidden_effect = { set_variable = { which = h32_read_guest value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.14
+    title = heirs_round.14.t
+    desc = heirs_round.14.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.14.option_a
+        hidden_effect = { set_variable = { which = h32_read_letter value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.15
+    title = heirs_round.15.t
+    desc = heirs_round.15.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.15.option_a
+        hidden_effect = { set_variable = { which = h32_read_table value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.16
+    title = heirs_round.16.t
+    desc = heirs_round.16.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.16.option_a
+        hidden_effect = { set_variable = { which = h32_read_five value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.17
+    title = heirs_round.17.t
+    desc = heirs_round.17.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.17.option_a
+        hidden_effect = { set_variable = { which = h32_read_erig value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.18
+    title = heirs_round.18.t
+    desc = heirs_round.18.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.18.option_a
+        hidden_effect = { set_variable = { which = h32_read_watch value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.19
+    title = heirs_round.19.t
+    desc = heirs_round.19.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.19.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.20
+    title = heirs_round.20.t
+    desc = heirs_round.20.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.20.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_round.21
+    title = heirs_round.21.t
+    desc = heirs_round.21.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4266
+    option = {
+        name = heirs_round.21.option_a
+        hidden_effect = { set_variable = { which = h32_read_casks value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}

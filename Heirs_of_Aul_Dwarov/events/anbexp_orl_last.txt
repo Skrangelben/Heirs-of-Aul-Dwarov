@@ -1,0 +1,227 @@
+# 0.7.28: only the paid mission opens this country ledger. No AKT exploration callbacks.
+# 2 ready (may be abroad), 11..14 report out, 30/365 timer outstanding, 99 finished.
+namespace = anbexp_orl_last
+
+province_event = {
+    id = anbexp_orl_last.10
+    title = anbexp_orl_last_expedition_title
+    desc = anbexp_orl_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { province_id = 2868 owner = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_orl_last_expedition NOT = { check_variable = { which = anbexp_orl_last_phase value = 1 } } } }
+            owner = { set_variable = { which = anbexp_orl_last_phase value = 2 } country_event = { id = anbexp_orl_last.20 } }
+        }
+    }
+    option = { name = anbexp_orl_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_orl_last.30
+    title = anbexp_orl_last_expedition_title
+    desc = anbexp_orl_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { is_variable_equal = { which = anbexp_orl_last_phase value = 30 } }
+            set_variable = { which = anbexp_orl_last_phase value = 2 }
+            country_event = { id = anbexp_orl_last.20 }
+        }
+    }
+    option = { name = anbexp_orl_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_orl_last.20
+    title = anbexp_orl_last_expedition_title
+    desc = anbexp_orl_last_expedition_title
+    picture = COLONIZATION_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2868 is_variable_equal = { which = anbexp_orl_last_phase value = 2 } }
+            if = {
+                limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp1 } } }
+                set_variable = { which = anbexp_orl_last_phase value = 11 }
+                country_event = { id = anbexp_orl_last.1 }
+            }
+            else_if = {
+                limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp2 } } }
+                set_variable = { which = anbexp_orl_last_phase value = 12 }
+                country_event = { id = anbexp_orl_last.2 }
+            }
+            else_if = {
+                limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp3 } } }
+                set_variable = { which = anbexp_orl_last_phase value = 13 }
+                country_event = { id = anbexp_orl_last.3 }
+            }
+            else_if = {
+                limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp4 } } }
+                set_variable = { which = anbexp_orl_last_phase value = 14 }
+                country_event = { id = anbexp_orl_last.4 }
+            }
+            else = { set_variable = { which = anbexp_orl_last_phase value = 99 } }
+        }
+    }
+    option = { name = anbexp_orl_last_expedition_title }
+}
+
+country_event = {
+    id = anbexp_orl_last.1
+	title = "DA_ADK_explore.210.t"
+	desc = "DA_ADK_explore.210.d"
+	picture = EKLUZAGNU_eventPicture
+    is_triggered_only = yes
+    goto = 2868
+    option = {
+		name = "DA_ADK_explore.210.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_orl_last_phase value = 11 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2868 }
+                if = {
+                    limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp1 } } }
+                    hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 99 } 2868 = { set_province_flag = DA_Haraz_Orldhum_exp1 } }
+                    2868 = {
+                        custom_tooltip = DA_ADK_explore.210.tooltip
+                        hidden_effect = {
+                        	owner = {
+                        		country_event = { # the Research Facility reports back; the three-yearly pulse retries it
+                        			id = DA_Haraz_Orldhum_event.1
+                        			days = 365
+                        		}
+                        	}
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_orl_last_phase value = 30 }
+                    country_event = { id = anbexp_orl_last.30 days = 30 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}
+
+country_event = {
+    id = anbexp_orl_last.2
+	title = "DA_ADK_explore.211.t"
+	desc = "DA_ADK_explore.211.d"
+	picture = ULMISBAR_eventPicture
+    is_triggered_only = yes
+    goto = 2868
+    option = {
+		name = "DA_ADK_explore.211.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_orl_last_phase value = 12 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2868 }
+                if = {
+                    limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp2 } } }
+                    hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 99 } 2868 = { set_province_flag = DA_Haraz_Orldhum_exp2 } }
+                    2868 = {
+                        custom_tooltip = DA_ADK_explore.211.tooltip
+                        owner = { add_treasury = 300 } # ANBEXP 0.7.23: fixed; AKT reckons its amount from the next unexplored level and misfires when none is left
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_orl_last_phase value = 30 }
+                    country_event = { id = anbexp_orl_last.30 days = 30 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}
+
+country_event = {
+    id = anbexp_orl_last.3
+	title = "DA_ADK_explore.212.t"
+	desc = "DA_ADK_explore.212.d"
+	picture = DARK_EXPEDITION_eventPicture
+    is_triggered_only = yes
+    goto = 2868
+    option = {
+		name = "DA_ADK_explore.212.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_orl_last_phase value = 13 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2868 }
+                if = {
+                    limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp3 } } }
+                    hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 99 } 2868 = { set_province_flag = DA_Haraz_Orldhum_exp3 } }
+                    2868 = {
+                        spawn_rebels = {
+                        	size = 4
+                        	type = DA_Ancient_golems
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_orl_last_phase value = 30 }
+                    country_event = { id = anbexp_orl_last.30 days = 30 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}
+
+country_event = {
+    id = anbexp_orl_last.4
+	title = "DA_ADK_explore.213.t"
+	desc = "DA_ADK_explore.213.d"
+	picture = INVENTION_eventPicture
+    is_triggered_only = yes
+    goto = 2868
+    option = {
+		name = "DA_ADK_explore.213.a"
+        if = {
+            limit = { is_variable_equal = { which = anbexp_orl_last_phase value = 14 } }
+            if = {
+                limit = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } owns = 2868 }
+                if = {
+                    limit = { 2868 = { NOT = { has_province_flag = DA_Haraz_Orldhum_exp4 } } }
+                    hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 99 } 2868 = { set_province_flag = DA_Haraz_Orldhum_exp4 } }
+                    2868 = {
+                        custom_tooltip = DA_ADK_explore.213.tooltip
+                        custom_tooltip = DA_Dwarovar_Wonder_found_tt
+                        hidden_effect = {
+                        	set_province_flag = DA_Exoskeletons_Workshop_found
+                        }
+                    }
+                }
+                else = { custom_tooltip = anbexp_already_found_tt }
+                hidden_effect = {
+                    set_variable = { which = anbexp_orl_last_phase value = 99 }
+                }
+            }
+            else = {
+                custom_tooltip = anbexp_paid_return_tt
+                hidden_effect = { set_variable = { which = anbexp_orl_last_phase value = 2 } }
+            }
+        }
+        else = { custom_tooltip = anbexp_paid_resolved_tt }
+    }
+}

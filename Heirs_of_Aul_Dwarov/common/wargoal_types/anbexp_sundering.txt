@@ -1,0 +1,19 @@
+anbexp_sund_wargoal = {
+	type = superiority
+	attacker = { badboy_factor = 0
+		prestige_factor = 0
+		peace_cost_factor = 1
+		allowed_provinces = { always = no }
+		peace_options = { po_concede_defeat }
+		deny_annex = yes
+		allowed_provinces_are_eligible = yes }
+	defender = { badboy_factor = 0
+		prestige_factor = 0
+		peace_cost_factor = 1
+		allowed_provinces = { always = no }
+		peace_options = { po_concede_defeat }
+		deny_annex = yes
+		allowed_provinces_are_eligible = yes }
+	war_name = ANBEXP_SUND_WAR_NAME
+}
+

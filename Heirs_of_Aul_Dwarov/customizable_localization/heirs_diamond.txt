@@ -1,0 +1,15 @@
+defined_text = {
+    name = h22_silk_get
+    random = no
+    text = { localisation_key = h22_cover trigger = { h22_bright = yes } }
+    text = { localisation_key = h22_plain trigger = { always = yes } }
+}
+defined_text = {
+    name = h22_verdict_get
+    random = no
+    text = { localisation_key = h22_verdict_3 trigger = { is_variable_equal = { which = h22_law value = 3 } } }
+    text = { localisation_key = h22_verdict_4 trigger = { is_variable_equal = { which = h22_law value = 4 } } }
+    text = { localisation_key = h22_verdict_5 trigger = { is_variable_equal = { which = h22_law value = 5 } } }
+    text = { localisation_key = h22_verdict_6 trigger = { is_variable_equal = { which = h22_law value = 6 } } }
+    text = { localisation_key = h22_unread trigger = { always = yes } }
+}

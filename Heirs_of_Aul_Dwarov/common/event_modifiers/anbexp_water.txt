@@ -1,0 +1,8 @@
+anbexp_water_dry = { local_production_efficiency = -0.15 }
+
+anbexp_water_short = { local_production_efficiency = -0.05 }
+
+anbexp_water_stone = { local_production_efficiency = -0.05 }
+
+anbexp_water_flow = { local_production_efficiency = 0.05 local_development_cost = -0.05 }
+

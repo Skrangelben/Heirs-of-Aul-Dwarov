@@ -1,0 +1,231 @@
+namespace = heirs_battery
+
+country_event = {
+    id = heirs_battery.1
+    title = heirs_battery.1.t
+    desc = heirs_battery.1.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.1.option_a
+        hidden_effect = { set_variable = { which = h29_read_heard value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.2
+    title = heirs_battery.2.t
+    desc = heirs_battery.2.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.3
+    title = heirs_battery.3.t
+    desc = heirs_battery.3.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.4
+    title = heirs_battery.4.t
+    desc = heirs_battery.4.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.4.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.5
+    title = heirs_battery.5.t
+    desc = heirs_battery.5.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.5.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.6
+    title = heirs_battery.6.t
+    desc = heirs_battery.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.6.option_a
+        hidden_effect = { set_variable = { which = h29_read_treaty value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.7
+    title = heirs_battery.7.t
+    desc = heirs_battery.7.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.7.option_a
+        hidden_effect = { set_variable = { which = h29_read_walked value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.8
+    title = heirs_battery.8.t
+    desc = heirs_battery.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.8.option_a
+        hidden_effect = { set_variable = { which = h29_read_receipt value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.9
+    title = heirs_battery.9.t
+    desc = heirs_battery.9.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.9.option_a
+        hidden_effect = { set_variable = { which = h29_read_drilled value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.10
+    title = heirs_battery.10.t
+    desc = heirs_battery.10.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.10.option_a
+        trigger = { h29_can_choose = yes }
+        custom_tooltip = heirs_battery.10.option_a_tt
+        hidden_effect = { h29_choose_gate = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_battery.10.option_b
+        trigger = { h29_can_choose = yes }
+        custom_tooltip = heirs_battery.10.option_b_tt
+        hidden_effect = { h29_choose_escort = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_battery.10.option_c
+        trigger = { h29_can_choose = no }
+        custom_tooltip = heirs_battery.10.option_c_tt
+        hidden_effect = { h29_postpone = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.11
+    title = heirs_battery.11.t
+    desc = heirs_battery.11.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.12
+    title = heirs_battery.12.t
+    desc = heirs_battery.12.d
+    picture = EXPLORERS_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.13
+    title = heirs_battery.13.t
+    desc = heirs_battery.13.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.13.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.14
+    title = heirs_battery.14.t
+    desc = heirs_battery.14.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.15
+    title = heirs_battery.15.t
+    desc = heirs_battery.15.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_battery.16
+    title = heirs_battery.16.t
+    desc = heirs_battery.16.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4247
+    option = {
+        name = heirs_battery.16.option_a
+        ai_chance = { factor = 1 }
+    }
+}

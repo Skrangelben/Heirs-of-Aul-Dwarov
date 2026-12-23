@@ -1,0 +1,52 @@
+defined_text = {
+    random = no
+    name = hw87_book_0
+    text = { trigger = { any_owned_province = { hw87_metalworking_workshop_operating = yes } hw87_metalworking_workshop_route = yes } localisation_key = hw87_bound }
+    text = { trigger = { any_owned_province = { hw87_metalworking_workshop_operating = yes } } localisation_key = hw87_open }
+    text = { trigger = { any_owned_province = { has_building = metalworking_workshop } } localisation_key = hw87_halt }
+    text = { trigger = { always = yes } localisation_key = hw87_absent }
+}
+defined_text = {
+    random = no
+    name = hw87_book_1
+    text = { trigger = { any_owned_province = { hw87_cannon_foundry_operating = yes } hw87_cannon_foundry_route = yes } localisation_key = hw87_bound }
+    text = { trigger = { any_owned_province = { hw87_cannon_foundry_operating = yes } } localisation_key = hw87_open }
+    text = { trigger = { any_owned_province = { has_building = cannon_foundry } } localisation_key = hw87_halt }
+    text = { trigger = { always = yes } localisation_key = hw87_absent }
+}
+defined_text = {
+    random = no
+    name = hw87_book_2
+    text = { trigger = { any_owned_province = { hw87_munition_factory_operating = yes } hw87_munition_factory_route = yes } localisation_key = hw87_bound }
+    text = { trigger = { any_owned_province = { hw87_munition_factory_operating = yes } } localisation_key = hw87_open }
+    text = { trigger = { any_owned_province = { has_building = munition_factory } } localisation_key = hw87_halt }
+    text = { trigger = { always = yes } localisation_key = hw87_absent }
+}
+defined_text = {
+    random = no
+    name = hw87_book_3
+    text = { trigger = { any_owned_province = { hw87_spectacle_factory_operating = yes } hw87_spectacle_factory_route = yes } localisation_key = hw87_bound }
+    text = { trigger = { any_owned_province = { hw87_spectacle_factory_operating = yes } } localisation_key = hw87_open }
+    text = { trigger = { any_owned_province = { has_building = spectacle_factory } } localisation_key = hw87_halt }
+    text = { trigger = { always = yes } localisation_key = hw87_absent }
+}
+defined_text = {
+    random = no
+    name = hw87_book_4
+    text = { trigger = { any_owned_province = { hw87_jewellery_workshop_operating = yes } hw87_jewellery_workshop_route = yes } localisation_key = hw87_bound }
+    text = { trigger = { any_owned_province = { hw87_jewellery_workshop_operating = yes } } localisation_key = hw87_open }
+    text = { trigger = { any_owned_province = { has_building = jewellery_workshop } } localisation_key = hw87_halt }
+    text = { trigger = { always = yes } localisation_key = hw87_absent }
+}
+defined_text = {
+    random = no
+    name = hw87_book_stone
+    text = { trigger = { hw87_masons = yes } localisation_key = hw87_stone }
+    text = { trigger = { always = yes } localisation_key = hw87_no_stone }
+}
+defined_text = {
+    random = no
+    name = hw87_book_crew
+    text = { trigger = { any_owned_province = { hw87_skilled = yes has_province_flag = hw87_enrolled } } localisation_key = hw87_crew }
+    text = { trigger = { always = yes } localisation_key = hw87_no_crew }
+}

@@ -1,0 +1,37 @@
+h30_settle = {
+    change_culture = granite_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h30_late = {
+    ovdal_az_an_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h30_settle = yes
+    }
+}
+h30_return = {
+    ovdal_az_an_area = { limit = { owned_by = ROOT is_city = yes } h30_settle = yes }
+    if = { limit = { has_parliament = yes } 4284 = { set_seat_in_parliament = yes } }
+}
+h30_recruit_weaver = {
+    if = { limit = { h30_chosen = no } set_variable = { which = h30_first value = 1 } }
+}
+h30_recruit_drover = {
+    if = { limit = { h30_chosen = no } set_variable = { which = h30_first value = 2 } }
+}
+h30_recruit_pilgrim = {
+    if = { limit = { h30_chosen = no } set_variable = { which = h30_first value = 3 } }
+}
+h30_withdraw = {
+    4284 = { if = { limit = { has_province_modifier = h30_hall } remove_province_modifier = h30_hall } } 4256 = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } } 4257 = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } } 4258 = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } }
+}
+h30_teach = {
+    4284 = { if = { limit = { h30_town = yes } if = { limit = { NOT = { has_province_modifier = h30_hall } } add_province_modifier = { name = h30_hall duration = -1 } } } else = { if = { limit = { has_province_modifier = h30_hall } remove_province_modifier = h30_hall } } } 4256 = { if = { limit = { h30_town = yes } if = { limit = { NOT = { has_province_modifier = h30_teachers } } add_province_modifier = { name = h30_teachers duration = -1 } } } else = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } } } 4257 = { if = { limit = { h30_town = yes } if = { limit = { NOT = { has_province_modifier = h30_teachers } } add_province_modifier = { name = h30_teachers duration = -1 } } } else = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } } } 4258 = { if = { limit = { h30_town = yes } if = { limit = { NOT = { has_province_modifier = h30_teachers } } add_province_modifier = { name = h30_teachers duration = -1 } } } else = { if = { limit = { has_province_modifier = h30_teachers } remove_province_modifier = h30_teachers } } }
+}
+h30_sync = {
+    if = { limit = { h30_safe = yes } h30_late = yes if = { limit = { h30_teaching = yes } h30_teach = yes } } else = { if = { limit = { h30_teaching = yes } h30_withdraw = yes } }
+}
+h30_open = {
+    if = { limit = { h30_safe = yes h30_registered = yes h30_chosen = yes h30_teaching = no } set_variable = { which = h30_school_open value = 1 } h30_sync = yes country_event = { id = heirs_threshold.17 } }
+}

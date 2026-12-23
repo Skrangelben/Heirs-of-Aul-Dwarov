@@ -1,0 +1,208 @@
+namespace = anbexp_debug
+
+# ANBEXP 0.6.2: TEMPORARY test aid. Nothing in play fires it. Console: event anbexp_debug.1
+# Places Hold of Amldihr's monuments the way its missions do (province flag, then add_great_project).
+country_event = {
+	id = anbexp_debug.1
+	title = anbexp_debug.1.t
+	desc = anbexp_debug.1.d
+	picture = ARTWORK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_debug.1.a
+		4128 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_hall_of_ancestors } }
+				set_province_flag = amld_hall_of_ancestors
+				add_great_project = { type = amld_hall_of_ancestors instant = yes }
+			}
+		}
+		4149 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_assembly_halls } }
+				set_province_flag = amld_assembly_halls
+				add_great_project = { type = amld_assembly_halls instant = yes }
+			}
+		}
+		4122 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_citadel_hold } }
+				set_province_flag = amld_citadel_hold
+				add_great_project = { type = amld_citadel_hold instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_halfling_district_constructed } }
+				set_province_flag = amld_halfling_district_constructed
+				add_great_project = { type = amld_halfling_district instant = yes }
+			}
+		}
+	}
+	option = {
+		name = anbexp_debug.1.b
+		4128 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_hall_of_ancestors } }
+				set_province_flag = amld_hall_of_ancestors
+				add_great_project = { type = amld_hall_of_ancestors instant = yes }
+			}
+		}
+		4149 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_assembly_halls } }
+				set_province_flag = amld_assembly_halls
+				add_great_project = { type = amld_assembly_halls instant = yes }
+			}
+		}
+		4122 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_citadel_hold } }
+				set_province_flag = amld_citadel_hold
+				add_great_project = { type = amld_citadel_hold instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_halfling_district_constructed } }
+				set_province_flag = amld_halfling_district_constructed
+				add_great_project = { type = amld_halfling_district instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_magic_academy } }
+				set_province_flag = amld_magic_academy
+				add_great_project = { type = amld_magic_academy instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_artifice_halls } }
+				set_province_flag = amld_artifice_halls
+				add_great_project = { type = amld_artifice_halls instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_golem_factory } }
+				set_province_flag = amld_golem_factory
+				add_great_project = { type = amld_golem_factory instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_central_bank_constructed } }
+				set_province_flag = amld_central_bank_constructed
+				add_great_project = { type = amld_central_bank instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_bleakbeards_barracks_constructed } }
+				set_province_flag = amld_bleakbeards_barracks_constructed
+				add_great_project = { type = amld_bleakbeards_barracks instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_ruby_palace_constructed } }
+				set_province_flag = amld_ruby_palace_constructed
+				add_great_project = { type = amld_ruby_palace instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_bronze_palace_constructed } }
+				set_province_flag = amld_bronze_palace_constructed
+				add_great_project = { type = amld_bronze_palace instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_mithril_market_constructed } }
+				set_province_flag = amld_mithril_market_constructed
+				add_great_project = { type = amld_mithril_market instant = yes }
+			}
+		}
+		4119 = {
+			if = {
+				limit = { owned_by = ROOT NOT = { has_province_flag = amld_silver_palace_constructed } }
+				set_province_flag = amld_silver_palace_constructed
+				add_great_project = { type = amld_silver_palace instant = yes }
+			}
+		}
+	}
+	option = {
+		name = anbexp_debug.1.c
+	}
+}
+
+# ANBEXP 0.6.4: TEMPORARY. Console: event anbexp_debug.2 - unlocks the reform that carries Ancestral Guidance,
+# the way HoA's mission Hall Of Ancestors does.
+country_event = {
+	id = anbexp_debug.2
+	title = anbexp_debug.2.t
+	desc = anbexp_debug.2.d
+	picture = ARTWORK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_debug.2.a
+		custom_tooltip = unlock_amld_hall_of_the_ancestors_clergy_tt
+		unlock_government_reform = {
+			government_reform = amld_hall_of_the_ancestors_clergy
+		}
+	}
+	option = {
+		name = anbexp_debug.2.b
+	}
+}
+
+# ANBEXP 0.6.6: TEMPORARY. Console: event anbexp_debug.3 - the steps of the government that missions will give.
+country_event = {
+	id = anbexp_debug.3
+	title = anbexp_debug.3.t
+	desc = anbexp_debug.3.d
+	picture = ARTWORK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = anbexp_debug.3.a
+		country_event = { id = amld.27 }
+	}
+	option = {
+		name = anbexp_debug.3.b
+		custom_tooltip = unlock_amld_T5_merc_reform_tt
+		unlock_government_reform = {
+			government_reform = amld_T5_merc_reform
+		}
+		custom_tooltip = unlock_amld_t6_strengthen_rights_tt
+		unlock_government_reform = {
+			government_reform = amld_t6_strengthen_rights
+		}
+		custom_tooltip = unlock_amld_t6_strengthen_king_tt
+		unlock_government_reform = {
+			government_reform = amld_t6_strengthen_king
+		}
+		custom_tooltip = unlock_amld_direct_aministration_tt
+		unlock_government_reform = {
+			government_reform = amld_direct_aministration
+		}
+		custom_tooltip = unlock_anbexp_charters_of_the_holds_tt
+		unlock_government_reform = {
+			government_reform = anbexp_charters_of_the_holds
+		}
+		custom_tooltip = unlock_amld_advanced_use_of_water_tt
+		unlock_government_reform = {
+			government_reform = amld_advanced_use_of_water
+		}
+	}
+	option = {
+		name = anbexp_debug.3.c
+	}
+}

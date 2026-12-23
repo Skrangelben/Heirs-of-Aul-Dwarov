@@ -1,0 +1,34 @@
+spriteTypes = {
+	spriteType = { name = "GFX_anbexp_arc_action" texturefile = "gfx/interface/anbexp/archives/action.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_anbexp_arc_book" texturefile = "gfx/interface/anbexp/archives/book.dds" }
+	spriteType = { name = "GFX_anbexp_arc_crown" texturefile = "gfx/interface/anbexp/archives/crown.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio0" texturefile = "gfx/interface/anbexp/archives/folio0.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio1" texturefile = "gfx/interface/anbexp/archives/folio1.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio2" texturefile = "gfx/interface/anbexp/archives/folio2.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio3" texturefile = "gfx/interface/anbexp/archives/folio3.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio4" texturefile = "gfx/interface/anbexp/archives/folio4.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio5" texturefile = "gfx/interface/anbexp/archives/folio5.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio6" texturefile = "gfx/interface/anbexp/archives/folio6.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio7" texturefile = "gfx/interface/anbexp/archives/folio7.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio8" texturefile = "gfx/interface/anbexp/archives/folio8.dds" }
+	spriteType = { name = "GFX_anbexp_arc_gate" texturefile = "gfx/interface/anbexp/archives/gate.dds" }
+	spriteType = { name = "GFX_anbexp_arc_hall" texturefile = "gfx/interface/anbexp/archives/hall.dds" }
+	spriteType = { name = "GFX_anbexp_arc_index" texturefile = "gfx/interface/anbexp/archives/index.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_anbexp_arc_ingot" texturefile = "gfx/interface/anbexp/archives/ingot.dds" }
+	spriteType = { name = "GFX_anbexp_arc_key" texturefile = "gfx/interface/anbexp/archives/key.dds" }
+	spriteType = { name = "GFX_anbexp_arc_line" texturefile = "gfx/interface/anbexp/archives/line.dds" }
+	spriteType = { name = "GFX_anbexp_arc_lock" texturefile = "gfx/interface/anbexp/archives/lock.dds" }
+	spriteType = { name = "GFX_anbexp_arc_seal" texturefile = "gfx/interface/anbexp/archives/seal.dds" }
+	spriteType = { name = "GFX_anbexp_arc_star" texturefile = "gfx/interface/anbexp/archives/star.dds" }
+	spriteType = { name = "GFX_anbexp_arc_stone" texturefile = "gfx/interface/anbexp/archives/stone.dds" }
+	spriteType = { name = "GFX_anbexp_arc_tab" texturefile = "gfx/interface/anbexp/archives/tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_anbexp_arc_folio9" texturefile = "gfx/interface/anbexp/archives/folio9.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio10" texturefile = "gfx/interface/anbexp/archives/folio10.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio11" texturefile = "gfx/interface/anbexp/archives/folio11.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio12" texturefile = "gfx/interface/anbexp/archives/folio12.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio13" texturefile = "gfx/interface/anbexp/archives/folio13.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio15" texturefile = "gfx/interface/anbexp/archives/folio15.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio14" texturefile = "gfx/interface/anbexp/archives/folio14.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio17" texturefile = "gfx/interface/anbexp/archives/folio17.dds" }
+	spriteType = { name = "GFX_anbexp_arc_folio16" texturefile = "gfx/interface/anbexp/archives/folio16.dds" }
+}

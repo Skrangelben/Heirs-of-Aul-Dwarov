@@ -1,0 +1,78 @@
+h31_town = { owned_by = ROOT controlled_by = ROOT has_siege = no hw_sound = yes }
+h31_safe = { heirs_vault_realm = yes 4265 = { h31_town = yes is_core = ROOT } }
+h31_old_case = {
+    OR = {
+        exists = I18
+        4265 = { is_core = I18 }
+        AND = { exists = I20 I20 = { mission_completed = krakazol_fulfill_oath } }
+        AND = { exists = I19 I19 = { has_country_flag = az_an_no_more_refugees } }
+    }
+}
+h31_office_ready = { 4265 = { OR = { base_tax = 8 has_courthouse_building_trigger = yes } } }
+h31_market = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+h31_court_ready = { 4265 = { OR = { base_production = 8 h31_market = yes } } }
+h31_chosen = { OR = { h31_gate = yes h31_court = yes } }
+h31_ready = {
+    h31_safe = yes h31_paid = no
+    OR = {
+        AND = { h31_gate = yes h31_office_ready = yes }
+        AND = { h31_court = yes h31_court_ready = yes }
+    }
+}
+h31_roads = {
+    OR = { AND = { 4251 = { h31_town = yes } 4252 = { h31_town = yes } } AND = { 4251 = { h31_town = yes } 4253 = { h31_town = yes } } AND = { 4251 = { h31_town = yes } 4254 = { h31_town = yes } } AND = { 4252 = { h31_town = yes } 4253 = { h31_town = yes } } AND = { 4252 = { h31_town = yes } 4254 = { h31_town = yes } } AND = { 4253 = { h31_town = yes } 4254 = { h31_town = yes } } }
+}
+h31_gate = {
+    is_variable_equal = { which = h31_authority value = 2 }
+}
+h31_court = {
+    is_variable_equal = { which = h31_authority value = 3 }
+}
+h31_paid = {
+    check_variable = { which = h31_awarded value = 1 }
+}
+h31_sign = {
+    h31_safe = yes is_variable_equal = { which = h31_authority value = 1 }
+}
+h31_heard = {
+    check_variable = { which = h31_read_heard value = 1 }
+}
+h31_guide = {
+    check_variable = { which = h31_read_guide value = 1 }
+}
+h31_mother = {
+    check_variable = { which = h31_read_mother value = 1 }
+}
+h31_hearing = {
+    check_variable = { which = h31_read_hearing value = 1 }
+}
+h31_journey = {
+    check_variable = { which = h31_read_journey value = 1 }
+}
+h31_letter = {
+    check_variable = { which = h31_read_letter value = 1 }
+}
+h31_receipt = {
+    check_variable = { which = h31_read_receipt value = 1 }
+}
+h31_audience = {
+    check_variable = { which = h31_read_audience value = 1 }
+}
+h31_found_1 = {
+    4265 = { has_province_flag = DA_Grozumdihr_exp1 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h31_owls_kept = {
+    4265 = { has_province_flag = DA_Grozumdihr_owls_kept }
+}
+h31_found_2 = {
+    4265 = { has_province_flag = DA_Grozumdihr_exp2 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h31_code_kept = {
+    4265 = { has_province_flag = DA_Grozumdihr_code_kept }
+}
+h31_found_3 = {
+    4265 = { has_province_flag = DA_Grozumdihr_exp3 NOT = { has_province_flag = DA_expedition_in_progress } }
+}
+h31_oaths_released = {
+    4265 = { has_province_flag = DA_Grozumdihr_oaths_released }
+}

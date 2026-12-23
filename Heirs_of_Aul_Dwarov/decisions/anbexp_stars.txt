@@ -1,0 +1,24 @@
+country_decisions = {
+	anbexp_stars_watch_decision = {
+		major = no
+		potential = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no is_variable_equal = { which = anbexp_vaz_reply value = 5 } }
+		allow = { owns = 4020 }
+		effect = { country_event = { id = anbexp_stars.6 } }
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_stars_read_decision = {
+		major = no
+		potential = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no is_variable_equal = { which = anbexp_jor_records value = 5 } }
+		allow = { owns = 2963 }
+		effect = { country_event = { id = anbexp_stars.11 } }
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_stars_table_decision = {
+		major = no
+		potential = { OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } ai = no is_variable_equal = { which = anbexp_jor_records value = 7 } }
+		allow = { anbexp_stars_quorum = yes NOT = { is_variable_equal = { which = anbexp_metal_keys value = 8 } } NOT = { is_variable_equal = { which = anbexp_vote_judgement value = 8 } } has_active_debate = no }
+		effect = { anbexp_stars_table = yes }
+		ai_will_do = { factor = 0 }
+	}
+}
+

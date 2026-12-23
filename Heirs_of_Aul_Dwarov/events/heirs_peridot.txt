@@ -1,0 +1,286 @@
+namespace = heirs_peridot
+
+country_event = {
+    id = heirs_peridot.1
+    title = heirs_peridot.1.t
+    desc = heirs_peridot.1.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.1.option_a
+        hidden_effect = { set_variable = { which = h31_read_heard value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.2
+    title = heirs_peridot.2.t
+    desc = heirs_peridot.2.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.3
+    title = heirs_peridot.3.t
+    desc = heirs_peridot.3.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.4
+    title = heirs_peridot.4.t
+    desc = heirs_peridot.4.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.4.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.5
+    title = heirs_peridot.5.t
+    desc = heirs_peridot.5.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.5.option_a
+        hidden_effect = { set_variable = { which = h31_read_guide value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.6
+    title = heirs_peridot.6.t
+    desc = heirs_peridot.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.7
+    title = heirs_peridot.7.t
+    desc = heirs_peridot.7.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.7.option_a
+        hidden_effect = { set_variable = { which = h31_read_mother value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.8
+    title = heirs_peridot.8.t
+    desc = heirs_peridot.8.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.8.option_a
+        hidden_effect = { set_variable = { which = h31_read_hearing value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.9
+    title = heirs_peridot.9.t
+    desc = heirs_peridot.9.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.9.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.10
+    title = heirs_peridot.10.t
+    desc = heirs_peridot.10.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.10.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.11
+    title = heirs_peridot.11.t
+    desc = heirs_peridot.11.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.12
+    title = heirs_peridot.12.t
+    desc = heirs_peridot.12.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.13
+    title = heirs_peridot.13.t
+    desc = heirs_peridot.13.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.13.option_a
+        hidden_effect = { set_variable = { which = h31_read_journey value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.14
+    title = heirs_peridot.14.t
+    desc = heirs_peridot.14.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.14.option_a
+        hidden_effect = { set_variable = { which = h31_read_letter value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.15
+    title = heirs_peridot.15.t
+    desc = heirs_peridot.15.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.15.option_a
+        trigger = { h31_sign = yes }
+        custom_tooltip = heirs_peridot.15.option_a_tt
+        hidden_effect = { h31_choose_gate = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_peridot.15.option_b
+        trigger = { h31_sign = yes }
+        custom_tooltip = heirs_peridot.15.option_b_tt
+        hidden_effect = { h31_choose_court = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_peridot.15.option_c
+        trigger = { h31_sign = no }
+        custom_tooltip = heirs_peridot.15.option_c_tt
+        hidden_effect = { h31_postpone = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.16
+    title = heirs_peridot.16.t
+    desc = heirs_peridot.16.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.16.option_a
+        hidden_effect = { set_variable = { which = h31_read_receipt value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.17
+    title = heirs_peridot.17.t
+    desc = heirs_peridot.17.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.18
+    title = heirs_peridot.18.t
+    desc = heirs_peridot.18.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.19
+    title = heirs_peridot.19.t
+    desc = heirs_peridot.19.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.19.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_peridot.20
+    title = heirs_peridot.20.t
+    desc = heirs_peridot.20.d
+    picture = GREAT_BUILDING_eventPicture
+    is_triggered_only = yes
+    goto = 4265
+    option = {
+        name = heirs_peridot.20.option_a
+        hidden_effect = { set_variable = { which = h31_read_audience value = 1 } }
+        ai_chance = { factor = 1 }
+    }
+}

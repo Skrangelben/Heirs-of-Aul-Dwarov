@@ -1,0 +1,201 @@
+ha_ice_native = {
+	OR = { tag = I02 AND = { tag = I24 was_tag = I02 NOT = { was_tag = I01 } } }
+	has_custom_spell_list_of_group_with_subgroup = { group = krak subgroup = default }
+}
+
+ha_ice_crown = {
+	OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+	anbexp_frost_safe = yes has_estate = estate_mages
+	mission_completed = anbexp_frost_smiths
+}
+
+ha_ice_access = {
+	OR = { ha_ice_crown = yes ha_ice_native = yes }
+}
+
+ha_ice_repaired = {
+	NOT = { has_province_modifier = ruined_hold }
+	NOT = { has_province_modifier = partially_ruined_hold }
+	NOT = { has_province_modifier = damaged_hold }
+	NOT = { has_province_modifier = infested_hold }
+}
+
+ha_ice_valid_hold = {
+	owned_by = ROOT controlled_by = ROOT is_core = ROOT is_city = yes
+	province_group = hold_province ha_ice_repaired = yes
+	NOT = { has_province_modifier = krak_ice_hold_modifier }
+	NOT = { province_id = 4208 }
+	NOT = { province_id = 4122 }
+	NOT = { province_id = 4128 }
+	NOT = { province_id = 4149 }
+}
+
+ha_ice_mine_work = {
+	any_owned_province = { is_core = ROOT province_with_mineable_goods = yes }
+}
+
+ha_ice_gem_work = {
+	OR = { has_country_flag = icecraft_gems_upgrade any_owned_province = { is_core = ROOT trade_goods = gems } }
+}
+
+krak_can_pay_icecraft_spell = {
+	OR = {
+		custom_trigger_tooltip = { tooltip = krak_discount_charge_available_tt check_variable = { which = krak_discount_spell value = 1 } }
+		has_mana_to_cast_magical_tradition_spell = { school = $school$ level = $level$ id = $id$ }
+	}
+}
+
+krak_icefield_northern_pass_available = {
+	4175 = { owned_by = ROOT has_building = mage_tower }
+	4181 = { owned_by = ROOT has_building = mage_tower }
+	4194 = { owned_by = ROOT has_building = mage_tower }
+	4197 = { owned_by = ROOT has_building = mage_tower }
+	4200 = { owned_by = ROOT has_building = mage_tower }
+	4190 = { owned_by = ROOT has_building = mage_tower }
+	4184 = { owned_by = ROOT has_building = mage_tower }
+}
+
+krak_icefield_west_dwarovar_available = {
+	num_of_owned_provinces_with = { region = west_dwarovar_region has_building = mage_tower value = 12 }
+}
+
+krak_icefield_serpentreach_available = {
+	num_of_owned_provinces_with = { region = serpentreach_region has_building = mage_tower value = 8 }
+}
+
+krak_icefield_middle_dwarovar_available = {
+	num_of_owned_provinces_with = { region = middle_dwarovar_region has_building = mage_tower value = 9 }
+}
+
+krak_icefield_tree_of_stone_available = {
+	num_of_owned_provinces_with = { region = tree_of_stone_region has_building = mage_tower value = 7 }
+}
+
+krak_icefield_jade_mines_available = {
+	num_of_owned_provinces_with = { region = jade_mines_region has_building = mage_tower value = 6 }
+}
+
+krak_any_icefield_region_available = {
+	OR = {
+		krak_icefield_northern_pass_available = yes
+		krak_icefield_west_dwarovar_available = yes
+		krak_icefield_serpentreach_available = yes
+		krak_icefield_middle_dwarovar_available = yes
+		krak_icefield_tree_of_stone_available = yes
+		krak_icefield_jade_mines_available = yes
+	}
+}
+
+ha_ice_learned_1 = {
+	has_country_flag = icecraft_equipment
+	OR = { ha_ice_native = yes AND = { ha_ice_crown = yes mission_completed = anbexp_frost_smiths } }
+}
+
+evocation_2_krak_default_1_trigger = {
+	custom_trigger_tooltip = { tooltip = krak_icecraft_equipment_unlocked_tt has_country_flag = icecraft_equipment }
+	war_magic_trigger = yes
+	[[player] krak_can_pay_icecraft_spell = { school = evocation level = 2 id = krak_default_1 } ]
+}
+
+custom_spell_krak_default_1_trigger = {
+	evocation_2_krak_default_1_trigger = { [[player] player = $player$ ] }
+}
+
+ha_ice_cast_1 = {
+	ha_ice_learned_1 = yes
+	OR = { AND = { ha_ice_crown = yes anbexp_frost_can_cast1 = yes }
+		AND = { ha_ice_native = yes magical_tradition_spell_trigger = { group = krak subgroup = default slot = 1 player = yes } } }
+}
+
+ha_ice_learned_2 = {
+	has_country_flag = icecraft_drills
+	OR = { ha_ice_native = yes AND = { ha_ice_crown = yes mission_completed = anbexp_frost_drill } }
+}
+
+transmutation_1_krak_default_2_trigger = {
+	custom_trigger_tooltip = { tooltip = krak_icecraft_drills_unlocked_tt has_country_flag = icecraft_drills }
+	ha_ice_mine_work = yes
+	[[player] krak_can_pay_icecraft_spell = { school = transmutation level = 1 id = krak_default_2 } ]
+}
+
+custom_spell_krak_default_2_trigger = {
+	transmutation_1_krak_default_2_trigger = { [[player] player = $player$ ] }
+}
+
+ha_ice_cast_2 = {
+	ha_ice_learned_2 = yes
+	OR = { AND = { ha_ice_crown = yes anbexp_frost_can_cast2 = yes }
+		AND = { ha_ice_native = yes magical_tradition_spell_trigger = { group = krak subgroup = default slot = 2 player = yes } } }
+}
+
+ha_ice_learned_3 = {
+	has_country_flag = icecraft_gems
+	OR = { ha_ice_native = yes AND = { ha_ice_crown = yes mission_completed = anbexp_frost_gems } }
+}
+
+transmutation_1_krak_default_3_trigger = {
+	custom_trigger_tooltip = { tooltip = krak_icecraft_gems_unlocked_tt has_country_flag = icecraft_gems }
+	ha_ice_gem_work = yes
+	[[player] krak_can_pay_icecraft_spell = { school = transmutation level = 1 id = krak_default_3 } ]
+}
+
+custom_spell_krak_default_3_trigger = {
+	transmutation_1_krak_default_3_trigger = { [[player] player = $player$ ] }
+}
+
+ha_ice_cast_3 = {
+	ha_ice_learned_3 = yes
+	OR = { AND = { ha_ice_crown = yes anbexp_frost_can_cast3 = yes }
+		AND = { ha_ice_native = yes magical_tradition_spell_trigger = { group = krak subgroup = default slot = 3 player = yes } } }
+}
+
+ha_ice_learned_4 = {
+	has_country_flag = icecraft_field
+	OR = { ha_ice_native = yes AND = { ha_ice_crown = yes mission_completed = anbexp_frost_field } }
+}
+
+abjuration_2_krak_default_4_trigger = {
+	custom_trigger_tooltip = { tooltip = krak_icecraft_field_unlocked_tt has_country_flag = icecraft_field }
+	custom_trigger_tooltip = { tooltip = krak_icecraft_field_region_available_tt krak_any_icefield_region_available = yes }
+	[[player] krak_can_pay_icecraft_spell = { school = abjuration level = 2 id = krak_default_4 } ]
+}
+
+custom_spell_krak_default_4_trigger = {
+	abjuration_2_krak_default_4_trigger = { [[player] player = $player$ ] }
+}
+
+ha_ice_cast_4 = {
+	ha_ice_learned_4 = yes
+	OR = { AND = { ha_ice_crown = yes anbexp_frost_can_cast4 = yes }
+		AND = { ha_ice_native = yes magical_tradition_spell_trigger = { group = krak subgroup = default slot = 4 player = yes } } }
+}
+
+ha_ice_learned_5 = {
+	has_country_flag = icecraft_holds
+	OR = { ha_ice_native = yes AND = { ha_ice_crown = yes mission_completed = anbexp_frost_holds } }
+}
+
+transmutation_3_krak_default_5_trigger = {
+	custom_trigger_tooltip = { tooltip = krak_icecraft_holds_unlocked_tt has_country_flag = icecraft_holds }
+	[[player] krak_can_pay_icecraft_spell = { school = transmutation level = 3 id = krak_default_5 } ]
+}
+
+custom_spell_krak_default_5_trigger = {
+	transmutation_3_krak_default_5_trigger = { [[player] player = $player$ ] }
+}
+
+ha_ice_cast_5 = {
+	ha_ice_learned_5 = yes
+	OR = { AND = { ha_ice_crown = yes anbexp_frost_can_cast5 = yes }
+		AND = { ha_ice_native = yes magical_tradition_spell_trigger = { group = krak subgroup = default slot = 5 player = yes } } }
+}
+
+ha_ice_mithradhum_ready = {
+	4236 = { owned_by = ROOT controlled_by = ROOT has_province_flag = DA_Mine_Mithril }
+	DA_FF_order_open_ice_mithril = yes
+}
+
+ha_ice_gor_burad_ready = {
+	4039 = { owned_by = ROOT controlled_by = ROOT }
+	DA_FF_order_open_twice_tempered = yes
+}

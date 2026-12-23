@@ -1,0 +1,88 @@
+namespace = heirs_grain
+
+country_event = {
+    id = heirs_grain.1
+    title = heirs_grain.1.t
+    desc = heirs_grain.1.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4147
+    option = {
+        name = heirs_work.110.a
+        trigger = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 1 } } }
+        if = {
+            limit = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 1 } } }
+            custom_tooltip = h16_change_1_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h16_policy value = 1 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.110.b
+        trigger = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 2 } } h16_trained = yes }
+        if = {
+            limit = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 2 } } h16_trained = yes }
+            custom_tooltip = h16_change_2_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h16_policy value = 2 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = {
+        name = heirs_work.110.c
+        trigger = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 3 } } }
+        if = {
+            limit = { h16_change = yes NOT = { is_variable_equal = { which = h16_policy value = 3 } } }
+            custom_tooltip = h16_change_3_tt
+            hidden_effect = {
+                add_treasury = -200
+                set_variable = { which = h16_policy value = 3 }
+                add_country_modifier = { name = h16_term duration = 3650 }
+                h16_sync = yes
+            }
+        }
+        else = { custom_tooltip = h16_lapsed_tt }
+    }
+    option = { name = hw_later custom_tooltip = h16_defer_tt }
+}
+
+province_event = {
+    id = heirs_grain.2
+    title = heirs_grain.2.t
+    desc = heirs_grain.2.d
+    picture = FAMINE_eventPicture
+    is_triggered_only = yes
+    trigger = { h16_hungry = yes }
+    option = {
+        name = heirs_grain.2.a
+        trigger = { owner = { treasury = 50 } }
+        if = {
+            limit = { h16_hungry = yes owner = { treasury = 50 } }
+            owner = { add_treasury = -50 }
+        }
+        else = { custom_tooltip = h16_spared_tt }
+    }
+    option = {
+        name = heirs_grain.2.b
+        if = { limit = { h16_hungry = yes } add_devastation = 5 }
+        else = { custom_tooltip = h16_spared_tt }
+    }
+}
+country_event = {
+    id = heirs_grain.3
+    title = heirs_grain.3.t
+    desc = heirs_grain.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    goto = 4147
+    option = { name = heirs_grain.3.a }
+}

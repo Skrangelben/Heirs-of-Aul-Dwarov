@@ -1,0 +1,289 @@
+namespace = heirs_glass
+
+country_event = {
+    id = heirs_glass.1
+    title = heirs_glass.1.t
+    desc = heirs_glass.1.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.1.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.2
+    title = heirs_glass.2.t
+    desc = heirs_glass.2.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.2.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.3
+    title = heirs_glass.3.t
+    desc = heirs_glass.3.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.3.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.4
+    title = heirs_glass.4.t
+    desc = heirs_glass.4.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.4.option_a
+        trigger = { h23_lease = yes }
+        custom_tooltip = heirs_glass.4.option_a_tt
+        hidden_effect = { h23_choose_lease = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.4.option_b
+        trigger = { h23_hosts = yes }
+        custom_tooltip = heirs_glass.4.option_b_tt
+        hidden_effect = { h23_choose_hosts = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.4.option_c
+        trigger = { h23_guest_open = yes }
+        custom_tooltip = heirs_glass.4.option_c_tt
+        hidden_effect = { h23_choose_post = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.4.option_d
+        trigger = { h23_guest_open = no }
+        custom_tooltip = heirs_glass.4.option_d_tt
+        hidden_effect = { h23_defer_guest = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.5
+    title = heirs_glass.5.t
+    desc = heirs_glass.5.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.5.option_a
+        trigger = { h23_council_open = yes }
+        custom_tooltip = heirs_glass.5.option_a_tt
+        hidden_effect = { h23_choose_glasslord = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.5.option_b
+        trigger = { h23_council_open = yes }
+        custom_tooltip = heirs_glass.5.option_b_tt
+        hidden_effect = { h23_choose_mage = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.5.option_c
+        trigger = { h23_council_open = yes }
+        custom_tooltip = heirs_glass.5.option_c_tt
+        hidden_effect = { h23_choose_smith = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.5.option_d
+        trigger = { h23_council_open = no }
+        custom_tooltip = heirs_glass.5.option_d_tt
+        hidden_effect = { h23_defer_council = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.6
+    title = heirs_glass.6.t
+    desc = heirs_glass.6.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.6.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.7
+    title = heirs_glass.7.t
+    desc = heirs_glass.7.d
+    picture = COURT_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.7.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.8
+    title = heirs_glass.8.t
+    desc = heirs_glass.8.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.8.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.9
+    title = heirs_glass.9.t
+    desc = heirs_glass.9.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.9.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.10
+    title = heirs_glass.10.t
+    desc = heirs_glass.10.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.10.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.11
+    title = heirs_glass.11.t
+    desc = heirs_glass.11.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.11.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.12
+    title = heirs_glass.12.t
+    desc = heirs_glass.12.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.12.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.13
+    title = heirs_glass.13.t
+    desc = heirs_glass.13.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.13.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.14
+    title = heirs_glass.14.t
+    desc = heirs_glass.14.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.14.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.15
+    title = heirs_glass.15.t
+    desc = heirs_glass.15.d
+    picture = CAVE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.15.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.16
+    title = heirs_glass.16.t
+    desc = heirs_glass.16.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.16.option_a
+        trigger = { h23_light_open = yes }
+        custom_tooltip = heirs_glass.16.option_a_tt
+        hidden_effect = { h23_choose_break = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.16.option_b
+        trigger = { h23_light_open = yes }
+        custom_tooltip = heirs_glass.16.option_b_tt
+        hidden_effect = { h23_choose_blind = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.16.option_c
+        trigger = { h23_light_open = yes }
+        custom_tooltip = heirs_glass.16.option_c_tt
+        hidden_effect = { h23_choose_illuminate = yes }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_glass.16.option_d
+        trigger = { h23_light_open = no }
+        custom_tooltip = heirs_glass.16.option_d_tt
+        hidden_effect = { h23_defer_light = yes }
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.17
+    title = heirs_glass.17.t
+    desc = heirs_glass.17.d
+    picture = BIG_BOOK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.17.option_a
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = heirs_glass.18
+    title = heirs_glass.18.t
+    desc = heirs_glass.18.d
+    picture = ARTWORK_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_glass.18.option_a
+        ai_chance = { factor = 1 }
+    }
+}

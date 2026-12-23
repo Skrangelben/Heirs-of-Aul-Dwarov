@@ -1,0 +1,28 @@
+# ANBEXP 0.6.8 (2026-12-20): modifiers of the estate Holds.
+# From Hold of Amldihr (Workshop 3393503483), common/event_modifiers/amld_holds_modifiers.txt
+estate_holds_development_of_holds_mod = {
+	local_build_cost = -0.05
+}
+estate_holds_many_capitals_mod = {
+	local_manpower_modifier = 0.1
+	trade_goods_size_modifier = 0.1
+}
+holds_power_taken = {
+	legitimacy = -0.5
+	republican_tradition = -0.15
+	devotion = -0.25
+	global_autonomy = 0.05
+}
+estate_holds_enlarge_administation_disloyal = {
+	expand_administration_cost = 0.5
+}
+estate_holds_enlarge_administation_neutral = {
+	expand_administration_cost = -0.25
+}
+estate_holds_enlarge_administation_loyal = {
+	expand_administration_cost = -0.5
+}
+estate_holds_promote_local_administration_scaling = {
+	global_autonomy = -0.05
+	state_maintenance_modifier = -0.25
+}

@@ -1,0 +1,26 @@
+# ANBEXP 0.7.26 (2026-12-20): own hooks of the hold pages (fixes after ChatGPT's review of v0.7.25). On-actions of several files are added
+# together; AKT hooks into the same two in the same way (common/on_actions/DA_ALC_on_actions.txt, DA_Amldavhad_on_actions.txt).
+# Every month, for the player only and only while something is pending: the Astral Terror's steps and questions that lapsed.
+on_monthly_pulse = {
+	if = {
+		limit = {
+			ai = no
+			anbexp_hold_pages_pending = yes
+		}
+		anbexp_hold_pages_monthly = yes
+	}
+}
+
+# Scope: the province; it already has its new owner. A province of Dur-Vazhatun's area that changes owner loses the Astral Terror's
+# modifiers, and when the hold itself (4020) changes owner the whole area does. This needs no country to exist; the monthly check puts
+# the modifier back where the crisis still runs and both the hold and the province are ours.
+on_province_owner_change = {
+	if = {
+		limit = { area = vazhatun_area }
+		anbexp_vaz_clear_crisis = yes
+		if = {
+			limit = { province_id = 4020 }
+			vazhatun_area = { anbexp_vaz_clear_crisis = yes }
+		}
+	}
+}

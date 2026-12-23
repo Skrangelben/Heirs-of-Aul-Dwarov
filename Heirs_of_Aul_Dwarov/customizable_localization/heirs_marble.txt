@@ -1,0 +1,96 @@
+defined_text = {
+    name = h24_preview_get
+    random = no
+    text = { localisation_key = h24_line_preview_0 trigger = { h24_voice_hold = yes h24_voice_work = no h24_voice_witness = no } }
+    text = { localisation_key = h24_line_preview_1 trigger = { h24_voice_hold = no h24_voice_work = yes h24_voice_witness = no } }
+    text = { localisation_key = h24_line_preview_2 trigger = { h24_voice_hold = yes h24_voice_work = yes h24_voice_witness = no } }
+    text = { localisation_key = h24_line_preview_3 trigger = { h24_voice_hold = no h24_voice_work = no h24_voice_witness = yes } }
+    text = { localisation_key = h24_line_preview_4 trigger = { h24_voice_hold = yes h24_voice_work = no h24_voice_witness = yes } }
+    text = { localisation_key = h24_line_preview_5 trigger = { h24_voice_hold = no h24_voice_work = yes h24_voice_witness = yes } }
+    text = { localisation_key = h24_line_preview_6 trigger = { h24_voice_hold = yes h24_voice_work = yes h24_voice_witness = yes } }
+    text = { localisation_key = h24_line_preview_7 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_sealed_get
+    random = no
+    text = { localisation_key = h24_line_sealed_0 trigger = { is_variable_equal = { which = h24_roll value = 2 } } }
+    text = { localisation_key = h24_line_sealed_1 trigger = { is_variable_equal = { which = h24_roll value = 3 } } }
+    text = { localisation_key = h24_line_sealed_2 trigger = { is_variable_equal = { which = h24_roll value = 4 } } }
+    text = { localisation_key = h24_line_sealed_3 trigger = { is_variable_equal = { which = h24_roll value = 5 } } }
+    text = { localisation_key = h24_line_sealed_4 trigger = { is_variable_equal = { which = h24_roll value = 6 } } }
+    text = { localisation_key = h24_line_sealed_5 trigger = { is_variable_equal = { which = h24_roll value = 7 } } }
+    text = { localisation_key = h24_line_sealed_6 trigger = { is_variable_equal = { which = h24_roll value = 8 } } }
+    text = { localisation_key = h24_line_sealed_7 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_result_get
+    random = no
+    text = { localisation_key = h24_line_result_0 trigger = { h24_majority = yes } }
+    text = { localisation_key = h24_line_result_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_road_get
+    random = no
+    text = { localisation_key = h24_line_road_0 trigger = { h24_line = yes } }
+    text = { localisation_key = h24_line_road_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_cut_get
+    random = no
+    text = { localisation_key = h24_line_cut_0 trigger = { h24_facings = yes } }
+    text = { localisation_key = h24_line_cut_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_minutes_get
+    random = no
+    text = { localisation_key = h24_line_minutes_0 trigger = { h22_rights = yes } }
+    text = { localisation_key = h24_line_minutes_1 trigger = { h22_crown = yes } }
+    text = { localisation_key = h24_line_minutes_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_steps_get
+    random = no
+    text = { localisation_key = h24_line_steps_0 trigger = { 2942 = { is_variable_equal = { which = hw_commission value = 1 } } } }
+    text = { localisation_key = h24_line_steps_1 trigger = { 2942 = { is_variable_equal = { which = hw_commission value = 2 } } } }
+    text = { localisation_key = h24_line_steps_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_guest_get
+    random = no
+    text = { localisation_key = h24_line_guest_0 trigger = { is_variable_equal = { which = h24_guest value = 2 } } }
+    text = { localisation_key = h24_line_guest_1 trigger = { is_variable_equal = { which = h24_guest value = 3 } } }
+    text = { localisation_key = h24_line_guest_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_harbour_get
+    random = no
+    text = { localisation_key = h24_line_harbour_0 trigger = { DA_RW_working_25 = yes } }
+    text = { localisation_key = h24_line_harbour_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_faces_get
+    random = no
+    text = { localisation_key = h24_line_faces_0 trigger = { 2942 = { has_province_modifier = DA_RH_silent_ranks } } }
+    text = { localisation_key = h24_line_faces_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_yard_get
+    random = no
+    text = { localisation_key = h24_line_yard_0 trigger = { 2942 = { has_province_flag = DA_Shazstundihr_yard_kept } } }
+    text = { localisation_key = h24_line_yard_1 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_hammer_get
+    random = no
+    text = { localisation_key = h24_line_hammer_0 trigger = { 2942 = { has_province_flag = DA_Shazstundihr_hammer_carried } } }
+    text = { localisation_key = h24_line_hammer_1 trigger = { 2942 = { has_province_modifier = DA_RH_hammer_returned } } }
+    text = { localisation_key = h24_line_hammer_2 trigger = { always = yes } }
+}
+defined_text = {
+    name = h24_end_get
+    random = no
+    text = { localisation_key = h24_line_end_0 trigger = { is_variable_equal = { which = h24_verdict value = 2 } } }
+    text = { localisation_key = h24_line_end_1 trigger = { is_variable_equal = { which = h24_verdict value = 3 } } }
+    text = { localisation_key = h24_line_end_2 trigger = { is_variable_equal = { which = h24_verdict value = 4 } } }
+    text = { localisation_key = h24_line_end_3 trigger = { always = yes } }
+}

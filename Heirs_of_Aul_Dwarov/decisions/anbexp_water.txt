@@ -1,0 +1,16 @@
+country_decisions = {
+	anbexp_water_report = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_survey value = 1 } }
+		allow = { always = yes }
+		effect = {
+			custom_tooltip = anbexp_water_read_tt
+			hidden_effect = {
+				anbexp_water_refresh = yes
+				country_event = { id = anbexp_water.4 }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

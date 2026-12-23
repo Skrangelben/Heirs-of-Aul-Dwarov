@@ -1,0 +1,1 @@
+magmascale_sprite_pack = 60

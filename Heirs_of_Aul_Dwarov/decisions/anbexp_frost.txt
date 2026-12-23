@@ -1,0 +1,128 @@
+country_decisions = {
+	anbexp_frost_charter = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } NOT = { mission_completed = anbexp_frost_home } exists = I02 I02 = { is_subject_of = ROOT owns = 4208 } NOT = { check_variable = { which = anbexp_frost_pledge value = 1 } } }
+		allow = { is_at_war = no dip_power = 50 I02 = { is_at_war = no has_opinion = { who = ROOT value = 100 } NOT = { liberty_desire = 30 } } }
+		effect = {
+			custom_tooltip = anbexp_frost_pledge_tt
+			hidden_effect = {
+				if = { limit = { NOT = { mission_completed = anbexp_frost_home } exists = I02 I02 = { is_subject_of = ROOT owns = 4208 } NOT = { check_variable = { which = anbexp_frost_pledge value = 1 } } is_at_war = no dip_power = 50 I02 = { is_at_war = no has_opinion = { who = ROOT value = 100 } NOT = { liberty_desire = 30 } } }
+					add_dip_power = -50
+					set_variable = { which = anbexp_frost_pledge value = 1 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_grievances = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_frost_settle OR = { 4208 = { has_province_modifier = anbexp_hold_restless } 4208 = { has_province_modifier = anbexp_frost_grudge } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_frost_safe_tt anbexp_frost_safe = yes } is_at_war = no dip_power = 50 treasury = 100 }
+		effect = {
+			add_treasury = -100
+			add_dip_power = -50
+			4208 = { remove_province_modifier = anbexp_frost_grudge }
+			4208 = { anbexp_hold_mood_up = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_petition = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = I01_disagreement OR = { mission_completed = anbexp_ram_vale mission_completed = anbexp_ram_watch } mission_completed = anbexp_frost_nortum NOT = { check_variable = { which = anbexp_frost_vale value = 1 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_frost_safe_tt anbexp_frost_safe = yes } 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 }
+		effect = {
+			hidden_effect = {
+				anbexp_ram_record = yes
+				set_variable = { which = anbexp_frost_vale value = 10 }
+				country_event = { id = anbexp_frost.3 }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_resume = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { is_variable_equal = { which = anbexp_frost_law value = 11 } is_variable_equal = { which = anbexp_frost_council value = 11 } is_variable_equal = { which = anbexp_frost_future value = 11 } is_variable_equal = { which = anbexp_frost_vale value = 11 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_frost_safe_tt anbexp_frost_safe = yes } OR = { AND = { is_variable_equal = { which = anbexp_frost_law value = 11 } } AND = { is_variable_equal = { which = anbexp_frost_council value = 11 } } AND = { is_variable_equal = { which = anbexp_frost_future value = 11 } } AND = { is_variable_equal = { which = anbexp_frost_vale value = 11 } 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 } } }
+		effect = {
+			hidden_effect = {
+				if = { limit = { is_variable_equal = { which = anbexp_frost_law value = 11 } }
+					set_variable = { which = anbexp_frost_law value = 10 }
+					country_event = { id = anbexp_frost.1 }
+				}
+				else_if = { limit = { is_variable_equal = { which = anbexp_frost_council value = 11 } }
+					set_variable = { which = anbexp_frost_council value = 10 }
+					country_event = { id = anbexp_frost.4 }
+				}
+				else_if = { limit = { is_variable_equal = { which = anbexp_frost_future value = 11 } }
+					set_variable = { which = anbexp_frost_future value = 10 }
+					country_event = { id = anbexp_frost.2 }
+				}
+				else_if = { limit = { is_variable_equal = { which = anbexp_frost_vale value = 11 } 4147 = { owned_by = ROOT controlled_by = ROOT is_city = yes is_core = ROOT } treasury = 300 }
+					set_variable = { which = anbexp_frost_vale value = 10 }
+					country_event = { id = anbexp_frost.3 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_outfit = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } OR = { is_variable_equal = { which = anbexp_frost_outfit1 value = 11 } is_variable_equal = { which = anbexp_frost_outfit2 value = 11 } is_variable_equal = { which = anbexp_frost_outfit3 value = 11 } } }
+		allow = { OR = { AND = { is_variable_equal = { which = anbexp_frost_outfit1 value = 11 } anbexp_frost_supply1 = yes } AND = { is_variable_equal = { which = anbexp_frost_outfit2 value = 11 } anbexp_frost_supply2 = yes } AND = { is_variable_equal = { which = anbexp_frost_outfit3 value = 11 } anbexp_frost_supply3 = yes } } }
+		effect = {
+			hidden_effect = {
+				if = { limit = { AND = { is_variable_equal = { which = anbexp_frost_outfit1 value = 11 } anbexp_frost_supply1 = yes } }
+					set_variable = { which = anbexp_frost_outfit1 value = 10 }
+					country_event = { id = anbexp_frost.11 }
+				}
+				if = { limit = { AND = { is_variable_equal = { which = anbexp_frost_outfit2 value = 11 } anbexp_frost_supply2 = yes } }
+					set_variable = { which = anbexp_frost_outfit2 value = 10 }
+					country_event = { id = anbexp_frost.12 }
+				}
+				if = { limit = { AND = { is_variable_equal = { which = anbexp_frost_outfit3 value = 11 } anbexp_frost_supply3 = yes } }
+					set_variable = { which = anbexp_frost_outfit3 value = 10 }
+					country_event = { id = anbexp_frost.13 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_progress = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_frost_trip value = 1 } }
+		allow = { always = yes }
+		effect = {
+			hidden_effect = {
+				country_event = { id = anbexp_frost.15 }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_read = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_frost_stone OR = { mission_completed = I01_archivists_guild AND = { tag = I24 was_tag = I01 } } }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_frost_safe_tt anbexp_frost_safe = yes } NOT = { has_country_modifier = anbexp_frost_rest } }
+		effect = {
+			hidden_effect = {
+				if = { limit = { anbexp_frost_consult = yes }
+					country_event = { id = anbexp_frost.50 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	anbexp_frost_spells = {
+		major = no
+		potential = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } mission_completed = anbexp_frost_smiths }
+		allow = { custom_trigger_tooltip = { tooltip = anbexp_frost_safe_tt anbexp_frost_safe = yes } has_estate = estate_mages }
+		effect = {
+			hidden_effect = {
+				if = { limit = { anbexp_frost_safe = yes has_estate = estate_mages }
+					country_event = { id = anbexp_frost.30 }
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

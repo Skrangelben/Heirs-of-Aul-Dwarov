@@ -1,0 +1,31 @@
+# ANBEXP 0.6.5 (2026-12-20): decisions taken from Hold of Amldihr (Workshop 3393503483, decisions/amld_decisions.txt).
+# Ancestor Call: unchanged apart from its potential, which goes through our own trigger (see
+# common/scripted_triggers/anbexp_hoa_hooks_triggers.txt) until HoA's mission Holy Sites exists in our tree.
+country_decisions = {
+	amld_ancestors = {
+		major = yes
+		potential = {
+			anbexp_ancestor_call_unlocked = yes # ANBEXP: HoA has mission_completed = amld_holy_sites here
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = amld_10_year_cooldown
+				OR = {
+					NOT = { has_country_flag = amld_ancestor_call }
+					had_country_flag = {
+						flag = amld_ancestor_call
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			clr_country_flag = amld_ancestor_call
+			set_country_flag = amld_ancestor_call
+			country_event = { id = amld.13 }
+		}
+		ai_will_do = {
+			factor = 100
+		}
+	}
+}

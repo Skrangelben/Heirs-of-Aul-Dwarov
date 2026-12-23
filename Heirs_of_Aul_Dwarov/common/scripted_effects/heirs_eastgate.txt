@@ -1,0 +1,77 @@
+h28_settle = {
+    change_culture = topaz_dwarf
+    change_religion = ancestor_worship
+    set_province_flag = anbexp_home_settled
+    if = { limit = { NOT = { is_core = ROOT } } add_core = ROOT }
+}
+h28_late = {
+    ozumbrog_area = {
+        limit = { owned_by = ROOT is_city = yes NOT = { has_province_flag = anbexp_home_settled } }
+        h28_settle = yes
+    }
+}
+h28_return = {
+    ozumbrog_area = { limit = { owned_by = ROOT is_city = yes } h28_settle = yes }
+    if = { limit = { has_parliament = yes } 4218 = { set_seat_in_parliament = yes } }
+}
+h28_clear_road = {
+    if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay }
+}
+h28_withdraw = {
+    4113 = { h28_clear_road = yes }
+    4114 = { h28_clear_road = yes }
+    4090 = { h28_clear_road = yes }
+}
+h28_roads = {
+    if = { limit = { is_variable_equal = { which = h28_hall value = 2 } } 4113 = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_shelter } } add_province_modifier = { name = h28_shelter duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } } }
+    4114 = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_shelter } } add_province_modifier = { name = h28_shelter duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } } }
+    4090 = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_shelter } } add_province_modifier = { name = h28_shelter duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } } } } else_if = { limit = { is_variable_equal = { which = h28_hall value = 3 } } 4113 = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_relay } } add_province_modifier = { name = h28_relay duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } } }
+    4114 = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_relay } } add_province_modifier = { name = h28_relay duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } } }
+    4090 = { if = { limit = { has_province_modifier = h28_shelter } remove_province_modifier = h28_shelter } if = { limit = { h28_town = yes } if = { limit = { NOT = { has_province_modifier = h28_relay } } add_province_modifier = { name = h28_relay duration = -1 } } } else = { if = { limit = { has_province_modifier = h28_relay } remove_province_modifier = h28_relay } } } } else = { h28_withdraw = yes }
+}
+h28_sync = {
+    if = { limit = { h28_safe = yes } h28_late = yes h28_roads = yes } else = { h28_withdraw = yes }
+}
+h28_offer = {
+    if = { limit = { h28_chosen = no } set_variable = { which = h28_hall value = 1 } country_event = { id = heirs_eastgate.10 } }
+}
+h28_postpone = {
+    if = { limit = { is_variable_equal = { which = h28_hall value = 1 } } set_variable = { which = h28_hall value = 4 } }
+}
+h28_choose_shelter = {
+    if = { limit = { h28_can_choose = yes } set_variable = { which = h28_hall value = 2 } 4218 = { add_base_production = 1 } h28_roads = yes } else = { h28_postpone = yes }
+}
+h28_choose_relay = {
+    if = { limit = { h28_can_choose = yes } set_variable = { which = h28_hall value = 3 } 4218 = { add_base_manpower = 1 } h28_roads = yes } else = { h28_postpone = yes }
+}
+h28_letter = {
+    if = { limit = { h28_safe = yes h28_answered = yes NOT = { check_variable = { which = h28_reply value = 1 } } } set_variable = { which = h28_reply value = 1 } country_event = { id = heirs_eastgate.18 } }
+}
+h28_remember = {
+    if = { limit = { h28_resolved = yes NOT = { check_variable = { which = h28_fate value = 1 } } } if = { limit = { h28_peace = yes } set_variable = { which = h28_fate value = 1 } } else = { set_variable = { which = h28_fate value = 2 } } }
+}
+h28_begin = {
+    if = { limit = { h28_safe = yes h28_chosen = yes h28_counted = yes OR = { h28_idle = yes h28_retry = yes } } set_variable = { which = h28_stage value = 1 }
+    set_variable = { which = h28_days value = 0 }
+    set_variable = { which = h28_broken value = 0 }
+    add_country_modifier = { name = h28_exercise duration = 23 }
+    country_event = { id = heirs_eastgate.20 days = 1 } }
+}
+h28_interrupt = {
+    set_variable = { which = h28_stage value = 2 }
+    set_variable = { which = h28_days value = 0 }
+    if = { limit = { has_country_modifier = h28_exercise } remove_country_modifier = h28_exercise }
+    h28_withdraw = yes
+    country_event = { id = heirs_eastgate.19 }
+}
+h28_finish = {
+    set_variable = { which = h28_stage value = 3 }
+    if = { limit = { has_country_modifier = h28_exercise } remove_country_modifier = h28_exercise }
+    country_event = { id = heirs_eastgate.12 }
+}
+h28_overnight = {
+    if = { limit = { is_variable_equal = { which = h28_stage value = 1 } } if = { limit = { h28_safe = yes NOT = { check_variable = { which = h28_broken value = 1 } } } change_variable = { which = h28_days value = 1 } if = { limit = { check_variable = { which = h28_days value = 23 } } h28_finish = yes } else = { country_event = { id = heirs_eastgate.20 days = 1 } } } else = { h28_interrupt = yes } }
+}
+h28_accept = {
+    if = { limit = { is_variable_equal = { which = h28_stage value = 3 } } set_variable = { which = h28_stage value = 4 } }
+}

@@ -1,0 +1,17 @@
+on_parliament_debate_failed = { h13_lost_debate = yes }
+on_parliament_seat_given = { h13_new_seat = yes }
+on_parliament_seat_lost = { h13_lost_seat = yes }
+on_province_owner_change = {
+    if = { limit = { check_variable = { which = h13_letter_here value = 1 } }
+        set_variable = { which = h13_letter_here value = 0 }
+        FROM = { if = { limit = { is_variable_equal = { which = h13_writ value = 1 } } set_variable = { which = h13_writ value = 0 } } }
+    }
+    if = { limit = { check_variable = { which = h13_counted value = 1 } } set_variable = { which = h13_counted value = 0 } }
+}
+on_monthly_pulse = { h13_proclaimed = yes }
+on_new_monarch = {
+    if = { limit = { heirs_vault_realm = yes has_regency = no is_variable_equal = { which = h13_wait value = 1 } }
+        set_variable = { which = h13_wait value = 0 }
+        h13_proclaimed = yes
+    }
+}
