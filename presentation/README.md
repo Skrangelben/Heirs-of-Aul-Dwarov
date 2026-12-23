@@ -233,7 +233,7 @@ I tested v0.8.49 in single player on Windows with **Europa Universalis IV 1.37.5
 
 1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) (the GitLab build I tested, Steam edition untested)
 2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher)
-3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip) (download the ZIP)
+3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.49/Heirs_of_Aul_Dwarov-v0.8.49.zip) (download the ZIP)
 
 ### Start with Duran in 1444
 

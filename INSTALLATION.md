@@ -9,8 +9,8 @@ Install [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) and 
 ## 2. Copy the mod
 
 1. Close EU4 and the launcher. Back up any existing Heirs installation and saves before replacing a version.
-2. [Download the v0.8.49 archive](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip). The notes inside the ZIP predate the public playtest. You can ignore any mention of an invitation.
-3. Extract the archive. Open the enclosing folder until you see **both** `Heirs_of_Aul_Dwarov.mod` and `Heirs_of_Aul_Dwarov`.
+2. [Download Heirs_of_Aul_Dwarov-v0.8.49.zip](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.49/Heirs_of_Aul_Dwarov-v0.8.49.zip) (192 MB).
+3. Extract the ZIP. You should see **both** the file `Heirs_of_Aul_Dwarov.mod` and the folder `Heirs_of_Aul_Dwarov`.
 4. Copy just those two items into the `mod` folder of your EU4 user directory. Keep their names unchanged. The resulting Windows layout should look like this.
 
 ```text
