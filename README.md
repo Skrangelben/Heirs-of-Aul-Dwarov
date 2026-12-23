@@ -22,9 +22,11 @@ One idea led to another, and my modpack grew into Heirs, a submod for a submod. 
 
 The pass guard needs food. Orlazam needs seed grain. Four holds back you, four oppose you and the ninth would quite like five years of tax relief. [Take your seat in the Amlharaz](presentation/README.md#the-amlharaz).
 
-## Play the private alpha
+## Would you like to try it?
 
-**v0.8.49** · EU4 1.37.5 · Windows · Single player · For invited testers
+**Public alpha v0.8.49** · EU4 1.37.5 · Windows · Single player
+
+You’re welcome to drop in for as little or as long as you like. Even if you only read Duran’s first few pages, I’d love to hear what made you turn the page or put the book down.
 
 Start a fresh campaign with just these three mods, in this order.
 

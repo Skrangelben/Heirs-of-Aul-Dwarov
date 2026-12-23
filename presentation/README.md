@@ -3,7 +3,7 @@
 *A dwarven campaign for Anbennar, built on AKT*<br>
 Start with Duran’s company in 1444, reclaim Amldihr and govern the holds.
 
-Europa Universalis IV · Anbennar · Private alpha · **v0.8.49**
+Europa Universalis IV · Anbennar · Public alpha · **v0.8.49**
 
 My biggest thank you goes to **haito3200**, creator of [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). When I send a company down into a hold in AKT, I want to know what they’ll find. When I get a railway working again, I start wondering where the first train ought to go. Somewhere between those two things, I found the campaign I wanted to make.
 
@@ -19,7 +19,7 @@ I had very little modding experience when I started. I was just trying to get a 
 
 One idea led to another, and my modpack grew into Heirs, a submod for a submod. Along the way, I used AI tools to help me write and debug code, draft stories and create illustrations.
 
-*The GitHub links in this guide are for invited playtesters.*
+*Anyone is welcome to try the alpha. I’d love to hear how your first session goes.*
 
 [Back to the project](../README.md) · **Christmas edition** · [PDF booklet](Heirs-of-Aul-Dwarov-v0.8.49-Christmas.pdf) · [Offline gallery](Heirs-of-Aul-Dwarov-v0.8.49-Christmas.html) · [Christmas card](images/Merry-Christmas-from-Amldihr.png)
 
@@ -233,7 +233,7 @@ I tested v0.8.49 in single player on Windows with **Europa Universalis IV 1.37.5
 
 1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) (the GitLab build I tested, Steam edition untested)
 2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher)
-3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip) (ZIP, private repository access required)
+3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/archive/refs/tags/v0.8.49.zip) (download the ZIP)
 
 ### Start with Duran in 1444
 

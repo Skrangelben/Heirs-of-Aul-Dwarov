@@ -1,6 +1,6 @@
 # Compatibility & load order
 
-**Heirs of Aul-Dwarov · v0.8.49 private alpha · EU4 1.37.5**
+**Heirs of Aul-Dwarov · v0.8.49 public alpha · EU4 1.37.5**
 
 For your first campaign, create a fresh playset with **just these three mods**, in this order.
 
