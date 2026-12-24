@@ -1,0 +1,3 @@
+ha50_found_roll = { global_unrest = -1 }
+ha50_found_doors = { diplomatic_reputation = 1 }
+ha50_found_wall = { defensiveness = 0.1 }

@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "heirs_agate_eventPicture"
+        texturefile = "gfx/interface/heirs_court/hl_agate.dds"
+    }
+}

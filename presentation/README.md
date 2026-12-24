@@ -5,6 +5,8 @@ Start with Duran’s company in 1444, reclaim Amldihr and govern the holds.
 
 Europa Universalis IV · Anbennar · Public alpha · **v0.8.49**
 
+*This Christmas booklet shows v0.8.49. For the new campaign, see [A life under the mountain](../UNDER_THE_MOUNTAIN.md) and [the v0.8.50 installation guide](../INSTALLATION.md).*
+
 My warmest thanks to **haito3200** for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). Every time I get an old railway running in AKT, I find myself wondering who’s waiting at the other end.
 
 **dunadan**, thank you for [Hold of Amldihr](https://steamcommunity.com/sharedfiles/filedetails/?id=3393503483). You made me want to stay in Amldihr long after I’d reclaimed it. Anyone who’s played HoA will recognise your missions, events and artwork throughout the capital. I wanted to bring your work and AKT closer together and govern the holds myself. That’s one of the biggest reasons I started making Heirs.
@@ -232,7 +234,7 @@ I tested v0.8.49 in single player on Windows with **Europa Universalis IV 1.37.5
 
 1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) (the GitLab build I tested, Steam edition untested)
 2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher)
-3. [Heirs of Aul-Dwarov v0.8.49](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.49/Heirs_of_Aul_Dwarov-v0.8.49.zip) (download the ZIP)
+3. [Heirs of Aul-Dwarov v0.8.50](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.50/Heirs_of_Aul_Dwarov-v0.8.50.zip) (current mod ZIP)
 
 ### Start with Duran in 1444
 

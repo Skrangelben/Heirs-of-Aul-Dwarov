@@ -1,0 +1,21 @@
+h50_realm = {
+    ai = no
+    OR = { h43_company = yes hp86_realm = yes }
+}
+h50_survey = {
+    h50_realm = yes
+    has_idea = overseas_exploration
+}
+h50_at_table = {
+    h50_realm = yes
+    NOT = { has_country_flag = anbexp_sund_king }
+    NOT = { has_disaster = anbexp_sundering }
+}
+h50_can_earn = {
+    has_regency = no
+    NOT = { has_country_flag = DA_Halanna_rules }
+    NOT = { has_ruler_flag = DA_Halanna_ruler }
+    NOT = { has_ruler_modifier = h50_honour_lamp }
+    NOT = { has_ruler_modifier = h50_honour_scale }
+    NOT = { has_ruler_modifier = h50_honour_bridge }
+}

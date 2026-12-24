@@ -361,7 +361,7 @@ hl_efinish = {
 }
 
 hl_epost_key = {
-    hl_eread = yes NOT = { AND = { check_variable = { which = hl_ekey value = 1 } } }
+    hl_eread = yes NOT = { check_variable = { which = ha50_gap value = 1 } } NOT = { AND = { check_variable = { which = hl_ekey value = 1 } } }
 }
 
 hl_eanswer_key1 = {
@@ -377,7 +377,7 @@ hl_eanswer_key3 = {
 }
 
 hl_epost_chair = {
-    hl_eread = yes AND = { check_variable = { which = hl_ekey value = 1 } NOT = { AND = { check_variable = { which = hl_echair value = 1 } } } }
+    hl_eread = yes NOT = { check_variable = { which = ha50_gap value = 1 } } AND = { check_variable = { which = hl_ekey value = 1 } NOT = { AND = { check_variable = { which = hl_echair value = 1 } } } }
 }
 
 hl_eanswer_chair1 = {
@@ -393,7 +393,7 @@ hl_eanswer_chair3 = {
 }
 
 hl_epost_claim = {
-    hl_eread = yes AND = { check_variable = { which = hl_echair value = 1 } NOT = { AND = { check_variable = { which = hl_eclaim value = 1 } } } }
+    hl_eread = yes NOT = { check_variable = { which = ha50_gap value = 1 } } AND = { check_variable = { which = hl_echair value = 1 } NOT = { AND = { check_variable = { which = hl_eclaim value = 1 } } } }
 }
 
 hl_eanswer_claim1 = {
@@ -457,7 +457,7 @@ hl_eolin = {
 }
 
 hl_ering = {
-    hl_etime = yes hl_eolin = yes hl_ewilling = yes is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } NOT = { AND = { is_year = 1700 } }
+    hl_etime = yes ruler_age = 18 OR = { hl_eolin = yes AND = { ha50_self = yes is_variable_equal = { which = ha50_present value = 1 } } } hl_ewilling = yes is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } NOT = { AND = { is_year = 1700 } }
 }
 
 # Eligibility follows the completed charter, even when Khugdihr is occupied.
@@ -482,4 +482,35 @@ h49_reform = {
 h49_lending = {
     NOT = { h49_prior = yes }
     h49_reform = yes
+}
+
+# No country flags. Check eligibility at the invitation and again in the book.
+ha50_founder = {
+    h43_company = yes tag = I01 government = monarchy has_regency = no
+    has_ruler_flag = h43_founder
+    is_variable_equal = { which = h43_book value = 1 }
+    is_variable_equal = { which = ha50_roll value = 2 }
+    NOT = { has_country_flag = DA_Halanna_rules }
+    NOT = { has_ruler_flag = DA_Halanna_ruler }
+}
+ha50_post = {
+    heirs_vault_realm = yes mission_completed = anbexp_khu_bank
+    hl_etime = yes anbexp_khu_open = yes
+}
+ha50_meet = {
+    hl_efinish = yes
+    NOT = { is_year = 1700 }
+}
+ha50_self = {
+    ha50_meet = yes hl_ewilling = yes
+    ruler_age = 18 is_female = no has_consort = no
+    NOT = { has_ruler_flag = h43_olin }
+}
+ha50_pair = {
+    ha50_meet = yes
+    OR = { hl_ering = yes ha50_self = yes hl_eask = yes }
+}
+ha50_room = {
+    is_variable_equal = { which = h12_view value = 0 }
+    NOT = { check_variable = { which = anbexp_arc_page value = 1 } }
 }

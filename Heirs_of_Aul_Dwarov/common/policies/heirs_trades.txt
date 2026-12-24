@@ -1,0 +1,210 @@
+h50_law_industry_maritime = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_industry_ideas has_idea_group = maritime_ideas }
+    allow = { full_idea_group = ha88_industry_ideas full_idea_group = maritime_ideas }
+    trade_efficiency = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_charters_influence = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = ha88_charters_ideas has_idea_group = influence_ideas }
+    allow = { full_idea_group = ha88_charters_ideas full_idea_group = influence_ideas }
+    all_estate_loyalty_equilibrium = 0.03
+    ai_will_do = { factor = 0 }
+}
+h50_law_crown_naval = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = ha88_crown_ideas has_idea_group = naval_ideas }
+    allow = { full_idea_group = ha88_crown_ideas full_idea_group = naval_ideas }
+    defensiveness = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_economic_peoples = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = economic_ideas has_idea_group = ha88_peoples_ideas }
+    allow = { full_idea_group = economic_ideas full_idea_group = ha88_peoples_ideas }
+    yearly_corruption = -0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_religious_peoples = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = religious_ideas has_idea_group = ha88_peoples_ideas }
+    allow = { full_idea_group = religious_ideas full_idea_group = ha88_peoples_ideas }
+    global_unrest = -1
+    ai_will_do = { factor = 0 }
+}
+h50_law_expansion_spine = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = expansion_ideas has_idea_group = ha88_spine_ideas }
+    allow = { full_idea_group = expansion_ideas full_idea_group = ha88_spine_ideas }
+    build_time = -0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_administrative_arsenal = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = administrative_ideas has_idea_group = ha88_arsenal_ideas }
+    allow = { full_idea_group = administrative_ideas full_idea_group = ha88_arsenal_ideas }
+    artillery_cost = -0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_charters_court = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = ha88_charters_ideas has_idea_group = court_ideas }
+    allow = { full_idea_group = ha88_charters_ideas full_idea_group = court_ideas }
+    reform_progress_growth = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_innovativeness_army = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = innovativeness_ideas has_idea_group = ha88_army_ideas }
+    allow = { full_idea_group = innovativeness_ideas full_idea_group = ha88_army_ideas }
+    drill_gain_modifier = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_crown_spy = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_crown_ideas has_idea_group = spy_ideas }
+    allow = { full_idea_group = ha88_crown_ideas full_idea_group = spy_ideas }
+    global_spy_defence = 0.15
+    ai_will_do = { factor = 0 }
+}
+h50_law_industry_diplomatic = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = ha88_industry_ideas has_idea_group = diplomatic_ideas }
+    allow = { full_idea_group = ha88_industry_ideas full_idea_group = diplomatic_ideas }
+    improve_relation_modifier = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_peoples_offensive = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas has_idea_group = offensive_ideas }
+    allow = { full_idea_group = ha88_peoples_ideas full_idea_group = offensive_ideas }
+    reinforce_speed = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_army_infrastructure = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_army_ideas has_idea_group = infrastructure_ideas }
+    allow = { full_idea_group = ha88_army_ideas full_idea_group = infrastructure_ideas }
+    expand_infrastructure_cost_modifier = -0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_peoples_defensive = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas has_idea_group = defensive_ideas }
+    allow = { full_idea_group = ha88_peoples_ideas full_idea_group = defensive_ideas }
+    global_supply_limit_modifier = 0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_peoples_quality = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas has_idea_group = quality_ideas }
+    allow = { full_idea_group = ha88_peoples_ideas full_idea_group = quality_ideas }
+    reinforce_cost_modifier = -0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_industry_quantity = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_industry_ideas has_idea_group = quantity_ideas }
+    allow = { full_idea_group = ha88_industry_ideas full_idea_group = quantity_ideas }
+    manpower_recovery_speed = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_charters_mercenary = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = ha88_charters_ideas has_idea_group = mercenary_ideas }
+    allow = { full_idea_group = ha88_charters_ideas full_idea_group = mercenary_ideas }
+    merc_maintenance_modifier = -0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_medicine_arsenal = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = DA_Medicine_ideas has_idea_group = ha88_arsenal_ideas }
+    allow = { full_idea_group = DA_Medicine_ideas full_idea_group = ha88_arsenal_ideas }
+    DA_fake_Medicine_exp_modifier = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_mechanics_army = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = DA_Mechanics_ideas has_idea_group = ha88_army_ideas }
+    allow = { full_idea_group = DA_Mechanics_ideas full_idea_group = ha88_army_ideas }
+    land_attrition = -0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_arcane_arts_crown = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = DA_Arcane_arts_ideas has_idea_group = ha88_crown_ideas }
+    allow = { full_idea_group = DA_Arcane_arts_ideas full_idea_group = ha88_crown_ideas }
+    DA_fake_Arcane_Arts_exp_modifier = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_alchemy_spine = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = DA_Alchemy_ideas has_idea_group = ha88_spine_ideas }
+    allow = { full_idea_group = DA_Alchemy_ideas full_idea_group = ha88_spine_ideas }
+    land_maintenance_modifier = -0.03
+    ai_will_do = { factor = 0 }
+}
+h50_law_metallurgy_peoples = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = DA_Metallurgy_ideas has_idea_group = ha88_peoples_ideas }
+    allow = { full_idea_group = DA_Metallurgy_ideas full_idea_group = ha88_peoples_ideas }
+    DA_fake_Metallurgy_exp_modifier = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_trade_army = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = trade_ideas has_idea_group = ha88_army_ideas }
+    allow = { full_idea_group = trade_ideas full_idea_group = ha88_army_ideas }
+    global_trade_power = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_charters_aristocracy = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = ha88_charters_ideas has_idea_group = aristocracy_ideas }
+    allow = { full_idea_group = ha88_charters_ideas full_idea_group = aristocracy_ideas }
+    leader_cost = -0.10
+    ai_will_do = { factor = 0 }
+}
+h50_law_industry_plutocracy = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_industry_ideas has_idea_group = plutocracy_ideas }
+    allow = { full_idea_group = ha88_industry_ideas full_idea_group = plutocracy_ideas }
+    production_efficiency = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_legacy_theocracy = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = dwarf_ras_ideas has_idea_group = theocracy_gov_ideas }
+    allow = { full_idea_group = dwarf_ras_ideas full_idea_group = theocracy_gov_ideas }
+    prestige = 0.50
+    ai_will_do = { factor = 0 }
+}
+h50_law_peoples_horde = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas has_idea_group = horde_gov_ideas }
+    allow = { full_idea_group = ha88_peoples_ideas full_idea_group = horde_gov_ideas }
+    movement_speed = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_peoples_indigenous = {
+    monarch_power = ADM
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas has_idea_group = indigenous_ideas }
+    allow = { full_idea_group = ha88_peoples_ideas full_idea_group = indigenous_ideas }
+    global_colonial_growth = 10
+    ai_will_do = { factor = 0 }
+}
+h50_law_exploration_industry = {
+    monarch_power = DIP
+    potential = { h50_realm = yes has_idea_group = exploration_ideas has_idea_group = ha88_industry_ideas }
+    allow = { full_idea_group = exploration_ideas full_idea_group = ha88_industry_ideas }
+    DA_fake_Mechanics_exp_modifier = 0.05
+    ai_will_do = { factor = 0 }
+}
+h50_law_humanist_spine = {
+    monarch_power = MIL
+    potential = { h50_realm = yes has_idea_group = humanist_ideas has_idea_group = ha88_spine_ideas }
+    allow = { full_idea_group = humanist_ideas full_idea_group = ha88_spine_ideas }
+    garrison_size = 0.10
+    ai_will_do = { factor = 0 }
+}

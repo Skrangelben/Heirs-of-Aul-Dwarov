@@ -2,7 +2,7 @@
 
 [Back to compatibility and load order](COMPATIBILITY.md) · [Download the path-by-path list](file-overlaps.csv)
 
-For **v0.8.49** I compared Heirs with locally available Workshop copies. I found shared paths in **28 additional mods and patches**. In 27 of them, at least one file differed. The remaining one, BEUA – Ages, shared identical files. These counts describe the copies checked on 23 December 2026.
+I repeated the file comparison for **v0.8.50** against the unpacked Workshop copies available to me. All 659 matches in **28 additional mods and patches** were unchanged from v0.8.49. In 27 of them, at least one file differed. The remaining one, BEUA – Ages, shared identical files. [Required AKT files are listed separately](AKT_INTEGRATION.md).
 
 **Shared** counts matching relative file paths per mod. **Different** counts how many of those files have different contents. For example, ACE and Heirs both supply `missions/Amldihr_Missions.txt`. A file comparison can identify an overlap but cannot tell you whether the combination will crash.
 

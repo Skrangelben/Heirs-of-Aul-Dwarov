@@ -1,5 +1,13 @@
 # Known issues and test coverage
 
+## v0.8.50 public alpha
+
+The 60 automated checks I ran cover game files, simulated choices and interface previews. I also compared the unpacked release with the 1,990 files intended for distribution. A complete campaign and a long save-and-reload test with v0.8.50 are still outstanding.
+
+- **At the founding.** Check that the right ruler meets the clerk, the title appears once and the succession stays intact.
+- **At the bank.** Let a letter wait and reopen it in The Grand Ledger. Tell me if the next one arrives too soon or if the correspondence gets lost among the bank’s other business.
+- **Under the mountain.** If the price of an AKT expedition looks wrong, include the idea you have, the listed fee and the amount that left your treasury.
+
 ## Saving after The Last Bar of Iron
 
 **Open · Could not reproduce in a short v0.8.49 test.** A v0.8.48 session crashed while saving after the iron vote. The session had been running for nearly six hours. The cause is unknown.

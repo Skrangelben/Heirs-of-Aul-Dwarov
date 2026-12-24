@@ -1,0 +1,207 @@
+namespace = heirs_letters
+
+country_event = {
+    id = heirs_letters.1
+    title = heirs_letters.1.t
+    desc = { trigger = { is_variable_equal = { which = h43_first value = 1 } } desc = heirs_letters.1.duran }
+    desc = { trigger = { is_variable_equal = { which = h43_first value = 2 } } desc = heirs_letters.1.olin }
+    desc = { trigger = { is_variable_equal = { which = h43_first value = 3 } } desc = heirs_letters.1.other }
+    picture = GOOD_WITH_MONARCH_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.1.roll
+        custom_tooltip = heirs_letters.1.roll_tt
+        hidden_effect = { if = { limit = { ha50_founder = yes } set_variable = { which = ha50_roll value = 3 } add_ruler_modifier = { name = ha50_found_roll duration = -1 } } }
+    }
+    option = {
+        name = heirs_letters.1.doors
+        custom_tooltip = heirs_letters.1.doors_tt
+        hidden_effect = { if = { limit = { ha50_founder = yes } set_variable = { which = ha50_roll value = 4 } add_ruler_modifier = { name = ha50_found_doors duration = -1 } } }
+    }
+    option = {
+        name = heirs_letters.1.wall
+        custom_tooltip = heirs_letters.1.wall_tt
+        hidden_effect = { if = { limit = { ha50_founder = yes } set_variable = { which = ha50_roll value = 5 } add_ruler_modifier = { name = ha50_found_wall duration = -1 } } }
+    }
+}
+
+country_event = {
+    id = heirs_letters.10
+    title = heirs_letters.10.t
+    desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.10.erin }
+    desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.10.keeper }
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.10.read
+        trigger = { ha50_post = yes hl_nreplyable = yes }
+        custom_tooltip = heirs_letters.10.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_nreplyable = yes } hl_enter = yes set_variable = { which = hl_nread value = 1 } set_variable = { which = hl_page value = 11 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } }
+    }
+    option = {
+        name = heirs_letters.10.later
+        custom_tooltip = heirs_letters.10.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.11
+    title = heirs_letters.11.t
+    desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.11.erin }
+    desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.11.keeper }
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.11.read
+        trigger = { ha50_post = yes hl_epost_key = yes }
+        custom_tooltip = heirs_letters.11.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_epost_key = yes } hl_enter = yes hl_ereadnext = yes } }
+    }
+    option = {
+        name = heirs_letters.11.later
+        custom_tooltip = heirs_letters.11.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.12
+    title = heirs_letters.12.t
+    desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.12.erin }
+    desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.12.keeper }
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.12.read
+        trigger = { ha50_post = yes hl_epost_chair = yes }
+        custom_tooltip = heirs_letters.12.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_epost_chair = yes } hl_enter = yes hl_ereadnext = yes } }
+    }
+    option = {
+        name = heirs_letters.12.later
+        custom_tooltip = heirs_letters.12.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.13
+    title = heirs_letters.13.t
+    desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.13.erin }
+    desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.13.keeper }
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.13.read
+        trigger = { ha50_post = yes hl_epost_claim = yes }
+        custom_tooltip = heirs_letters.13.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_epost_claim = yes } hl_enter = yes hl_ereadnext = yes } }
+    }
+    option = {
+        name = heirs_letters.13.later
+        custom_tooltip = heirs_letters.13.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.14
+    title = heirs_letters.14.t
+    desc = heirs_letters.14.d
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.14.read
+        trigger = { ha50_post = yes hl_epost_fever = yes }
+        custom_tooltip = heirs_letters.14.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_epost_fever = yes } hl_enter = yes hl_ereadnext = yes } }
+    }
+    option = {
+        name = heirs_letters.14.later
+        custom_tooltip = heirs_letters.14.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.15
+    title = heirs_letters.15.t
+    desc = heirs_letters.15.d
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.15.read
+        trigger = { ha50_post = yes hl_epost_dissent = yes }
+        custom_tooltip = heirs_letters.15.read_tt
+        hidden_effect = { if = { limit = { ha50_post = yes hl_epost_dissent = yes } hl_enter = yes hl_ereadnext = yes } }
+    }
+    option = {
+        name = heirs_letters.15.later
+        custom_tooltip = heirs_letters.15.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.17
+    title = heirs_letters.17.t
+    desc = heirs_letters.17.d
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.17.meet
+        trigger = { ha50_meet = yes }
+        custom_tooltip = heirs_letters.17.meet_tt
+        hidden_effect = { if = { limit = { ha50_meet = yes } hl_enter = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } }
+    }
+    option = {
+        name = heirs_letters.17.later
+        custom_tooltip = heirs_letters.17.later_tt
+    }
+}
+
+country_event = {
+    id = heirs_letters.20
+    title = heirs_letters.20.t
+    desc = { trigger = { has_ruler_flag = h43_olin } desc = heirs_letters.20.olin }
+    desc = { trigger = { NOT = { has_ruler_flag = h43_olin } has_heir_flag = h43_olin } desc = heirs_letters.20.heir }
+    desc = { trigger = { NOT = { has_ruler_flag = h43_olin } NOT = { has_heir_flag = h43_olin } } desc = heirs_letters.20.court }
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.20.own
+        trigger = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } OR = { ha50_self = yes hl_ering = yes } }
+        custom_tooltip = heirs_letters.20.own_tt
+        hidden_effect = { if = { limit = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } OR = { ha50_self = yes hl_ering = yes } } hl_enter = yes set_variable = { which = ha50_present value = 1 } set_variable = { which = hl_ecall value = 1 } set_variable = { which = hl_page value = 18 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } set_variable = { which = ha50_audience value = 0 } }
+    }
+    option = {
+        name = heirs_letters.20.olin_heir
+        trigger = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } hl_eask = yes has_heir_flag = h43_olin }
+        custom_tooltip = heirs_letters.20.olin_heir_tt
+        hidden_effect = { if = { limit = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } } hl_enter = yes set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } set_variable = { which = ha50_audience value = 0 } }
+    }
+    option = {
+        name = heirs_letters.20.house
+        trigger = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } NOT = { AND = { hl_eask = yes has_heir_flag = h43_olin } } }
+        custom_tooltip = heirs_letters.20.house_tt
+        hidden_effect = { if = { limit = { ha50_pair = yes is_variable_equal = { which = ha50_audience value = 1 } } hl_enter = yes set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } set_variable = { which = ha50_audience value = 0 } }
+    }
+    option = {
+        name = heirs_letters.20.later
+        custom_tooltip = heirs_letters.20.later_tt
+        hidden_effect = { set_variable = { which = ha50_audience value = 0 } }
+    }
+}
+
+country_event = {
+    id = heirs_letters.21
+    title = heirs_letters.21.t
+    desc = heirs_letters.21.d
+    picture = heirs_agate_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = heirs_letters.21.visit
+        trigger = { hl_eunion = yes hl_eoffice = yes }
+        custom_tooltip = heirs_letters.21.visit_tt
+        hidden_effect = { if = { limit = { hl_eunion = yes hl_eoffice = yes } hl_enter = yes set_variable = { which = hl_page value = 15 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } }
+    }
+    option = {
+        name = heirs_letters.21.done
+        custom_tooltip = heirs_letters.21.done_tt
+    }
+}

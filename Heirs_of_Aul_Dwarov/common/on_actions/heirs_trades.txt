@@ -1,0 +1,97 @@
+on_yearly_pulse_4 = {
+    if = {
+        limit = { h50_at_table = yes }
+        if = {
+            limit = { check_variable = { which = h50_wait value = 1 } }
+            change_variable = { which = h50_wait value = -1 }
+        }
+        if = {
+            limit = {
+                NOT = { check_variable = { which = h50_wait value = 5 } }
+                OR = {
+            AND = { has_idea = administrative_council OR = { NOT = { is_variable_equal = { which = h50_prev value = 1 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = bureaucracy OR = { NOT = { is_variable_equal = { which = h50_prev value = 2 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = additional_colonists OR = { NOT = { is_variable_equal = { which = h50_prev value = 3 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = state_efficiency OR = { NOT = { is_variable_equal = { which = h50_prev value = 4 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = patron_of_art OR = { NOT = { is_variable_equal = { which = h50_prev value = 5 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = missionary_schools OR = { NOT = { is_variable_equal = { which = h50_prev value = 6 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = local_traditions OR = { NOT = { is_variable_equal = { which = h50_prev value = 7 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = quest_for_the_new_world OR = { NOT = { is_variable_equal = { which = h50_prev value = 8 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = merchant_traditions OR = { NOT = { is_variable_equal = { which = h50_prev value = 9 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = shrewd_commerce_practise OR = { NOT = { is_variable_equal = { which = h50_prev value = 10 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = grand_banquets OR = { NOT = { is_variable_equal = { which = h50_prev value = 11 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = tribute_system OR = { NOT = { is_variable_equal = { which = h50_prev value = 12 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = claim_fabrication OR = { NOT = { is_variable_equal = { which = h50_prev value = 13 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = long_echo OR = { NOT = { is_variable_equal = { which = h50_prev value = 14 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = boarding_parties OR = { NOT = { is_variable_equal = { which = h50_prev value = 15 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = bayonet_leaders OR = { NOT = { is_variable_equal = { which = h50_prev value = 16 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = battlefield_commisions OR = { NOT = { is_variable_equal = { which = h50_prev value = 17 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = private_to_marshal OR = { NOT = { is_variable_equal = { which = h50_prev value = 18 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = mass_army OR = { NOT = { is_variable_equal = { which = h50_prev value = 19 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = organised_mercenary_payment OR = { NOT = { is_variable_equal = { which = h50_prev value = 20 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = noble_knights OR = { NOT = { is_variable_equal = { which = h50_prev value = 21 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = tradition_of_payment OR = { NOT = { is_variable_equal = { which = h50_prev value = 22 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = servants_of_god OR = { NOT = { is_variable_equal = { which = h50_prev value = 23 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = horse_lords OR = { NOT = { is_variable_equal = { which = h50_prev value = 24 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = indigenous_bountiful_land OR = { NOT = { is_variable_equal = { which = h50_prev value = 25 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = DA_Medicine_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 26 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = DA_Mechanics_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 27 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = DA_Arcane_arts_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 28 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = DA_Alchemy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 29 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = DA_Metallurgy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 30 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = anbexp_dw_rekindle_the_halls OR = { NOT = { is_variable_equal = { which = h50_prev value = 31 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_crown_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 32 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_charters_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 33 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_industry_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 34 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_peoples_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 35 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_spine_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 36 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_army_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 37 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+            AND = { has_idea = ha88_arsenal_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 38 } } NOT = { check_variable = { which = h50_wait value = 1 } } } }
+                }
+            }
+            random = {
+                chance = 35
+                random_list = {
+                1 = { trigger = { has_idea = administrative_council OR = { NOT = { is_variable_equal = { which = h50_prev value = 1 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.1 } }
+                1 = { trigger = { has_idea = bureaucracy OR = { NOT = { is_variable_equal = { which = h50_prev value = 2 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.2 } }
+                1 = { trigger = { has_idea = additional_colonists OR = { NOT = { is_variable_equal = { which = h50_prev value = 3 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.3 } }
+                1 = { trigger = { has_idea = state_efficiency OR = { NOT = { is_variable_equal = { which = h50_prev value = 4 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.4 } }
+                1 = { trigger = { has_idea = patron_of_art OR = { NOT = { is_variable_equal = { which = h50_prev value = 5 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.5 } }
+                1 = { trigger = { has_idea = missionary_schools OR = { NOT = { is_variable_equal = { which = h50_prev value = 6 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.6 } }
+                1 = { trigger = { has_idea = local_traditions OR = { NOT = { is_variable_equal = { which = h50_prev value = 7 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.7 } }
+                1 = { trigger = { has_idea = quest_for_the_new_world OR = { NOT = { is_variable_equal = { which = h50_prev value = 8 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.8 } }
+                1 = { trigger = { has_idea = merchant_traditions OR = { NOT = { is_variable_equal = { which = h50_prev value = 9 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.9 } }
+                1 = { trigger = { has_idea = shrewd_commerce_practise OR = { NOT = { is_variable_equal = { which = h50_prev value = 10 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.10 } }
+                1 = { trigger = { has_idea = grand_banquets OR = { NOT = { is_variable_equal = { which = h50_prev value = 11 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.11 } }
+                1 = { trigger = { has_idea = tribute_system OR = { NOT = { is_variable_equal = { which = h50_prev value = 12 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.12 } }
+                1 = { trigger = { has_idea = claim_fabrication OR = { NOT = { is_variable_equal = { which = h50_prev value = 13 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.13 } }
+                1 = { trigger = { has_idea = long_echo OR = { NOT = { is_variable_equal = { which = h50_prev value = 14 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.14 } }
+                1 = { trigger = { has_idea = boarding_parties OR = { NOT = { is_variable_equal = { which = h50_prev value = 15 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.15 } }
+                1 = { trigger = { has_idea = bayonet_leaders OR = { NOT = { is_variable_equal = { which = h50_prev value = 16 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.16 } }
+                1 = { trigger = { has_idea = battlefield_commisions OR = { NOT = { is_variable_equal = { which = h50_prev value = 17 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.17 } }
+                1 = { trigger = { has_idea = private_to_marshal OR = { NOT = { is_variable_equal = { which = h50_prev value = 18 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.18 } }
+                1 = { trigger = { has_idea = mass_army OR = { NOT = { is_variable_equal = { which = h50_prev value = 19 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.19 } }
+                1 = { trigger = { has_idea = organised_mercenary_payment OR = { NOT = { is_variable_equal = { which = h50_prev value = 20 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.20 } }
+                1 = { trigger = { has_idea = noble_knights OR = { NOT = { is_variable_equal = { which = h50_prev value = 21 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.21 } }
+                1 = { trigger = { has_idea = tradition_of_payment OR = { NOT = { is_variable_equal = { which = h50_prev value = 22 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.22 } }
+                1 = { trigger = { has_idea = servants_of_god OR = { NOT = { is_variable_equal = { which = h50_prev value = 23 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.23 } }
+                1 = { trigger = { has_idea = horse_lords OR = { NOT = { is_variable_equal = { which = h50_prev value = 24 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.24 } }
+                1 = { trigger = { has_idea = indigenous_bountiful_land OR = { NOT = { is_variable_equal = { which = h50_prev value = 25 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.25 } }
+                1 = { trigger = { has_idea = DA_Medicine_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 26 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.26 } }
+                1 = { trigger = { has_idea = DA_Mechanics_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 27 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.27 } }
+                1 = { trigger = { has_idea = DA_Arcane_arts_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 28 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.28 } }
+                1 = { trigger = { has_idea = DA_Alchemy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 29 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.29 } }
+                1 = { trigger = { has_idea = DA_Metallurgy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 30 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.30 } }
+                1 = { trigger = { has_idea = anbexp_dw_rekindle_the_halls OR = { NOT = { is_variable_equal = { which = h50_prev value = 31 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.31 } }
+                1 = { trigger = { has_idea = ha88_crown_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 32 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.32 } }
+                1 = { trigger = { has_idea = ha88_charters_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 33 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.33 } }
+                1 = { trigger = { has_idea = ha88_industry_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 34 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.34 } }
+                1 = { trigger = { has_idea = ha88_peoples_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 35 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.35 } }
+                1 = { trigger = { has_idea = ha88_spine_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 36 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.36 } }
+                1 = { trigger = { has_idea = ha88_army_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 37 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.37 } }
+                1 = { trigger = { has_idea = ha88_arsenal_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 38 } } NOT = { check_variable = { which = h50_wait value = 1 } } } } country_event = { id = h50.38 } }
+                }
+            }
+        }
+    }
+}

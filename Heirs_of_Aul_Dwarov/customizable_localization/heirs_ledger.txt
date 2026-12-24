@@ -2071,6 +2071,7 @@ defined_text = {
 defined_text = {
     name = hl_e_visit_get
     random = no
+    text = { localisation_key = hl_e_travelling trigger = { check_variable = { which = ha50_gap value = 1 } hl_eoffice = yes } }
     text = { localisation_key = hl_e_visit_0 trigger = { NOT = { AND = { anbexp_khu_open = yes } } } }
     text = { localisation_key = hl_e_visit_1 trigger = { check_variable = { which = hl_erift value = 2 } } }
     text = { localisation_key = hl_e_visit_2 trigger = { check_variable = { which = hl_erift value = 1 } } }
@@ -2146,6 +2147,7 @@ defined_text = {
 defined_text = {
     name = hl_e_own_get
     random = no
+    text = { localisation_key = hl_e_royal_yes trigger = { is_variable_equal = { which = hl_ecall value = 1 } NOT = { has_ruler_flag = h43_olin } hl_ering = yes } }
     text = { localisation_key = hl_e_own_0 trigger = { AND = { is_variable_equal = { which = hl_ecall value = 1 } hl_ering = yes } } }
     text = { localisation_key = hl_e_own_1 trigger = { is_variable_equal = { which = hl_ecall value = 1 } } }
     text = { localisation_key = hl_e_own_2 trigger = { NOT = { AND = { hl_eask = yes } } } }
@@ -2155,6 +2157,7 @@ defined_text = {
 defined_text = {
     name = hl_capt_when_get
     random = no
+    text = { localisation_key = hl_e_royal_when trigger = { is_variable_equal = { which = hl_ecall value = 1 } NOT = { has_ruler_flag = h43_olin } } }
     text = { localisation_key = hl_capt_when_0 trigger = { is_variable_equal = { which = hl_ecall value = 1 } } }
     text = { localisation_key = hl_capt_when_1 trigger = { always = yes } }
 }

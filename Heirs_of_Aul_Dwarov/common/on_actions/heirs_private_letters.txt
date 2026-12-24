@@ -1,0 +1,21 @@
+on_new_monarch = {
+    if = { limit = { OR = { check_variable = { which = ha50_audience value = 1 }
+                           check_variable = { which = ha50_present value = 1 }
+                           AND = { hl_window = yes is_variable_equal = { which = hl_page value = 18 } } } }
+        set_variable = { which = ha50_audience value = 0 }
+        set_variable = { which = ha50_present value = 0 }
+        if = { limit = { hl_window = yes is_variable_equal = { which = hl_page value = 18 } }
+            set_variable = { which = hl_page value = 15 }
+            set_variable = { which = hl_review value = 0 }
+        }
+    }
+}
+on_monthly_pulse = {
+    if = { limit = { heirs_vault_realm = yes mission_completed = anbexp_khu_bank hl_etime = yes }
+        ha50_post_day = yes
+        if = { limit = { ha50_room = yes ha50_post = yes }
+            hl_nfirst = yes
+            ha50_delivery = yes
+        }
+    }
+}

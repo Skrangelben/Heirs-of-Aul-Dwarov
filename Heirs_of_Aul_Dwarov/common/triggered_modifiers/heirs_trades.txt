@@ -1,0 +1,250 @@
+h50_way_administrative_3 = {
+    potential = { h50_realm = yes has_idea_group = administrative_ideas }
+    trigger = { has_idea = adaptability  }
+    state_maintenance_modifier = -0.05
+}
+h50_way_economic_2 = {
+    potential = { h50_realm = yes has_idea_group = economic_ideas }
+    trigger = { has_idea = national_bank  }
+    inflation_reduction = 0.03
+}
+h50_way_economic_5 = {
+    potential = { h50_realm = yes has_idea_group = economic_ideas }
+    trigger = { has_idea = debt_and_loans anbexp_khu_open = yes }
+    yearly_corruption = -0.03
+}
+h50_way_expansion_4 = {
+    potential = { h50_realm = yes has_idea_group = expansion_ideas }
+    trigger = { has_idea = vice_roys  }
+    build_time = -0.08
+}
+h50_way_infrastructure_4 = {
+    potential = { h50_realm = yes has_idea_group = infrastructure_ideas }
+    trigger = { has_idea = expanded_infrastructure_network  }
+    movement_speed = 0.03
+}
+h50_way_innovativeness_3 = {
+    potential = { h50_realm = yes has_idea_group = innovativeness_ideas }
+    trigger = { has_idea = scientific_revolution  }
+    global_institution_spread = 0.08
+}
+h50_way_religious_3 = {
+    potential = { h50_realm = yes has_idea_group = religious_ideas }
+    trigger = { has_idea = divine_supremacy  }
+    prestige_decay = -0.005
+}
+h50_way_humanist_4 = {
+    potential = { h50_realm = yes has_idea_group = humanist_ideas }
+    trigger = { has_idea = cultural_ties  }
+    improve_relation_modifier = 0.05
+}
+h50_way_exploration_1 = {
+    potential = { h50_realm = yes has_idea_group = exploration_ideas }
+    trigger = { has_idea = quest_for_the_new_world  }
+    global_supply_limit_modifier = 0.08
+}
+h50_way_exploration_7 = {
+    potential = { h50_realm = yes has_idea_group = exploration_ideas }
+    trigger = { has_idea = global_empire  }
+    movement_speed = 0.04
+}
+h50_way_maritime_1 = {
+    potential = { h50_realm = yes has_idea_group = maritime_ideas }
+    trigger = { has_idea = merchant_traditions  }
+    caravan_power = 0.15
+}
+h50_way_maritime_3 = {
+    potential = { h50_realm = yes has_idea_group = maritime_ideas }
+    trigger = { has_idea = sheltered_ports  }
+    build_cost = -0.05
+}
+h50_way_maritime_5 = {
+    potential = { h50_realm = yes has_idea_group = maritime_ideas }
+    trigger = { has_idea = ships_penny  }
+    trade_steering = 0.10
+}
+h50_way_maritime_7 = {
+    potential = { h50_realm = yes has_idea_group = maritime_ideas }
+    trigger = { has_idea = naval_fighting_instruction h16_exports = yes }
+    trade_efficiency = 0.05
+}
+h50_way_trade_3 = {
+    potential = { h50_realm = yes has_idea_group = trade_ideas }
+    trigger = { has_idea = merchant_adventures  }
+    global_prov_trade_power_modifier = 0.05
+}
+h50_way_diplomatic_4 = {
+    potential = { h50_realm = yes has_idea_group = diplomatic_ideas }
+    trigger = { has_idea = benign_diplomats  }
+    envoy_travel_time = -0.10
+}
+h50_way_influence_1 = {
+    potential = { h50_realm = yes has_idea_group = influence_ideas }
+    trigger = { has_idea = tribute_system  }
+    state_maintenance_modifier = -0.10
+}
+h50_way_influence_3 = {
+    potential = { h50_realm = yes has_idea_group = influence_ideas }
+    trigger = { has_idea = integrated_elites  }
+    advisor_pool = 1
+}
+h50_way_influence_5 = {
+    potential = { h50_realm = yes has_idea_group = influence_ideas }
+    trigger = { has_idea = diplomatic_influence  }
+    all_estate_loyalty_equilibrium = 0.02
+}
+h50_way_influence_7 = {
+    potential = { h50_realm = yes has_idea_group = influence_ideas }
+    trigger = { has_idea = marcher_lords ha88_session = yes }
+    reform_progress_growth = 0.08
+}
+h50_way_spy_6 = {
+    potential = { h50_realm = yes has_idea_group = spy_ideas }
+    trigger = { has_idea = privateers  }
+    global_spy_defence = 0.10
+}
+h50_way_court_3 = {
+    potential = { h50_realm = yes has_idea_group = court_ideas }
+    trigger = { has_idea = welcoming_ceremonies  }
+    prestige = 0.25
+}
+h50_way_naval_1 = {
+    potential = { h50_realm = yes has_idea_group = naval_ideas }
+    trigger = { has_idea = boarding_parties  }
+    garrison_size = 0.15
+}
+h50_way_naval_3 = {
+    potential = { h50_realm = yes has_idea_group = naval_ideas }
+    trigger = { has_idea = naval_cadets  }
+    fort_maintenance_modifier = -0.10
+}
+h50_way_naval_5 = {
+    potential = { h50_realm = yes has_idea_group = naval_ideas }
+    trigger = { has_idea = press_gangs  }
+    defensiveness = 0.10
+}
+h50_way_naval_7 = {
+    potential = { h50_realm = yes has_idea_group = naval_ideas }
+    trigger = { has_idea = superior_seamanship h15_running = yes }
+    manpower_recovery_speed = 0.08
+}
+h50_way_offensive_5 = {
+    potential = { h50_realm = yes has_idea_group = offensive_ideas }
+    trigger = { has_idea = engineer_corps  }
+    global_regiment_recruit_speed = -0.05
+}
+h50_way_defensive_5 = {
+    potential = { h50_realm = yes has_idea_group = defensive_ideas }
+    trigger = { has_idea = defensive_mentality  }
+    garrison_size = 0.05
+}
+h50_way_quality_4 = {
+    potential = { h50_realm = yes has_idea_group = quality_ideas }
+    trigger = { has_idea = escort_ships  }
+    reinforce_cost_modifier = -0.05
+}
+h50_way_quality_6 = {
+    potential = { h50_realm = yes has_idea_group = quality_ideas }
+    trigger = { has_idea = copper_bottoms  }
+    drill_gain_modifier = 0.05
+}
+h50_way_quantity_4 = {
+    potential = { h50_realm = yes has_idea_group = quantity_ideas }
+    trigger = { has_idea = camp_followers h16_exports = yes }
+    reinforce_speed = 0.05
+}
+h50_way_mercenary_3 = {
+    potential = { h50_realm = yes has_idea_group = mercenary_ideas }
+    trigger = { has_idea = expanded_contracts  }
+    mercenary_cost = -0.05
+}
+h50_way_aristocracy_1 = {
+    potential = { h50_realm = yes has_idea_group = aristocracy_ideas }
+    trigger = { has_idea = noble_knights  }
+    leader_cost = -0.05
+}
+h50_way_plutocracy_3 = {
+    potential = { h50_realm = yes has_idea_group = plutocracy_ideas }
+    trigger = { has_idea = bill_of_rights  }
+    caravan_power = 0.05
+}
+h50_way_theocracy_3 = {
+    potential = { h50_realm = yes has_idea_group = theocracy_gov_ideas }
+    trigger = { has_idea = friends_in_high_places  }
+    stability_cost_modifier = -0.05
+}
+h50_way_horde_4 = {
+    potential = { h50_realm = yes has_idea_group = horde_gov_ideas }
+    trigger = { has_idea = there_shall_be_no_grass  }
+    global_supply_limit_modifier = 0.10
+}
+h50_way_indigenous_1 = {
+    potential = { h50_realm = yes has_idea_group = indigenous_ideas }
+    trigger = { has_idea = indigenous_bountiful_land  }
+    movement_speed = 0.03
+}
+h50_way_medicine_3 = {
+    potential = { h50_realm = yes has_idea_group = DA_Medicine_ideas }
+    trigger = { has_idea = DA_Medicine_ideas3  }
+    manpower_recovery_speed = 0.03
+}
+h50_way_mechanics_3 = {
+    potential = { h50_realm = yes has_idea_group = DA_Mechanics_ideas }
+    trigger = { has_idea = DA_Mechanics_ideas3 h12_yard1 = yes }
+    build_time = -0.05
+}
+h50_way_arcane_arts_4 = {
+    potential = { h50_realm = yes has_idea_group = DA_Arcane_arts_ideas }
+    trigger = { has_idea = DA_Arcane_arts_ideas4  }
+    global_spy_defence = 0.05
+}
+h50_way_alchemy_3 = {
+    potential = { h50_realm = yes has_idea_group = DA_Alchemy_ideas }
+    trigger = { has_idea = DA_Alchemy_ideas3 ha88_workshop = yes }
+    production_efficiency = 0.03
+}
+h50_way_metallurgy_3 = {
+    potential = { h50_realm = yes has_idea_group = DA_Metallurgy_ideas }
+    trigger = { has_idea = DA_Metallurgy_ideas3  }
+    artillery_cost = -0.03
+}
+h50_way_legacy_2 = {
+    potential = { h50_realm = yes has_idea_group = dwarf_ras_ideas }
+    trigger = { has_idea = anbexp_dw_revive_dwarovrod  }
+    prestige = 0.20
+}
+h50_way_crown_5 = {
+    potential = { h50_realm = yes has_idea_group = ha88_crown_ideas }
+    trigger = { has_idea = ha88_crown_5 anbexp_khu_open = yes }
+    yearly_corruption = -0.02
+}
+h50_way_charters_4 = {
+    potential = { h50_realm = yes has_idea_group = ha88_charters_ideas }
+    trigger = { has_idea = ha88_charters_4 is_at_war = no }
+    build_time = -0.05
+}
+h50_way_industry_3 = {
+    potential = { h50_realm = yes has_idea_group = ha88_industry_ideas }
+    trigger = { has_idea = ha88_industry_3 ha88_delivery = yes }
+    trade_steering = 0.05
+}
+h50_way_peoples_2 = {
+    potential = { h50_realm = yes has_idea_group = ha88_peoples_ideas }
+    trigger = { has_idea = ha88_peoples_2  }
+    improve_relation_modifier = 0.05
+}
+h50_way_spine_4 = {
+    potential = { h50_realm = yes has_idea_group = ha88_spine_ideas }
+    trigger = { has_idea = ha88_spine_4 is_at_war = yes }
+    fort_maintenance_modifier = -0.05
+}
+h50_way_army_2 = {
+    potential = { h50_realm = yes has_idea_group = ha88_army_ideas }
+    trigger = { has_idea = ha88_army_2 ha88_drill = yes }
+    reinforce_speed = 0.05
+}
+h50_way_arsenal_4 = {
+    potential = { h50_realm = yes has_idea_group = ha88_arsenal_ideas }
+    trigger = { has_idea = ha88_arsenal_4 ha88_workshop = yes }
+    artillery_cost = -0.05
+}

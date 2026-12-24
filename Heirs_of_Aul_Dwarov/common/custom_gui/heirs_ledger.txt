@@ -4638,7 +4638,7 @@ custom_button = {
     potential = { hl_eread = yes is_variable_equal = { which = hl_page value = 15 } NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } }
     frame = { number = 2 trigger = { always = yes } }
     tooltip = hl_ec_union_tip
-    effect = { hidden_effect = { if = { limit = { hl_eread = yes is_variable_equal = { which = hl_page value = 15 } NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } hl_window = yes always = yes } set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } } }
+    effect = { hidden_effect = { if = { limit = { hl_eread = yes is_variable_equal = { which = hl_page value = 15 } NOT = { AND = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } is_variable_equal = { which = hl_evow value = 0 } check_variable = { which = hl_eclaim value = 1 } hl_window = yes always = yes } if = { limit = { ha50_self = yes } hl_dismiss = yes ha50_invite = yes } else = { set_variable = { which = hl_page value = 16 } set_variable = { which = hl_review value = 0 } hl_refresh = yes } } } }
 }
 
 custom_text_box = {

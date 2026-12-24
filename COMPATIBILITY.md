@@ -1,6 +1,6 @@
 # Compatibility & load order
 
-**Heirs of Aul-Dwarov · v0.8.49 public alpha · EU4 1.37.5**
+**Heirs of Aul-Dwarov · v0.8.50 public alpha · EU4 1.37.5**
 
 For your first campaign, create a fresh playset with **just these three mods**, in this order.
 
@@ -9,6 +9,8 @@ For your first campaign, create a fresh playset with **just these three mods**, 
 3. Heirs of Aul-Dwarov
 
 I recommend [starting a new campaign](INSTALLATION.md). I tested the GitLab build of Anbennar-PublicFork. Compatibility with the Steam edition, other builds and existing campaigns is unverified.
+
+I compared the Heirs files with AKT 1.6 again for this release. The new overlap is the Hold Exploration payment script. [See the integration guide and all shared AKT files](AKT_INTEGRATION.md).
 
 ## Why keep the playset small?
 

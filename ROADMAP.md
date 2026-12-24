@@ -1,6 +1,6 @@
 # Plans for the holds
 
-These are proposals for discussion. Player feedback will guide the order.
+My aim is [a whole campaign under the mountain](UNDER_THE_MOUNTAIN.md). These are proposals for discussion. Player feedback will guide the order.
 
 ## First priorities
 
@@ -14,6 +14,6 @@ These are proposals for discussion. Player feedback will guide the order.
 - Extend the work to more holds across the Serpentspine, with the aim of eventually covering every hold.
 - Decide how future hold books should balance discoveries about the past with the history of the player's own campaign.
 - Add more events that show how the Crown’s decisions affect the people who live and work in the holds.
-- Adapt existing idea groups to life in the Serpentspine. For example, Exploration Ideas could make it cheaper to send expeditions deeper into a hold.
+- Keep adapting the idea groups to life in the Serpentspine. The first pass is in [v0.8.50](BOOK_OF_TRADES.md). Does the rebate on AKT expeditions give you a reason to take Exploration? Which groups would you still pass over?
 
 [Share your thoughts](FEEDBACK.md)
