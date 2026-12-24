@@ -5,6 +5,7 @@ dwarf_ras_ideas = {
 	category = DIP
 
 	trigger = {
+		NOT = { h50_realm = yes }
 		OR = {
 			has_country_modifier = dwarven_administration
 			racial_mil_can_switch_to_selected_race_military_conditions = { race = dwarven }

@@ -1,0 +1,67 @@
+namespace = heirs_house
+
+country_event = {
+    id = heirs_house.1
+    title = heirs_house.1.t
+    desc = { trigger = { is_female = no } desc = heirs_house.1.dwalra.d }
+    desc = { trigger = { is_female = yes } desc = heirs_house.1.dwalin.d }
+    picture = ROYAL_COUPLE_FUTURE_eventPicture
+    is_triggered_only = yes
+    trigger = { h52_house_free = yes }
+    # Waiting or allowing the event to time out is never consent.
+    option = {
+        name = heirs_house.1.refuse
+        custom_tooltip = h52_refuse_tt
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = heirs_house.1.dwalra
+        trigger = { h52_house_free = yes is_female = no }
+        custom_tooltip = h52_dwalra_tt
+        hidden_effect = {
+            # Recheck at acceptance. A wedding or a succession may intervene while open.
+            if = {
+                limit = { h52_house_free = yes is_female = no }
+                define_consort = {
+                    name = "Dwalra"
+                    dynasty = "Amldihrus"
+                    female = yes
+                    age = 56
+                    culture = kronium_dwarf
+                    religion = ROOT
+                    adm = 3 dip = 5 mil = 2
+                }
+                if = {
+                    limit = { has_consort = yes }
+                    add_country_modifier = { name = h52_wall_pact duration = 3650 }
+                }
+            }
+        }
+        ai_chance = { factor = 0 }
+    }
+    option = {
+        name = heirs_house.1.dwalin
+        trigger = { h52_house_free = yes is_female = yes }
+        custom_tooltip = h52_dwalin_tt
+        hidden_effect = {
+            # Recheck at acceptance. A wedding or a succession may intervene while open.
+            if = {
+                limit = { h52_house_free = yes is_female = yes }
+                define_consort = {
+                    name = "Dwalin"
+                    dynasty = "Amldihrus"
+                    female = no
+                    age = 56
+                    culture = kronium_dwarf
+                    religion = ROOT
+                    adm = 3 dip = 5 mil = 2
+                }
+                if = {
+                    limit = { has_consort = yes }
+                    add_country_modifier = { name = h52_wall_pact duration = 3650 }
+                }
+            }
+        }
+        ai_chance = { factor = 0 }
+    }
+}

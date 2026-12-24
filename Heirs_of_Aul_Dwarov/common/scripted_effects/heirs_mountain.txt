@@ -1,0 +1,37 @@
+hw51_summon = {
+    if = { limit = { hp86_realm = yes NOT = { hw51_bound = yes } NOT = { has_country_flag = hw51_called } } set_country_flag = hw51_called country_event = { id = hw51.101 days = 1 } }
+}
+
+hw51_enrol = {
+    if = { limit = { is_city = yes owner = { h50_realm = yes } NOT = { has_province_flag = hw51_roll } } set_province_flag = hw51_roll if = { limit = { DA_has_standard_fort = yes NOT = { has_province_flag = hw51_build } } set_province_flag = hw51_built }
+    add_province_triggered_modifier = hw51_scriptorium
+    add_province_triggered_modifier = hw51_waterwheels
+    add_province_triggered_modifier = hw51_quarter
+    add_province_triggered_modifier = hw51_delivered
+    add_province_triggered_modifier = hw51_mason
+    add_province_triggered_modifier = hw51_cistern
+    add_province_triggered_modifier = hw51_masterkey
+    add_province_triggered_modifier = hw51_lintel
+    add_province_triggered_modifier = hw51_watch
+    add_province_triggered_modifier = hw51_shared
+    add_province_triggered_modifier = hw51_supply }
+}
+
+hw51_clear = {
+    if = { limit = { has_province_flag = hw51_roll } clr_province_flag = hw51_roll
+    remove_province_triggered_modifier = hw51_scriptorium
+    remove_province_triggered_modifier = hw51_waterwheels
+    remove_province_triggered_modifier = hw51_quarter
+    remove_province_triggered_modifier = hw51_delivered
+    remove_province_triggered_modifier = hw51_mason
+    remove_province_triggered_modifier = hw51_cistern
+    remove_province_triggered_modifier = hw51_masterkey
+    remove_province_triggered_modifier = hw51_lintel
+    remove_province_triggered_modifier = hw51_watch
+    remove_province_triggered_modifier = hw51_shared
+    remove_province_triggered_modifier = hw51_supply }
+}
+
+hw51_paid = {
+    if = { limit = { OR = { full_idea_group = hw51_d4_ideas has_active_policy = hw51_p_a1_d4 } } remove_country_modifier = hw51_return add_country_modifier = { name = hw51_return duration = 730 } }
+}

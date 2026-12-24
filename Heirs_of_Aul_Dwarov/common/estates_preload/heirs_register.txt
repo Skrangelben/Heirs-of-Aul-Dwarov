@@ -1,0 +1,68 @@
+# The register never enters play. The rates below only describe scripted benefits.
+estate_h52_register = {
+    modifier_definition = {
+        type = privileges
+        key = h52_keys
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_coins
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_writ
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_rule
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_lens
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_tools
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_seal
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h52_gate
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h52_hammer
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h52_lamp
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h52_crate
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h52_volley
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h52_bore
+        trigger = { always = yes }
+    }
+}

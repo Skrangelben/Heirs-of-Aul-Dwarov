@@ -1,0 +1,43 @@
+country_decisions = {
+    hw51_volley = {
+        potential = { h50_realm = yes full_idea_group = hw51_m10_ideas mil_tech = 7 NOT = { has_country_flag = hw51_volleys } }
+        allow = { is_at_war = no OR = { NOT = { has_country_flag = hw51_changed } had_country_flag = { flag = hw51_changed days = 3650 } } }
+        effect = { set_country_flag = hw51_volleys clr_country_flag = hw51_changed set_country_flag = hw51_changed }
+        ai_will_do = { factor = 0 }
+    }
+
+    hw51_pike = {
+        potential = { h50_realm = yes full_idea_group = hw51_m10_ideas mil_tech = 7 has_country_flag = hw51_volleys }
+        allow = { is_at_war = no OR = { NOT = { has_country_flag = hw51_changed } had_country_flag = { flag = hw51_changed days = 3650 } } }
+        effect = { clr_country_flag = hw51_volleys clr_country_flag = hw51_changed set_country_flag = hw51_changed }
+        ai_will_do = { factor = 0 }
+    }
+
+    hw51_tutor = {
+        potential = { h50_realm = yes full_idea_group = hw51_d10_ideas hw51_hosting = yes }
+        allow = { OR = { NOT = { has_country_flag = hw51_tutor } had_country_flag = { flag = hw51_tutor days = 3650 } } }
+        effect = { country_event = { id = hw51.102 } }
+        ai_will_do = { factor = 0 }
+    }
+
+    hw51_first_tutor = {
+        potential = { h50_realm = yes full_idea_group = hw51_d10_ideas NOT = { hw51_hosting = yes } OR = { NOT = { has_country_flag = hw51_first_tutor } had_country_flag = { flag = hw51_first_tutor days = 2 } } }
+        allow = { always = yes }
+        effect = { country_event = { id = hw51.102 } }
+        ai_will_do = { factor = 0 }
+    }
+
+    hw51_gate = {
+        potential = { h50_realm = yes full_idea_group = hw51_m5_ideas is_at_war = no has_country_flag = hw51_war any_owned_province = { hw51_damaged = yes } }
+        allow = { OR = { NOT = { has_country_flag = hw51_use_gate } had_country_flag = { flag = hw51_use_gate days = 3650 } } }
+        effect = { country_event = { id = hw51.103 } }
+        ai_will_do = { factor = 0 }
+    }
+
+    hw51_depot = {
+        potential = { h50_realm = yes full_idea_group = hw51_d12_ideas  any_owned_province = { hw51_hungry = yes } }
+        allow = { OR = { NOT = { has_country_flag = hw51_use_depot } had_country_flag = { flag = hw51_use_depot days = 1825 } } }
+        effect = { country_event = { id = hw51.104 } }
+        ai_will_do = { factor = 0 }
+    }
+}

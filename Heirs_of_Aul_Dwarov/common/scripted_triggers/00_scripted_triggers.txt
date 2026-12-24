@@ -760,8 +760,8 @@ was_never_end_game_tag_trigger = {	#Country Scope
 			NOT = { was_tag = I99 } #Nizhn Korvesto
 			NOT = { tag = I99 } #Nizhn Korvesto
 
-			NOT = { was_tag = F78 } #Å aznekaru
-			NOT = { tag = F78 } #Å aznekaru (Overclan)
+			NOT = { was_tag = F78 } #Šaznekaru
+			NOT = { tag = F78 } #Šaznekaru (Overclan)
 
 			NOT = { was_tag = M03 } #Svaikzenszel
 			NOT = { tag = M03 } #Svaikzenszel
@@ -2518,9 +2518,16 @@ has_completed_idea_group_of_category = {
 				full_idea_group = infrastructure_ideas
 				full_idea_group = DA_Medicine_ideas
 				full_idea_group = DA_Mechanics_ideas
-				full_idea_group = ha88_crown_ideas
-				full_idea_group = ha88_charters_ideas
+				full_idea_group = hw51_a11_ideas
 				full_idea_group = ha88_industry_ideas
+				full_idea_group = hw51_a1_ideas
+				full_idea_group = hw51_a2_ideas
+				full_idea_group = hw51_a3_ideas
+				full_idea_group = hw51_a4_ideas
+				full_idea_group = hw51_a5_ideas
+				full_idea_group = hw51_a6_ideas
+				full_idea_group = hw51_a7_ideas
+				full_idea_group = hw51_a10_ideas
 			}
 		}
 	]
@@ -2539,6 +2546,15 @@ has_completed_idea_group_of_category = {
 				full_idea_group = DA_Arcane_arts_ideas
 				full_idea_group = DA_Alchemy_ideas
 				full_idea_group = ha88_peoples_ideas
+				full_idea_group = hw51_d1_ideas
+				full_idea_group = hw51_d2_ideas
+				full_idea_group = hw51_d3_ideas
+				full_idea_group = hw51_d4_ideas
+				full_idea_group = hw51_d5_ideas
+				full_idea_group = hw51_d6_ideas
+				full_idea_group = hw51_d9_ideas
+				full_idea_group = hw51_d10_ideas
+				full_idea_group = hw51_d12_ideas
 			}
 		}
 	]
@@ -2552,6 +2568,14 @@ has_completed_idea_group_of_category = {
 				full_idea_group = DA_Metallurgy_ideas
 				full_idea_group = ha88_spine_ideas
 				full_idea_group = ha88_army_ideas
+				full_idea_group = hw51_m1_ideas
+				full_idea_group = hw51_m2_ideas
+				full_idea_group = hw51_m3_ideas
+				full_idea_group = hw51_m4_ideas
+				full_idea_group = hw51_m5_ideas
+				full_idea_group = hw51_m6_ideas
+				full_idea_group = hw51_m9_ideas
+				full_idea_group = hw51_m10_ideas
 				full_idea_group = ha88_arsenal_ideas
 				full_idea_group = quality_ideas
 				full_idea_group = quantity_ideas
@@ -2579,9 +2603,16 @@ num_of_completed_idea_groups_by_category = {
 			full_idea_group = infrastructure_ideas
 			full_idea_group = DA_Medicine_ideas
 			full_idea_group = DA_Mechanics_ideas
-			full_idea_group = ha88_crown_ideas
-			full_idea_group = ha88_charters_ideas
+			full_idea_group = hw51_a11_ideas
 			full_idea_group = ha88_industry_ideas
+			full_idea_group = hw51_a1_ideas
+			full_idea_group = hw51_a2_ideas
+			full_idea_group = hw51_a3_ideas
+			full_idea_group = hw51_a4_ideas
+			full_idea_group = hw51_a5_ideas
+			full_idea_group = hw51_a6_ideas
+			full_idea_group = hw51_a7_ideas
+			full_idea_group = hw51_a10_ideas
 		]
 		[[dip_ideas]
 			full_idea_group = spy_ideas
@@ -2595,6 +2626,15 @@ num_of_completed_idea_groups_by_category = {
 			full_idea_group = DA_Arcane_arts_ideas
 			full_idea_group = DA_Alchemy_ideas
 			full_idea_group = ha88_peoples_ideas
+			full_idea_group = hw51_d1_ideas
+			full_idea_group = hw51_d2_ideas
+			full_idea_group = hw51_d3_ideas
+			full_idea_group = hw51_d4_ideas
+			full_idea_group = hw51_d5_ideas
+			full_idea_group = hw51_d6_ideas
+			full_idea_group = hw51_d9_ideas
+			full_idea_group = hw51_d10_ideas
+			full_idea_group = hw51_d12_ideas
 		]
 		[[mil_ideas]
 			full_idea_group = aristocracy_ideas
@@ -2603,6 +2643,14 @@ num_of_completed_idea_groups_by_category = {
 			full_idea_group = DA_Metallurgy_ideas
 			full_idea_group = ha88_spine_ideas
 			full_idea_group = ha88_army_ideas
+			full_idea_group = hw51_m1_ideas
+			full_idea_group = hw51_m2_ideas
+			full_idea_group = hw51_m3_ideas
+			full_idea_group = hw51_m4_ideas
+			full_idea_group = hw51_m5_ideas
+			full_idea_group = hw51_m6_ideas
+			full_idea_group = hw51_m9_ideas
+			full_idea_group = hw51_m10_ideas
 			full_idea_group = ha88_arsenal_ideas
 			full_idea_group = quality_ideas
 			full_idea_group = quantity_ideas
@@ -2628,9 +2676,16 @@ num_of_idea_groups_chosen = {
 		has_idea_group = infrastructure_ideas
 		has_idea_group = DA_Medicine_ideas
 		has_idea_group = DA_Mechanics_ideas
-		has_idea_group = ha88_crown_ideas
-		has_idea_group = ha88_charters_ideas
+		has_idea_group = hw51_a11_ideas
 		has_idea_group = ha88_industry_ideas
+		has_idea_group = hw51_a1_ideas
+		has_idea_group = hw51_a2_ideas
+		has_idea_group = hw51_a3_ideas
+		has_idea_group = hw51_a4_ideas
+		has_idea_group = hw51_a5_ideas
+		has_idea_group = hw51_a6_ideas
+		has_idea_group = hw51_a7_ideas
+		has_idea_group = hw51_a10_ideas
 		has_idea_group = spy_ideas
 		has_idea_group = diplomatic_ideas
 		has_idea_group = trade_ideas
@@ -2642,12 +2697,29 @@ num_of_idea_groups_chosen = {
 		has_idea_group = DA_Arcane_arts_ideas
 		has_idea_group = DA_Alchemy_ideas
 		has_idea_group = ha88_peoples_ideas
+		has_idea_group = hw51_d1_ideas
+		has_idea_group = hw51_d2_ideas
+		has_idea_group = hw51_d3_ideas
+		has_idea_group = hw51_d4_ideas
+		has_idea_group = hw51_d5_ideas
+		has_idea_group = hw51_d6_ideas
+		has_idea_group = hw51_d9_ideas
+		has_idea_group = hw51_d10_ideas
+		has_idea_group = hw51_d12_ideas
 		has_idea_group = aristocracy_ideas
 		has_idea_group = offensive_ideas
 		has_idea_group = defensive_ideas
 		has_idea_group = DA_Metallurgy_ideas
 		has_idea_group = ha88_spine_ideas
 		has_idea_group = ha88_army_ideas
+		has_idea_group = hw51_m1_ideas
+		has_idea_group = hw51_m2_ideas
+		has_idea_group = hw51_m3_ideas
+		has_idea_group = hw51_m4_ideas
+		has_idea_group = hw51_m5_ideas
+		has_idea_group = hw51_m6_ideas
+		has_idea_group = hw51_m9_ideas
+		has_idea_group = hw51_m10_ideas
 		has_idea_group = ha88_arsenal_ideas
 		has_idea_group = quality_ideas
 		has_idea_group = quantity_ideas
@@ -4349,9 +4421,16 @@ has_any_active_incomplete_idea_group_of_category = {
                 AND = { has_idea_group = infrastructure_ideas NOT = { full_idea_group = infrastructure_ideas } }
                 AND = { has_idea_group = DA_Medicine_ideas NOT = { full_idea_group = DA_Medicine_ideas } }
                 AND = { has_idea_group = DA_Mechanics_ideas NOT = { full_idea_group = DA_Mechanics_ideas } }
-                AND = { has_idea_group = ha88_crown_ideas NOT = { full_idea_group = ha88_crown_ideas } }
-                AND = { has_idea_group = ha88_charters_ideas NOT = { full_idea_group = ha88_charters_ideas } }
+                AND = { has_idea_group = hw51_a11_ideas NOT = { full_idea_group = hw51_a11_ideas } }
                 AND = { has_idea_group = ha88_industry_ideas NOT = { full_idea_group = ha88_industry_ideas } }
+                AND = { has_idea_group = hw51_a1_ideas NOT = { full_idea_group = hw51_a1_ideas } }
+                AND = { has_idea_group = hw51_a2_ideas NOT = { full_idea_group = hw51_a2_ideas } }
+                AND = { has_idea_group = hw51_a3_ideas NOT = { full_idea_group = hw51_a3_ideas } }
+                AND = { has_idea_group = hw51_a4_ideas NOT = { full_idea_group = hw51_a4_ideas } }
+                AND = { has_idea_group = hw51_a5_ideas NOT = { full_idea_group = hw51_a5_ideas } }
+                AND = { has_idea_group = hw51_a6_ideas NOT = { full_idea_group = hw51_a6_ideas } }
+                AND = { has_idea_group = hw51_a7_ideas NOT = { full_idea_group = hw51_a7_ideas } }
+                AND = { has_idea_group = hw51_a10_ideas NOT = { full_idea_group = hw51_a10_ideas } }
             }
         }
     ]
@@ -4370,6 +4449,15 @@ has_any_active_incomplete_idea_group_of_category = {
                 AND = { has_idea_group = DA_Arcane_arts_ideas       	NOT = { full_idea_group = DA_Arcane_arts_ideas } }
                 AND = { has_idea_group = DA_Alchemy_ideas       	NOT = { full_idea_group = DA_Alchemy_ideas } }
                 AND = { has_idea_group = ha88_peoples_ideas       	NOT = { full_idea_group = ha88_peoples_ideas } }
+                AND = { has_idea_group = hw51_d1_ideas       	NOT = { full_idea_group = hw51_d1_ideas } }
+                AND = { has_idea_group = hw51_d2_ideas       	NOT = { full_idea_group = hw51_d2_ideas } }
+                AND = { has_idea_group = hw51_d3_ideas       	NOT = { full_idea_group = hw51_d3_ideas } }
+                AND = { has_idea_group = hw51_d4_ideas       	NOT = { full_idea_group = hw51_d4_ideas } }
+                AND = { has_idea_group = hw51_d5_ideas       	NOT = { full_idea_group = hw51_d5_ideas } }
+                AND = { has_idea_group = hw51_d6_ideas       	NOT = { full_idea_group = hw51_d6_ideas } }
+                AND = { has_idea_group = hw51_d9_ideas       	NOT = { full_idea_group = hw51_d9_ideas } }
+                AND = { has_idea_group = hw51_d10_ideas       	NOT = { full_idea_group = hw51_d10_ideas } }
+                AND = { has_idea_group = hw51_d12_ideas       	NOT = { full_idea_group = hw51_d12_ideas } }
             }
         }
     ]
@@ -4383,6 +4471,14 @@ has_any_active_incomplete_idea_group_of_category = {
                 AND = { has_idea_group = DA_Metallurgy_ideas       		NOT = { full_idea_group = DA_Metallurgy_ideas } }
                 AND = { has_idea_group = ha88_spine_ideas       		NOT = { full_idea_group = ha88_spine_ideas } }
                 AND = { has_idea_group = ha88_army_ideas       		NOT = { full_idea_group = ha88_army_ideas } }
+                AND = { has_idea_group = hw51_m1_ideas       		NOT = { full_idea_group = hw51_m1_ideas } }
+                AND = { has_idea_group = hw51_m2_ideas       		NOT = { full_idea_group = hw51_m2_ideas } }
+                AND = { has_idea_group = hw51_m3_ideas       		NOT = { full_idea_group = hw51_m3_ideas } }
+                AND = { has_idea_group = hw51_m4_ideas       		NOT = { full_idea_group = hw51_m4_ideas } }
+                AND = { has_idea_group = hw51_m5_ideas       		NOT = { full_idea_group = hw51_m5_ideas } }
+                AND = { has_idea_group = hw51_m6_ideas       		NOT = { full_idea_group = hw51_m6_ideas } }
+                AND = { has_idea_group = hw51_m9_ideas       		NOT = { full_idea_group = hw51_m9_ideas } }
+                AND = { has_idea_group = hw51_m10_ideas       		NOT = { full_idea_group = hw51_m10_ideas } }
                 AND = { has_idea_group = ha88_arsenal_ideas       		NOT = { full_idea_group = ha88_arsenal_ideas } }
                 AND = { has_idea_group = quality_ideas           	NOT = { full_idea_group = quality_ideas } }
                 AND = { has_idea_group = quantity_ideas             NOT = { full_idea_group = quantity_ideas } }

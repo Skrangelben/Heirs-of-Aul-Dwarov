@@ -30,10 +30,32 @@ country_decisions = {
 			dwarovar_special_formation_trigger = yes #TODO check
 		}
 		effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						government = theocracy
+						NOT = { has_country_flag = theocracy_no_heir_or_election }
+					}
+					set_country_flag = theocracy_no_heir_or_election
+					set_variable = { which = h52_guard_owned value = 1 }
+				}
+			}
 			adventurer_hold_formation = {
 				tag = I01
 				culture = kronium
 				capital_id = 4119
+			}
+			hidden_effect = { lose_reforms = 10 }
+			if = {
+				limit = { government = theocracy }
+				change_government = monarchy
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_variable_equal = { which = h52_guard_owned value = 1 } }
+					clr_country_flag = theocracy_no_heir_or_election
+					set_variable = { which = h52_guard_owned value = 0 }
+				}
 			}
 			swap_non_generic_missions = yes
 			hidden_effect = {

@@ -359,7 +359,7 @@ beikdugang_lights = {
 	can_use_modifiers_trigger = {
 		FROM = {
 			OR = {
-				has_idea_group = exploration_ideas
+				OR = { has_idea_group = exploration_ideas has_idea_group = hw51_d4_ideas }
 				has_discovered = 8
 			}
 			culture_group = yan
@@ -370,7 +370,7 @@ beikdugang_lights = {
 	can_upgrade_trigger = {
 		FROM = {
 			OR = {
-				has_idea_group = exploration_ideas
+				OR = { has_idea_group = exploration_ideas has_idea_group = hw51_d4_ideas }
 				has_discovered = 8
 			}
 			culture_group = yan
@@ -3242,7 +3242,7 @@ scp_bureau_hq = {
 			province_is_or_accepts_religion = {
 				religion = ravelian
 			}
-			owner = { has_idea_group = spy_ideas }
+			owner = { OR = { has_idea_group = spy_ideas has_idea_group = hw51_d1_ideas } }
 		}
 		is_core = ROOT
 	}
@@ -3258,7 +3258,7 @@ scp_bureau_hq = {
 			province_is_or_accepts_religion = {
 				religion = ravelian
 			}
-			FROM = { has_idea_group = spy_ideas }
+			FROM = { OR = { has_idea_group = spy_ideas has_idea_group = hw51_d1_ideas } }
 		}
 		is_core = ROOT
 	}

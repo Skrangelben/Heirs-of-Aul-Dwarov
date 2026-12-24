@@ -1,0 +1,5 @@
+# The house assumes the defence of the gates in return for its share of taxes.
+h52_wall_pact = {
+    defensiveness = 0.10
+    global_tax_modifier = -0.05
+}

@@ -265,7 +265,7 @@
 3818931353,Anbennar: Magisterium Rework,map/adjacencies.csv,Different
 3818931353,Anbennar: Magisterium Rework,missions/00_Generic_missions.txt,Different
 3779297673,BEUA - Ages,common/ages/00_default.txt,Identical
-3779297673,BEUA - Ages,common/ages/beua_1_Age_of_Monsters.txt,Identical
+3779297673,BEUA - Ages,common/ages/beua_1_Age_of_Monsters.txt,Different
 3779297673,BEUA - Ages,common/ages/beua_2_Age_of_Unraveling.txt,Identical
 3779297673,BEUA - Ages,common/ages/beua_3_Age_of_Witchkings.txt,Identical
 3779297673,BEUA - Ages,common/ages/beua_4_Age_of_Artificers.txt,Identical

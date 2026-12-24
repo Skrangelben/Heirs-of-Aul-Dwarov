@@ -1,10 +1,12 @@
 # Where Heirs meets AKT
 
-**Heirs of Aul-Dwarov v0.8.50** · [The campaign and the vision](UNDER_THE_MOUNTAIN.md) · [Installation](INSTALLATION.md) · [Full file comparison](akt-files.csv)
+**Heirs of Aul-Dwarov v0.8.52 · Early alpha** · [The campaign and the vision](UNDER_THE_MOUNTAIN.md) · [Installation](INSTALLATION.md) · [Full file comparison](akt-files.csv)
 
 Thank you, **haito3200**, for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). When I first played with the railway I wanted to know where the trains were going and who was waiting at the other end. That question shaped the campaign.
 
 I built this version against **Dwarven Knowledge 1.6** and the GitLab build of **Anbennar-PublicFork**. Load Heirs last. Everything I changed lives in Heirs. Leave the Workshop installation of AKT intact.
+
+For a new campaign, pick the **Company of Duran Blueshield** in 1444. Open **Racial Heritage → Dwarves → Dwarven Hall** from AKT’s top bar. The company and the refounded Amldihr both have a dwarven primary culture. I expect the same hall to stay available through the change of government.
 
 ## Three places to try the integration
 
@@ -22,32 +24,49 @@ Pick a working grain depot and trace its route to Orlazam. If a section closes, 
 
 [Railway effects](Heirs_of_Aul_Dwarov/common/scripted_effects/heirs_railway.txt) · [Freight reports](Heirs_of_Aul_Dwarov/common/scripted_effects/heirs_freight.txt) · [Granaries](Heirs_of_Aul_Dwarov/common/scripted_effects/heirs_granaries.txt) · [The Grand Ledger](Heirs_of_Aul_Dwarov/common/scripted_effects/heirs_ledger.txt)
 
-### 2. Take Exploration into a hold
+### 2. Send a survey down an old shaft
 
-With the third Exploration idea, **Overseas Exploration**, a qualifying player receives **The Deep Survey** rebate on an AKT Hold Exploration payment. Bring the full amount. A 25-ducat charge returns 2, a 200-ducat charge returns 20. The refund is rounded down to whole ducats and capped at 100 per payment.
+Choose **Surveying the Deeps** in the diplomatic column. In AKT’s **Hold Exploration**, check the fee and the time before sending the company down.
 
-This is the new shared file in v0.8.50. The change follows the original charge in 190 places across 13 effects. Removing the rebate clauses in the build check reconstructed the original AKT 1.6 file byte for byte. If AKT changes that file, I need to compare it again before carrying the edits forward.
+| Milestone | What to look for |
+|---|---|
+| Third idea, *The Deep Survey* | Bring the full fee. You get 10% back after payment, rounded down to whole ducats and capped at 100. A fee of 25 returns 2. A fee of 200 returns 20. |
+| Completed group, *A Second Reading* | New descents take 10% less time, rounded to whole days. A 20-day descent takes 18. The delay before the report arrives stays the same. |
+| A paid survey with the group complete | +5% Mechanics experience for two years. A second survey renews the benefit. |
 
-[Payment effects](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Hold_Exploration_window_effects.txt) · [Eligibility](Heirs_of_Aul_Dwarov/common/scripted_triggers/heirs_trades.txt)
+The distinction that matters to me is between **digging a new level** and **exploring a level**. This bonus speeds up the second job. It leaves the construction project and passive digging alone.
 
-### 3. Take an AKT idea group
+I checked 190 payment branches and 200 alternate descent timers in the files. I’d like to hear what you paid and how long your company actually spent below.
 
-Medicine, Mechanics, Arcane Arts, Alchemy and Metallurgy each have an extra benefit, an incident and a policy pairing in Heirs. For instance, **A Spare for Every Winch** gives −5% construction time with the third Mechanics idea while the Railway Control Center is operating. I’d particularly like to hear if a benefit survives the loss of the service it depends on.
+[Expedition effects](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Hold_Exploration_window_effects.txt) · [Displayed times](Heirs_of_Aul_Dwarov/customizable_localization/DA_Hold_Exploration_custom_loc.txt) · [Refund eligibility](Heirs_of_Aul_Dwarov/common/scripted_triggers/heirs_trades.txt) · [Descent eligibility](Heirs_of_Aul_Dwarov/common/scripted_triggers/heirs_mountain.txt)
 
-[The Book of Trades](BOOK_OF_TRADES.md) · [Modifiers](Heirs_of_Aul_Dwarov/common/triggered_modifiers/heirs_trades.txt) · [Policies](Heirs_of_Aul_Dwarov/common/policies/heirs_trades.txt)
+### 3. Plan around an AKT school
+
+**Medicine, Mechanics, Arcane Arts, Alchemy and Metallurgy** are five of the 36 available groups. Each has an incident in Heirs and a policy with every other group. The five school emblems are AKT’s artwork. Heirs includes smaller copies of the experience icons so that they fit the idea slots.
+
+Try completing **Arcane Arts**, **Fortress Ideas** and **The Great Works**. These three policies show how a national benefit can work alongside something that depends on a particular hold.
+
+| Policy | Groups | What to check |
+|---|---|---|
+| The Weightless Keystones | The Great Works + Arcane Arts | −5% construction cost and −25% state maintenance. |
+| Runes Above the Lintel | Arcane Arts + Fortress Ideas | +5% Arcane Arts experience. A working AKT runic fort also gives +5% local garrison growth. |
+| The Cistern Watch | The Great Works + Fortress Ideas | −5% fort maintenance nationally. Working holds with tier II or III aqueduct flow also gain +10% local garrison growth. |
+
+[Download the offline planner](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Ideas-v0.8.52.html) and click **Try a fortress plan** to see all three. The [group guide](BOOK_OF_TRADES.md) also lists final benefits that EU4 can leave blank in the selection screen. [Policy table](guide/Policies-v0.8.52.csv) · [Local conditions](Heirs_of_Aul_Dwarov/common/province_triggered_modifiers/heirs_mountain.txt) · [Heirs policies](Heirs_of_Aul_Dwarov/common/policies/heirs_trades.txt)
 
 ## Shared files in the versions I compared
 
-I found **120 shared game file paths**. Of these, **102 were byte-for-byte identical** and **18 differed**. The [comparison table](akt-files.csv) gives both SHA-256 values for every shared path. It excludes descriptors, audio and the two mods’ unrelated files. These counts apply to the copies I compared, and may change with Workshop updates.
+I found **129 shared game file paths**. Of these, **102 were byte-for-byte identical** and **27 differed**. The [comparison table](akt-files.csv) gives both SHA-256 values for every shared path. It excludes descriptors, audio and the two mods’ unrelated files. These counts apply to the copies I compared, and may change with Workshop updates.
 
 The links below open the versions shipped in Heirs. Some differences come from adapting other mods. A difference here does not establish a conflict or who wrote a particular line.
 
 | Area | Files with different contents |
 |---|---|
-| Hold exploration and legendary encounters | [Exploration payments](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Hold_Exploration_window_effects.txt), [encounter results](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Legendary_Encounter_effects.txt) |
+| Hold exploration and legendary encounters | [Exploration effects](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Hold_Exploration_window_effects.txt), [descent times](Heirs_of_Aul_Dwarov/customizable_localization/DA_Hold_Exploration_custom_loc.txt), [encounter results](Heirs_of_Aul_Dwarov/common/scripted_effects/DA_Legendary_Encounter_effects.txt) |
 | Hold events | [Er-Natvir](Heirs_of_Aul_Dwarov/events/DA_Hold_Er_Natvir.txt), [Khugdihr](Heirs_of_Aul_Dwarov/events/DA_Hold_Khugdihr.txt) |
 | Technology | [Administrative](Heirs_of_Aul_Dwarov/common/technologies/adm.txt), [diplomatic](Heirs_of_Aul_Dwarov/common/technologies/dip.txt), [military](Heirs_of_Aul_Dwarov/common/technologies/mil.txt) |
-| Buildings, policies and modifiers | [Buildings](Heirs_of_Aul_Dwarov/common/buildings/00_buildings.txt), [policies](Heirs_of_Aul_Dwarov/common/policies/DA_00_adm_policies.txt), [static modifiers](Heirs_of_Aul_Dwarov/common/static_modifiers/zzzzzz_DA_static_modifiers.txt) |
+| Buildings, policies and modifiers | [Buildings](Heirs_of_Aul_Dwarov/common/buildings/00_buildings.txt), [ADM](Heirs_of_Aul_Dwarov/common/policies/DA_00_adm_policies.txt), [DIP](Heirs_of_Aul_Dwarov/common/policies/DA_00_dip_policies.txt) and [MIL policies](Heirs_of_Aul_Dwarov/common/policies/DA_00_mil_policies.txt), [static modifiers](Heirs_of_Aul_Dwarov/common/static_modifiers/zzzzzz_DA_static_modifiers.txt) |
+| Ideas and icons | [AKT idea requirements](Heirs_of_Aul_Dwarov/common/scripted_triggers/DA_Idea_groups_triggers.txt) and the [five fitted experience icons](Heirs_of_Aul_Dwarov/gfx/interface/ideas_EU4) for Alchemy, Arcane Arts, Mechanics, Medicine and Metallurgy |
 | Interface | [Province controls](Heirs_of_Aul_Dwarov/common/custom_gui/DA_provinceview.txt), [province window](Heirs_of_Aul_Dwarov/interface/provinceview.gui), [top bar](Heirs_of_Aul_Dwarov/interface/topbar.gui), [macro builder](Heirs_of_Aul_Dwarov/interface/macrobuildinterface.gui) |
 | Backgrounds, map and English text | [Ideas](Heirs_of_Aul_Dwarov/gfx/interface/country_ideas_view_bg.dds), [province](Heirs_of_Aul_Dwarov/gfx/interface/provinceview_bg_new.dds), [map objects](Heirs_of_Aul_Dwarov/map/ambient_object.txt), [English overrides](Heirs_of_Aul_Dwarov/localisation/replace/DA_replace_l_english.yml) |
 

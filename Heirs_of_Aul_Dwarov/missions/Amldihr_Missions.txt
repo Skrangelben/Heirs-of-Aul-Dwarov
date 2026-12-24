@@ -1242,8 +1242,8 @@ anbexp_p1_s2 = {
 					value = 4
 				}
 				and = {
-					full_idea_group = exploration_ideas
-					full_idea_group = expansion_ideas
+					OR = { full_idea_group = exploration_ideas full_idea_group = hw51_d4_ideas }
+					OR = { full_idea_group = expansion_ideas full_idea_group = hw51_a4_ideas }
 				}
 			}
 			treasury = 1000 # ANBEXP 0.7.8: HoA has 500

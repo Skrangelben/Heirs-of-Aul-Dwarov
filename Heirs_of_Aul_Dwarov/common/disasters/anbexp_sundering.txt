@@ -33,8 +33,8 @@ anbexp_sundering = {
             4093 = { anbexp_sund_seat = yes has_province_modifier = anbexp_hold_restless }
         }
         modifier = { factor = 0.25 anbexp_sund_at_risk = yes h24_resentment = yes }
-        modifier = { factor = 0.25 anbexp_sund_at_risk = yes has_idea = ha88_crown_1 }
-        modifier = { factor = -0.25 anbexp_sund_at_risk = yes has_idea = ha88_charters_1 }
+        modifier = { factor = 0.25 anbexp_sund_at_risk = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } }
+        modifier = { factor = -0.25 anbexp_sund_at_risk = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } }
         modifier = {
             factor = 1
             anbexp_sund_at_risk = yes
@@ -239,4 +239,3 @@ anbexp_sundering = {
 	on_start = anbexp_sund.10
 	on_end = anbexp_sund.19
 }
-

@@ -1,0 +1,647 @@
+﻿Power,First group,Second group,Policy,Effect,Path,Origin,Game key
+ADM,The Guild of Scribes,Surveying the Deeps,Copies for the Surveyors,"+10% institution spread. The +5% Mechanics experience from a paid survey is refreshed, never doubled.",,Featured,hw51_p_a1_d4
+ADM,The Ancestors’ Hall,Legacy of Aul-Dwarov,Ancestors by Name,−10% stability cost,,Featured,hw51_p_a2_d9
+ADM,Crown Accounts,Caravan Guilds,The Counterfoil,−0.05 yearly inflation,,Featured,hw51_p_a3_d3
+ADM,Hearths Rekindled,Dwarovrod Freight,A Sack for Every Hearth,+10 annual settlers and −5% colony cost,,Featured,hw51_p_a4_d12
+ADM,The Hold Register,Embassies of the Holds,The Treaty Register,−10% state maintenance,,Featured,hw51_p_a5_d2
+ADM,The Common Hearth,Peoples of the Mountain,The Interpreter’s Oath,−1 national unrest,,Featured,hw51_p_a6_d11
+ADM,The Great Works,Alchemy,Mortar That Sets in Water,−5% construction cost,,Featured,hw51_p_a7_d8
+ADM,Medicine,The Guild Moot,The Clean Bench,+5 illness resistance,,Featured,hw51_p_a8_d10
+ADM,Mechanics,Arcane Arts,The Measured Rune,+5% Arcane Arts experience and +5% Mechanics experience,,Featured,hw51_p_a9_d7
+ADM,The Book of Judgements,The Quiet Office,The Witness Behind the Screen,−0.05 yearly corruption,,Featured,hw51_p_a10_d1
+ADM,The Compact,The Amlharaz,The Public Minutes,+10% reform progress on either constitutional path,,Featured,hw51_p_a11_d6
+ADM,Dwarven Industry,Letters of Passage,The Workman’s Pass,+5% goods produced,,Featured,hw51_p_a12_d5
+DIP,The Quiet Office,The Captains’ Table,Reports in Pairs,+15% spy network construction,,Featured,hw51_p_d1_m9
+DIP,Embassies of the Holds,The Royal Army,Officers Abroad,+1 diplomatic reputation,,Featured,hw51_p_d2_m11
+DIP,Caravan Guilds,Free Companies,The Carters’ Escort,+15% caravan power,,Featured,hw51_p_d3_m6
+DIP,Surveying the Deeps,The Relief Columns,The Surveyor’s Lifeline,+10% supply limit and −5% land attrition,,Featured,hw51_p_d4_m2
+DIP,Letters of Passage,Serpentspine Warfare,Safe Return,−15% envoy travel time and +5% improve relations,,Featured,hw51_p_d5_m8
+DIP,The Amlharaz,The Breach Companies,A Mandate to Advance,−10% unjustified demands,,Featured,hw51_p_d6_m1
+DIP,Arcane Arts,Fortress Ideas,Runes Above the Lintel,+5% Arcane Arts experience. A working AKT runic fort adds +5% local garrison growth,,Featured,hw51_p_d7_m5
+DIP,Alchemy,Pike and Powder,Saltpetre Under Lock,+1 alchemical reagent,,Featured,hw51_p_d8_m10
+DIP,Legacy of Aul-Dwarov,Masterwork Arms,The Mark of the Old Kings,+0.5 yearly prestige,,Featured,hw51_p_d9_m3
+DIP,The Guild Moot,The Artificers’ Arsenal,The Journeyman’s Patent,+10% innovativeness gain,,Featured,hw51_p_d10_m12
+DIP,Peoples of the Mountain,The Muster Rolls,Names in Two Scripts,+1 promoted culture,,Featured,hw51_p_d11_m4
+DIP,Dwarovrod Freight,Metallurgy,The Foundry Freight Rate,+5% trade efficiency while a workshop route operates. Otherwise +10% caravan power,,Featured,hw51_p_d12_m7
+MIL,Dwarven Industry,The Breach Companies,A Common Cartridge,−10% reinforcement cost,,Featured,hw51_p_a12_m1
+MIL,Hearths Rekindled,The Relief Columns,Bread at Every Marker,+5% movement speed,,Featured,hw51_p_a4_m2
+MIL,Mechanics,Masterwork Arms,Proof Before Issue,+10% drill gain and +5% Metallurgy experience,,Featured,hw51_p_a9_m3
+MIL,The Hold Register,The Muster Rolls,An Honest Roll,+10% manpower recovery,,Featured,hw51_p_a5_m4
+MIL,The Great Works,Fortress Ideas,The Cistern Watch,+10% local garrison growth at supplied holds and −5% fort maintenance nationally,,Featured,hw51_p_a7_m5
+MIL,Crown Accounts,Free Companies,Silver on the First Bell,−10% mercenary maintenance,,Featured,hw51_p_a3_m6
+MIL,The Guild of Scribes,Metallurgy,The Assay Archive,−5% artillery cost and +5% Metallurgy experience,,Featured,hw51_p_a1_m7
+MIL,Medicine,Serpentspine Warfare,Stretcher Drill,−5% land attrition and +5% reinforcement speed,,Featured,hw51_p_a8_m8
+MIL,The Compact,The Captains’ Table,A Commission Under Seal,−10% leader cost on either constitutional path,,Featured,hw51_p_a11_m9
+MIL,The Ancestors’ Hall,Pike and Powder,The Watch Before Dawn,+5% army morale recovery,,Featured,hw51_p_a2_m10
+MIL,The Book of Judgements,The Royal Army,The Officer’s Bond,+0.25 yearly army tradition,,Featured,hw51_p_a10_m11
+MIL,The Common Hearth,The Artificers’ Arsenal,Many Hands at the Forge,+5% production efficiency and +5% Mechanics experience,,Featured,hw51_p_a6_m12
+ADM,Dwarven Industry,Dwarovrod Freight,A Full Wagon Both Ways,+5% trade efficiency,,Inland,hw51_p_a12_d12
+DIP,Medicine,Dwarovrod Freight,The Infirmary Carriage,+5% manpower recovery and +5 illness resistance,,Inland,hw51_p_a8_d12
+DIP,Mechanics,Dwarovrod Freight,A Spare Axle,+5% Mechanics experience and −5% construction time,,Inland,hw51_p_a9_d12
+DIP,Alchemy,Fortress Ideas,Lime for the Cistern,+5 illness resistance and +5% garrison growth,,Inland,hw51_p_d8_m5
+DIP,Medicine,Fortress Ideas,A Ward Behind the Gate,+10% quarantine efficiency,,Inland,hw51_p_a8_m5
+MIL,Mechanics,Fortress Ideas,A Winch for Every Gate,+5% Mechanics experience and −5% fort maintenance,,Inland,hw51_p_a9_m5
+DIP,Caravan Guilds,Fortress Ideas,Tollhouse Watch,+10% caravan power and +5% garrison growth,,Inland,hw51_p_d3_m5
+ADM,The Hold Register,Fortress Ideas,The Gate Register,−10% state maintenance,,Inland,hw51_p_a5_m5
+DIP,Dwarovrod Freight,The Breach Companies,Powder to the Front,−10% artillery barrage cost,,Inland,hw51_p_d12_m1
+DIP,Legacy of Aul-Dwarov,Fortress Ideas,Keys of the Old Gates,+10% garrison size,,Inland,hw51_p_d9_m5
+DIP,Dwarovrod Freight,Free Companies,Carters Under Contract,−10% mercenary maintenance,,Inland,hw51_p_d12_m6
+MIL,The Amlharaz,Fortress Ideas,The Muster at the Gate,+0.25 yearly army tradition,,Inland,hw51_p_d6_m5
+DIP,The Guild of Scribes,Dwarovrod Freight,Tables of Departure,+10% institution spread,,Inland,hw51_p_a1_d12
+DIP,The Ancestors’ Hall,Dwarovrod Freight,Blessing the First Cart,+1 tolerance of the true faith,,Inland,hw51_p_a2_d12
+DIP,The Great Works,Dwarovrod Freight,A Common Gauge,−5% construction time and +5% trade steering,,Inland,hw51_p_a7_d12
+DIP,Surveying the Deeps,Fortress Ideas,A Map of the Sally Ports,+10% supply limit,,Inland,hw51_p_d4_m5
+DIP,Surveying the Deeps,The Breach Companies,Sappers’ Warrant,−10% artillery barrage cost,,Inland,hw51_p_d4_m1
+DIP,Dwarovrod Freight,The Muster Rolls,Rations by Regiment,−5% reinforcement cost,,Inland,hw51_p_d12_m4
+ADM,Hearths Rekindled,The Amlharaz,The Settlers’ Petition,+10 annual settlers,,Inland,hw51_p_a4_d6
+ADM,Hearths Rekindled,Fortress Ideas,The Frontier Store,−10% colony maintenance and +5% garrison growth,,Inland,hw51_p_a4_m5
+DIP,Embassies of the Holds,Fortress Ideas,Right of Safe Passage,+10% improve relations,,Inland,hw51_p_d2_m5
+ADM,The Common Hearth,Dwarovrod Freight,Shared Rations,−1 national unrest,,Inland,hw51_p_a6_d12
+DIP,Letters of Passage,Fortress Ideas,A Pass Under Seal,+1 diplomatic reputation,,Inland,hw51_p_d5_m5
+DIP,Dwarovrod Freight,The Relief Columns,The Relief Timetable,+5% movement speed,,Inland,hw51_p_d12_m2
+MIL,The Compact,Fortress Ideas,The King’s Floodgates,+5% fort defence on the Crown path only,Crown,Inland,hw51_p_a11_m5
+MIL,The Quiet Office,Fortress Ideas,The Listening Post,+15% foreign spy detection,,Inland,hw51_p_d1_m5
+MIL,The Guild of Scribes,Fortress Ideas,The Gatewright School,+5% Mechanics experience,,Inland,hw51_p_a1_m5
+MIL,The Common Hearth,Fortress Ideas,The Shared Watch,−1 local unrest in active fortress provinces,,Inland,hw51_p_a6_m5
+DIP,The Hold Register,Dwarovrod Freight,The Freight Register,−10% state maintenance,,Inland,hw51_p_a5_d12
+DIP,Dwarovrod Freight,Fortress Ideas,The Fort Supply Train,+10% local garrison growth in forts on a working freight route,,Inland,hw51_p_d12_m5
+DIP,Dwarovrod Freight,Masterwork Arms,The Armed Escort,+5% trade steering and −5% reinforcement cost,,Inland,hw51_p_d12_m3
+DIP,Crown Accounts,Dwarovrod Freight,The Pay Car,−5% regiment cost,,Inland,hw51_p_a3_d12
+DIP,Crown Accounts,Surveying the Deeps,The Survey Bond,−0.05 yearly inflation,,Inland,hw51_p_a3_d4
+ADM,Crown Accounts,Fortress Ideas,The Mason’s Wage,−5% fort maintenance,,Inland,hw51_p_a3_m5
+DIP,Surveying the Deeps,Free Companies,The Hired Scout,−10% mercenary recruitment cost,,Inland,hw51_p_d4_m6
+MIL,The Ancestors’ Hall,Fortress Ideas,Keepers of the Shrine,+5% garrison size and +0.25 yearly prestige,,Inland,hw51_p_a2_m5
+ADM,Crown Accounts,The Muster Rolls,Grain for the Muster,-5% Land maintenance / +10% Land force limit,,EU4,hw51_p_a3_m4
+ADM,The Guild of Scribes,The Quiet Office,A Letter in Two Hands,-25% Stability cost / +1 Diplomats,,EU4,hw51_p_a1_d1
+ADM,The Hold Register,The Quiet Office,Inspectors without Insignia,-0.15 Yearly corruption / -20% Advisor cost,,EU4,hw51_p_a5_d1
+ADM,The Ancestors’ Hall,The Relief Columns,No Step Past the Tombs,-1 National unrest / +1 Hostile attrition,,EU4,hw51_p_a2_m2
+ADM,Crown Accounts,The Relief Columns,A Pension for Every Widow,-10% Development cost in primary culture / -25% Stability cost,,EU4,hw51_p_a3_m2
+ADM,The Hold Register,The Relief Columns,Keepers of the Watch Lists,+2 Possible advisors / -25% Harsh treatment cost,,EU4,hw51_p_a5_m2
+ADM,The Ancestors’ Hall,The Quiet Office,The Unmarked Shrine,+2% Missionary strength,,EU4,hw51_p_a2_d1
+ADM,The Hold Register,The Breach Companies,Tribute at the Inner Gate,+20% Vassal income / +10 Reduced liberty desire on same continent,,EU4,hw51_p_a5_m1
+ADM,Hearths Rekindled,The Breach Companies,The First Pick Through,Auto explore adjacent to colony / +5% Settler chance,,EU4,hw51_p_a4_m1
+ADM,The Ancestors’ Hall,Embassies of the Holds,The Envoys' Shrine,+25% Religious unity / +1% Missionary strength,,EU4,hw51_p_a2_d2
+ADM,Hearths Rekindled,The Quiet Office,Claim Marks on the Walls,-0.05 Monthly autonomy / -25% Fabricate claims cost,,EU4,hw51_p_a4_d1
+ADM,The Common Hearth,Caravan Guilds,Books in the Baggage,-10% Idea cost / +20% Institution spread,,EU4,hw51_p_a6_d3
+ADM,Crown Accounts,Letters of Passage,Wages for the Allied Levies,+1 Diplomatic relations / +100% Vassal forcelimit bonus,,EU4,hw51_p_a3_d5
+ADM,The Guild of Scribes,Letters of Passage,A Desk for Visiting Scholars,-10% Advisor cost / -10% Aggressive expansion impact,,EU4,hw51_p_a1_d5
+ADM,The Hold Register,Letters of Passage,The Last Separate Ledger,-15% Diplomatic annexation cost,,EU4,hw51_p_a5_d5
+ADM,Hearths Rekindled,Letters of Passage,A Charter for the Outer Holds,+15 Liberty desire reduction,,EU4,hw51_p_a4_d5
+ADM,The Common Hearth,The Breach Companies,Terms for the Vanquished,-1 National unrest / -5 Years of separatism,,EU4,hw51_p_a6_m1
+ADM,The Common Hearth,Masterwork Arms,Lessons of Every Company,+50% Innovativeness gain / -1% Army tradition decay,,EU4,hw51_p_a6_m3
+ADM,Crown Accounts,Embassies of the Holds,The Negotiated Tithe,+15% National tax / -0.05 Monthly autonomy,,EU4,hw51_p_a3_d2
+ADM,The Common Hearth,The Quiet Office,Friends on Both Sides,-1 National unrest / +100% Rebel support efficiency,,EU4,hw51_p_a6_d1
+DIP,The Guild of Scribes,Embassies of the Holds,The Embassy Copyists,-15% Advisor cost / +1 Diplomatic reputation,,EU4,hw51_p_a1_d2
+ADM,The Guild of Scribes,Caravan Guilds,The Bills of Khugdihr,-0.25 Interest per annum / +10% Trade efficiency,,EU4,hw51_p_a1_d3
+ADM,The Ancestors’ Hall,Caravan Guilds,Guilds of the Ancestors,+10% Goods produced / +1% Missionary strength,,EU4,hw51_p_a2_d3
+ADM,The Ancestors’ Hall,The Breach Companies,The Vow of the First Rank,+20% Religious unity / +3% Global heretic missionary strength,,EU4,hw51_p_a2_m1
+ADM,The Guild of Scribes,The Amlharaz,The King's Last Instructions,No stability loss on monarch death / +25% Monarch lifespan,,EU4,hw51_p_a1_d6
+ADM,The Ancestors’ Hall,The Amlharaz,A Seat for the Ancestors,-5% Warscore cost vs other religion / +1 Tolerance own,,EU4,hw51_p_a2_d6
+ADM,Crown Accounts,The Amlharaz,A Budget in Open Session,+10% Production efficiency / -10% Same culture advisor cost,,EU4,hw51_p_a3_d6
+ADM,The Hold Register,The Amlharaz,One Roll of Taxable Hearths,-5% Core creation cost / +15% National tax,,EU4,hw51_p_a5_d6
+ADM,The Common Hearth,The Amlharaz,An Interpreter at Every Bench,+2 Promoted cultures,,EU4,hw51_p_a6_d6
+ADM,The Guild of Scribes,Free Companies,The Captain's Lecture,-33% Mil advisor cost / -10% Mil tech cost,,EU4,hw51_p_a1_m6
+ADM,The Common Hearth,Free Companies,A Watch Drawn from Elsewhere,-25% Harsh treatment cost / +100% Global rebel suppression efficiency,,EU4,hw51_p_a6_m6
+ADM,The Hold Register,Free Companies,A Depot in the Contract,-20% Mercenary maintenance / May build supply depot,,EU4,hw51_p_a5_m6
+DIP,The Amlharaz,Free Companies,Payment on the Nail,-33% Mercenary cost,,Anbennar,hw51_p_d6_m6
+DIP,The Hold Register,Caravan Guilds,The Bonded Warehouse,+10% Trade efficiency / -20% Mercantilism cost,,Anbennar,hw51_p_a5_d3
+DIP,Hearths Rekindled,Surveying the Deeps,Safe Passage to the New Hearth,+15 Yearly settler increase / -50% Native uprising chance,,Anbennar,hw51_p_a4_d4
+DIP,The Ancestors’ Hall,Surveying the Deeps,The Travelling Shrine,+2% Missionary strength / -15% Liberty desire from subject development,,Anbennar,hw51_p_a2_d4
+DIP,Caravan Guilds,Masterwork Arms,The Guild Cloth Seal,+15% Trade efficiency,,Anbennar,hw51_p_d3_m3
+DIP,Caravan Guilds,The Muster Rolls,Orders for the Whole Muster,+15% Goods produced,,Anbennar,hw51_p_d3_m4
+DIP,Hearths Rekindled,Caravan Guilds,The First Caravan Charter,+10% Trade efficiency / +20% Trade steering,,Anbennar,hw51_p_a4_d3
+DIP,Hearths Rekindled,Embassies of the Holds,Counting Houses Abroad,+10% Global trade power / +1 Diplomatic reputation,,Anbennar,hw51_p_a4_d2
+DIP,Embassies of the Holds,Masterwork Arms,The Officers' Embassy,+1 Diplomatic reputation / -0.05 Monthly war exhaustion,,Anbennar,hw51_p_d2_m3
+DIP,The Common Hearth,Embassies of the Holds,Many Tongues at One Table,+1 Promoted cultures / +20% Improve relations,,Anbennar,hw51_p_a6_d2
+DIP,The Common Hearth,Surveying the Deeps,Room at the First Fire,+10 Yearly settler increase / +50% Native assimilation,,Anbennar,hw51_p_a6_d4
+DIP,The Common Hearth,Letters of Passage,The Open Guesthouse,+1 Diplomatic relations / +1 Diplomatic reputation,,Anbennar,hw51_p_a6_d5
+DIP,The Ancestors’ Hall,Letters of Passage,The Adoption of Clan Names,-15% Culture conversion cost,,Anbennar,hw51_p_a2_d5
+DIP,Letters of Passage,Masterwork Arms,One Standard of Service,+25% Vassal income / -10% Diplomatic annexation cost,,Anbennar,hw51_p_d5_m3
+DIP,The Hold Register,Surveying the Deeps,The New Hearth Register,+10 Yearly settler increase / +5% Settler chance,,Anbennar,hw51_p_a5_d4
+DIP,Crown Accounts,The Quiet Office,The Purse without a Crest,+50% Rebel support efficiency / +1 Diplomats,,Anbennar,hw51_p_a3_d1
+DIP,The Quiet Office,The Breach Companies,Envoys at the Siege Lines,+25% Spy network construction / +1 Diplomats,,Anbennar,hw51_p_d1_m1
+DIP,Embassies of the Holds,The Relief Columns,A Truce at the Gate,+1 Diplomats / +20% Improve relations,,Anbennar,hw51_p_d2_m2
+DIP,Caravan Guilds,The Relief Columns,The Convoy Guarantee,+25% Trade steering / +1 Merchants,,Anbennar,hw51_p_d3_m2
+DIP,The Great Works,The Quiet Office,Passages Left Off the Plans,-25% Envoy travel time / +50% Spy network construction,,Anbennar,hw51_p_a7_d1
+DIP,The Great Works,Embassies of the Holds,A Bridge between Crowns,+1 Diplomatic reputation / -10 Years to integrate personal union,,Anbennar,hw51_p_a7_d2
+DIP,The Great Works,Caravan Guilds,The Freight Exchanges,+10% Goods produced / +10% Global trade power,,Anbennar,hw51_p_a7_d3
+DIP,The Great Works,Surveying the Deeps,Foundations before Families,+1 Colony development boost,,Anbennar,hw51_p_a7_d4
+DIP,The Great Works,Letters of Passage,A Road Past the Boundary,+50% Monthly favor / Can chain claim,,Anbennar,hw51_p_a7_d5
+DIP,The Great Works,The Amlharaz,The King's Inspectors,+10 Max absolutism / -0.1 Yearly corruption,,Anbennar,hw51_p_a7_d6
+DIP,The Quiet Office,Free Companies,A Second Watch at the Wicket,+33% Foreign spy detection / +15% Fort defence,,Anbennar,hw51_p_d1_m6
+DIP,Embassies of the Holds,Free Companies,Companies on Loan,+2 Diplomatic relations,,Anbennar,hw51_p_d2_m6
+DIP,Letters of Passage,Free Companies,The Captains' Marches,+50% Vassal forcelimit bonus / Allow client states,,Anbennar,hw51_p_d5_m6
+MIL,The Quiet Office,The Relief Columns,Inspection of the Gate Keys,+15% Fort defence / -0.1 Yearly corruption,,EU4,hw51_p_d1_m2
+MIL,The Quiet Office,The Muster Rolls,The Unlisted Reserves,+10% National manpower / +20% Mercenary manpower,,EU4,hw51_p_d1_m4
+MIL,Hearths Rekindled,Masterwork Arms,The Miners' Firing Range,+1 Leader land fire,,EU4,hw51_p_a4_m3
+MIL,The Hold Register,Masterwork Arms,Ale for the Returning Companies,+15% Recover army morale speed / +15% Reinforce speed,,EU4,hw51_p_a5_m3
+MIL,Crown Accounts,The Breach Companies,The Treasury Battery,+10% Artillery combat ability,,EU4,hw51_p_a3_m1
+MIL,Caravan Guilds,The Breach Companies,Clear the Dwarovrod,+10% Movement speed / +10% Trade efficiency,,EU4,hw51_p_d3_m1
+MIL,Surveying the Deeps,Masterwork Arms,Caches at Every Marker,+10% Manpower recovery / -25% Land attrition,,EU4,hw51_p_d4_m3
+MIL,The Guild of Scribes,The Breach Companies,The Besiegers' Sketchbook,+10% Siege ability / +1 Leader siege,,EU4,hw51_p_a1_m1
+MIL,The Guild of Scribes,The Relief Columns,Plans for a Cheaper Wall,+10% Fort defence / -33% Fort maintenance,,EU4,hw51_p_a1_m2
+MIL,The Guild of Scribes,Masterwork Arms,The Manual of Volley Fire,+15% Infantry combat ability,,EU4,hw51_p_a1_m3
+MIL,The Guild of Scribes,The Muster Rolls,A Bunk for Every Shield,-25% Fort maintenance / +15% Garrison size,,EU4,hw51_p_a1_m4
+MIL,The Ancestors’ Hall,Masterwork Arms,Hammers at the Sacred Door,+5% Morale damage / +10% Siege ability,,EU4,hw51_p_a2_m3
+MIL,The Ancestors’ Hall,The Muster Rolls,A Prayer Book in Every Pack,+10% Army morale / +5% Recover army morale speed,,EU4,hw51_p_a2_m4
+MIL,Embassies of the Holds,The Muster Rolls,The Embassy Guard,+1 Diplomatic reputation / +10% Land force limit,,EU4,hw51_p_d2_m4
+MIL,Embassies of the Holds,The Breach Companies,Maps at the Treaty Table,+33% Spy network construction / +1 Diplomatic reputation,,EU4,hw51_p_d2_m1
+MIL,Surveying the Deeps,The Muster Rolls,Veterans of the Old Roads,+10% Movement speed / +1 Land leader manoeuvre,,EU4,hw51_p_d4_m4
+MIL,Hearths Rekindled,The Muster Rolls,Shields for the Settlers,+10% Land force limit / +10 Yearly settler increase,,EU4,hw51_p_a4_m4
+MIL,The Common Hearth,The Muster Rolls,The Voice of the Front Rank,+1 Leader land shock,,EU4,hw51_p_a6_m4
+MIL,The Common Hearth,The Relief Columns,Hot Meals at the Waystations,-25% Land attrition / -0.05 Monthly war exhaustion,,EU4,hw51_p_a6_m2
+MIL,Letters of Passage,The Relief Columns,The Ward Militia,-0.03 Monthly war exhaustion / +50% Garrison damage,,EU4,hw51_p_d5_m2
+MIL,Letters of Passage,The Breach Companies,Reinforcements by Treaty,-25% Reinforcement cost / +1 Diplomatic relations,,EU4,hw51_p_d5_m1
+MIL,Letters of Passage,The Muster Rolls,The Side Tunnel War,+1 Hostile attrition / +5% Shock damage,,EU4,hw51_p_d5_m4
+MIL,Crown Accounts,Masterwork Arms,The Price of a Sound Blade,+5% Discipline,,EU4,hw51_p_a3_m3
+MIL,The Quiet Office,Masterwork Arms,Bring the Veterans Home,-0.5% Army tradition decay / +15% Reinforce speed,,EU4,hw51_p_d1_m3
+MIL,The Great Works,The Breach Companies,Guns on the Ore Rails,+5% Movement speed / +2 Artillery levels available vs fort,,EU4,hw51_p_a7_m1
+MIL,The Great Works,The Relief Columns,The Outer Redoubts,+1 Hostile attrition / +25% Garrison size,,EU4,hw51_p_a7_m2
+MIL,The Great Works,Masterwork Arms,The Drill Galleries,+33% Drill gain / +0.25% Yearly army professionalism,,EU4,hw51_p_a7_m3
+MIL,The Great Works,The Muster Rolls,A Lift for the Reserves,+20% Reinforce speed / -20% Reinforcement cost,,EU4,hw51_p_a7_m4
+MIL,The Great Works,Free Companies,The Sappers' Contract,+5% Mercenary discipline,,EU4,hw51_p_a7_m6
+MIL,The Amlharaz,The Relief Columns,The Case for Holding Fast,-10% Aggressive expansion impact / -10% Morale damage received,,EU4,hw51_p_d6_m2
+MIL,The Amlharaz,Masterwork Arms,A Warrant for the Guard,+10% Special unit forcelimit / +0.2% Yearly army professionalism,,EU4,hw51_p_d6_m3
+MIL,The Amlharaz,The Muster Rolls,One Order for All the Holds,-15% Artillery cost / -10% Infantry cost,,EU4,hw51_p_d6_m4
+MIL,The Ancestors’ Hall,Free Companies,The Sworn Companies,+10% Army morale / +2% Missionary strength,,EU4,hw51_p_a2_m6
+MIL,Hearths Rekindled,Free Companies,Guides for the Forced March,Force march free / +15% Recover army morale speed,,EU4,hw51_p_a4_m6
+ADM,Medicine,Surveying the Deeps,Infirmaries at the Dig Face,+1 Colonists / -20% Colony cost,,AKT,hw51_p_a8_d4
+ADM,Medicine,The Amlharaz,The Surgeons' Bench,+5% All estates loyalty equilibrium / +5 Illness resistance,,AKT,hw51_p_a8_d6
+ADM,Medicine,Arcane Arts,Act 131,-2 National unrest / +15% Innovativeness gain,,AKT,DA_Act_131
+DIP,Medicine,Alchemy,Act 132,+10% Production efficiency / +5 Illness resistance,,AKT,DA_Act_132
+ADM,Medicine,The Relief Columns,The Clean Side of the Gate,+15% Quarantine efficiency,,AKT,hw51_p_a8_m2
+ADM,Medicine,Masterwork Arms,The Armourer's Washhouse,+10 Illness resistance,,AKT,hw51_p_a8_m3
+ADM,Mechanics,Letters of Passage,Act 141,+15% Governing capacity,,AKT,DA_Act_141
+ADM,Mechanics,The Amlharaz,Seats for the Millwrights,+5% All estates loyalty equilibrium / +0.25 Yearly innovativeness,,AKT,hw51_p_a9_d6
+ADM,Mechanics,Alchemy,Act 147,+2 Alchemy reagents / +10 Research time discount,,AKT,DA_Act_147
+ADM,Mechanics,Metallurgy,Act 424,+2 Arcane metal / +10% Production efficiency,,AKT,DA_Act_424
+ADM,The Guild of Scribes,Arcane Arts,Act 11,-2.5% All power cost,,AKT,DA_Act_11
+ADM,Crown Accounts,Arcane Arts,A Rune on Every Lintel,-5% Development cost / +0.2 Global prosperity growth,,AKT,hw51_p_a3_d7
+ADM,The Ancestors’ Hall,Arcane Arts,Act 41,+3% Missionary strength / +25% Missionary maintenance cost,,AKT,DA_Act_41
+ADM,Hearths Rekindled,Arcane Arts,The Lamplighters' Advance,+10% Settler chance / +1 Colony development boost / +50% Colony cost,,AKT,hw51_p_a4_d7
+ADM,The Hold Register,Arcane Arts,The Self-Indexing Archive,+2.5% Administrative efficiency / +1 Possible advisors,,AKT,hw51_p_a5_d7
+ADM,The Great Works,Arcane Arts,The Weightless Keystones,-25% State maintenance / -5% Construction cost,,AKT,hw51_p_a7_d7
+MIL,Arcane Arts,Metallurgy,Act 410,+2 Arcane metal / +10% Production efficiency,,AKT,DA_Act_410
+ADM,The Guild of Scribes,Alchemy,Act 12,+2 Alchemy reagents / +10% Production efficiency,,AKT,DA_Act_12
+ADM,Crown Accounts,Alchemy,Gold by the Grain,-25% Monthly gold inflation / -25% Gold depletion chance,,AKT,hw51_p_a3_d8
+ADM,The Ancestors’ Hall,Alchemy,Act 42,-2 National unrest,,AKT,DA_Act_42
+ADM,Hearths Rekindled,Alchemy,Tracer Dyes in the Water,Auto explore adjacent to colony / -25% Colony cost,,AKT,hw51_p_a4_d8
+ADM,The Hold Register,Alchemy,A Standard for the Crucible,-25% Inflation action cost / +0.1 Yearly inflation reduction,,AKT,hw51_p_a5_d8
+ADM,Alchemy,Metallurgy,Act 411,+20% Production efficiency / +10% State maintenance,,AKT,DA_Act_411
+ADM,Crown Accounts,Metallurgy,One More Furnace,+5% Goods produced / +1 Global allowed num of manufactories,,AKT,hw51_p_a3_m7
+ADM,Hearths Rekindled,Metallurgy,Cast Hinges by the Crate,-7.5% Construction cost,,AKT,hw51_p_a4_m7
+ADM,The Hold Register,Metallurgy,The Standard Span,-5% Construction cost / -5% Construction time,,AKT,hw51_p_a5_m7
+ADM,The Common Hearth,Metallurgy,A Share of the Smelt,+2 Arcane metal / -2 National unrest,,AKT,hw51_p_a6_m7
+ADM,The Great Works,Metallurgy,The Riveters' Shift,-10% Construction time,,AKT,hw51_p_a7_m7
+DIP,Medicine,The Quiet Office,The Physician's Side Door,+7.5% Manpower recovery / +15% Spy network construction,,AKT,hw51_p_a8_d1
+DIP,Medicine,Embassies of the Holds,Healers Without Tolls,+0.5 Yearly prestige / +1 Diplomatic reputation,,AKT,hw51_p_a8_d2
+DIP,Medicine,Caravan Guilds,The Mark of a Clean Wagon,+10% Global trade power / +5% Quarantine efficiency,,AKT,hw51_p_a8_d3
+DIP,Medicine,Letters of Passage,Act 126,-20% Liberty desire from subject development,,AKT,DA_Act_126
+DIP,Mechanics,The Quiet Office,Listening through the Stone,+12.5% Siege ability,,AKT,hw51_p_a9_d1
+DIP,Mechanics,Embassies of the Holds,The Cable Post,-35% Envoy travel time / +7.5% Movement speed,,AKT,hw51_p_a9_d2
+DIP,Mechanics,Caravan Guilds,Calibrated Wagon Scales,+10% Trade efficiency / +10 Research time discount,,AKT,hw51_p_a9_d3
+DIP,Mechanics,Surveying the Deeps,Pumps for the First Shaft,+1 Colony development boost,,AKT,hw51_p_a9_d4
+DIP,The Common Hearth,Arcane Arts,A Place at the Rune Table,+1 Yearly prestige / +1 Diplomatic reputation,,AKT,hw51_p_a6_d7
+DIP,Arcane Arts,The Royal Army,Act 176,+12.5% National tax,,AKT,DA_Act_176
+DIP,The Common Hearth,Alchemy,The Common Pharmacopoeia,+1 Diplomatic reputation / +20% Improve relations,,AKT,hw51_p_a6_d8
+DIP,Alchemy,The Breach Companies,Invisible Ink for the Sappers,+20% Spy network construction,,AKT,hw51_p_d8_m1
+DIP,Alchemy,The Muster Rolls,The Powder Mills' Third Shift,+10% Goods produced,,AKT,hw51_p_d8_m4
+DIP,The Quiet Office,Metallurgy,Keys That Cannot Be Copied,+15% Foreign spy detection / +10% Fort defence,,AKT,hw51_p_d1_m7
+DIP,Embassies of the Holds,Metallurgy,Ingots of Good Faith,+1 Merchants / +1 Diplomatic reputation,,AKT,hw51_p_d2_m7
+DIP,Caravan Guilds,Metallurgy,The Guild Assay,+15% Trade efficiency,,AKT,hw51_p_d3_m7
+DIP,Surveying the Deeps,Metallurgy,Iron Props for New Workings,+1 Colony development boost,,AKT,hw51_p_d4_m7
+DIP,Letters of Passage,Metallurgy,Act 405,+10 Reduced liberty desire on same continent / +25% Vassal income,,AKT,DA_Act_405
+DIP,The Amlharaz,Metallurgy,Wages at the Furnace,+7.5% Production efficiency / +5% All estates loyalty equilibrium,,AKT,hw51_p_d6_m7
+MIL,Medicine,The Breach Companies,The Forward Dressing Station,+7.5% Siege ability / +10% Quarantine efficiency,,AKT,hw51_p_a8_m1
+MIL,Medicine,The Muster Rolls,A Surgeon to Every Company,+10% National manpower / +5% Manpower recovery,,AKT,hw51_p_a8_m4
+MIL,Medicine,Free Companies,A Bed for the Wounded,+25% Mercenary manpower,,AKT,hw51_p_a8_m6
+MIL,Medicine,Metallurgy,Act 423,+10% National manpower / +2.5% Infantry combat ability,,AKT,DA_Act_423
+MIL,Mechanics,The Breach Companies,The Geared Breech,+10% Artillery combat ability / -15% Artillery barrage cost,,AKT,hw51_p_a9_m1
+MIL,Mechanics,The Relief Columns,The Counterweight Gates,+1 Hostile attrition / -10% Fort maintenance,,AKT,hw51_p_a9_m2
+MIL,Mechanics,The Muster Rolls,The Armoury Jig,-10% Global regiment cost,,AKT,hw51_p_a9_m4
+MIL,Mechanics,Free Companies,Repairs Included in the Price,-7.5% Mercenary cost / +2.5% Mercenary discipline,,AKT,hw51_p_a9_m6
+MIL,Arcane Arts,The Breach Companies,A Crack to Guide the Shot,+2 Artillery levels available vs fort / +1 Leader land shock,,AKT,hw51_p_d7_m1
+MIL,Arcane Arts,The Relief Columns,The False Stair,+5% Fort defence / +1 Hostile attrition,,AKT,hw51_p_d7_m2
+MIL,Arcane Arts,Masterwork Arms,Hammer Runes,+5% Shock damage / +1 Max general shock,,AKT,hw51_p_d7_m3
+MIL,Arcane Arts,The Muster Rolls,The Charge of a Thousand Lamps,+10% Shock damage,,AKT,hw51_p_d7_m4
+MIL,Arcane Arts,Free Companies,Pay for the Binding,+15% Mercenary cost / +7.5% Mercenary discipline,,AKT,hw51_p_d7_m6
+MIL,Alchemy,The Relief Columns,Smoke in the Murder Holes,+1 Hostile attrition / +10% Fort defence,,AKT,hw51_p_d8_m2
+MIL,Alchemy,Masterwork Arms,The Dry Cartridge,+10% Infantry combat ability,,AKT,hw51_p_d8_m3
+MIL,Alchemy,Free Companies,Powder by Measure,+5% Mercenary discipline,,AKT,hw51_p_d8_m6
+MIL,The Ancestors’ Hall,Metallurgy,Act 417,+5% Morale damage / -5% Shock damage received,,AKT,DA_Act_417
+ADM,Medicine,Legacy of Aul-Dwarov,Hold Infirmaries,+15% Reinforce speed,,Heirs / Legacy,hw51_p_a8_d9
+MIL,Mechanics,Legacy of Aul-Dwarov,Siegeworks of the Dwarovar,+10% Siege ability,,Heirs / Legacy,hw51_p_a9_d9
+ADM,The Hold Register,Legacy of Aul-Dwarov,Mountain Administration,-15% Core creation cost,,Heirs / Legacy,hw51_p_a5_d9
+ADM,Crown Accounts,Legacy of Aul-Dwarov,Riches of the Depths,-10% Development cost,,Heirs / Legacy,hw51_p_a3_d9
+ADM,The Great Works,Legacy of Aul-Dwarov,Stone Arteries,-15% Construction cost,,Heirs / Legacy,hw51_p_a7_d9
+ADM,Hearths Rekindled,Legacy of Aul-Dwarov,Underrealm Expanse,+15 Yearly settler increase,,Heirs / Legacy,hw51_p_a4_d9
+ADM,The Common Hearth,Legacy of Aul-Dwarov,Councils of Clans,-5 Years of separatism,,Heirs / Legacy,hw51_p_a6_d9
+ADM,The Guild of Scribes,Legacy of Aul-Dwarov,Workshops of Ideas,+5% Innovativeness gain / -5% Advisor cost,,Heirs / Legacy,hw51_p_a1_d9
+MIL,Legacy of Aul-Dwarov,The Relief Columns,Impenetrable Halls,-10% Fort maintenance / +10% Fort defence,,Heirs / Legacy,hw51_p_d9_m2
+MIL,Legacy of Aul-Dwarov,The Breach Companies,Avenger’s Blades,+5% Discipline,,Heirs / Legacy,hw51_p_d9_m1
+MIL,Legacy of Aul-Dwarov,The Muster Rolls,Clans Mobilized,+15% Manpower recovery,,Heirs / Legacy,hw51_p_d9_m4
+MIL,Legacy of Aul-Dwarov,Free Companies,Gold-forged Warriors,+5% Mercenary discipline,,Heirs / Legacy,hw51_p_d9_m6
+MIL,Legacy of Aul-Dwarov,Metallurgy,Hammer and Shield,+5% Infantry combat ability,,Heirs / Legacy,hw51_p_d9_m7
+DIP,The Compact,Letters of Passage,The Right to Send a Second,+3% All Estates Loyalty Equilibrium,Charters,Heirs / Trades,hw51_p_a11_d5_charters
+ADM,Crown Accounts,Peoples of the Mountain,The Two Ledgers,-0.05 Yearly Corruption,,Heirs / Trades,hw51_p_a3_d11
+DIP,The Ancestors’ Hall,Peoples of the Mountain,The Guest's Lamp,-1 National Unrest,,Heirs / Trades,hw51_p_a2_d11
+MIL,Hearths Rekindled,Serpentspine Warfare,The First Palisade,-10% Construction Time,,Heirs / Trades,hw51_p_a4_m8
+ADM,The Hold Register,The Artificers’ Arsenal,The Storekeeper's Stamp,-5% Artillery Cost,,Heirs / Trades,hw51_p_a5_m12
+MIL,The Guild of Scribes,The Royal Army,The Sand Table,+10% Army Drill Gain,,Heirs / Trades,hw51_p_a1_m11
+ADM,The Compact,The Quiet Office,The Unmarked Weight,+15% Foreign Spy Detection,Crown,Heirs / Trades,hw51_p_a11_d1_crown
+DIP,Dwarven Industry,Embassies of the Holds,Letters of Safe Conduct,+10% Improve Relations,,Heirs / Trades,hw51_p_a12_d2
+MIL,Peoples of the Mountain,The Breach Companies,The Sappers' Cant,+10% Reinforce Speed,,Heirs / Trades,hw51_p_d11_m1
+ADM,The Great Works,The Royal Army,The Twelve-Foot Landing,-10% Expand Infrastructure Cost,,Heirs / Trades,hw51_p_a7_m11
+DIP,Peoples of the Mountain,The Relief Columns,The Refuge Bell,+10% Supply Limit,,Heirs / Trades,hw51_p_d11_m2
+MIL,Peoples of the Mountain,Masterwork Arms,The Armourer's Register,-10% Reinforce Cost,,Heirs / Trades,hw51_p_d11_m3
+ADM,Dwarven Industry,The Muster Rolls,The Reserve Shift,+5% Manpower Recovery Speed,,Heirs / Trades,hw51_p_a12_m4
+DIP,The Compact,Free Companies,Bonds Before Blades,-5% Mercenary Maintenance,Charters,Heirs / Trades,hw51_p_a11_m6_charters
+MIL,Medicine,The Artificers’ Arsenal,The White Apron,+5% Medicine Experience,,Heirs / Trades,hw51_p_a8_m12
+ADM,Mechanics,The Royal Army,The Travelling Forge,-5% Land Attrition,,Heirs / Trades,hw51_p_a9_m11
+DIP,The Compact,Arcane Arts,Seals of Cold Light,+5% Arcane Arts Experience,Crown,Heirs / Trades,hw51_p_a11_d7_crown
+MIL,Alchemy,Serpentspine Warfare,The Dry Magazine,-3% Land Maintenance,,Heirs / Trades,hw51_p_d8_m8
+ADM,Peoples of the Mountain,Metallurgy,The Apprentices' Crucible,+5% Metallurgy Experience,,Heirs / Trades,hw51_p_d11_m7
+DIP,Caravan Guilds,The Royal Army,The Pay Cart,+5% Global Trade Power,,Heirs / Trades,hw51_p_d3_m11
+DIP,Dwarven Industry,Surveying the Deeps,The Surveyor's Sample,+5% Mechanics Experience,,Heirs / Trades,hw51_p_a12_d4
+MIL,The Common Hearth,Serpentspine Warfare,A Key for Every Ward,+10% Garrison Size,,Heirs / Trades,hw51_p_a6_m8
+ADM,The Compact,Legacy of Aul-Dwarov,The King's Circuit,-10% State maintenance,Crown,Heirs / Wisdom,hw51_p_a11_d9_crown
+DIP,The Compact,Legacy of Aul-Dwarov,"One Crown, Many Halls",+5% All estates loyalty equilibrium,Charters,Heirs / Wisdom,hw51_p_a11_d9_charters
+MIL,Dwarven Industry,Legacy of Aul-Dwarov,The Crown Foundries,-5% Artillery cost,,Heirs / Wisdom,hw51_p_a12_d9
+DIP,Legacy of Aul-Dwarov,Serpentspine Warfare,Roads to Lost Halls,+5% Settler chance,,Heirs / Wisdom,hw51_p_d9_m8
+ADM,Legacy of Aul-Dwarov,The Royal Army,The High King's Guard,+0.25 Yearly army tradition,,Heirs / Wisdom,hw51_p_d9_m11
+DIP,Legacy of Aul-Dwarov,The Artificers’ Arsenal,Letters Patent of the Crown,+10% Innovativeness gain,,Heirs / Wisdom,hw51_p_d9_m12
+DIP,The Compact,Peoples of the Mountain,A Census of the Halls,+1 Promoted cultures,Crown,Heirs / Wisdom,hw51_p_a11_d11_crown
+ADM,The Compact,Peoples of the Mountain,The Household Rolls,-1 National unrest,Charters,Heirs / Wisdom,hw51_p_a11_d11_charters
+DIP,Dwarven Industry,Peoples of the Mountain,Journeymen of the Dwarovrod,+5% Trade efficiency,,Heirs / Wisdom,hw51_p_a12_d11
+MIL,The Compact,Serpentspine Warfare,The King's Keys,+15% Garrison size,Crown,Heirs / Wisdom,hw51_p_a11_m8_crown
+ADM,The Compact,Serpentspine Warfare,The Gate Levy,-10% Fort maintenance,Charters,Heirs / Wisdom,hw51_p_a11_m8_charters
+MIL,Dwarven Industry,Serpentspine Warfare,Armoured Doors,+10% Fort defence,,Heirs / Wisdom,hw51_p_a12_m8
+MIL,The Compact,The Royal Army,The Royal Pay Chest,-5% Land maintenance,Crown,Heirs / Wisdom,hw51_p_a11_m11_crown
+DIP,The Compact,The Royal Army,The Muster Compact,+10% Manpower recovery,Charters,Heirs / Wisdom,hw51_p_a11_m11_charters
+ADM,Dwarven Industry,The Royal Army,The Common Cartridge,-10% Reinforcement cost,,Heirs / Wisdom,hw51_p_a12_m11
+DIP,The Compact,The Artificers’ Arsenal,The Licensed Arsenal,-10% Advisor cost,Crown,Heirs / Wisdom,hw51_p_a11_m12_crown
+MIL,The Compact,The Artificers’ Arsenal,Local Proving Grounds,+20% Drill gain,Charters,Heirs / Wisdom,hw51_p_a11_m12_charters
+DIP,Dwarven Industry,The Artificers’ Arsenal,The Numbered Castings,+10% Provincial trade power,,Heirs / Wisdom,hw51_p_a12_m12
+DIP,Peoples of the Mountain,Serpentspine Warfare,Interpreters at the Gates,+10% Improve relations,,Heirs / Wisdom,hw51_p_d11_m8
+MIL,Peoples of the Mountain,The Royal Army,The Open Muster,+5% National manpower,,Heirs / Wisdom,hw51_p_d11_m11
+ADM,Peoples of the Mountain,The Artificers’ Arsenal,The Visiting Masters,+10% Institution spread,,Heirs / Wisdom,hw51_p_d11_m12
+ADM,The Compact,Alchemy,The Royal Assay Office,-0.05 Yearly corruption,Crown,Heirs / Wisdom,hw51_p_a11_d8_crown
+DIP,The Compact,Alchemy,The Apothecaries' Charter,+5% Production efficiency,Charters,Heirs / Wisdom,hw51_p_a11_d8_charters
+MIL,Dwarven Industry,Metallurgy,The Royal Foundries,+5% Metallurgy experience,,Heirs / Wisdom,hw51_p_a12_m7
+DIP,Dwarven Industry,Arcane Arts,The Runed Lathe,-10% Construction time,,Heirs / Wisdom,hw51_p_a12_d7
+ADM,Medicine,Peoples of the Mountain,Physicians of Every People,+10% Manpower recovery,,Heirs / Wisdom,hw51_p_a8_d11
+DIP,Mechanics,Peoples of the Mountain,A Common Workshop Tongue,+5% Mechanics experience,,Heirs / Wisdom,hw51_p_a9_d11
+MIL,Mechanics,Serpentspine Warfare,Engineers of the Deep,+5% Siege ability,,Heirs / Wisdom,hw51_p_a9_m8
+DIP,Arcane Arts,Serpentspine Warfare,The Listening Stones,+15% Foreign spy detection,,Heirs / Wisdom,hw51_p_d7_m8
+ADM,Medicine,The Royal Army,The Walking Wounded,+10% Reinforce speed,,Heirs / Wisdom,hw51_p_a8_m11
+MIL,Alchemy,The Royal Army,Stores of Dry Powder,-10% Land attrition,,Heirs / Wisdom,hw51_p_d8_m11
+MIL,Alchemy,The Artificers’ Arsenal,The Black Powder Commission,+5% Artillery combat ability,,Heirs / Wisdom,hw51_p_d8_m12
+ADM,Mechanics,The Artificers’ Arsenal,A Thousand Identical Springs,-5% Construction cost,,Heirs / Wisdom,hw51_p_a9_m12
+DIP,The Compact,Metallurgy,The King's Hallmark,+5% Global trade power,Crown,Heirs / Wisdom,hw51_p_a11_m7_crown
+DIP,The Compact,Metallurgy,The Assayers' Bench,+5% Trade efficiency,Charters,Heirs / Wisdom,hw51_p_a11_m7_charters
+DIP,The Compact,Embassies of the Holds,The Brass Embassy,+1 Diplomatic reputation,Crown,Heirs / Wisdom,hw51_p_a11_d2_crown
+ADM,The Compact,The Breach Companies,The Royal Surveyors,-10% Construction time,Crown,Heirs / Wisdom,hw51_p_a11_m1_crown
+DIP,The Compact,Caravan Guilds,Gatehouse Markets,+10% Caravan power,Charters,Heirs / Wisdom,hw51_p_a11_d3_charters
+ADM,The Compact,The Relief Columns,The Rampart Fund,-0.25 Interest per annum,Charters,Heirs / Wisdom,hw51_p_a11_m2_charters
+DIP,Dwarven Industry,Caravan Guilds,The Guild Exchange,+5% Global trade power,,Heirs / Wisdom,hw51_p_a12_d3
+MIL,Dwarven Industry,Masterwork Arms,Inspectors of Ordnance,+5% Artillery combat ability,,Heirs / Wisdom,hw51_p_a12_m3
+ADM,Hearths Rekindled,Peoples of the Mountain,The Wayside Hostels,+10 Yearly settler increase,,Heirs / Wisdom,hw51_p_a4_d11
+ADM,The Great Works,Serpentspine Warfare,The Fortified Mile,-10% Fort maintenance,,Heirs / Wisdom,hw51_p_a7_m8
+DIP,Surveying the Deeps,Serpentspine Warfare,The Wayward Survey,+10 Yearly settler increase,,Heirs / Wisdom,hw51_p_d4_m8
+MIL,The Hold Register,The Royal Army,The Staff College,-10% Leader cost,,Heirs / Wisdom,hw51_p_a5_m11
+DIP,Letters of Passage,The Royal Army,The Honour Guard,+0.5 Yearly prestige,,Heirs / Wisdom,hw51_p_d5_m11
+ADM,The Guild of Scribes,The Artificers’ Arsenal,The Model Room,+2.5% Monthly research gain,,Heirs / Wisdom,hw51_p_a1_m12
+DIP,The Quiet Office,The Artificers’ Arsenal,The Locksmiths' Oath,+10% Spy network construction,,Heirs / Wisdom,hw51_p_d1_m12
+MIL,Crown Accounts,The Artificers’ Arsenal,The Arsenal Budget,-5% Artillery cost,,Heirs / Wisdom,hw51_p_a3_m12
+ADM,The Guild of Scribes,The Ancestors’ Hall,The Names Behind the Runes,+10% institution spread and +5% religious unity,,Mountain,hw51_p_a1_a2
+ADM,The Guild of Scribes,Crown Accounts,A Penny for the Copyist,−0.025 yearly inflation and −5% institution adoption cost,,Mountain,hw51_p_a1_a3
+ADM,The Guild of Scribes,Hearths Rekindled,A School in Every Camp,+5 settlers per year and +10% institution spread,,Mountain,hw51_p_a1_a4
+ADM,The Guild of Scribes,The Hold Register,The Clerk’s Examination,−10% ADM advisor cost and +5% reform progress,,Mountain,hw51_p_a1_a5
+ADM,The Guild of Scribes,The Common Hearth,Dictionaries of the Diaspora,−10% promote culture cost and +1 advisor choice,,Mountain,hw51_p_a1_a6
+ADM,The Guild of Scribes,The Great Works,Measured Drawings,−5% great project upgrade cost and +5% innovativeness gain,,Mountain,hw51_p_a1_a7
+ADM,The Guild of Scribes,Medicine,A Register of Symptoms,+5% Medicine experience and +10% institution spread,,Mountain,hw51_p_a1_a8
+ADM,The Guild of Scribes,Mechanics,The Pattern Library,+2.5% monthly AKT research gain and +5% Mechanics experience,,Mountain,hw51_p_a1_a9
+ADM,The Guild of Scribes,The Book of Judgements,An Index to the Judgements,−0.025 yearly corruption and −5% institution adoption cost,,Mountain,hw51_p_a1_a10
+ADM,The Guild of Scribes,The Compact,Minutes in Perpetuity,+5% reform progress and −5% advisor cost,,Mountain,hw51_p_a1_a11
+ADM,The Guild of Scribes,Dwarven Industry,The Printer’s Screw,+5% production efficiency and +5% innovativeness gain,,Mountain,hw51_p_a1_a12
+ADM,The Ancestors’ Hall,Crown Accounts,Tithes in Assayed Silver,−10% inflation from gold and −10% missionary maintenance,,Mountain,hw51_p_a2_a3
+ADM,The Ancestors’ Hall,Hearths Rekindled,An Ember from the Old Hall,+5 settlers per year and +1 tolerance of the true faith,,Mountain,hw51_p_a2_a4
+ADM,The Ancestors’ Hall,The Hold Register,The Parish Roll,−5% state maintenance and +5% religious unity,,Mountain,hw51_p_a2_a5
+ADM,The Ancestors’ Hall,The Common Hearth,A Lamp for Every Shrine,−0.5 unrest and +5% religious unity,,Mountain,hw51_p_a2_a6
+ADM,The Ancestors’ Hall,The Great Works,Stairs of Remembrance,−5% great project upgrade cost and +0.25 yearly prestige,,Mountain,hw51_p_a2_a7
+ADM,The Ancestors’ Hall,Medicine,The Hospice Bell,+5% Medicine experience and −10% missionary maintenance,,Mountain,hw51_p_a2_a8
+ADM,The Ancestors’ Hall,Mechanics,The Clock of the Ancestors,+5% Mechanics experience and +0.25 yearly prestige,,Mountain,hw51_p_a2_a9
+ADM,The Ancestors’ Hall,The Book of Judgements,Oaths Upon the Hearth,−5% stability cost and +1 tolerance of the true faith,,Mountain,hw51_p_a10_a2
+ADM,The Ancestors’ Hall,The Compact,The Right to Witness,+5% reform progress and +5% religious unity,,Mountain,hw51_p_a11_a2
+ADM,The Ancestors’ Hall,Dwarven Industry,The Smith’s Holy Day,+5% production efficiency and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a12_a2
+ADM,Crown Accounts,Hearths Rekindled,A Settler’s Line of Credit,−5% colony maintenance and −0.1 yearly interest,,Mountain,hw51_p_a3_a4
+ADM,Crown Accounts,The Hold Register,The Paired Ledgers,+5% national tax and −0.025 yearly corruption,,Mountain,hw51_p_a3_a5
+ADM,Crown Accounts,The Common Hearth,The Common Rate,+5% improve relations and +5% national tax,,Mountain,hw51_p_a3_a6
+ADM,Crown Accounts,The Great Works,Bonds for the Great Works,−0.1 yearly interest and −5% construction cost,,Mountain,hw51_p_a3_a7
+ADM,Crown Accounts,Medicine,The Infirmary Fund,+5% quarantine efficiency and +5% national tax,,Mountain,hw51_p_a3_a8
+ADM,Crown Accounts,Mechanics,A Counter for the Pumps,+5% Mechanics experience and −10% gold depletion chance,,Mountain,hw51_p_a3_a9
+ADM,Crown Accounts,The Book of Judgements,The Second Signature,−0.025 yearly corruption and −0.025 yearly inflation,,Mountain,hw51_p_a10_a3
+ADM,Crown Accounts,The Compact,The Appropriation Seal,+5% reform progress and −0.1 yearly interest,,Mountain,hw51_p_a11_a3
+ADM,Crown Accounts,Dwarven Industry,A Mint beside the Furnace,−10% inflation from gold and +5% production efficiency,,Mountain,hw51_p_a12_a3
+ADM,Hearths Rekindled,The Hold Register,A Census Beyond the Gate,+5 settlers per year and −5% state maintenance,,Mountain,hw51_p_a4_a5
+ADM,Hearths Rekindled,The Common Hearth,Newcomers at the Hearth,−5% colony maintenance and −10% promote culture cost,,Mountain,hw51_p_a4_a6
+ADM,Hearths Rekindled,The Great Works,The Advance Works Crew,−5% construction time and +5 settlers per year,,Mountain,hw51_p_a4_a7
+ADM,Hearths Rekindled,Medicine,The First Well,+5 illness resistance and −5% colony maintenance,,Mountain,hw51_p_a4_a8
+ADM,Hearths Rekindled,Mechanics,Portable Ventilators,+5% Mechanics experience and +5 settlers per year,,Mountain,hw51_p_a4_a9
+ADM,Hearths Rekindled,The Book of Judgements,A Deed to the First Roof,−5% stability cost and −5% colony maintenance,,Mountain,hw51_p_a10_a4
+ADM,Hearths Rekindled,The Compact,The Outer Ward Charter,−5 liberty desire and +5 settlers per year,,Mountain,hw51_p_a11_a4
+ADM,Hearths Rekindled,Dwarven Industry,Kilns on the Frontier,−5% construction cost and −5% colony maintenance,,Mountain,hw51_p_a12_a4
+ADM,The Hold Register,The Common Hearth,"One Door, Two Names",−0.5 unrest and −10% promote culture cost,,Mountain,hw51_p_a5_a6
+ADM,The Hold Register,The Great Works,The Surveyor’s Cadastre,−5% expand infrastructure cost and −5% state maintenance,,Mountain,hw51_p_a5_a7
+ADM,The Hold Register,Medicine,The Ward Map,+5 illness resistance and −5% state maintenance,,Mountain,hw51_p_a5_a8
+ADM,The Hold Register,Mechanics,The Counting Machine,+5% Mechanics experience and +5% reform progress,,Mountain,hw51_p_a5_a9
+ADM,The Hold Register,The Book of Judgements,A Right of Appeal,−0.025 yearly corruption and −10% ADM advisor cost,,Mountain,hw51_p_a10_a5
+ADM,The Hold Register,The Compact,Seats by Hearth Count,+5% reform progress and −5% state maintenance,,Mountain,hw51_p_a11_a5
+ADM,The Hold Register,Dwarven Industry,Inspectors of Measures,+5% production efficiency and −0.025 yearly corruption,,Mountain,hw51_p_a12_a5
+ADM,The Common Hearth,The Great Works,Builders of Many Guilds,−5% construction time and −10% promote culture cost,,Mountain,hw51_p_a6_a7
+ADM,The Common Hearth,Medicine,A Clinic Without a Toll,+5% Medicine experience and +5 illness resistance,,Mountain,hw51_p_a6_a8
+ADM,The Common Hearth,Mechanics,Open Apprenticeships,+5% Mechanics experience and +1 advisor choice,,Mountain,hw51_p_a6_a9
+ADM,The Common Hearth,The Book of Judgements,A Hearing in Both Tongues,−5% stability cost and +5% improve relations,,Mountain,hw51_p_a10_a6
+ADM,The Common Hearth,The Compact,Seats for the Small Halls,−0.5 unrest and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a11_a6
+ADM,The Common Hearth,Dwarven Industry,Shifts by Custom,+5% production efficiency and −10% promote culture cost,,Mountain,hw51_p_a12_a6
+ADM,The Great Works,Medicine,Water to the Infirmary,+5% quarantine efficiency and −5% great project upgrade cost,,Mountain,hw51_p_a7_a8
+ADM,The Great Works,Mechanics,The Master Hoist,−5% construction time and +5% Mechanics experience,,Mountain,hw51_p_a7_a9
+ADM,The Great Works,The Book of Judgements,The Inspector’s Chalk,−5% expand infrastructure cost and −0.025 yearly corruption,,Mountain,hw51_p_a10_a7
+ADM,The Great Works,The Compact,The Common Works Warrant,−5% great project upgrade cost and +5% reform progress,,Mountain,hw51_p_a11_a7
+ADM,The Great Works,Dwarven Industry,Travelling Stone Yards,−5% construction time and −5% construction cost,,Mountain,hw51_p_a12_a7
+ADM,Medicine,Mechanics,The Surgeon’s Instruments,+5% Medicine experience and +5% Mechanics experience,,Mountain,hw51_p_a8_a9
+ADM,Medicine,The Book of Judgements,A Warrant for Quarantine,+5% quarantine efficiency and −5% stability cost,,Mountain,hw51_p_a10_a8
+ADM,Medicine,The Compact,A Seat for the Physicians,+5% Medicine experience and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a11_a8
+ADM,Medicine,Dwarven Industry,The Shorter Night Shift,+5 illness resistance and +5% production efficiency,,Mountain,hw51_p_a12_a8
+ADM,Mechanics,The Book of Judgements,Certified Gauges,−0.025 yearly corruption and +5% innovativeness gain,,Mountain,hw51_p_a10_a9
+ADM,Mechanics,The Compact,The Patent Office,+5% Mechanics experience and −5% institution adoption cost,,Mountain,hw51_p_a11_a9
+ADM,Mechanics,Dwarven Industry,Interchangeable Teeth,+2.5% monthly AKT research gain and −5% construction time,,Mountain,hw51_p_a12_a9
+ADM,The Book of Judgements,The Compact,The Keeper of Appeals,−10% ADM advisor cost and −5% stability cost,,Mountain,hw51_p_a10_a11
+ADM,The Book of Judgements,Dwarven Industry,The Factory Tribunal,−5% stability cost and +5% production efficiency,,Mountain,hw51_p_a10_a12
+ADM,The Compact,Dwarven Industry,The Foundry Franchise,+5% reform progress and +5% national tax,,Mountain,hw51_p_a11_a12
+DIP,The Quiet Office,Embassies of the Holds,The Second Dispatch,+10% spy network construction and −10% envoy travel time,,Mountain,hw51_p_d1_d2
+DIP,The Quiet Office,Caravan Guilds,Marks Beneath the Weights,+10% foreign spy detection and +5% provincial trade power,,Mountain,hw51_p_d1_d3
+DIP,The Quiet Office,Surveying the Deeps,A Survey in Plain Clothes,−10% claim fabrication cost and +10% spy network construction,,Mountain,hw51_p_d1_d4
+DIP,The Quiet Office,Letters of Passage,Letters in Invisible Ink,−5% spy action cost and +5% improve relations,,Mountain,hw51_p_d1_d5
+DIP,The Quiet Office,The Amlharaz,The Visitors’ Roll,+10% foreign spy detection and −0.025 yearly corruption,,Mountain,hw51_p_d1_d6
+DIP,The Quiet Office,Arcane Arts,A Seal That Remembers,+5% Arcane Arts experience and +10% foreign spy detection,,Mountain,hw51_p_d1_d7
+DIP,The Quiet Office,Alchemy,Vapour in the Keyhole,+5% Alchemy experience and +10% spy network construction,,Mountain,hw51_p_d1_d8
+DIP,The Quiet Office,Legacy of Aul-Dwarov,Maps in the Margins,−10% claim fabrication cost and −5% unjustified demands,,Mountain,hw51_p_d1_d9
+DIP,The Quiet Office,The Guild Moot,The Guild Informant,−5% spy action cost and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d1_d10
+DIP,The Quiet Office,Peoples of the Mountain,A Password in Six Tongues,+10% foreign spy detection and −10% promote culture cost,,Mountain,hw51_p_d1_d11
+DIP,The Quiet Office,Dwarovrod Freight,Waybills in Duplicate,+10% spy network construction and +10% trade steering,,Mountain,hw51_p_d1_d12
+DIP,Embassies of the Holds,Caravan Guilds,Commercial Attachés,+5% trade efficiency and −10% envoy travel time,,Mountain,hw51_p_d2_d3
+DIP,Embassies of the Holds,Surveying the Deeps,The Surveyor Abroad,+0.5 diplomatic reputation and −10% claim fabrication cost,,Mountain,hw51_p_d2_d4
+DIP,Embassies of the Holds,Letters of Passage,An Embassy for the Long Road,+5% improve relations and −5% diplomatic annexation cost,,Mountain,hw51_p_d2_d5
+DIP,Embassies of the Holds,The Amlharaz,The Speaker’s Envoys,−10% DIP advisor cost and +5% reform progress,,Mountain,hw51_p_d2_d6
+DIP,Embassies of the Holds,Arcane Arts,A Light in the Embassy,+5% Arcane Arts experience and +0.5 diplomatic reputation,,Mountain,hw51_p_d2_d7
+DIP,Embassies of the Holds,Alchemy,Gifts of Coloured Glass,+5% Alchemy experience and +5% improve relations,,Mountain,hw51_p_d2_d8
+DIP,Embassies of the Holds,Legacy of Aul-Dwarov,The Long Return,+0.25 yearly prestige and −10% envoy travel time,,Mountain,hw51_p_d2_d9
+DIP,Embassies of the Holds,The Guild Moot,Letters of Introduction,+2.5 estate loyalty equilibrium and −10% DIP advisor cost,,Mountain,hw51_p_d10_d2
+DIP,Embassies of the Holds,Peoples of the Mountain,Interpreters at Supper,−10% promote culture cost and +0.5 diplomatic reputation,,Mountain,hw51_p_d11_d2
+DIP,Embassies of the Holds,Dwarovrod Freight,Priority for Dispatches,+10% caravan power and −10% envoy travel time,,Mountain,hw51_p_d12_d2
+DIP,Caravan Guilds,Surveying the Deeps,The Last Caravan Map,+10% trade steering and −10% claim fabrication cost,,Mountain,hw51_p_d3_d4
+DIP,Caravan Guilds,Letters of Passage,Safe Conduct for Factors,+5% provincial trade power and −5% diplomatic annexation cost,,Mountain,hw51_p_d3_d5
+DIP,Caravan Guilds,The Amlharaz,The Merchants’ Gallery,+5% trade efficiency and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d3_d6
+DIP,Caravan Guilds,Arcane Arts,Lanterns That Never Spill,+5% Arcane Arts experience and +10% caravan power,,Mountain,hw51_p_d3_d7
+DIP,Caravan Guilds,Alchemy,A Standard for Dyes,+5% Alchemy experience and +5% trade efficiency,,Mountain,hw51_p_d3_d8
+DIP,Caravan Guilds,Legacy of Aul-Dwarov,The Restored Exchange,+10% domestic trade power and +5% provincial trade power,,Mountain,hw51_p_d3_d9
+DIP,Caravan Guilds,The Guild Moot,The Carters’ Moot,+2.5 estate loyalty equilibrium and +10% trade steering,,Mountain,hw51_p_d10_d3
+DIP,Caravan Guilds,Peoples of the Mountain,A Price in Every Tongue,+10% caravan power and −10% promote culture cost,,Mountain,hw51_p_d11_d3
+DIP,Caravan Guilds,Dwarovrod Freight,Return Loads,+5% trade efficiency and +10% caravan power,,Mountain,hw51_p_d12_d3
+DIP,Surveying the Deeps,Letters of Passage,The Guide’s Passport,−10% envoy travel time and −5% land attrition,,Mountain,hw51_p_d4_d5
+DIP,Surveying the Deeps,The Amlharaz,Reports to the Benches,+10% institution spread and +5% supply limit,,Mountain,hw51_p_d4_d6
+DIP,Surveying the Deeps,Arcane Arts,Light Beyond the Survey Line,+5% Arcane Arts experience and +5% innovativeness gain,,Mountain,hw51_p_d4_d7
+DIP,Surveying the Deeps,Alchemy,The Air in a Bottle,+5% Alchemy experience and +5 illness resistance,,Mountain,hw51_p_d4_d8
+DIP,Surveying the Deeps,Legacy of Aul-Dwarov,Names for the Lost Roads,+5 settlers per year and +0.25 yearly prestige,,Mountain,hw51_p_d4_d9
+DIP,Surveying the Deeps,The Guild Moot,The Surveyor’s Apprentice,+2.5% monthly AKT research gain and +10% institution spread,,Mountain,hw51_p_d10_d4
+DIP,Surveying the Deeps,Peoples of the Mountain,Local Guides,−10% promote culture cost and +5 settlers per year,,Mountain,hw51_p_d11_d4
+DIP,Surveying the Deeps,Dwarovrod Freight,A Gauge for the Narrow Ways,+5% supply limit and +10% trade steering,,Mountain,hw51_p_d12_d4
+DIP,Letters of Passage,The Amlharaz,A Petition from the Outer Halls,−5 liberty desire and +5% improve relations,,Mountain,hw51_p_d5_d6
+DIP,Letters of Passage,Arcane Arts,Messages Through Stone,+5% Arcane Arts experience and −10% envoy travel time,,Mountain,hw51_p_d5_d7
+DIP,Letters of Passage,Alchemy,The Apothecary Abroad,+5% Alchemy experience and −5% diplomatic annexation cost,,Mountain,hw51_p_d5_d8
+DIP,Letters of Passage,Legacy of Aul-Dwarov,Old Boundaries Restored,−5% unjustified demands and +5% improve relations,,Mountain,hw51_p_d5_d9
+DIP,Letters of Passage,The Guild Moot,Journeymen Across Borders,+2.5 estate loyalty equilibrium and −5 liberty desire,,Mountain,hw51_p_d10_d5
+DIP,Letters of Passage,Peoples of the Mountain,Local Terms of Union,−5% diplomatic annexation cost and −10% promote culture cost,,Mountain,hw51_p_d11_d5
+DIP,Letters of Passage,Dwarovrod Freight,Through Tickets,+10% caravan power and −5 liberty desire,,Mountain,hw51_p_d12_d5
+DIP,The Amlharaz,Arcane Arts,The Rune Readers’ Gallery,+5% Arcane Arts experience and +5% reform progress,,Mountain,hw51_p_d6_d7
+DIP,The Amlharaz,Alchemy,An Assayer on the Bench,+5% Alchemy experience and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d6_d8
+DIP,The Amlharaz,Legacy of Aul-Dwarov,The Seven Invitations,+0.25 yearly prestige and +0.5 diplomatic reputation,,Mountain,hw51_p_d6_d9
+DIP,The Amlharaz,The Guild Moot,A Speaking Turn for Masters,+5% reform progress and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_d6
+DIP,The Amlharaz,Peoples of the Mountain,The Interpreter’s Bench,+5% improve relations and −10% promote culture cost,,Mountain,hw51_p_d11_d6
+DIP,The Amlharaz,Dwarovrod Freight,The Speaker’s Carriage,−10% envoy travel time and +10% trade steering,,Mountain,hw51_p_d12_d6
+DIP,Arcane Arts,Alchemy,The Glass Retort,+5% Arcane Arts experience and +5% Alchemy experience,,Mountain,hw51_p_d7_d8
+DIP,Arcane Arts,Legacy of Aul-Dwarov,Rekindling the Old Signs,+5% Arcane Arts experience and +10% institution spread,,Mountain,hw51_p_d7_d9
+DIP,Arcane Arts,The Guild Moot,A Visiting Runecarver,+5% Arcane Arts experience and +1 advisor choice,,Mountain,hw51_p_d10_d7
+DIP,Arcane Arts,Peoples of the Mountain,Names Cut in Light,+5% Arcane Arts experience and −10% promote culture cost,,Mountain,hw51_p_d11_d7
+DIP,Arcane Arts,Dwarovrod Freight,Signal Runes,+5% Arcane Arts experience and +10% trade steering,,Mountain,hw51_p_d12_d7
+DIP,Alchemy,Legacy of Aul-Dwarov,The Old Dye Market,+5% Alchemy experience and +10% domestic trade power,,Mountain,hw51_p_d8_d9
+DIP,Alchemy,The Guild Moot,A Prize for Distillation,+5% Alchemy experience and +5% innovativeness gain,,Mountain,hw51_p_d10_d8
+DIP,Alchemy,Peoples of the Mountain,Remedies from Many Hearths,+5% Medicine experience and +5% Alchemy experience,,Mountain,hw51_p_d11_d8
+DIP,Alchemy,Dwarovrod Freight,Sealed Freight Jars,+5% Alchemy experience and +10% caravan power,,Mountain,hw51_p_d12_d8
+DIP,Legacy of Aul-Dwarov,The Guild Moot,The Elder Masters’ Roll,+2.5 estate loyalty equilibrium and +0.25 yearly prestige,,Mountain,hw51_p_d10_d9
+DIP,Legacy of Aul-Dwarov,Peoples of the Mountain,The Neighbours’ Ledger,+5% religious unity and −10% promote culture cost,,Mountain,hw51_p_d11_d9
+DIP,Legacy of Aul-Dwarov,Dwarovrod Freight,A Timetable in Stone,+10% domestic trade power and +10% trade steering,,Mountain,hw51_p_d12_d9
+DIP,The Guild Moot,Peoples of the Mountain,Exchange Apprentices,−10% promote culture cost and +2.5% monthly AKT research gain,,Mountain,hw51_p_d10_d11
+DIP,The Guild Moot,Dwarovrod Freight,The Freightmasters’ School,+5% Mechanics experience and +5% trade efficiency,,Mountain,hw51_p_d10_d12
+DIP,Peoples of the Mountain,Dwarovrod Freight,Tickets for the Returning Families,+10% caravan power and +5% improve relations,,Mountain,hw51_p_d11_d12
+MIL,The Breach Companies,The Relief Columns,Relief at the Breach,+5% army morale recovery and +2.5% siege ability,,Mountain,hw51_p_m1_m2
+MIL,The Breach Companies,Masterwork Arms,The First Through the Door,−5% fort assault cost and +10% drill gain,,Mountain,hw51_p_m1_m3
+MIL,The Breach Companies,The Muster Rolls,Second Line Sappers,+5% supply limit and −5% recruitment time,,Mountain,hw51_p_m1_m4
+MIL,The Breach Companies,Fortress Ideas,A Siege Seen from Both Sides,−5% artillery barrage cost and +5% fort defence,,Mountain,hw51_p_m1_m5
+MIL,The Breach Companies,Free Companies,Contractors for the Breach,−10% mercenary recruitment cost and +2.5% siege ability,,Mountain,hw51_p_m1_m6
+MIL,The Breach Companies,Metallurgy,Bronze for the Mortars,+5% Metallurgy experience and −5% artillery cost,,Mountain,hw51_p_m1_m7
+MIL,The Breach Companies,Serpentspine Warfare,The Low Approach,−5% land attrition and −5% fort assault cost,,Mountain,hw51_p_m1_m8
+MIL,The Breach Companies,The Captains’ Table,Schools of the Siege Masters,−5% leader cost and +10% army tradition from battles,,Mountain,hw51_p_m1_m9
+MIL,The Breach Companies,Pike and Powder,A Measured Opening Salvo,−5% artillery barrage cost and +10% drill gain,,Mountain,hw51_p_m1_m10
+MIL,The Breach Companies,The Royal Army,The King’s Vanguard,+10% prestige from land battles and +5% reinforcement speed,,Mountain,hw51_p_m1_m11
+MIL,The Breach Companies,The Artificers’ Arsenal,Gauges for the Heavy Guns,−5% artillery barrage cost and +5% Mechanics experience,,Mountain,hw51_p_m1_m12
+MIL,The Relief Columns,Masterwork Arms,A Spare Set of Arms,−5% reinforcement cost and +5% manpower recovery,,Mountain,hw51_p_m2_m3
+MIL,The Relief Columns,The Muster Rolls,Rations for the Second Column,+5% reinforcement speed and +5% supply limit,,Mountain,hw51_p_m2_m4
+MIL,The Relief Columns,Fortress Ideas,The Garrison Road,+5% garrison growth and +2.5% movement speed,,Mountain,hw51_p_m2_m5
+MIL,The Relief Columns,Free Companies,Guides for Hire,+5% mercenary manpower and −5% land attrition,,Mountain,hw51_p_m2_m6
+MIL,The Relief Columns,Metallurgy,Field Forges,+5% Metallurgy experience and +5% reinforcement speed,,Mountain,hw51_p_m2_m7
+MIL,The Relief Columns,Serpentspine Warfare,A Halt at Every Cistern,−5% land attrition and +5% supply limit,,Mountain,hw51_p_m2_m8
+MIL,The Relief Columns,The Captains’ Table,The Captain’s Relay,−5% leader cost and +2.5% movement speed,,Mountain,hw51_p_m2_m9
+MIL,The Relief Columns,Pike and Powder,The Rearguard Drill,+5% army morale recovery and −5% drill decay,,Mountain,hw51_p_m10_m2
+MIL,The Relief Columns,The Royal Army,Regimental Depots,+5% manpower recovery and +5% reinforcement speed,,Mountain,hw51_p_m11_m2
+MIL,The Relief Columns,The Artificers’ Arsenal,Folding Gun Carriages,+5% Mechanics experience and +2.5% movement speed,,Mountain,hw51_p_m12_m2
+MIL,Masterwork Arms,The Muster Rolls,One Standard for Every File,+5% manpower and +10% drill gain,,Mountain,hw51_p_m3_m4
+MIL,Masterwork Arms,Fortress Ideas,Arms in the Gatehouse,+5% garrison growth and −5% drill decay,,Mountain,hw51_p_m3_m5
+MIL,Masterwork Arms,Free Companies,The Company Armourer,−5% mercenary maintenance and +10% drill gain,,Mountain,hw51_p_m3_m6
+MIL,Masterwork Arms,Metallurgy,Proofed Breastplates,+5% Metallurgy experience and −5% infantry cost,,Mountain,hw51_p_m3_m7
+MIL,Masterwork Arms,Serpentspine Warfare,The Short Shield,−5% land attrition and −5% reinforcement cost,,Mountain,hw51_p_m3_m8
+MIL,Masterwork Arms,The Captains’ Table,The Weapons Examiners,+0.1 yearly army tradition and +10% drill gain,,Mountain,hw51_p_m3_m9
+MIL,Masterwork Arms,Pike and Powder,The Dry Firing Line,+10% drill gain and −5% drill decay,,Mountain,hw51_p_m10_m3
+MIL,Masterwork Arms,The Royal Army,The King’s Armouries,+10% prestige from land battles and −5% reinforcement cost,,Mountain,hw51_p_m11_m3
+MIL,Masterwork Arms,The Artificers’ Arsenal,The Arsenal Test Bench,+5% Mechanics experience and +5% Metallurgy experience,,Mountain,hw51_p_m12_m3
+MIL,The Muster Rolls,Fortress Ideas,The Gate Rotation,+5% garrison growth and +5% manpower,,Mountain,hw51_p_m4_m5
+MIL,The Muster Rolls,Free Companies,A Roll of Reservists,+5% mercenary manpower and −5% recruitment time,,Mountain,hw51_p_m4_m6
+MIL,The Muster Rolls,Metallurgy,Spare Rivets for Every Levy,+5% Metallurgy experience and −5% reinforcement cost,,Mountain,hw51_p_m4_m7
+MIL,The Muster Rolls,Serpentspine Warfare,A Muster at the Pass,+5% supply limit and +5% manpower recovery,,Mountain,hw51_p_m4_m8
+MIL,The Muster Rolls,The Captains’ Table,Commissions from the Ranks,−5% leader cost and −5% recruitment time,,Mountain,hw51_p_m4_m9
+MIL,The Muster Rolls,Pike and Powder,The Village Pike Yard,−5% infantry cost and +10% drill gain,,Mountain,hw51_p_m10_m4
+MIL,The Muster Rolls,The Royal Army,The Crown Muster,−10% war taxes cost and +5% manpower,,Mountain,hw51_p_m11_m4
+MIL,The Muster Rolls,The Artificers’ Arsenal,Castings by the Hundred,−5% reinforcement cost and +5% Mechanics experience,,Mountain,hw51_p_m12_m4
+MIL,Fortress Ideas,Free Companies,A Contract for the Winter Watch,−5% fort maintenance and −5% mercenary maintenance,,Mountain,hw51_p_m5_m6
+MIL,Fortress Ideas,Metallurgy,Hinges of Tempered Steel,+5% Metallurgy experience and +5% fort defence,,Mountain,hw51_p_m5_m7
+MIL,Fortress Ideas,Serpentspine Warfare,The Forward Redoubt,+5% garrison size and −5% land attrition,,Mountain,hw51_p_m5_m8
+MIL,Fortress Ideas,The Captains’ Table,Captains of the Gates,+5% garrison growth and −5% leader cost,,Mountain,hw51_p_m5_m9
+MIL,Fortress Ideas,Pike and Powder,Firing Steps,+5% garrison size and +10% drill gain,,Mountain,hw51_p_m10_m5
+MIL,Fortress Ideas,The Royal Army,Provision for the Royal Watch,−5% fort maintenance and +5% reinforcement speed,,Mountain,hw51_p_m11_m5
+MIL,Fortress Ideas,The Artificers’ Arsenal,The Counterweight Gate,+5% Mechanics experience and +5% fort defence,,Mountain,hw51_p_m12_m5
+MIL,Free Companies,Metallurgy,Blades on Account,+5% mercenary manpower and +5% Metallurgy experience,,Mountain,hw51_p_m6_m7
+MIL,Free Companies,Serpentspine Warfare,The Tunnel Companies,−5% mercenary maintenance and +5% supply limit,,Mountain,hw51_p_m6_m8
+MIL,Free Companies,The Captains’ Table,A Captain’s Retainer,−10% mercenary recruitment cost and −5% leader cost,,Mountain,hw51_p_m6_m9
+MIL,Free Companies,Pike and Powder,Veteran Pike Files,+5% mercenary manpower and −5% drill decay,,Mountain,hw51_p_m10_m6
+MIL,Free Companies,The Royal Army,Companies Under the Crown,−5% mercenary maintenance and +10% prestige from land battles,,Mountain,hw51_p_m11_m6
+MIL,Free Companies,The Artificers’ Arsenal,A Lease on the Guns,−10% mercenary recruitment cost and +5% Mechanics experience,,Mountain,hw51_p_m12_m6
+MIL,Metallurgy,Serpentspine Warfare,Pitons for the Long March,+5% Metallurgy experience and −5% land attrition,,Mountain,hw51_p_m7_m8
+MIL,Metallurgy,The Captains’ Table,The Captain’s Proof Mark,+5% Metallurgy experience and +10% army tradition from battles,,Mountain,hw51_p_m7_m9
+MIL,Metallurgy,Pike and Powder,Cast to One Bore,+5% Metallurgy experience and −5% artillery barrage cost,,Mountain,hw51_p_m10_m7
+MIL,Metallurgy,The Royal Army,The Regimental Smith,+5% Metallurgy experience and +5% manpower recovery,,Mountain,hw51_p_m11_m7
+MIL,Metallurgy,The Artificers’ Arsenal,A Lighter Barrel,+2.5% monthly AKT research gain and −5% artillery cost,,Mountain,hw51_p_m12_m7
+MIL,Serpentspine Warfare,The Captains’ Table,Guides of the Advance Guard,+2.5% movement speed and +10% army tradition from battles,,Mountain,hw51_p_m8_m9
+MIL,Serpentspine Warfare,Pike and Powder,Two Ranks in the Narrows,−5% land attrition and −5% drill decay,,Mountain,hw51_p_m10_m8
+MIL,Serpentspine Warfare,The Royal Army,A Horn at Every Turning,+5% reinforcement speed and +5% army morale recovery,,Mountain,hw51_p_m11_m8
+MIL,Serpentspine Warfare,The Artificers’ Arsenal,The Dismounted Battery,+5% supply limit and +5% Mechanics experience,,Mountain,hw51_p_m12_m8
+MIL,The Captains’ Table,Pike and Powder,The Sergeant’s Examination,−5% leader cost and +10% drill gain,,Mountain,hw51_p_m10_m9
+MIL,The Captains’ Table,The Royal Army,Promotion by Service,+0.1 yearly army tradition and +10% prestige from land battles,,Mountain,hw51_p_m11_m9
+MIL,The Captains’ Table,The Artificers’ Arsenal,The Artillery College,+10% army tradition from battles and +5% Mechanics experience,,Mountain,hw51_p_m12_m9
+MIL,Pike and Powder,The Royal Army,Drill by the Watch Bell,+5% army morale recovery and +10% drill gain,,Mountain,hw51_p_m10_m11
+MIL,Pike and Powder,The Artificers’ Arsenal,Powder Measures,−5% artillery barrage cost and −5% artillery cost,,Mountain,hw51_p_m10_m12
+MIL,The Royal Army,The Artificers’ Arsenal,The Royal Gun Train,−5% reinforcement cost and −5% artillery cost,,Mountain,hw51_p_m11_m12
+ADM,The Guild of Scribes,The Guild Moot,The Readers’ Fellowship,+1 advisor choice and +2.5% monthly AKT research gain,,Mountain,hw51_p_a1_d10
+ADM,The Guild of Scribes,Peoples of the Mountain,A Primer in Every Ward,+10% institution spread and −10% promote culture cost,,Mountain,hw51_p_a1_d11
+ADM,The Guild of Scribes,Serpentspine Warfare,A Map in Each Pack,+10% institution spread and −5% land attrition,,Mountain,hw51_p_a1_m8
+ADM,The Guild of Scribes,The Captains’ Table,A Captain’s Notebook,+5% innovativeness gain and −5% leader cost,,Mountain,hw51_p_a1_m9
+ADM,The Guild of Scribes,Pike and Powder,The Illustrated Drill Book,+2.5% monthly AKT research gain and +10% drill gain,,Mountain,hw51_p_a1_m10
+ADM,The Ancestors’ Hall,The Guild Moot,Masters of the Shrine,−10% missionary maintenance and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a2_d10
+ADM,The Ancestors’ Hall,Serpentspine Warfare,Lamps for Returning Soldiers,+1 tolerance of the true faith and −5% land attrition,,Mountain,hw51_p_a2_m8
+ADM,The Ancestors’ Hall,The Captains’ Table,The Roll of the Fallen,+0.25 yearly prestige and +0.1 yearly army tradition,,Mountain,hw51_p_a2_m9
+ADM,The Ancestors’ Hall,The Royal Army,The Guard of the Ancestors,+5% religious unity and +10% prestige from land battles,,Mountain,hw51_p_a2_m11
+ADM,The Ancestors’ Hall,The Artificers’ Arsenal,The Consecrated Mould,+0.25 yearly prestige and −5% artillery cost,,Mountain,hw51_p_a2_m12
+ADM,Crown Accounts,The Guild Moot,The Master’s Bond,−0.025 yearly inflation and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a3_d10
+MIL,Crown Accounts,Serpentspine Warfare,The Expedition Purse,+5% supply limit and −0.1 yearly interest,,Mountain,hw51_p_a3_m8
+ADM,Crown Accounts,The Captains’ Table,Paymasters in the Field,−0.025 yearly corruption and −5% leader cost,,Mountain,hw51_p_a3_m9
+MIL,Crown Accounts,Pike and Powder,The Powder Tax,−10% war taxes cost and −0.025 yearly inflation,,Mountain,hw51_p_a3_m10
+ADM,Crown Accounts,The Royal Army,A Wage in Standard Silver,+5% national tax and −5% reinforcement cost,,Mountain,hw51_p_a3_m11
+ADM,Hearths Rekindled,The Guild Moot,A Master for the New Hall,+5 settlers per year and +1 advisor choice,,Mountain,hw51_p_a4_d10
+MIL,Hearths Rekindled,The Captains’ Table,Surveyors in Uniform,−5% recruitment time and −5% colony maintenance,,Mountain,hw51_p_a4_m9
+MIL,Hearths Rekindled,Pike and Powder,A Pike beside the Plough,−5% infantry cost and +5 settlers per year,,Mountain,hw51_p_a4_m10
+ADM,Hearths Rekindled,The Royal Army,The Veteran’s Plot,+5 settlers per year and +5% manpower,,Mountain,hw51_p_a4_m11
+ADM,Hearths Rekindled,The Artificers’ Arsenal,The Frontier Tool Chest,+5% Mechanics experience and −5% colony maintenance,,Mountain,hw51_p_a4_m12
+ADM,The Hold Register,The Guild Moot,A Licence for the Trade,−10% ADM advisor cost and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a5_d10
+ADM,The Hold Register,Peoples of the Mountain,Names on the Lintel,−5% state maintenance and −10% promote culture cost,,Mountain,hw51_p_a5_d11
+ADM,The Hold Register,Serpentspine Warfare,Posts on the Lower Road,−5% state maintenance and +5% supply limit,,Mountain,hw51_p_a5_m8
+MIL,The Hold Register,The Captains’ Table,The List of Eligible Officers,−5% leader cost and +5% reform progress,,Mountain,hw51_p_a5_m9
+MIL,The Hold Register,Pike and Powder,The Household Muster,−5% recruitment time and +5% national tax,,Mountain,hw51_p_a5_m10
+ADM,The Common Hearth,The Guild Moot,An Open Guild Door,+1 advisor choice and +5% improve relations,,Mountain,hw51_p_a6_d10
+ADM,The Common Hearth,The Captains’ Table,A Commission for Every Ward,−0.5 unrest and −5% leader cost,,Mountain,hw51_p_a6_m9
+MIL,The Common Hearth,Pike and Powder,Signals in the Smoke,+10% drill gain and −10% promote culture cost,,Mountain,hw51_p_a6_m10
+MIL,The Common Hearth,The Royal Army,A Place in the Royal File,+5% manpower and +5% religious unity,,Mountain,hw51_p_a6_m11
+ADM,The Great Works,The Guild Moot,A College of Architects,−5% great project upgrade cost and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a7_d10
+ADM,The Great Works,Peoples of the Mountain,Shared Courtyards,−5% construction cost and −10% promote culture cost,,Mountain,hw51_p_a7_d11
+ADM,The Great Works,The Captains’ Table,Officers of the Works,−5% construction time and −5% leader cost,,Mountain,hw51_p_a7_m9
+ADM,The Great Works,Pike and Powder,The Magazine Stair,−5% expand infrastructure cost and +5% supply limit,,Mountain,hw51_p_a7_m10
+ADM,The Great Works,The Artificers’ Arsenal,Cranes of the Arsenal,−5% great project upgrade cost and −5% artillery cost,,Mountain,hw51_p_a7_m12
+ADM,Medicine,The Captains’ Table,The Battalion Surgeon,+5% Medicine experience and +5% manpower recovery,,Mountain,hw51_p_a8_m9
+ADM,Medicine,Pike and Powder,A Physician at the Range,+5 illness resistance and +10% drill gain,,Mountain,hw51_p_a8_m10
+ADM,Mechanics,The Guild Moot,The Engineers’ Examination,+5% Mechanics experience and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a9_d10
+ADM,Mechanics,The Captains’ Table,A Staff of Engineers,+2.5% monthly AKT research gain and +10% army tradition from battles,,Mountain,hw51_p_a9_m9
+ADM,Mechanics,Pike and Powder,The Calibrated Ramrod,+5% Mechanics experience and +10% drill gain,,Mountain,hw51_p_a9_m10
+DIP,The Book of Judgements,Embassies of the Holds,The Consular Court,+5% improve relations and −0.025 yearly corruption,,Mountain,hw51_p_a10_d2
+DIP,The Book of Judgements,Caravan Guilds,The Weights Tribunal,+5% provincial trade power and −0.025 yearly corruption,,Mountain,hw51_p_a10_d3
+DIP,The Book of Judgements,Surveying the Deeps,A Claim Drawn to Scale,−10% claim fabrication cost and −5% stability cost,,Mountain,hw51_p_a10_d4
+DIP,The Book of Judgements,Letters of Passage,The Second Seal,−5% diplomatic annexation cost and +5% reform progress,,Mountain,hw51_p_a10_d5
+ADM,The Book of Judgements,The Amlharaz,The Right to Be Heard,+5% reform progress and −0.5 unrest,,Mountain,hw51_p_a10_d6
+DIP,The Book of Judgements,Arcane Arts,A Rune for the Witness,+5% Arcane Arts experience and −5% stability cost,,Mountain,hw51_p_a10_d7
+DIP,The Book of Judgements,Alchemy,The Poison Register,−0.025 yearly corruption and +5% Alchemy experience,,Mountain,hw51_p_a10_d8
+ADM,The Book of Judgements,Legacy of Aul-Dwarov,Judgements of the Old Realm,−5% stability cost and +0.25 yearly prestige,,Mountain,hw51_p_a10_d9
+ADM,The Book of Judgements,The Guild Moot,Masters Under Oath,+2.5 estate loyalty equilibrium and −0.025 yearly corruption,,Mountain,hw51_p_a10_d10
+DIP,The Book of Judgements,Peoples of the Mountain,The Right to an Interpreter,−0.5 unrest and +5% improve relations,,Mountain,hw51_p_a10_d11
+DIP,The Book of Judgements,Dwarovrod Freight,A Court for Freight Claims,+10% trade steering and −5% state maintenance,,Mountain,hw51_p_a10_d12
+ADM,The Book of Judgements,The Breach Companies,The Sappers’ Indemnity,−0.025 yearly corruption and −5% fort assault cost,,Mountain,hw51_p_a10_m1
+MIL,The Book of Judgements,The Relief Columns,Emergency Right of Way,+2.5% movement speed and +5% reform progress,,Mountain,hw51_p_a10_m2
+MIL,The Book of Judgements,Masterwork Arms,The Proof Master’s Warrant,−5% drill decay and −5% stability cost,,Mountain,hw51_p_a10_m3
+MIL,The Book of Judgements,The Muster Rolls,The Muster Court,+5% manpower and −0.025 yearly corruption,,Mountain,hw51_p_a10_m4
+ADM,The Book of Judgements,Fortress Ideas,The Statute of the Keys,−5% stability cost and −5% fort maintenance,,Mountain,hw51_p_a10_m5
+ADM,The Book of Judgements,Free Companies,The Company Bond,−0.025 yearly corruption and −10% mercenary recruitment cost,,Mountain,hw51_p_a10_m6
+MIL,The Book of Judgements,Metallurgy,The Assay Warrant,+5% Metallurgy experience and −5% stability cost,,Mountain,hw51_p_a10_m7
+MIL,The Book of Judgements,Serpentspine Warfare,Rules for the Advance,−5% unjustified demands and −5% land attrition,,Mountain,hw51_p_a10_m8
+ADM,The Book of Judgements,The Captains’ Table,The Articles of Command,+5% reform progress and +0.1 yearly army tradition,,Mountain,hw51_p_a10_m9
+MIL,The Book of Judgements,Pike and Powder,A Jury at the Range,+10% drill gain and −0.025 yearly corruption,,Mountain,hw51_p_a10_m10
+ADM,The Book of Judgements,The Artificers’ Arsenal,The Patent Tribunal,+5% Mechanics experience and −0.025 yearly corruption,,Mountain,hw51_p_a10_m12
+DIP,The Compact,Surveying the Deeps,The Charter of Discovery,+0.25 yearly prestige and −10% claim fabrication cost,,Mountain,hw51_p_a11_d4
+ADM,The Compact,The Guild Moot,The Masters’ Franchise,+2.5 estate loyalty equilibrium and +5% national tax,,Mountain,hw51_p_a11_d10
+DIP,The Compact,Dwarovrod Freight,The Road Compact,−5% state maintenance and +10% caravan power,,Mountain,hw51_p_a11_d12
+MIL,The Compact,Masterwork Arms,The Crown Standard,−5% reinforcement cost and +5% reform progress,,Mountain,hw51_p_a11_m3
+MIL,The Compact,The Muster Rolls,The Agreed Muster,+5% manpower and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a11_m4
+MIL,The Compact,Pike and Powder,The Drill Ordinance,−5% stability cost and +10% drill gain,,Mountain,hw51_p_a11_m10
+DIP,Dwarven Industry,The Quiet Office,The Pattern Vault,+10% foreign spy detection and +5% production efficiency,,Mountain,hw51_p_a12_d1
+ADM,Dwarven Industry,The Amlharaz,A Hearing for the Night Shift,+5% reform progress and +5% production efficiency,,Mountain,hw51_p_a12_d6
+DIP,Dwarven Industry,Alchemy,The Foundry Flux,+5% Alchemy experience and +5% production efficiency,,Mountain,hw51_p_a12_d8
+ADM,Dwarven Industry,The Guild Moot,A Prize for Machinery,+5% innovativeness gain and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_a12_d10
+MIL,Dwarven Industry,The Relief Columns,A Repair Cart for Each Column,+5% production efficiency and +5% reinforcement speed,,Mountain,hw51_p_a12_m2
+MIL,Dwarven Industry,Fortress Ideas,Barracks at the Furnace,−5% construction cost and +5% garrison size,,Mountain,hw51_p_a12_m5
+MIL,Dwarven Industry,Free Companies,Contracts for Spare Blades,−5% mercenary maintenance and +5% production efficiency,,Mountain,hw51_p_a12_m6
+MIL,Dwarven Industry,The Captains’ Table,The Master of Ordnance,+0.1 yearly army tradition and +5% production efficiency,,Mountain,hw51_p_a12_m9
+MIL,Dwarven Industry,Pike and Powder,The Boring Mill,−5% construction time and −5% artillery cost,,Mountain,hw51_p_a12_m10
+DIP,The Quiet Office,Serpentspine Warfare,Scouts in the Ventilation Shafts,+10% spy network construction and −5% land attrition,,Mountain,hw51_p_d1_m8
+DIP,The Quiet Office,Pike and Powder,Countersigns Before Firing,+10% foreign spy detection and +10% drill gain,,Mountain,hw51_p_d1_m10
+DIP,The Quiet Office,The Royal Army,The King’s Quiet Commission,+10% spy network construction and −5% leader cost,,Mountain,hw51_p_d1_m11
+DIP,Embassies of the Holds,Serpentspine Warfare,Couriers of the Advance,−10% envoy travel time and +2.5% movement speed,,Mountain,hw51_p_d2_m8
+DIP,Embassies of the Holds,The Captains’ Table,Military Attachés,+0.5 diplomatic reputation and −5% leader cost,,Mountain,hw51_p_d2_m9
+DIP,Embassies of the Holds,Pike and Powder,An Embassy Salute,+5% improve relations and +10% prestige from land battles,,Mountain,hw51_p_d2_m10
+DIP,Embassies of the Holds,The Artificers’ Arsenal,The Artificer Abroad,−10% DIP advisor cost and −5% artillery cost,,Mountain,hw51_p_d2_m12
+DIP,Caravan Guilds,Serpentspine Warfare,Carters with the Vanguard,+10% caravan power and +5% supply limit,,Mountain,hw51_p_d3_m8
+DIP,Caravan Guilds,The Captains’ Table,Captains of the Convoy,+10% trade steering and −5% leader cost,,Mountain,hw51_p_d3_m9
+DIP,Caravan Guilds,Pike and Powder,The Powder Weighhouse,+5% provincial trade power and −5% artillery barrage cost,,Mountain,hw51_p_d3_m10
+DIP,Caravan Guilds,The Artificers’ Arsenal,A Market for Spare Barrels,+5% trade efficiency and −5% artillery cost,,Mountain,hw51_p_d3_m12
+DIP,Surveying the Deeps,The Captains’ Table,The Captain’s Compass,+5% innovativeness gain and +2.5% movement speed,,Mountain,hw51_p_d4_m9
+MIL,Surveying the Deeps,Pike and Powder,Range Cards for the Deeps,+5% supply limit and +10% drill gain,,Mountain,hw51_p_d4_m10
+MIL,Surveying the Deeps,The Royal Army,Flags for the Survey Camps,+10% prestige from land battles and +5 settlers per year,,Mountain,hw51_p_d4_m11
+DIP,Surveying the Deeps,The Artificers’ Arsenal,The Rock Drill,+5% Mechanics experience and +2.5% siege ability,,Mountain,hw51_p_d4_m12
+DIP,Letters of Passage,The Captains’ Table,A Pass for the Staff,−10% envoy travel time and −5% leader cost,,Mountain,hw51_p_d5_m9
+DIP,Letters of Passage,Pike and Powder,Drill for the Outer Wards,−5 liberty desire and +10% drill gain,,Mountain,hw51_p_d5_m10
+DIP,Letters of Passage,The Artificers’ Arsenal,A Permit for the Battery,−5% unjustified demands and +5% Mechanics experience,,Mountain,hw51_p_d5_m12
+DIP,The Amlharaz,Serpentspine Warfare,The Hall’s Relief Warrant,+5% reinforcement speed and +5% improve relations,,Mountain,hw51_p_d6_m8
+DIP,The Amlharaz,The Captains’ Table,The Officers’ Bench,+2.5 estate loyalty equilibrium and −5% leader cost,,Mountain,hw51_p_d6_m9
+MIL,The Amlharaz,Pike and Powder,A Drill Before the Delegates,−5% drill decay and +5% reform progress,,Mountain,hw51_p_d6_m10
+MIL,The Amlharaz,The Royal Army,Colours of the Assembly,+0.25 yearly prestige and +10% prestige from land battles,,Mountain,hw51_p_d6_m11
+MIL,The Amlharaz,The Artificers’ Arsenal,The Arsenal Committee,+5% reform progress and +5% Metallurgy experience,,Mountain,hw51_p_d6_m12
+DIP,Arcane Arts,The Captains’ Table,The Staff of Signals,+5% Arcane Arts experience and +0.1 yearly army tradition,,Mountain,hw51_p_d7_m9
+DIP,Arcane Arts,Pike and Powder,A Flash Above the Pikes,+5% Arcane Arts experience and +5% army morale recovery,,Mountain,hw51_p_d7_m10
+DIP,Arcane Arts,The Artificers’ Arsenal,Inscribed Breeches,+5% Arcane Arts experience and −5% artillery cost,,Mountain,hw51_p_d7_m12
+DIP,Alchemy,The Captains’ Table,The Quartermaster’s Laboratory,+5% Alchemy experience and −5% leader cost,,Mountain,hw51_p_d8_m9
+MIL,Legacy of Aul-Dwarov,The Captains’ Table,Tactics from the Old Rolls,+0.25 yearly prestige and +10% army tradition from battles,,Mountain,hw51_p_d9_m9
+MIL,Legacy of Aul-Dwarov,Pike and Powder,An Old Manual Rebound,−5% drill decay and +10% institution spread,,Mountain,hw51_p_d9_m10
+MIL,The Guild Moot,The Breach Companies,The Sappers’ Apprentices,+2.5% siege ability and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m1
+MIL,The Guild Moot,The Relief Columns,A Travelling Master,+5% reinforcement speed and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m2
+MIL,The Guild Moot,Masterwork Arms,Proof by the Craft,+10% drill gain and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m3
+MIL,The Guild Moot,The Muster Rolls,A Roster for Every Workshop,−5% recruitment time and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m4
+MIL,The Guild Moot,Fortress Ideas,The Guild of Locksmiths,−5% fort maintenance and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m5
+MIL,The Guild Moot,Free Companies,A Contract for Journeymen,+5% mercenary manpower and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m6
+MIL,The Guild Moot,Metallurgy,Masters of the Crucible,+5% Metallurgy experience and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m7
+MIL,The Guild Moot,Serpentspine Warfare,A Guide from Every Trade,−5% land attrition and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m8
+MIL,The Guild Moot,The Captains’ Table,The Officers’ Guild,−5% leader cost and +1 advisor choice,,Mountain,hw51_p_d10_m9
+MIL,The Guild Moot,Pike and Powder,A Master of the Firing Line,+10% drill gain and +5% innovativeness gain,,Mountain,hw51_p_d10_m10
+MIL,The Guild Moot,The Royal Army,Paid Leave for Apprentices,+5% manpower recovery and +2.5 estate loyalty equilibrium,,Mountain,hw51_p_d10_m11
+MIL,Peoples of the Mountain,Fortress Ideas,A Watch Shared by Neighbours,+5% garrison size and −10% promote culture cost,,Mountain,hw51_p_d11_m5
+MIL,Peoples of the Mountain,Free Companies,Companies of the Outer Wards,−10% mercenary recruitment cost and −10% promote culture cost,,Mountain,hw51_p_d11_m6
+DIP,Peoples of the Mountain,The Captains’ Table,Interpreters on Staff,+0.5 diplomatic reputation and +0.1 yearly army tradition,,Mountain,hw51_p_d11_m9
+MIL,Peoples of the Mountain,Pike and Powder,A Common Drill Signal,−5% infantry cost and −10% promote culture cost,,Mountain,hw51_p_d11_m10
+MIL,Dwarovrod Freight,Serpentspine Warfare,Stores at the Railhead,−5% land attrition and +10% trade steering,,Mountain,hw51_p_d12_m8
+DIP,Dwarovrod Freight,The Captains’ Table,A Timetable for the Staff,−10% envoy travel time and +5% supply limit,,Mountain,hw51_p_d12_m9
+MIL,Dwarovrod Freight,Pike and Powder,A Wagon for the Powder,−5% artillery barrage cost and +10% caravan power,,Mountain,hw51_p_d12_m10
+MIL,Dwarovrod Freight,The Royal Army,Priority for the Royal Reserve,+5% reinforcement speed and +10% trade steering,,Mountain,hw51_p_d12_m11
+MIL,Dwarovrod Freight,The Artificers’ Arsenal,The Artillery Siding,−5% artillery cost and +10% caravan power,,Mountain,hw51_p_d12_m12
+DIP,The Compact,Letters of Passage,The Royal Safe Conduct,−10% envoy travel time and −5 liberty desire,Crown,Mountain,hw51_p_a11_d5_crown
+DIP,The Compact,Caravan Guilds,Weights of the Crown,+5% trade efficiency and +5% provincial trade power,Crown,Mountain,hw51_p_a11_d3_crown
+MIL,The Compact,The Relief Columns,The King’s Relief Writ,+5% army morale recovery and +2.5% movement speed,Crown,Mountain,hw51_p_a11_m2_crown
+ADM,The Compact,Free Companies,The Royal Retainer,−10% war taxes cost and −0.1 yearly interest,Crown,Mountain,hw51_p_a11_m6_crown
+ADM,The Compact,The Quiet Office,The Oath of Discretion,−5% stability cost and +10% foreign spy detection,Charters,Mountain,hw51_p_a11_d1_charters
+ADM,The Compact,Embassies of the Holds,The Delegates’ Passport,−5% stability cost and −10% DIP advisor cost,Charters,Mountain,hw51_p_a11_d2_charters
+MIL,The Compact,Arcane Arts,A Rune on Every Gate,+5% Arcane Arts experience and +5% garrison growth,Charters,Mountain,hw51_p_a11_d7_charters
+MIL,The Compact,The Breach Companies,The Volunteer Sappers,−5% fort assault cost and +10% army tradition from battles,Charters,Mountain,hw51_p_a11_m1_charters
+MIL,The Compact,Fortress Ideas,The Neighbours’ Rampart,−5% fort maintenance and +5% garrison size,Charters,Mountain,hw51_p_a11_m5_charters

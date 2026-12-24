@@ -83,11 +83,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_2 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -40 if = { limit = { h50_survey = yes } add_treasury = 4 } }
+			owner = { add_treasury = -40 if = { limit = { h50_survey = yes } add_treasury = 4 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -97,23 +97,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -125,11 +125,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_3 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -75 if = { limit = { h50_survey = yes } add_treasury = 7 } }
+			owner = { add_treasury = -75 if = { limit = { h50_survey = yes } add_treasury = 7 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -139,23 +139,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -167,11 +167,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_4 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -150 if = { limit = { h50_survey = yes } add_treasury = 15 } }
+			owner = { add_treasury = -150 if = { limit = { h50_survey = yes } add_treasury = 15 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -181,23 +181,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -209,11 +209,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_5 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -223,23 +223,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -251,11 +251,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_6 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -450 if = { limit = { h50_survey = yes } add_treasury = 45 } }
+			owner = { add_treasury = -450 if = { limit = { h50_survey = yes } add_treasury = 45 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -265,23 +265,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -293,11 +293,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_7 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -750 if = { limit = { h50_survey = yes } add_treasury = 75 } }
+			owner = { add_treasury = -750 if = { limit = { h50_survey = yes } add_treasury = 75 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -307,23 +307,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -335,11 +335,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_8 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -349,23 +349,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -377,11 +377,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_9 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -1800 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -1800 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -391,23 +391,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -419,11 +419,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_10 = yes } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_1 value = 1 } }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -3750 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -3750 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -433,23 +433,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -461,11 +461,11 @@ DA_HX_send = {
 		limit = { DA_HX_target_11 = yes }
 		if = {
 			limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
-			owner = { add_treasury = -7500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -7500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else (else_lowering.py)
 			
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
 		}
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 		custom_tooltip = DA_HX_send_effect_tt
@@ -475,23 +475,23 @@ DA_HX_send = {
 			if = {
 				limit = { has_province_flag = DA_HX_charter_wardens } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_wardens } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_prospectors } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_prospectors } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { has_province_flag = DA_HX_charter_loreseekers } hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_send_2 value = 1 } } NOT = { AND = { has_province_flag = DA_HX_charter_loreseekers } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_send_2 value = 0 } }
 			set_province_flag = DA_expedition_in_progress
@@ -512,40 +512,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_scavengers
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_scavengers } else = { custom_tooltip = DA_HX_corps_go_2_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 } }
-			custom_tooltip = DA_HX_corps_go_2_tunnelrats
+			owner = { add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_2_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_blasters
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_blasters } else = { custom_tooltip = DA_HX_corps_go_2_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 5 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 4 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 5 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_gizmo
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_gizmo } else = { custom_tooltip = DA_HX_corps_go_2_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		hidden_effect = {
@@ -562,40 +562,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_scavengers
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_scavengers } else = { custom_tooltip = DA_HX_corps_go_3_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 } }
-			custom_tooltip = DA_HX_corps_go_3_tunnelrats
+			owner = { add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_3_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_blasters
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_blasters } else = { custom_tooltip = DA_HX_corps_go_3_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 12 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 11 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 12 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_gizmo
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_gizmo } else = { custom_tooltip = DA_HX_corps_go_3_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 		}
 		hidden_effect = {
@@ -612,40 +612,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_scavengers
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_scavengers } else = { custom_tooltip = DA_HX_corps_go_4_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 } }
-			custom_tooltip = DA_HX_corps_go_4_tunnelrats
+			owner = { add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_4_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_blasters
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_blasters } else = { custom_tooltip = DA_HX_corps_go_4_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_gizmo
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_gizmo } else = { custom_tooltip = DA_HX_corps_go_4_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		hidden_effect = {
@@ -662,40 +662,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_scavengers
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_scavengers } else = { custom_tooltip = DA_HX_corps_go_5_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 } }
-			custom_tooltip = DA_HX_corps_go_5_tunnelrats
+			owner = { add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_5_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_blasters
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_blasters } else = { custom_tooltip = DA_HX_corps_go_5_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 28 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 25 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 28 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_gizmo
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_gizmo } else = { custom_tooltip = DA_HX_corps_go_5_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 		}
 		hidden_effect = {
@@ -712,40 +712,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_scavengers
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_scavengers } else = { custom_tooltip = DA_HX_corps_go_6_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 } }
-			custom_tooltip = DA_HX_corps_go_6_tunnelrats
+			owner = { add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_6_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_blasters
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_blasters } else = { custom_tooltip = DA_HX_corps_go_6_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_gizmo
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_gizmo } else = { custom_tooltip = DA_HX_corps_go_6_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		hidden_effect = {
@@ -762,40 +762,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_scavengers
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_scavengers } else = { custom_tooltip = DA_HX_corps_go_7_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 } }
-			custom_tooltip = DA_HX_corps_go_7_tunnelrats
+			owner = { add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_7_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_blasters
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_blasters } else = { custom_tooltip = DA_HX_corps_go_7_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 42 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 38 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 42 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_gizmo
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_gizmo } else = { custom_tooltip = DA_HX_corps_go_7_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 		}
 		hidden_effect = {
@@ -812,40 +812,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_scavengers
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_scavengers } else = { custom_tooltip = DA_HX_corps_go_8_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_8_tunnelrats
+			owner = { add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_8_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_blasters
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_blasters } else = { custom_tooltip = DA_HX_corps_go_8_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_gizmo
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_gizmo } else = { custom_tooltip = DA_HX_corps_go_8_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 		}
 		hidden_effect = {
@@ -862,40 +862,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_scavengers
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_scavengers } else = { custom_tooltip = DA_HX_corps_go_9_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_tunnelrats
+			owner = { add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_9_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_blasters
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_blasters } else = { custom_tooltip = DA_HX_corps_go_9_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_gizmo
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_gizmo } else = { custom_tooltip = DA_HX_corps_go_9_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 		}
 		hidden_effect = {
@@ -912,40 +912,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_scavengers
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_scavengers } else = { custom_tooltip = DA_HX_corps_go_10_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_tunnelrats
+			owner = { add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_10_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_blasters
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_blasters } else = { custom_tooltip = DA_HX_corps_go_10_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_gizmo
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_gizmo } else = { custom_tooltip = DA_HX_corps_go_10_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 		}
 		hidden_effect = {
@@ -962,40 +962,40 @@ DA_HX_send_corps = {
 		}
 		if = {
 			limit = { NOT = { has_province_flag = DA_HX_corps_tunnelrats } NOT = { has_province_flag = DA_HX_corps_blasters } NOT = { has_province_flag = DA_HX_corps_gizmo } }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_scavengers
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_scavengers } else = { custom_tooltip = DA_HX_corps_go_11_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_tunnelrats }
-			owner = { add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_tunnelrats
+			owner = { add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_11_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_blasters }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_blasters
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_blasters } else = { custom_tooltip = DA_HX_corps_go_11_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 72 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 65 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 72 } }
 			}
 		}
 		if = {
 			limit = { has_province_flag = DA_HX_corps_gizmo }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_gizmo
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_gizmo } else = { custom_tooltip = DA_HX_corps_go_11_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 		}
 		hidden_effect = {
@@ -1017,40 +1017,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_scavengers
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_scavengers } else = { custom_tooltip = DA_HX_corps_go_2_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 } }
-			custom_tooltip = DA_HX_corps_go_2_tunnelrats
+			owner = { add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_2_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_blasters
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_blasters } else = { custom_tooltip = DA_HX_corps_go_2_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 5 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 4 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 5 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 } }
-			custom_tooltip = DA_HX_corps_go_2_gizmo
+			owner = { add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_2_gizmo } else = { custom_tooltip = DA_HX_corps_go_2_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		hidden_effect = {
@@ -1067,40 +1067,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_scavengers
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_scavengers } else = { custom_tooltip = DA_HX_corps_go_3_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 } }
-			custom_tooltip = DA_HX_corps_go_3_tunnelrats
+			owner = { add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_3_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_blasters
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_blasters } else = { custom_tooltip = DA_HX_corps_go_3_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 12 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 11 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 12 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 } }
-			custom_tooltip = DA_HX_corps_go_3_gizmo
+			owner = { add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_3_gizmo } else = { custom_tooltip = DA_HX_corps_go_3_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 		}
 		hidden_effect = {
@@ -1117,40 +1117,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_scavengers
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_scavengers } else = { custom_tooltip = DA_HX_corps_go_4_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 } }
-			custom_tooltip = DA_HX_corps_go_4_tunnelrats
+			owner = { add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_4_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_blasters
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_blasters } else = { custom_tooltip = DA_HX_corps_go_4_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 } }
-			custom_tooltip = DA_HX_corps_go_4_gizmo
+			owner = { add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_4_gizmo } else = { custom_tooltip = DA_HX_corps_go_4_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		hidden_effect = {
@@ -1167,40 +1167,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_scavengers
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_scavengers } else = { custom_tooltip = DA_HX_corps_go_5_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 } }
-			custom_tooltip = DA_HX_corps_go_5_tunnelrats
+			owner = { add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_5_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_blasters
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_blasters } else = { custom_tooltip = DA_HX_corps_go_5_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 28 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 25 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 28 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 } }
-			custom_tooltip = DA_HX_corps_go_5_gizmo
+			owner = { add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_5_gizmo } else = { custom_tooltip = DA_HX_corps_go_5_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 		}
 		hidden_effect = {
@@ -1217,40 +1217,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_scavengers
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_scavengers } else = { custom_tooltip = DA_HX_corps_go_6_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 } }
-			custom_tooltip = DA_HX_corps_go_6_tunnelrats
+			owner = { add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_6_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_blasters
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_blasters } else = { custom_tooltip = DA_HX_corps_go_6_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 } }
-			custom_tooltip = DA_HX_corps_go_6_gizmo
+			owner = { add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_6_gizmo } else = { custom_tooltip = DA_HX_corps_go_6_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		hidden_effect = {
@@ -1267,40 +1267,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_scavengers
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_scavengers } else = { custom_tooltip = DA_HX_corps_go_7_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 } }
-			custom_tooltip = DA_HX_corps_go_7_tunnelrats
+			owner = { add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_7_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_blasters
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_blasters } else = { custom_tooltip = DA_HX_corps_go_7_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 42 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 38 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 42 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 } }
-			custom_tooltip = DA_HX_corps_go_7_gizmo
+			owner = { add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_7_gizmo } else = { custom_tooltip = DA_HX_corps_go_7_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 		}
 		hidden_effect = {
@@ -1317,40 +1317,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_scavengers
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_scavengers } else = { custom_tooltip = DA_HX_corps_go_8_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_8_tunnelrats
+			owner = { add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_8_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_blasters
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_blasters } else = { custom_tooltip = DA_HX_corps_go_8_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 } }
-			custom_tooltip = DA_HX_corps_go_8_gizmo
+			owner = { add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_8_gizmo } else = { custom_tooltip = DA_HX_corps_go_8_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 		}
 		hidden_effect = {
@@ -1367,40 +1367,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_scavengers
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_scavengers } else = { custom_tooltip = DA_HX_corps_go_9_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_tunnelrats
+			owner = { add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_9_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_blasters
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_blasters } else = { custom_tooltip = DA_HX_corps_go_9_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_9_gizmo
+			owner = { add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_9_gizmo } else = { custom_tooltip = DA_HX_corps_go_9_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 		}
 		hidden_effect = {
@@ -1417,40 +1417,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_scavengers
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_scavengers } else = { custom_tooltip = DA_HX_corps_go_10_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_tunnelrats
+			owner = { add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_10_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_blasters
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_blasters } else = { custom_tooltip = DA_HX_corps_go_10_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_10_gizmo
+			owner = { add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_10_gizmo } else = { custom_tooltip = DA_HX_corps_go_10_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 		}
 		hidden_effect = {
@@ -1467,40 +1467,40 @@ DA_HX_hall_send_corps = {
 		}
 		if = {
 			limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_scavengers
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_scavengers } else = { custom_tooltip = DA_HX_corps_go_11_scavengers }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
-			owner = { add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_tunnelrats
+			owner = { add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_11_tunnelrats }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_blasters
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_blasters } else = { custom_tooltip = DA_HX_corps_go_11_blasters }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 72 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 65 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 72 } }
 			}
 		}
 		if = {
 			limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
-			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 } }
-			custom_tooltip = DA_HX_corps_go_11_gizmo
+			owner = { add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes } }
+			if = { limit = { owner = { hw51_fast = yes } } custom_tooltip = hw51_DA_HX_corps_go_11_gizmo } else = { custom_tooltip = DA_HX_corps_go_11_gizmo }
 			hidden_effect = {
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 		}
 		hidden_effect = {
@@ -1524,23 +1524,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1550,23 +1550,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1576,23 +1576,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1602,23 +1602,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1628,23 +1628,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1654,23 +1654,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1680,23 +1680,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1706,23 +1706,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1732,23 +1732,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		}
@@ -1758,23 +1758,23 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_wardens
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_wardens } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_prospectors } } } }    # was else_if (else_lowering.py)
 				if = {
 				limit = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } }
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 			if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 1 } } NOT = { AND = { owner = { has_country_flag = DA_HX_hall_charter_loreseekers } } } }    # was else (else_lowering.py)
 				
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			} } }
 			hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_2 value = 0 } }
 		} } } } } } } } } }
@@ -1789,24 +1789,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 5 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 4 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 5 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_1_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_2 } } } }    # was else_if (else_lowering.py)
@@ -1815,24 +1815,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 12 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 11 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 12 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_2_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_3 } } } }    # was else_if (else_lowering.py)
@@ -1841,24 +1841,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 20 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 18 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 20 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_3_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_4 } } } }    # was else_if (else_lowering.py)
@@ -1867,24 +1867,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 28 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 25 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 28 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 102 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 92 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 102 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_4_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_5 } } } }    # was else_if (else_lowering.py)
@@ -1893,24 +1893,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 80 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 72 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 80 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 35 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 31 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 35 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_5_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_6 } } } }    # was else_if (else_lowering.py)
@@ -1919,24 +1919,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 95 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 85 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 95 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 42 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 38 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 42 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 148 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 133 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 148 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_6_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_7 } } } }    # was else_if (else_lowering.py)
@@ -1945,24 +1945,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 110 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 99 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 110 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 50 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 45 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 50 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 170 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 153 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 170 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_7_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_8 } } } }    # was else_if (else_lowering.py)
@@ -1971,24 +1971,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 125 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 112 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 125 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 58 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 52 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 58 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 192 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 173 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 192 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_8_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_9 } } } }    # was else_if (else_lowering.py)
@@ -1997,24 +1997,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 140 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 126 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 140 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 65 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 58 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 65 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 215 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 193 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 215 } }
 			}
 		}
 		if = { limit = { NOT = { check_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 1 } } NOT = { AND = { DA_has_dig_level_9_or_higher = yes NOT = { has_province_flag = DA_looked_dig_adk_10 } } } }    # was else_if (else_lowering.py)
@@ -2023,24 +2023,24 @@ DA_HX_depart_from_menu = {
 			if = {
 				limit = { owner = { NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } } }
 				set_province_flag = DA_GB_corps_run_scavengers
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_tunnelrats } }
 				set_province_flag = DA_GB_corps_run_tunnelrats
-				add_province_modifier = { name = DA_HX_company_below duration = 155 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 139 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 155 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_blasters } }
 				set_province_flag = DA_GB_corps_run_blasters
 				set_province_flag = DA_HX_run_prospectors
-				add_province_modifier = { name = DA_HX_company_below duration = 72 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 65 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 72 } }
 			}
 			if = {
 				limit = { owner = { has_country_flag = DA_GB_hall_corps_gizmo } }
 				set_province_flag = DA_GB_corps_run_gizmo
 				set_province_flag = DA_HX_run_loreseekers
-				add_province_modifier = { name = DA_HX_company_below duration = 238 }
+				if = { limit = { owner = { hw51_fast = yes } } add_province_modifier = { name = DA_HX_company_below duration = 214 } } else = { add_province_modifier = { name = DA_HX_company_below duration = 238 } }
 			}
 		} } } } } } } } } }
 		hidden_effect = { set_variable = { which = DA_else_DA_HX_depart_from_menu_1 value = 0 } }
@@ -2108,460 +2108,460 @@ DA_HX_hall_select_corps_gizmo = {
 DA_HX_hall_pay_2 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_corps_go_2_scavengers
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_2_scavengers } else = { custom_tooltip = DA_HX_corps_go_2_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 }
-		custom_tooltip = DA_HX_corps_go_2_tunnelrats
+		add_treasury = -30 if = { limit = { h50_survey = yes } add_treasury = 3 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_2_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_2_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_corps_go_2_blasters
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_2_blasters } else = { custom_tooltip = DA_HX_corps_go_2_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_corps_go_2_gizmo
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_2_gizmo } else = { custom_tooltip = DA_HX_corps_go_2_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -40 if = { limit = { h50_survey = yes } add_treasury = 4 }
-		custom_tooltip = DA_HX_hall_go_2_wardens
+		add_treasury = -40 if = { limit = { h50_survey = yes } add_treasury = 4 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_2_wardens } else = { custom_tooltip = DA_HX_hall_go_2_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_hall_go_2_prospectors
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_2_prospectors } else = { custom_tooltip = DA_HX_hall_go_2_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_hall_go_2_loreseekers
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_2_loreseekers } else = { custom_tooltip = DA_HX_hall_go_2_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
-		custom_tooltip = DA_HX_hall_go_2_pathfinders
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_2_pathfinders } else = { custom_tooltip = DA_HX_hall_go_2_pathfinders }
 	}
 	else = {
-		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 }
+		add_treasury = -25 if = { limit = { h50_survey = yes } add_treasury = 2 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_3 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_corps_go_3_scavengers
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_3_scavengers } else = { custom_tooltip = DA_HX_corps_go_3_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 }
-		custom_tooltip = DA_HX_corps_go_3_tunnelrats
+		add_treasury = -60 if = { limit = { h50_survey = yes } add_treasury = 6 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_3_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_3_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_corps_go_3_blasters
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_3_blasters } else = { custom_tooltip = DA_HX_corps_go_3_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_corps_go_3_gizmo
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_3_gizmo } else = { custom_tooltip = DA_HX_corps_go_3_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -75 if = { limit = { h50_survey = yes } add_treasury = 7 }
-		custom_tooltip = DA_HX_hall_go_3_wardens
+		add_treasury = -75 if = { limit = { h50_survey = yes } add_treasury = 7 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_3_wardens } else = { custom_tooltip = DA_HX_hall_go_3_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_hall_go_3_prospectors
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_3_prospectors } else = { custom_tooltip = DA_HX_hall_go_3_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_hall_go_3_loreseekers
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_3_loreseekers } else = { custom_tooltip = DA_HX_hall_go_3_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
-		custom_tooltip = DA_HX_hall_go_3_pathfinders
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_3_pathfinders } else = { custom_tooltip = DA_HX_hall_go_3_pathfinders }
 	}
 	else = {
-		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 }
+		add_treasury = -50 if = { limit = { h50_survey = yes } add_treasury = 5 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_4 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_corps_go_4_scavengers
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_4_scavengers } else = { custom_tooltip = DA_HX_corps_go_4_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 }
-		custom_tooltip = DA_HX_corps_go_4_tunnelrats
+		add_treasury = -125 if = { limit = { h50_survey = yes } add_treasury = 12 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_4_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_4_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_corps_go_4_blasters
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_4_blasters } else = { custom_tooltip = DA_HX_corps_go_4_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_corps_go_4_gizmo
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_4_gizmo } else = { custom_tooltip = DA_HX_corps_go_4_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -150 if = { limit = { h50_survey = yes } add_treasury = 15 }
-		custom_tooltip = DA_HX_hall_go_4_wardens
+		add_treasury = -150 if = { limit = { h50_survey = yes } add_treasury = 15 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_4_wardens } else = { custom_tooltip = DA_HX_hall_go_4_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_hall_go_4_prospectors
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_4_prospectors } else = { custom_tooltip = DA_HX_hall_go_4_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_hall_go_4_loreseekers
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_4_loreseekers } else = { custom_tooltip = DA_HX_hall_go_4_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
-		custom_tooltip = DA_HX_hall_go_4_pathfinders
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_4_pathfinders } else = { custom_tooltip = DA_HX_hall_go_4_pathfinders }
 	}
 	else = {
-		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 }
+		add_treasury = -100 if = { limit = { h50_survey = yes } add_treasury = 10 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_5 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_corps_go_5_scavengers
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_5_scavengers } else = { custom_tooltip = DA_HX_corps_go_5_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 }
-		custom_tooltip = DA_HX_corps_go_5_tunnelrats
+		add_treasury = -250 if = { limit = { h50_survey = yes } add_treasury = 25 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_5_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_5_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_corps_go_5_blasters
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_5_blasters } else = { custom_tooltip = DA_HX_corps_go_5_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_corps_go_5_gizmo
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_5_gizmo } else = { custom_tooltip = DA_HX_corps_go_5_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_hall_go_5_wardens
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_5_wardens } else = { custom_tooltip = DA_HX_hall_go_5_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_hall_go_5_prospectors
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_5_prospectors } else = { custom_tooltip = DA_HX_hall_go_5_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_hall_go_5_loreseekers
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_5_loreseekers } else = { custom_tooltip = DA_HX_hall_go_5_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
-		custom_tooltip = DA_HX_hall_go_5_pathfinders
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_5_pathfinders } else = { custom_tooltip = DA_HX_hall_go_5_pathfinders }
 	}
 	else = {
-		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 }
+		add_treasury = -200 if = { limit = { h50_survey = yes } add_treasury = 20 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_6 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_corps_go_6_scavengers
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_6_scavengers } else = { custom_tooltip = DA_HX_corps_go_6_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 }
-		custom_tooltip = DA_HX_corps_go_6_tunnelrats
+		add_treasury = -375 if = { limit = { h50_survey = yes } add_treasury = 37 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_6_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_6_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_corps_go_6_blasters
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_6_blasters } else = { custom_tooltip = DA_HX_corps_go_6_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_corps_go_6_gizmo
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_6_gizmo } else = { custom_tooltip = DA_HX_corps_go_6_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -450 if = { limit = { h50_survey = yes } add_treasury = 45 }
-		custom_tooltip = DA_HX_hall_go_6_wardens
+		add_treasury = -450 if = { limit = { h50_survey = yes } add_treasury = 45 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_6_wardens } else = { custom_tooltip = DA_HX_hall_go_6_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_hall_go_6_prospectors
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_6_prospectors } else = { custom_tooltip = DA_HX_hall_go_6_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_hall_go_6_loreseekers
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_6_loreseekers } else = { custom_tooltip = DA_HX_hall_go_6_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
-		custom_tooltip = DA_HX_hall_go_6_pathfinders
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_6_pathfinders } else = { custom_tooltip = DA_HX_hall_go_6_pathfinders }
 	}
 	else = {
-		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 }
+		add_treasury = -300 if = { limit = { h50_survey = yes } add_treasury = 30 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_7 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_corps_go_7_scavengers
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_7_scavengers } else = { custom_tooltip = DA_HX_corps_go_7_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 }
-		custom_tooltip = DA_HX_corps_go_7_tunnelrats
+		add_treasury = -625 if = { limit = { h50_survey = yes } add_treasury = 62 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_7_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_7_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_corps_go_7_blasters
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_7_blasters } else = { custom_tooltip = DA_HX_corps_go_7_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_corps_go_7_gizmo
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_7_gizmo } else = { custom_tooltip = DA_HX_corps_go_7_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -750 if = { limit = { h50_survey = yes } add_treasury = 75 }
-		custom_tooltip = DA_HX_hall_go_7_wardens
+		add_treasury = -750 if = { limit = { h50_survey = yes } add_treasury = 75 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_7_wardens } else = { custom_tooltip = DA_HX_hall_go_7_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_hall_go_7_prospectors
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_7_prospectors } else = { custom_tooltip = DA_HX_hall_go_7_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_hall_go_7_loreseekers
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_7_loreseekers } else = { custom_tooltip = DA_HX_hall_go_7_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
-		custom_tooltip = DA_HX_hall_go_7_pathfinders
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_7_pathfinders } else = { custom_tooltip = DA_HX_hall_go_7_pathfinders }
 	}
 	else = {
-		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 }
+		add_treasury = -500 if = { limit = { h50_survey = yes } add_treasury = 50 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_8 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_corps_go_8_scavengers
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_8_scavengers } else = { custom_tooltip = DA_HX_corps_go_8_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_8_tunnelrats
+		add_treasury = -1000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_8_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_8_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_corps_go_8_blasters
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_8_blasters } else = { custom_tooltip = DA_HX_corps_go_8_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_corps_go_8_gizmo
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_8_gizmo } else = { custom_tooltip = DA_HX_corps_go_8_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_8_wardens
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_8_wardens } else = { custom_tooltip = DA_HX_hall_go_8_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_hall_go_8_prospectors
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_8_prospectors } else = { custom_tooltip = DA_HX_hall_go_8_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_hall_go_8_loreseekers
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_8_loreseekers } else = { custom_tooltip = DA_HX_hall_go_8_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
-		custom_tooltip = DA_HX_hall_go_8_pathfinders
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_8_pathfinders } else = { custom_tooltip = DA_HX_hall_go_8_pathfinders }
 	}
 	else = {
-		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 }
+		add_treasury = -800 if = { limit = { h50_survey = yes } add_treasury = 80 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_9 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_9_scavengers
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_9_scavengers } else = { custom_tooltip = DA_HX_corps_go_9_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_9_tunnelrats
+		add_treasury = -1500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_9_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_9_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_9_blasters
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_9_blasters } else = { custom_tooltip = DA_HX_corps_go_9_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_9_gizmo
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_9_gizmo } else = { custom_tooltip = DA_HX_corps_go_9_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -1800 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_9_wardens
+		add_treasury = -1800 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_9_wardens } else = { custom_tooltip = DA_HX_hall_go_9_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_9_prospectors
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_9_prospectors } else = { custom_tooltip = DA_HX_hall_go_9_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_9_loreseekers
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_9_loreseekers } else = { custom_tooltip = DA_HX_hall_go_9_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_9_pathfinders
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_9_pathfinders } else = { custom_tooltip = DA_HX_hall_go_9_pathfinders }
 	}
 	else = {
-		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 }
+		add_treasury = -1200 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_10 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_10_scavengers
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_10_scavengers } else = { custom_tooltip = DA_HX_corps_go_10_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_10_tunnelrats
+		add_treasury = -3125 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_10_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_10_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_10_blasters
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_10_blasters } else = { custom_tooltip = DA_HX_corps_go_10_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_10_gizmo
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_10_gizmo } else = { custom_tooltip = DA_HX_corps_go_10_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -3750 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_10_wardens
+		add_treasury = -3750 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_10_wardens } else = { custom_tooltip = DA_HX_hall_go_10_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_10_prospectors
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_10_prospectors } else = { custom_tooltip = DA_HX_hall_go_10_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_10_loreseekers
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_10_loreseekers } else = { custom_tooltip = DA_HX_hall_go_10_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_10_pathfinders
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_10_pathfinders } else = { custom_tooltip = DA_HX_hall_go_10_pathfinders }
 	}
 	else = {
-		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 }
+		add_treasury = -2500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
 	}
 }
 
 DA_HX_hall_pay_11 = {
 	if = {
 		limit = { DA_GB_corps_owner = yes ai = no NOT = { has_country_flag = DA_GB_hall_corps_tunnelrats } NOT = { has_country_flag = DA_GB_hall_corps_blasters } NOT = { has_country_flag = DA_GB_hall_corps_gizmo } }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_11_scavengers
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_11_scavengers } else = { custom_tooltip = DA_HX_corps_go_11_scavengers }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_tunnelrats }
-		add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_11_tunnelrats
+		add_treasury = -6250 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_11_tunnelrats } else = { custom_tooltip = DA_HX_corps_go_11_tunnelrats }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_blasters }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_11_blasters
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_11_blasters } else = { custom_tooltip = DA_HX_corps_go_11_blasters }
 	}
 	else_if = {
 		limit = { DA_GB_corps_owner = yes ai = no has_country_flag = DA_GB_hall_corps_gizmo }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_corps_go_11_gizmo
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_corps_go_11_gizmo } else = { custom_tooltip = DA_HX_corps_go_11_gizmo }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_wardens }
-		add_treasury = -7500 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_11_wardens
+		add_treasury = -7500 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_11_wardens } else = { custom_tooltip = DA_HX_hall_go_11_wardens }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_prospectors }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_11_prospectors
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_11_prospectors } else = { custom_tooltip = DA_HX_hall_go_11_prospectors }
 	}
 	else_if = {
 		limit = { has_country_flag = DA_HX_hall_charter_loreseekers }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_11_loreseekers
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_11_loreseekers } else = { custom_tooltip = DA_HX_hall_go_11_loreseekers }
 	}
 	else_if = {
 		limit = { ai = no }
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
-		custom_tooltip = DA_HX_hall_go_11_pathfinders
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
+		if = { limit = { hw51_fast = yes } custom_tooltip = hw51_DA_HX_hall_go_11_pathfinders } else = { custom_tooltip = DA_HX_hall_go_11_pathfinders }
 	}
 	else = {
-		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 }
+		add_treasury = -5000 if = { limit = { h50_survey = yes } add_treasury = 100 hw51_paid = yes }
 	}
 }
 
@@ -2634,4 +2634,3 @@ DA_HX_reset = {
 	clr_province_flag = DA_GB_corps_run_blasters
 	clr_province_flag = DA_GB_corps_run_gizmo
 }
-

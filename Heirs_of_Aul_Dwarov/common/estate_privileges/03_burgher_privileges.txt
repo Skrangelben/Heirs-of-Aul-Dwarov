@@ -2624,7 +2624,7 @@ estate_burghers_mountain_expansion = {
 #			is_subject = yes
 #			overlord = {
 #				religion = ROOT
-#				has_idea_group = religious_ideas
+#				OR = { has_idea_group = religious_ideas has_idea_group = hw51_a2_ideas }
 #			}
 #		}
 #	}

@@ -132,7 +132,8 @@ hl_do_withdraw = {
 }
 
 hl_do_audit = {
-    if = { limit = { hl_can_audit = yes } add_adm_power = -50 add_country_modifier = { name = anbexp_khu_review duration = 365 } change_variable = { which = anbexp_khu_trust value = 8 } anbexp_khu_bounds = yes change_variable = { which = anbexp_khu_power value = -8 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
+    if = { limit = { hl_can_audit = yes } add_adm_power = -50 add_country_modifier = { name = anbexp_khu_review duration = 365 } change_variable = { which = anbexp_khu_trust value = 8 } if = { limit = { h50_realm = yes full_idea_group = hw51_a3_ideas OR = { NOT = { has_country_flag = hw51_audit } had_country_flag = { flag = hw51_audit days = 1825 } } } change_variable = { which = anbexp_khu_trust value = 1 } clr_country_flag = hw51_audit set_country_flag = hw51_audit }
+        anbexp_khu_bounds = yes change_variable = { which = anbexp_khu_power value = -8 } anbexp_khu_bounds = yes anbexp_khu_sync = yes }
     set_variable = { which = hl_review value = 0 }
     hl_refresh = yes
 }

@@ -1,0 +1,28 @@
+spriteTypes = {
+    spriteType = { name = "GFX_idea_hw51_a1_ideas" texturefile = "gfx/interface/ideas/idea_innovativeness_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a2_ideas" texturefile = "gfx/interface/ideas/idea_religious_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a3_ideas" texturefile = "gfx/interface/ideas/idea_economic_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a4_ideas" texturefile = "gfx/interface/ideas/idea_expansion_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a5_ideas" texturefile = "gfx/interface/ideas/idea_administrative_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a6_ideas" texturefile = "gfx/interface/ideas/idea_humanist_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a7_ideas" texturefile = "gfx/interface/ideas/idea_infrastructure_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a10_ideas" texturefile = "gfx/interface/ideas/idea_ha88_charters_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_a11_ideas" texturefile = "gfx/interface/ideas/idea_ha88_crown_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d1_ideas" texturefile = "gfx/interface/ideas/idea_spy_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d2_ideas" texturefile = "gfx/interface/ideas/idea_diplomatic_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d3_ideas" texturefile = "gfx/interface/ideas/idea_trade_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d4_ideas" texturefile = "gfx/interface/ideas/idea_exploration_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d5_ideas" texturefile = "gfx/interface/ideas/idea_influence_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d6_ideas" texturefile = "gfx/interface/ideas/idea_court_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d9_ideas" texturefile = "gfx/interface/ideas/idea_dwarf_ras_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d10_ideas" texturefile = "gfx/interface/ideas/idea_plutocracy_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_d12_ideas" texturefile = "gfx/interface/ideas/idea_infrastructure_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m1_ideas" texturefile = "gfx/interface/ideas/idea_offensive_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m2_ideas" texturefile = "gfx/interface/ideas/idea_aristocracy_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m3_ideas" texturefile = "gfx/interface/ideas/idea_quality_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m4_ideas" texturefile = "gfx/interface/ideas/idea_quantity_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m5_ideas" texturefile = "gfx/interface/ideas/idea_defensive_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m6_ideas" texturefile = "gfx/interface/ideas/idea_mercenary_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m9_ideas" texturefile = "gfx/interface/ideas/idea_theocracy_gov_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+    spriteType = { name = "GFX_idea_hw51_m10_ideas" texturefile = "gfx/interface/ideas/idea_quality_ideas.dds" noOfFrames = 1 effectFile = "gfx/FX/buttonstate_linear.lua" }
+}

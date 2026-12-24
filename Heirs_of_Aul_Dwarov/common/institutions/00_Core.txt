@@ -1,4 +1,3 @@
-
 # Anbennar
 # Revamped this, adding custom regions
 
@@ -607,7 +606,7 @@ new_world_i = {
 		is_year = 1500
 		continent = europe
 		OR = {
-			owner = { has_idea = quest_for_the_new_world }
+			owner = { OR = { has_idea = quest_for_the_new_world has_idea = hw51_d4_1 } }
 			owner = { colony = 1 }
 		}
 	}
@@ -763,7 +762,7 @@ new_world_i = {
 				NOT = { has_global_flag = delete_cannor_region }
 			}
 			owner = { 
-				has_idea = quest_for_the_new_world 
+				OR = { has_idea = quest_for_the_new_world has_idea = hw51_d4_1 } 
 				OR = {
 					north_america = { has_discovered = PREV }
 					south_america = { has_discovered = PREV }
@@ -2223,7 +2222,7 @@ enlightenment = {
 				tooltip = tooltip_full_innovativeness
 				is_capital = yes
 				owner = {
-					full_idea_group = innovativeness_ideas
+					OR = { full_idea_group = innovativeness_ideas full_idea_group = hw51_a1_ideas }
 				}
 			}
 		}
@@ -2238,7 +2237,7 @@ enlightenment = {
 				tooltip = tooltip_full_innovativeness
 				is_capital = yes
 				owner = {
-					full_idea_group = innovativeness_ideas
+					OR = { full_idea_group = innovativeness_ideas full_idea_group = hw51_a1_ideas }
 				}
 			}
 		}

@@ -1,0 +1,65 @@
+hw51_scriptorium = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes full_idea_group = hw51_a1_ideas } is_state = yes any_province_in_state = { owner = { h50_realm = yes } hw51_workshop = yes } }
+    local_institution_spread = 0.1
+}
+
+hw51_waterwheels = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes full_idea_group = hw51_a7_ideas } province_group = hold_province hw51_water = yes hw87_open = yes }
+    local_production_efficiency = 0.05
+}
+
+hw51_quarter = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes full_idea_group = ha88_peoples_ideas } hw87_skilled = yes hp86_lease = yes }
+    local_production_efficiency = 0.05
+}
+
+hw51_delivered = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_idea = hw51_d12_7 } province_group = hold_province hw51_delivery = yes }
+    trade_goods_size_modifier = 0.05
+}
+
+hw51_mason = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_idea = hw51_m5_2 } hw51_fort = yes }
+    local_build_time = -0.10
+}
+
+hw51_cistern = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_idea = hw51_m5_6 } hw51_fort = yes hw51_water = yes }
+    garrison_growth = 0.10
+}
+
+hw51_masterkey = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_idea = hw51_m5_7 } hw87_open = yes DA_has_special_fort = yes }
+    local_garrison_damage = 0.05
+}
+
+hw51_lintel = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_active_policy = hw51_p_d7_m5 } hw87_open = yes DA_has_runic_fort = yes }
+    garrison_growth = 0.05
+}
+
+hw51_watch = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_active_policy = hw51_p_a7_m5 } hw87_open = yes province_group = hold_province hw51_water = yes }
+    garrison_growth = 0.10
+}
+
+hw51_shared = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_active_policy = hw51_p_a6_m5 } hw51_fort = yes }
+    local_unrest = -1
+}
+
+hw51_supply = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes has_active_policy = hw51_p_d12_m5 } hw51_fort = yes hw51_freight = yes }
+    garrison_growth = 0.10
+}

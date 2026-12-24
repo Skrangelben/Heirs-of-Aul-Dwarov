@@ -61,7 +61,6 @@ country_event = {
 	option = { ### ANBEXP 0.6.6: hereditary king on the Kronium Throne (HoA's amld_t1_mon); no parliament yet - the ting is called at The Assembly (amld.27), High Monarchy at the proclamation (user decisions 2026-12-19 and 2026-12-20)
 		name = amldihr.101.b
 		ai_chance = { factor = 1 }
-		hidden_effect = { lose_reforms = 10 }
 		if = {
 			limit = { NOT = { government = monarchy } }
 			change_government = monarchy
@@ -75,23 +74,17 @@ country_event = {
 		set_country_flag = enables_estate_holds_flag ### ANBEXP 0.6.8: the estate Holds (HoA sets this flag in its formation decision)
 		add_government_reform = amld_t1_mon ### ANBEXP 0.6.6: was amldihr_high_monarchy_reform, which now comes at the proclamation (amldihr.106)
         if = {
-            limit = {
-                h43_company = yes has_heir = yes
-                OR = { has_heir_flag = h43_olin has_heir_flag = h43_deputy }
+            limit = { has_heir = yes }
+            custom_tooltip = h52_keep_heir_tt
+        }
+        else = { custom_tooltip = h52_open_roll_tt }
+        hidden_effect = {
+            h43_found = yes
+            if = {
+                limit = { h52_house_free = yes }
+                country_event = { id = heirs_house.1 days = 90 }
             }
-            custom_tooltip = h43_keep_founder_tt
         }
-        else = {
-		define_heir = {
-			dynasty = ROOT
-			claim = 100
-			culture = ROOT
-			change_adm = 1
-			change_dip = 1
-			change_mil = 1
-		}
-        }
-        hidden_effect = { h43_found = yes }
 		hidden_effect = {
 			add_legitimacy = 100
 			if = { limit = { NOT = { ADM = 6 } } change_adm = 1 }

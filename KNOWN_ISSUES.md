@@ -1,12 +1,24 @@
 # Known issues and test coverage
 
-## v0.8.50 public alpha
+## v0.8.52 early alpha
 
-The 60 automated checks I ran cover game files, simulated choices and interface previews. I also compared the unpacked release with the 1,990 files intended for distribution. A complete campaign and a long save-and-reload test with v0.8.50 are still outstanding.
+I’ve started a fresh campaign with Duran in v0.8.52. Much of the new content still needs playtesting, including balance, longer sessions and save stability. Keep separate saves before founding Amldihr and before major votes.
 
-- **At the founding.** Check that the right ruler meets the clerk, the title appears once and the succession stays intact.
+### What I’ve seen
+
+- **Missing final benefit in the idea picker.** Some groups show an empty *When fully unlocked* box. I found 15 groups with separate completion rules. [Check the intended effects](BOOK_OF_TRADES.md). For example, *The Great Works* needs a working hold with tier II or III aqueduct flow for its local production benefit. I’m still checking the effects in play.
+- **Choosing a captain.** An early *Heir needed in Company of Duran Blueshield* asking who follows Captain Duran is an ordinary Anbennar event. In an earlier test, a second event for a *High Priest* replaced an heir at Amldihr’s founding. I changed the transition in v0.8.52. Please tell me if a second appointment still occurs.
+- **Seven policies survived a save and reload in v0.8.51.** That was a short test of the previous build. It covered a few pairs and one oath. The revised icons, founding and marriage offer need more time in v0.8.52.
+
+### What I checked in the files
+
+I compared the 2,022 mod files and the outer launcher file with the release ZIP. I checked all 36 groups, their incidents, 630 policy pairs per oath, 190 AKT payment branches and 200 descent timers. I also checked the planner at seven screen widths. These checks cover the files and planner. The game may still behave differently.
+
+### Where feedback helps most
+
+- **At the founding.** Does your existing heir keep their place? An eligible founder may get a separate offer from House Amldihrus about 90 days later. Refusing should carry no penalty.
 - **At the bank.** Let a letter wait and reopen it in The Grand Ledger. Tell me if the next one arrives too soon or if the correspondence gets lost among the bank’s other business.
-- **Under the mountain.** If the price of an AKT expedition looks wrong, include the idea you have, the listed fee and the amount that left your treasury.
+- **Under the mountain.** If the price or duration of an AKT expedition looks wrong, include the idea you have, the stated fee, the actual payment and the time until the company returned.
 
 ## Saving after The Last Bar of Iron
 

@@ -1,6 +1,6 @@
 # A life under the mountain
 
-**Heirs of Aul-Dwarov** · [Try the public alpha](INSTALLATION.md) · [Where Heirs meets AKT](AKT_INTEGRATION.md) · [Ideas and policies](BOOK_OF_TRADES.md)
+**Heirs of Aul-Dwarov · Early alpha v0.8.52** · [Download for a new campaign](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Heirs_of_Aul_Dwarov-v0.8.52.zip) · [Installation](INSTALLATION.md) · [Where Heirs meets AKT](AKT_INTEGRATION.md) · [Ideas and policies](BOOK_OF_TRADES.md)
 
 I want to play an entire campaign of Anbennar under the mountain. I want to find out what the old dwarves built, work out how to get it running again and live with the decisions I made along the way.
 
@@ -26,7 +26,9 @@ I wanted the first great ruin to tell you something small. Duran finds four cloa
 
 That is the feeling I want from the hold books. A name on the map should eventually mean something to you. You can reopen Duran’s book from Decisions. The books of Amldihr and Mithradhûm come into the story later, with their own shelves in **The Royal Archives**.
 
-When the company founds Amldihr, a clerk brings out the first royal roll. Whose name goes on it first? Duran, Olin and a different successor each have a reason to answer. Your choice gives the founder a title for life. The succession remains in your hands.
+When the company founds Amldihr, a clerk brings out the first royal roll. Whose name goes on it first? Duran, Olin and a different successor each have a reason to answer. Your choice gives the founder a title for life. The company may already have chosen a successor to its captain. The coronation is meant to honour that choice and to leave an empty line empty.
+
+About three months later, an eligible founder can receive **The Keys of the Lower Gate**. House Amldihrus offers a marriage and ten years of work on the defences. In return, the family wants one crown in twenty from the tax rolls. Return the ring and you owe them nothing. If you have been hoping for a letter from Khugdihr, think about who will be free to answer it.
 
 ## Follow one delivery
 
@@ -83,14 +85,20 @@ Olin can speak as king, as can another eligible reigning king. An eligible heir 
 
 ## What should Exploration mean down here?
 
-I’d like every idea group to offer a reason to consider it in the mountains. In v0.8.50 the third Exploration idea returns part of the cost of an **AKT Hold Exploration**. Naval Ideas can help you defend a floodgate. If you keep the aqueduct running, they can help you recover manpower too.
+I kept coming back to the same question. If the most exciting place on the map is under my feet, why would I spend my first ideas looking for a coast?
 
-The free **Book of Trades** in Decisions lets you compare the benefits and policies before spending a point. [Browse all 38 groups and 30 policies](BOOK_OF_TRADES.md). Each group has a story of its own. Sometimes the person on the throne will see an answer nobody else does.
+**Surveying the Deeps** lets you send a company down an AKT shaft and bring part of the survey fee home. With the third idea, pay 200 ducats and get 20 back. Finish the group and a descent that took 20 days takes 18. The report still has to make its way back up. Digging the shaft itself is a separate job.
+
+The company can choose from 30 groups at ADM 4. In Amldihr, **The Compact** puts two keys on the clerk’s desk. One seal for the Crown, or a key in every hold? That first oath stays with you even if you abandon the group. With **Fortress Ideas**, the Crown can strengthen the walls through *The King’s Floodgates*. The Charters let the neighbours share the cost of a larger garrison through *The Neighbours’ Rampart*.
+
+There are 36 groups once the last three open at ADM 6 and MIL 10 in Amldihr. You have room for 18. Each has an incident, and any two completed groups can work together. I’d love to know which pair you find yourself planning a campaign around.
+
+[See all 36 groups and their final benefits](BOOK_OF_TRADES.md) · [Try combinations offline](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Ideas-v0.8.52.html) · [Browse the policies](guide/Policies-v0.8.52.csv)
 
 ## Where I want to take this
 
 Eventually I’d like to give every hold in the Serpentspine a life of its own. I’m still working out how much space on its shelves should go to the old kingdom and how much to the one you build in your campaign.
 
-For now, this is a [public alpha](KNOWN_ISSUES.md). I’d love to hear about a moment when knowing the history of a place changed what you did there. I’d also like to hear when a train stopped and you couldn’t tell why.
+This is an [early alpha](KNOWN_ISSUES.md). My new campaign is still under way, and many of these interactions need testing. I’d love to hear about a moment when knowing the history of a place changed what you did there. I’d also like to hear when a train stopped and you couldn’t tell why.
 
 [Tell me about your campaign](FEEDBACK.md) · [Plans for the holds](ROADMAP.md) · [Back to Heirs](README.md)

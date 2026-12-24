@@ -1,4 +1,3 @@
-
 DA_Act_124 = {
 	monarch_power = ADM
 
@@ -172,6 +171,7 @@ DA_Act_146 = {
 	monarch_power = DIP ### ANBEXP: moved from ADM, user decision 2026-12-18
 
 	potential = {
+        NOT = { h50_realm = yes }
 		has_idea_group = DA_Mechanics_ideas
 		has_idea_group = DA_Arcane_arts_ideas
 	}

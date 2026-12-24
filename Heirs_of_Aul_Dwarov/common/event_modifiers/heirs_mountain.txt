@@ -1,0 +1,159 @@
+hw51_roads = {
+    local_build_cost = -0.1
+}
+
+hw51_reserves = {
+    local_manpower_modifier = 0.10
+}
+
+hw51_return = {
+    DA_fake_Mechanics_exp_modifier = 0.05
+}
+
+hw51_tale_a11 = {
+    local_institution_spread = 0.1
+}
+
+hw51_tale_a50 = {
+    local_unrest = -1
+}
+
+hw51_tale_a51 = {
+    local_unrest = 1
+}
+
+hw51_tale_a60 = {
+    local_unrest = -2
+}
+
+hw51_tale_a70 = {
+    local_build_time = -0.10
+}
+
+hw51_tale_a80 = {
+    DA_fake_medicine_quarantine_efficiency = 0.10
+}
+
+hw51_tale_a90 = {
+    local_build_time = -0.10
+}
+
+hw51_tale_a101 = {
+    improve_relation_modifier = 0.10
+}
+
+hw51_tale_a110 = {
+    local_unrest = 1
+}
+
+hw51_tale_a111 = {
+    local_unrest = -1
+}
+
+hw51_tale_a120 = {
+    trade_goods_size_modifier = 0.1
+}
+
+hw51_tale_a121 = {
+    local_unrest = -1
+}
+
+hw51_tale_d10 = {
+    global_spy_defence = 0.2
+}
+
+hw51_tale_d11 = {
+    spy_offence = 0.2
+}
+
+hw51_tale_d20 = {
+    diplomatic_reputation = 1
+}
+
+hw51_tale_d31 = {
+    trade_efficiency = 0.05
+}
+
+hw51_tale_d50 = {
+    diplomatic_reputation = 1
+}
+
+hw51_tale_d70 = {
+    DA_fake_Arcane_Arts_exp_modifier = 0.05
+}
+
+hw51_tale_d80 = {
+    DA_fake_medicine_illness_spawn_chance_counter = 5
+}
+
+hw51_apprentice_Medicine = {
+    DA_fake_Medicine_exp_modifier = 0.1
+}
+
+hw51_apprentice_Mechanics = {
+    DA_fake_Mechanics_exp_modifier = 0.1
+}
+
+hw51_apprentice_Arcane_Arts = {
+    DA_fake_Arcane_Arts_exp_modifier = 0.1
+}
+
+hw51_apprentice_Alchemy = {
+    DA_fake_Alchemy_exp_modifier = 0.1
+}
+
+hw51_apprentice_Metallurgy = {
+    DA_fake_Metallurgy_exp_modifier = 0.1
+}
+
+hw51_tale_d110 = {
+    local_unrest = -1
+}
+
+hw51_tale_d120 = {
+    supply_limit_modifier = 0.1
+}
+
+hw51_tale_m10 = {
+    siege_ability = 0.05
+}
+
+hw51_tale_m20 = {
+    movement_speed = 0.10
+}
+
+hw51_tale_m30 = {
+    drill_gain_modifier = 0.1
+}
+
+hw51_tale_m50 = {
+    local_defensiveness = 0.10
+}
+
+hw51_tale_m51 = {
+    DA_fake_Mechanics_exp_modifier = 0.05
+}
+
+hw51_tale_m60 = {
+    merc_maintenance_modifier = -0.10
+}
+
+hw51_tale_m70 = {
+    DA_fake_Metallurgy_exp_modifier = 0.05
+}
+
+hw51_tale_m90 = {
+    army_tradition = 0.25
+}
+
+hw51_tale_m100 = {
+    drill_gain_modifier = 0.05
+}
+
+hw51_tale_m110 = {
+    drill_gain_modifier = 0.1
+}
+
+hw51_tale_m120 = {
+    DA_fake_Mechanics_exp_modifier = 0.05
+}

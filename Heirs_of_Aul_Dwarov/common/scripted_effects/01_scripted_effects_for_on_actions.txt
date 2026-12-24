@@ -11688,7 +11688,14 @@ on_built_production_building_effect = {
 
 }
 
-on_built_any_fort_building_effect = {	# THIS = Province,  FROM = Builder (not necessairly owner, can be overlord)
+on_built_any_fort_building_effect = {
+    if = {
+        limit = { owner = { h50_realm = yes } hw51_site = yes }
+        if = { limit = { has_province_flag = hw51_build NOT = { has_province_flag = hw51_built } owner = { has_idea = hw51_m5_1 } } owner = { add_treasury = 20 } }
+        set_province_flag = hw51_built
+        clr_province_flag = hw51_build
+    }
+	# THIS = Province,  FROM = Builder (not necessairly owner, can be overlord)
 	if = {
 		limit = {
 			owner = { mission_completed = F98_weep_no_more }

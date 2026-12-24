@@ -1,4 +1,3 @@
-
 # If you add religions, and use those tags, do not change them without changing everywhere they are used.
 
 # Uses all 'modifiers' possible thats exported as a Modifier.
@@ -544,7 +543,7 @@ cannorian = {
 					factor = 1
 					modifier = {
 						factor = 0
-						NOT = { has_idea_group = innovativeness_ideas }
+						NOT = { OR = { has_idea_group = innovativeness_ideas has_idea_group = hw51_a1_ideas } }
 					}
 				}
 			}
@@ -654,7 +653,7 @@ cannorian = {
 					factor = 1
 					modifier = {
 						factor = 0
-						NOT = { has_idea_group = trade_ideas }
+						NOT = { OR = { has_idea_group = trade_ideas has_idea_group = hw51_d3_ideas } }
 					}
 				}
 			}

@@ -1,0 +1,264 @@
+hw51_bound = {
+    OR = { has_country_flag = hw51_crown has_country_flag = hw51_charters }
+}
+
+hw51_choose = {
+    hp86_realm = yes has_idea = hw51_a11_1 NOT = { hw51_bound = yes }
+}
+
+hw51_crown = {
+    has_country_flag = hw51_crown
+}
+
+hw51_charters = {
+    has_country_flag = hw51_charters
+}
+
+hw51_research = {
+    OR = { has_estate = estate_artificers has_estate = estate_da_runesmiths }
+}
+
+hw51_hosting = {
+    OR = { has_country_flag = hw51_master_Medicine has_country_flag = hw51_master_Mechanics has_country_flag = hw51_master_Arcane_Arts has_country_flag = hw51_master_Alchemy has_country_flag = hw51_master_Metallurgy }
+}
+
+hw51_site = {
+    OR = { province_group = hold_province has_terrain = dwarven_road has_terrain = dwarven_hold has_terrain = dwarven_hold_surface }
+}
+
+hw51_fort = {
+    hw51_site = yes hw87_open = yes DA_has_standard_fort = yes garrison = 1
+}
+
+hw51_water = {
+    OR = { has_province_modifier = h15_flow2 has_province_modifier = h15_flow3 }
+}
+
+hw51_workshop = {
+    OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes hw87_munition_factory_operating = yes hw87_spectacle_factory_operating = yes hw87_jewellery_workshop_operating = yes }
+}
+
+hw51_delivery = {
+    OR = { AND = { hw87_metalworking_workshop_operating = yes owner = { hw87_metalworking_workshop_route = yes } } AND = { hw87_cannon_foundry_operating = yes owner = { hw87_cannon_foundry_route = yes } } AND = { hw87_munition_factory_operating = yes owner = { hw87_munition_factory_route = yes } } AND = { hw87_spectacle_factory_operating = yes owner = { hw87_spectacle_factory_route = yes } } AND = { hw87_jewellery_workshop_operating = yes owner = { hw87_jewellery_workshop_route = yes } } }
+}
+
+hw51_connected = {
+    owner = { h14_any = yes h16_exports = yes }
+    OR = { AND = { province_id = 4119 owner = { h14_gate_4119 = yes hf_grain_4119 = yes } } AND = { province_id = 4236 owner = { h14_gate_4236 = yes hf_grain_4236 = yes } } AND = { province_id = 4020 owner = { h14_gate_4020 = yes hf_grain_4020 = yes } } AND = { province_id = 2868 owner = { h14_gate_2868 = yes hf_grain_2868 = yes } } AND = { province_id = 2963 owner = { h14_gate_2963 = yes hf_grain_2963 = yes } } AND = { province_id = 2931 owner = { h14_gate_2931 = yes hf_grain_2931 = yes } } AND = { province_id = 4056 owner = { h14_gate_4056 = yes hf_grain_4056 = yes } } AND = { province_id = 4208 owner = { h14_gate_4208 = yes hf_grain_4208 = yes } } AND = { province_id = 4149 owner = { h14_gate_4149 = yes hf_grain_4149 = yes } } AND = { province_id = 4128 owner = { h14_gate_4128 = yes hf_grain_4128 = yes } } AND = { province_id = 4122 owner = { h14_gate_4122 = yes hf_grain_4122 = yes } } AND = { province_id = 4039 owner = { h14_gate_4039 = yes hf_grain_4039 = yes } } AND = { province_id = 2973 owner = { h14_gate_2973 = yes hf_grain_2973 = yes } } AND = { province_id = 4093 owner = { h14_gate_4093 = yes hf_grain_4093 = yes } } AND = { province_id = 4217 owner = { h14_gate_4217 = yes hf_grain_4217 = yes } } AND = { province_id = 4218 owner = { h14_gate_4218 = yes hf_grain_4218 = yes } } AND = { province_id = 4078 owner = { h14_gate_4078 = yes hf_grain_4078 = yes } } AND = { province_id = 4247 owner = { h14_gate_4247 = yes hf_grain_4247 = yes } } AND = { province_id = 4284 owner = { h14_gate_4284 = yes hf_grain_4284 = yes } } AND = { province_id = 4350 owner = { h14_gate_4350 = yes hf_grain_4350 = yes } } AND = { province_id = 4311 owner = { h14_gate_4311 = yes hf_grain_4311 = yes } } AND = { province_id = 4313 owner = { h14_gate_4313 = yes hf_grain_4313 = yes } } AND = { province_id = 4265 owner = { h14_gate_4265 = yes hf_grain_4265 = yes } } AND = { province_id = 4266 owner = { h14_gate_4266 = yes hf_grain_4266 = yes } } AND = { province_id = 4323 owner = { h14_gate_4323 = yes hf_grain_4323 = yes } } AND = { province_id = 2863 owner = { h14_gate_2863 = yes hf_grain_2863 = yes } } AND = { province_id = 4100 owner = { h14_gate_4100 = yes hf_grain_4100 = yes } } AND = { province_id = 2942 owner = { h14_gate_2942 = yes hf_grain_2942 = yes } } AND = { province_id = 4238 owner = { h14_gate_4238 = yes hf_grain_4238 = yes } } AND = { province_id = 4124 owner = { h14_gate_4124 = yes hf_grain_4124 = yes } } AND = { province_id = 2914 owner = { h14_gate_2914 = yes hf_grain_2914 = yes } } }
+}
+
+hw51_assigned = {
+    OR = { AND = { province_id = 4119 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4119 } is_variable_equal = { which = h16_slot2 value = 4119 } is_variable_equal = { which = h16_slot3 value = 4119 } is_variable_equal = { which = h16_slot4 value = 4119 } is_variable_equal = { which = h16_slot5 value = 4119 } } } }
+    AND = { province_id = 4236 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4236 } is_variable_equal = { which = h16_slot2 value = 4236 } is_variable_equal = { which = h16_slot3 value = 4236 } is_variable_equal = { which = h16_slot4 value = 4236 } is_variable_equal = { which = h16_slot5 value = 4236 } } } }
+    AND = { province_id = 4020 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4020 } is_variable_equal = { which = h16_slot2 value = 4020 } is_variable_equal = { which = h16_slot3 value = 4020 } is_variable_equal = { which = h16_slot4 value = 4020 } is_variable_equal = { which = h16_slot5 value = 4020 } } } }
+    AND = { province_id = 2868 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2868 } is_variable_equal = { which = h16_slot2 value = 2868 } is_variable_equal = { which = h16_slot3 value = 2868 } is_variable_equal = { which = h16_slot4 value = 2868 } is_variable_equal = { which = h16_slot5 value = 2868 } } } }
+    AND = { province_id = 2963 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2963 } is_variable_equal = { which = h16_slot2 value = 2963 } is_variable_equal = { which = h16_slot3 value = 2963 } is_variable_equal = { which = h16_slot4 value = 2963 } is_variable_equal = { which = h16_slot5 value = 2963 } } } }
+    AND = { province_id = 2931 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2931 } is_variable_equal = { which = h16_slot2 value = 2931 } is_variable_equal = { which = h16_slot3 value = 2931 } is_variable_equal = { which = h16_slot4 value = 2931 } is_variable_equal = { which = h16_slot5 value = 2931 } } } }
+    AND = { province_id = 4056 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4056 } is_variable_equal = { which = h16_slot2 value = 4056 } is_variable_equal = { which = h16_slot3 value = 4056 } is_variable_equal = { which = h16_slot4 value = 4056 } is_variable_equal = { which = h16_slot5 value = 4056 } } } }
+    AND = { province_id = 4208 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4208 } is_variable_equal = { which = h16_slot2 value = 4208 } is_variable_equal = { which = h16_slot3 value = 4208 } is_variable_equal = { which = h16_slot4 value = 4208 } is_variable_equal = { which = h16_slot5 value = 4208 } } } }
+    AND = { province_id = 4149 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4149 } is_variable_equal = { which = h16_slot2 value = 4149 } is_variable_equal = { which = h16_slot3 value = 4149 } is_variable_equal = { which = h16_slot4 value = 4149 } is_variable_equal = { which = h16_slot5 value = 4149 } } } }
+    AND = { province_id = 4128 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4128 } is_variable_equal = { which = h16_slot2 value = 4128 } is_variable_equal = { which = h16_slot3 value = 4128 } is_variable_equal = { which = h16_slot4 value = 4128 } is_variable_equal = { which = h16_slot5 value = 4128 } } } }
+    AND = { province_id = 4122 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4122 } is_variable_equal = { which = h16_slot2 value = 4122 } is_variable_equal = { which = h16_slot3 value = 4122 } is_variable_equal = { which = h16_slot4 value = 4122 } is_variable_equal = { which = h16_slot5 value = 4122 } } } }
+    AND = { province_id = 4039 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4039 } is_variable_equal = { which = h16_slot2 value = 4039 } is_variable_equal = { which = h16_slot3 value = 4039 } is_variable_equal = { which = h16_slot4 value = 4039 } is_variable_equal = { which = h16_slot5 value = 4039 } } } }
+    AND = { province_id = 2973 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2973 } is_variable_equal = { which = h16_slot2 value = 2973 } is_variable_equal = { which = h16_slot3 value = 2973 } is_variable_equal = { which = h16_slot4 value = 2973 } is_variable_equal = { which = h16_slot5 value = 2973 } } } }
+    AND = { province_id = 4093 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4093 } is_variable_equal = { which = h16_slot2 value = 4093 } is_variable_equal = { which = h16_slot3 value = 4093 } is_variable_equal = { which = h16_slot4 value = 4093 } is_variable_equal = { which = h16_slot5 value = 4093 } } } }
+    AND = { province_id = 4217 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4217 } is_variable_equal = { which = h16_slot2 value = 4217 } is_variable_equal = { which = h16_slot3 value = 4217 } is_variable_equal = { which = h16_slot4 value = 4217 } is_variable_equal = { which = h16_slot5 value = 4217 } } } }
+    AND = { province_id = 4218 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4218 } is_variable_equal = { which = h16_slot2 value = 4218 } is_variable_equal = { which = h16_slot3 value = 4218 } is_variable_equal = { which = h16_slot4 value = 4218 } is_variable_equal = { which = h16_slot5 value = 4218 } } } }
+    AND = { province_id = 4078 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4078 } is_variable_equal = { which = h16_slot2 value = 4078 } is_variable_equal = { which = h16_slot3 value = 4078 } is_variable_equal = { which = h16_slot4 value = 4078 } is_variable_equal = { which = h16_slot5 value = 4078 } } } }
+    AND = { province_id = 4247 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4247 } is_variable_equal = { which = h16_slot2 value = 4247 } is_variable_equal = { which = h16_slot3 value = 4247 } is_variable_equal = { which = h16_slot4 value = 4247 } is_variable_equal = { which = h16_slot5 value = 4247 } } } }
+    AND = { province_id = 4284 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4284 } is_variable_equal = { which = h16_slot2 value = 4284 } is_variable_equal = { which = h16_slot3 value = 4284 } is_variable_equal = { which = h16_slot4 value = 4284 } is_variable_equal = { which = h16_slot5 value = 4284 } } } }
+    AND = { province_id = 4350 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4350 } is_variable_equal = { which = h16_slot2 value = 4350 } is_variable_equal = { which = h16_slot3 value = 4350 } is_variable_equal = { which = h16_slot4 value = 4350 } is_variable_equal = { which = h16_slot5 value = 4350 } } } }
+    AND = { province_id = 4311 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4311 } is_variable_equal = { which = h16_slot2 value = 4311 } is_variable_equal = { which = h16_slot3 value = 4311 } is_variable_equal = { which = h16_slot4 value = 4311 } is_variable_equal = { which = h16_slot5 value = 4311 } } } }
+    AND = { province_id = 4313 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4313 } is_variable_equal = { which = h16_slot2 value = 4313 } is_variable_equal = { which = h16_slot3 value = 4313 } is_variable_equal = { which = h16_slot4 value = 4313 } is_variable_equal = { which = h16_slot5 value = 4313 } } } }
+    AND = { province_id = 4265 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4265 } is_variable_equal = { which = h16_slot2 value = 4265 } is_variable_equal = { which = h16_slot3 value = 4265 } is_variable_equal = { which = h16_slot4 value = 4265 } is_variable_equal = { which = h16_slot5 value = 4265 } } } }
+    AND = { province_id = 4266 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4266 } is_variable_equal = { which = h16_slot2 value = 4266 } is_variable_equal = { which = h16_slot3 value = 4266 } is_variable_equal = { which = h16_slot4 value = 4266 } is_variable_equal = { which = h16_slot5 value = 4266 } } } }
+    AND = { province_id = 4323 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4323 } is_variable_equal = { which = h16_slot2 value = 4323 } is_variable_equal = { which = h16_slot3 value = 4323 } is_variable_equal = { which = h16_slot4 value = 4323 } is_variable_equal = { which = h16_slot5 value = 4323 } } } }
+    AND = { province_id = 2863 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2863 } is_variable_equal = { which = h16_slot2 value = 2863 } is_variable_equal = { which = h16_slot3 value = 2863 } is_variable_equal = { which = h16_slot4 value = 2863 } is_variable_equal = { which = h16_slot5 value = 2863 } } } }
+    AND = { province_id = 4100 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4100 } is_variable_equal = { which = h16_slot2 value = 4100 } is_variable_equal = { which = h16_slot3 value = 4100 } is_variable_equal = { which = h16_slot4 value = 4100 } is_variable_equal = { which = h16_slot5 value = 4100 } } } }
+    AND = { province_id = 2942 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2942 } is_variable_equal = { which = h16_slot2 value = 2942 } is_variable_equal = { which = h16_slot3 value = 2942 } is_variable_equal = { which = h16_slot4 value = 2942 } is_variable_equal = { which = h16_slot5 value = 2942 } } } }
+    AND = { province_id = 4238 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4238 } is_variable_equal = { which = h16_slot2 value = 4238 } is_variable_equal = { which = h16_slot3 value = 4238 } is_variable_equal = { which = h16_slot4 value = 4238 } is_variable_equal = { which = h16_slot5 value = 4238 } } } }
+    AND = { province_id = 4124 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 4124 } is_variable_equal = { which = h16_slot2 value = 4124 } is_variable_equal = { which = h16_slot3 value = 4124 } is_variable_equal = { which = h16_slot4 value = 4124 } is_variable_equal = { which = h16_slot5 value = 4124 } } } }
+    AND = { province_id = 2914 owner = { OR = { is_variable_equal = { which = h16_slot1 value = 2914 } is_variable_equal = { which = h16_slot2 value = 2914 } is_variable_equal = { which = h16_slot3 value = 2914 } is_variable_equal = { which = h16_slot4 value = 2914 } is_variable_equal = { which = h16_slot5 value = 2914 } } } } }
+}
+
+hw51_freight = {
+    hw87_open = yes has_siege = no hw51_connected = yes hw51_assigned = yes
+}
+
+hw51_building = {
+    hw51_site = yes has_construction = fort_15th NOT = { DA_has_standard_fort = yes } NOT = { has_province_flag = hw51_built }
+}
+
+hw51_fast = {
+    h50_realm = yes full_idea_group = hw51_d4_ideas
+}
+
+hw51_citation = {
+    OR = {
+        AND = { is_variable_equal = { which = h34_form value = 7 } OR = { is_variable_equal = { which = h34_tenth value = 1 } is_variable_equal = { which = h34_tenth value = 2 } is_variable_equal = { which = h34_tenth value = 3 } is_variable_equal = { which = h34_tenth value = 4 } is_variable_equal = { which = h34_tenth value = 9 } } }
+        AND = { is_variable_equal = { which = h34_form value = 11 } OR = { is_variable_equal = { which = h34_chains value = 1 } is_variable_equal = { which = h34_chains value = 3 } is_variable_equal = { which = h34_gul value = 3 } } }
+        AND = { is_variable_equal = { which = h34_form value = 12 } OR = { is_variable_equal = { which = h34_chains value = 2 } is_variable_equal = { which = h34_gul value = 1 } } }
+        AND = { is_variable_equal = { which = h34_form value = 19 } is_variable_equal = { which = h34_gul value = 3 } }
+        AND = { is_variable_equal = { which = h34_form value = 10 } is_variable_equal = { which = h34_gul value = 2 } }
+    }
+}
+
+hw51_adm = {
+    hp86_realm = yes full_idea_group = hw51_a10_ideas hw51_citation = yes
+}
+
+hw51_dip = {
+    hp86_realm = yes full_idea_group = hw51_d6_ideas
+}
+
+hw51_hungry = {
+    has_province_flag = hw51_grain hw51_freight = yes devastation = 1
+}
+
+hw51_damaged = {
+    province_group = hold_province hw51_fort = yes has_siege = no devastation = 1
+}
+
+hw51_ready_1 = {
+    has_idea = hw51_a1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 1 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_2 = {
+    has_idea = hw51_a2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 2 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_3 = {
+    has_idea = hw51_a3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 3 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_4 = {
+    has_idea = hw51_a4_1 any_owned_province = { is_colony = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 4 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_5 = {
+    has_idea = hw51_a5_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 5 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_6 = {
+    has_idea = hw51_a6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 6 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_7 = {
+    has_idea = hw51_a7_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 7 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_8 = {
+    has_idea = DA_Medicine_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 8 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_9 = {
+    has_idea = DA_Mechanics_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 9 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_10 = {
+    has_idea = hw51_a10_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 10 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_11 = {
+    has_idea = hw51_a11_1 hw51_bound = yes OR = { NOT = { is_variable_equal = { which = h50_prev value = 11 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_12 = {
+    has_idea = ha88_industry_1 any_owned_province = { hw51_workshop = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 12 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_13 = {
+    has_idea = hw51_d1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 13 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_14 = {
+    has_idea = hw51_d2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 14 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_15 = {
+    has_idea = hw51_d3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 15 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_16 = {
+    has_idea = hw51_d4_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 16 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_17 = {
+    has_idea = hw51_d5_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 17 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_18 = {
+    has_idea = hw51_d6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 18 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_19 = {
+    has_idea = DA_Arcane_arts_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 19 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_20 = {
+    has_idea = DA_Alchemy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 20 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_21 = {
+    has_idea = hw51_d9_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 21 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_22 = {
+    has_idea = hw51_d10_1 hw51_hosting = yes full_idea_group = hw51_d10_ideas OR = { NOT = { is_variable_equal = { which = h50_prev value = 22 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_23 = {
+    has_idea = ha88_peoples_1 any_owned_province = { hp86_lease = yes hw87_open = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 23 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_24 = {
+    has_idea = hw51_d12_1 any_owned_province = { hw51_freight = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 24 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_25 = {
+    has_idea = hw51_m1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 25 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_26 = {
+    has_idea = hw51_m2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 26 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_27 = {
+    has_idea = hw51_m3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 27 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_28 = {
+    has_idea = hw51_m4_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 28 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_29 = {
+    has_idea = hw51_m5_1 any_owned_province = { hw51_fort = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 29 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_30 = {
+    has_idea = hw51_m6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 30 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_31 = {
+    has_idea = DA_Metallurgy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 31 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_32 = {
+    has_idea = ha88_spine_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 32 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_33 = {
+    has_idea = hw51_m9_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 33 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_34 = {
+    has_idea = hw51_m10_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 34 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_35 = {
+    has_idea = ha88_army_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 35 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+hw51_ready_36 = {
+    has_idea = ha88_arsenal_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 36 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}

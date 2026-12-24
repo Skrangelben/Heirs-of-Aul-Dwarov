@@ -6,13 +6,13 @@ country_event = {
     desc = ha88.1.d
     picture = COURT_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_crown_1 NOT = { check_variable = { which = ha88_book_crown value = 1 } } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } NOT = { check_variable = { which = ha88_book_crown value = 1 } } }
     immediate = { set_variable = { which = ha88_book_crown value = 1 } }
     option = {
         name = ha88.1.a
         trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 50 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_1 is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 50 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 50 }
             add_treasury = -50
             random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
         }
@@ -21,14 +21,14 @@ country_event = {
         name = ha88.1.b
         trigger = { ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_1 is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
             add_country_modifier = { name = ha88_redwax duration = 3650 } random_owned_province = { limit = { ha88_down_seat = yes } anbexp_hold_mood_down = yes }
         }
     }
     option = {
         name = ha88.1.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_1 is_variable_equal = { which = ha88_book_crown value = 1 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } }
             add_dip_power = 15
         }
     }
@@ -40,13 +40,13 @@ country_event = {
     desc = ha88.2.d
     picture = BIG_BOOK_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_crown_4 is_variable_equal = { which = ha88_book_crown value = 1 } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } }
     immediate = { set_variable = { which = ha88_book_crown value = 2 } }
     option = {
         name = ha88.2.a
         trigger = { treasury = 100 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_4 is_variable_equal = { which = ha88_book_crown value = 2 } treasury = 100 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } treasury = 100 }
             add_treasury = -100
             add_country_modifier = { name = ha88_circuit duration = 3650 }
         }
@@ -54,14 +54,14 @@ country_event = {
     option = {
         name = ha88.2.b
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_4 is_variable_equal = { which = ha88_book_crown value = 2 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
             add_prestige = -3 add_adm_power = 35
         }
     }
     option = {
         name = ha88.2.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_4 is_variable_equal = { which = ha88_book_crown value = 2 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
             add_prestige = 2
         }
     }
@@ -73,13 +73,13 @@ country_event = {
     desc = ha88.3.d
     picture = COURT_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_crown_7 is_variable_equal = { which = ha88_book_crown value = 2 } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
     immediate = { set_variable = { which = ha88_book_crown value = 3 } }
     option = {
         name = ha88.3.a
         trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_7 is_variable_equal = { which = ha88_book_crown value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
             random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes } add_prestige = -3
         }
     }
@@ -87,7 +87,7 @@ country_event = {
         name = ha88.3.b
         trigger = { treasury = 120 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_7 is_variable_equal = { which = ha88_book_crown value = 3 } treasury = 120 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } treasury = 120 }
             add_treasury = -120
             add_country_modifier = { name = ha88_door duration = 3650 }
         }
@@ -95,7 +95,7 @@ country_event = {
     option = {
         name = ha88.3.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_crown_7 is_variable_equal = { which = ha88_book_crown value = 3 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } }
             add_adm_power = 25
         }
     }
@@ -107,13 +107,13 @@ country_event = {
     desc = ha88.4.d
     picture = COURT_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_charters_1 NOT = { check_variable = { which = ha88_book_charters value = 1 } } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } NOT = { check_variable = { which = ha88_book_charters value = 1 } } }
     immediate = { set_variable = { which = ha88_book_charters value = 1 } }
     option = {
         name = ha88.4.a
         trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 45 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_1 is_variable_equal = { which = ha88_book_charters value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 45 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 45 }
             add_treasury = -45
             random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
         }
@@ -121,14 +121,14 @@ country_event = {
     option = {
         name = ha88.4.b
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_1 is_variable_equal = { which = ha88_book_charters value = 1 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
             add_prestige = 3
         }
     }
     option = {
         name = ha88.4.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_1 is_variable_equal = { which = ha88_book_charters value = 1 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
             add_dip_power = 20
         }
     }
@@ -140,13 +140,13 @@ country_event = {
     desc = ha88.5.d
     picture = ARTWORK_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_charters_4 is_variable_equal = { which = ha88_book_charters value = 1 } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
     immediate = { set_variable = { which = ha88_book_charters value = 2 } }
     option = {
         name = ha88.5.a
         trigger = { treasury = 125 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_4 is_variable_equal = { which = ha88_book_charters value = 2 } treasury = 125 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } treasury = 125 }
             add_treasury = -125
             add_country_modifier = { name = ha88_span duration = 3650 }
         }
@@ -155,14 +155,14 @@ country_event = {
         name = ha88.5.b
         trigger = { adm_power = 15 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_4 is_variable_equal = { which = ha88_book_charters value = 2 } adm_power = 15 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } adm_power = 15 }
             add_adm_power = -15 add_dip_power = 35
         }
     }
     option = {
         name = ha88.5.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_4 is_variable_equal = { which = ha88_book_charters value = 2 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } }
             add_prestige = 2
         }
     }
@@ -174,13 +174,13 @@ country_event = {
     desc = ha88.6.d
     picture = BIG_BOOK_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_charters_7 is_variable_equal = { which = ha88_book_charters value = 2 } }
+    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } }
     immediate = { set_variable = { which = ha88_book_charters value = 3 } }
     option = {
         name = ha88.6.a
         trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 75 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_7 is_variable_equal = { which = ha88_book_charters value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 75 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 75 }
             add_treasury = -75
             random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes } add_dip_power = 20
         }
@@ -189,7 +189,7 @@ country_event = {
         name = ha88.6.b
         trigger = { treasury = 90 }
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_7 is_variable_equal = { which = ha88_book_charters value = 3 } treasury = 90 }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } treasury = 90 }
             add_treasury = -90
             add_country_modifier = { name = ha88_notice duration = 3650 }
         }
@@ -197,7 +197,7 @@ country_event = {
     option = {
         name = ha88.6.c
         if = {
-            limit = { hp86_realm = yes has_idea = ha88_charters_7 is_variable_equal = { which = ha88_book_charters value = 3 } }
+            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } }
             add_adm_power = 20
         }
     }

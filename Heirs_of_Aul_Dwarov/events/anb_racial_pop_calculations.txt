@@ -8192,7 +8192,7 @@ country_event = {
 			}
 			#Ideas
 			if = {
-				limit = { has_idea_group = humanist_ideas }
+				limit = { OR = { has_idea_group = humanist_ideas has_idea_group = hw51_a6_ideas } }
 				change_variable = {
 					which = dwarven_race_tolerance_ai
 					value = 20

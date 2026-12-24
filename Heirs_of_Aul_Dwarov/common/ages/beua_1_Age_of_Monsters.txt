@@ -33,7 +33,7 @@ age_of_discovery = {
 			}
 			else = {
 				OR = {
-					exploration_ideas = 2
+					OR = { exploration_ideas = 2 has_idea = hw51_d4_2 }
 					has_institution = new_world_i
 				}
 			}
@@ -699,4 +699,3 @@ age_of_discovery = {
 		}
 	}
 }
-

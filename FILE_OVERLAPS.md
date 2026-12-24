@@ -2,7 +2,7 @@
 
 [Back to compatibility and load order](COMPATIBILITY.md) · [Download the path-by-path list](file-overlaps.csv)
 
-I repeated the file comparison for **v0.8.50** against the unpacked Workshop copies available to me. All 659 matches in **28 additional mods and patches** were unchanged from v0.8.49. In 27 of them, at least one file differed. The remaining one, BEUA – Ages, shared identical files. [Required AKT files are listed separately](AKT_INTEGRATION.md).
+For **v0.8.52** I compared the same 28 optional mods and patches with the release files. Across 659 matching paths, each of the 28 had at least one difference. BEUA – Ages now differs in one file because the Age of Monsters recognises the second idea in Surveying the Deeps. [Required AKT files are listed separately](AKT_INTEGRATION.md).
 
 **Shared** counts matching relative file paths per mod. **Different** counts how many of those files have different contents. For example, ACE and Heirs both supply `missions/Amldihr_Missions.txt`. A file comparison can identify an overlap but cannot tell you whether the combination will crash.
 
@@ -27,7 +27,7 @@ I excluded the required Anbennar and AKT dependencies, mod descriptors and audio
 | Anbennar Racial Buildings | 3026327981 | 16 | 16 | `interface/provinceview.gui` |
 | Anbennar – Racial Idea Groups (Submod) | 3568709278 | 2 | 1 | `decisions/DiggyDiggyHole.txt` |
 | Anbennar: Magisterium Rework | 3818931353 | 32 | 32 | `interface/topbar.gui` |
-| BEUA - Ages | 3779297673 | 183 | 0 | `common/ages/00_default.txt` |
+| BEUA - Ages | 3779297673 | 183 | 1 | `common/ages/beua_1_Age_of_Monsters.txt` |
 | BEUA - Ideas | 3748145220 | 7 | 5 | `common/defines/beua_ideas_defines.lua` |
 | BEUA - Ideas & Dwarven Knowledge Compatch | 3848955414 | 7 | 1 | `common/technologies/adm.txt` |
 | Eborthil Expanded | 3816622795 | 7 | 7 | `interface/provinceview.gui` |

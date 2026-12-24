@@ -1,0 +1,17 @@
+# The personal offer belongs to the original founder. Never transfer it to a successor.
+h52_house_free = {
+    h43_company = yes
+    tag = I01
+    has_ruler_flag = h43_founder
+    h43_safe_court = yes
+    government = monarchy
+    has_dlc = "Rights of Man"
+    has_government_attribute = queen
+    ruler_age = 18
+    has_consort = no
+    NOT = { dynasty = "Amldihrus" }
+    NOT = { has_ruler_flag = hl_erin_match }
+    NOT = { AND = { has_heir = yes has_heir_flag = hl_erin_match } }
+    NOT = { check_variable = { which = hl_evow value = 1 } }
+    NOT = { has_country_modifier = h52_wall_pact }
+}

@@ -1,12 +1,12 @@
 on_yearly_pulse = {
     if = {
         limit = { hp86_realm = yes NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } }
-        if = { limit = { has_idea = ha88_crown_1 NOT = { check_variable = { which = ha88_book_crown value = 1 } } } country_event = { id = ha88.1 } }
-        else_if = { limit = { has_idea = ha88_crown_4 is_variable_equal = { which = ha88_book_crown value = 1 } } country_event = { id = ha88.2 } }
-        else_if = { limit = { has_idea = ha88_crown_7 is_variable_equal = { which = ha88_book_crown value = 2 } } country_event = { id = ha88.3 } }
-        else_if = { limit = { has_idea = ha88_charters_1 NOT = { check_variable = { which = ha88_book_charters value = 1 } } } country_event = { id = ha88.4 } }
-        else_if = { limit = { has_idea = ha88_charters_4 is_variable_equal = { which = ha88_book_charters value = 1 } } country_event = { id = ha88.5 } }
-        else_if = { limit = { has_idea = ha88_charters_7 is_variable_equal = { which = ha88_book_charters value = 2 } } country_event = { id = ha88.6 } }
+        if = { limit = { AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } NOT = { check_variable = { which = ha88_book_crown value = 1 } } } country_event = { id = ha88.1 } }
+        else_if = { limit = { AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } } country_event = { id = ha88.2 } }
+        else_if = { limit = { AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } } country_event = { id = ha88.3 } }
+        else_if = { limit = { AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } NOT = { check_variable = { which = ha88_book_charters value = 1 } } } country_event = { id = ha88.4 } }
+        else_if = { limit = { AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } } country_event = { id = ha88.5 } }
+        else_if = { limit = { AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } } country_event = { id = ha88.6 } }
         else_if = { limit = { has_idea = ha88_industry_1 NOT = { check_variable = { which = ha88_book_industry value = 1 } } } country_event = { id = ha88.7 } }
         else_if = { limit = { has_idea = ha88_industry_4 is_variable_equal = { which = ha88_book_industry value = 1 } } country_event = { id = ha88.8 } }
         else_if = { limit = { has_idea = ha88_industry_7 is_variable_equal = { which = ha88_book_industry value = 2 } } country_event = { id = ha88.9 } }

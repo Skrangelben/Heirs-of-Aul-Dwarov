@@ -4,7 +4,7 @@ h50_realm = {
 }
 h50_survey = {
     h50_realm = yes
-    has_idea = overseas_exploration
+    has_idea = hw51_d4_3
 }
 h50_at_table = {
     h50_realm = yes

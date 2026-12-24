@@ -1,5 +1,3 @@
-
-
 amlharaz_hold_vote = {
 	every_subject_country = {
 		limit = { is_subject_of_type = amlharaz_hold }
@@ -1561,6 +1559,14 @@ repair_hold_ai = { #They're so dumb it's insane
 	}
 }
 restored_hold = {
+    if = {
+        limit = { province_group = hold_province owner = { h50_realm = yes } NOT = { has_province_flag = hw51_restored }
+            OR = { has_province_modifier = damaged_hold has_province_modifier = partially_ruined_hold has_province_modifier = ruined_hold } }
+        set_province_flag = hw51_restored
+        owner = { if = { limit = { full_idea_group = hw51_d9_ideas NOT = { check_variable = { which = hw51_rolls value = 5 } } }
+            change_variable = { which = hw51_rolls value = 1 } add_dip_power = 10 } }
+    }
+
 	remove_province_modifier = damaged_hold
 	remove_province_modifier = partially_ruined_hold
 	hidden_effect = { clr_province_flag = being_restored }
@@ -5086,7 +5092,7 @@ clear_expedition_special_flags_effect = {
 	clr_province_flag = ofralglarf_3_bomb
 	clr_province_flag = ofralglarf_3_stairs
 
-	#Stunveigry√¥rth
+	#StunveigryÙrth
 	clr_province_flag = stunveigryorth_1_lake
 	clr_province_flag = stunveigryorth_1_explosives
 	clr_province_flag = stunveigryorth_2_pulverise
@@ -5098,14 +5104,14 @@ clear_expedition_special_flags_effect = {
 	clr_province_flag = stunveigryorth_3_illusion
 	clr_province_flag = stunveigryorth_3_stick
 
-	#Leforn V√¢mbr√®thar
+	#Leforn V‚mbrËthar
 	clr_province_flag = leforn_1_bomb
 	clr_province_flag = leforn_1_stabilize
 	clr_province_flag = leforn_3_gems
 	clr_province_flag = leforn_3_forge
 	clr_province_flag = leforn_3_jeweller
 
-	#Rizv√¢mbr√®thar
+	#Rizv‚mbrËthar
 	clr_province_flag = runeshop_1_entry
 	clr_province_flag = runeshop_1_traps
 	clr_province_flag = runeshop_1_perimeter

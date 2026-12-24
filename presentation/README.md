@@ -5,7 +5,7 @@ Start with Duran’s company in 1444, reclaim Amldihr and govern the holds.
 
 Europa Universalis IV · Anbennar · Public alpha · **v0.8.49**
 
-*This Christmas booklet shows v0.8.49. For the new campaign, see [A life under the mountain](../UNDER_THE_MOUNTAIN.md) and [the v0.8.50 installation guide](../INSTALLATION.md).*
+*This Christmas booklet shows v0.8.49. For the new campaign, see [A life under the mountain](../UNDER_THE_MOUNTAIN.md) and [the v0.8.52 installation guide](../INSTALLATION.md).*
 
 My warmest thanks to **haito3200** for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). Every time I get an old railway running in AKT, I find myself wondering who’s waiting at the other end.
 
@@ -74,7 +74,7 @@ Look for **Stronger than Steel** and **The Mithril Forges** in the tree. I moved
 
 The campaign brings together **835 distinct missions across 25 tabs**, including work by the original modders. New hold branches sit alongside adapted missions. Some paths open as you reclaim the mountains.
 
-There are choices closer to the throne, too. The High King’s Authority and The Ancient Charters are rival idea groups. You can only take one of them.
+In this v0.8.49 booklet, The High King’s Authority and The Ancient Charters are rival idea groups. In [v0.8.52](../BOOK_OF_TRADES.md) you swear one of those oaths inside **The Compact**.
 
 ### Water for the next hold
 
@@ -234,7 +234,7 @@ I tested v0.8.49 in single player on Windows with **Europa Universalis IV 1.37.5
 
 1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) (the GitLab build I tested, Steam edition untested)
 2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher)
-3. [Heirs of Aul-Dwarov v0.8.50](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.50/Heirs_of_Aul_Dwarov-v0.8.50.zip) (current mod ZIP)
+3. [Heirs of Aul-Dwarov v0.8.52](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Heirs_of_Aul_Dwarov-v0.8.52.zip) (current mod ZIP)
 
 ### Start with Duran in 1444
 
@@ -300,7 +300,7 @@ The first contributed population rules and the idea of local quarters. The secon
 
 **[BEUA - Ages](https://steamcommunity.com/sharedfiles/filedetails/?id=3779297673) and [BEUA - Ideas](https://steamcommunity.com/sharedfiles/filedetails/?id=3748145220)**<br>
 *Suetam*<br>
-Heirs includes the Ages 1.0 files unchanged. Ideas contributed the end screen and inspired seven idea groups written for this campaign.
+This booklet shows the earlier version with the original Ages 1.0 files. The current build adapts an age objective and draws on BEUA – Ideas for groups including Fortress Ideas and The Compact. [Current credits](../CREDITS.md).
 
 **[Racial Idea Groups](https://steamcommunity.com/sharedfiles/filedetails/?id=3568709278) and [More Artillery Names](https://steamcommunity.com/sharedfiles/filedetails/?id=3136132030)**<br>
 *Писюлька and Orklord*<br>

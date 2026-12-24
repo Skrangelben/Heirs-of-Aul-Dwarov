@@ -38,6 +38,8 @@ The list includes projects from the original playset, adaptations, sources of in
 
 ### Ideas, ages and the armies of the holds
 
+Special thanks to the creators of **BEUA – Ideas**. Fortress Ideas, the two paths in The Compact and many of the new groups draw on their work. I adapted the choices for the holds and paired them with AKT’s five schools. The [group guide](BOOK_OF_TRADES.md) links to a planner with sources for each group. Heirs also adapts a BEUA – Ages objective to recognise Surveying the Deeps.
+
 - [BEUA - Ages](https://steamcommunity.com/sharedfiles/filedetails/?id=3779297673)
 - [BEUA - Ideas](https://steamcommunity.com/sharedfiles/filedetails/?id=3748145220)
 - [Anbennar – Racial Idea Groups (Submod)](https://steamcommunity.com/sharedfiles/filedetails/?id=3568709278)

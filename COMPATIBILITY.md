@@ -1,6 +1,6 @@
 # Compatibility & load order
 
-**Heirs of Aul-Dwarov · v0.8.50 public alpha · EU4 1.37.5**
+**Heirs of Aul-Dwarov · v0.8.52 early alpha · EU4 1.37.5**
 
 For your first campaign, create a fresh playset with **just these three mods**, in this order.
 
@@ -8,9 +8,9 @@ For your first campaign, create a fresh playset with **just these three mods**, 
 2. Dwarven Knowledge (AKT, version 1.6 in my test)
 3. Heirs of Aul-Dwarov
 
-I recommend [starting a new campaign](INSTALLATION.md). I tested the GitLab build of Anbennar-PublicFork. Compatibility with the Steam edition, other builds and existing campaigns is unverified.
+Please [start a fresh campaign](INSTALLATION.md). Idea and policy identifiers have changed. [Keep v0.8.50](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/tag/v0.8.50) for ongoing games and move its files aside before installing v0.8.52. I tested the GitLab build of Anbennar-PublicFork. Compatibility with the Steam edition, other builds and existing campaigns is unverified.
 
-I compared the Heirs files with AKT 1.6 again for this release. The new overlap is the Hold Exploration payment script. [See the integration guide and all shared AKT files](AKT_INTEGRATION.md).
+I compared the Heirs files with AKT 1.6 again for this release. The 129 shared paths include exploration timing, all three policy files, idea requirements and the five resized experience icons. [See the integration guide and all shared AKT files](AKT_INTEGRATION.md).
 
 ## Why keep the playset small?
 
@@ -26,7 +26,7 @@ I compared the Heirs files with AKT 1.6 again for this release. The new overlap 
 | GUIbennar: Reborn, Magic on Topbar, Larger Government Modifiers Box | They replace parts of the interface Heirs uses. |
 | The Asra Bank, Relics of Anbennar – Updated, Krakdhumvror Ice-Craft Magic | Heirs already adapts parts of these systems. The standalone versions also share files with Heirs. |
 | Dwarven Monuments, Doge’s Goods & Buildings, Anbennar Racial Buildings, BEUA – Ideas | Their project, building or technology files overlap with those in Heirs. |
-| BEUA – Ages | The shared files in the versions I compared were identical. Heirs already includes them. |
+| BEUA – Ages | Heirs includes the age files and adapts one Age of Monsters condition for Surveying the Deeps. |
 | Compatibility patches for other AKT combinations | Those patches target different playsets. Some edit the same interface and technology files again. |
 
 I compared the files in the versions available to me. I haven’t playtested every combination. [See the complete comparison](FILE_OVERLAPS.md) for individual mods and file names.
