@@ -4,7 +4,7 @@ country_event = {
 	id = anbexp_legacy.1
 	title = anbexp_legacy.1.t
 	desc = anbexp_legacy.1.d
-	picture = COURT_eventPicture
+	picture = DA_Balgar_Road_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_legacy_mith value = 5 } }
 	option = {
@@ -43,7 +43,7 @@ country_event = {
 	id = anbexp_legacy.2
 	title = anbexp_legacy.2.t
 	desc = anbexp_legacy.2.d
-	picture = COURT_eventPicture
+	picture = DA_research_steam_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_legacy_vaz value = 5 } }
 	option = {
@@ -82,7 +82,7 @@ country_event = {
 	id = anbexp_legacy.3
 	title = anbexp_legacy.3.t
 	desc = anbexp_legacy.3.d
-	picture = COURT_eventPicture
+	picture = Heirs53_roll_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_legacy_orl value = 5 } }
 	option = {
@@ -121,7 +121,7 @@ country_event = {
 	id = anbexp_legacy.4
 	title = anbexp_legacy.4.t
 	desc = anbexp_legacy.4.d
-	picture = COURT_eventPicture
+	picture = DA_Marvel_wells_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_legacy_jor value = 5 } }
 	option = {
@@ -160,7 +160,7 @@ country_event = {
 	id = anbexp_legacy.5
 	title = anbexp_legacy.5.t
 	desc = anbexp_legacy.5.d
-	picture = COURT_eventPicture
+	picture = Heirs53_bell_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_legacy_ram value = 5 } }
 	option = {

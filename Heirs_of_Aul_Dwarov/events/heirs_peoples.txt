@@ -5,7 +5,7 @@ province_event = {
     id = hp86.30
     title = hp86.30.t
     desc = hp86.30.d
-    picture = COURT_eventPicture
+    picture = Heirs53_tube_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_gnomish has_gnomish_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_gnomish_expulsion } NOT = { has_country_modifier = racial_pop_gnomish_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -35,7 +35,7 @@ province_event = {
     id = hp86.31
     title = hp86.31.t
     desc = hp86.31.d
-    picture = COURT_eventPicture
+    picture = Heirs53_overdue_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_elven has_elven_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_elven_expulsion } NOT = { has_country_modifier = racial_pop_elven_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -65,7 +65,7 @@ province_event = {
     id = hp86.32
     title = hp86.32.t
     desc = hp86.32.d
-    picture = COURT_eventPicture
+    picture = Heirs53_lease_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_human has_human_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_human_expulsion } NOT = { has_country_modifier = racial_pop_human_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -95,7 +95,7 @@ province_event = {
     id = hp86.33
     title = hp86.33.t
     desc = hp86.33.d
-    picture = COURT_eventPicture
+    picture = Heirs53_grain_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_halfling_expulsion } NOT = { has_country_modifier = racial_pop_halfling_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -125,7 +125,7 @@ province_event = {
     id = hp86.34
     title = hp86.34.t
     desc = hp86.34.d
-    picture = COURT_eventPicture
+    picture = Heirs53_hoist_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_goblin_expulsion } NOT = { has_country_modifier = racial_pop_goblin_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -155,7 +155,7 @@ province_event = {
     id = hp86.35
     title = hp86.35.t
     desc = hp86.35.d
-    picture = COURT_eventPicture
+    picture = Heirs53_survey_eventPicture
     is_triggered_only = yes
     trigger = { hp86_ward_ready = yes has_province_modifier = hp86_family_kobold has_kobold_minority_trigger = yes owner = { NOT = { has_country_modifier = racial_pop_kobold_expulsion } NOT = { has_country_modifier = racial_pop_kobold_purge } } }
     immediate = { owner = { add_country_modifier = { name = hp86_recess duration = 1095 hidden = yes } } }
@@ -185,7 +185,7 @@ province_event = {
     id = hp86.1
     title = hp86.1.t
     desc = hp86.1.d
-    picture = GREAT_BUILDING_eventPicture
+    picture = Heirs53_tube_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 2963 hp86_site = yes }
     option = {
@@ -216,8 +216,8 @@ province_event = {
 province_event = {
     id = hp86.2
     title = hp86.2.t
-    desc = hp86.2.d
-    picture = COMET_SIGHTED_eventPicture
+    desc = h53_scene_hp86_2_d
+    picture = DA_Ancient_Research_facility1_Wonder_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 4020 hp86_site = yes }
     option = {
@@ -258,8 +258,8 @@ province_event = {
 province_event = {
     id = hp86.3
     title = hp86.3.t
-    desc = hp86.3.d
-    picture = BIG_BOOK_eventPicture
+    desc = h53_scene_hp86_3_d
+    picture = DA_Magistrates_Vault_door_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 2863 hp86_site = yes }
     option = {
@@ -300,8 +300,8 @@ province_event = {
 province_event = {
     id = hp86.4
     title = hp86.4.t
-    desc = hp86.4.d
-    picture = DA_train_image_eventPicture
+    desc = h53_scene_hp86_4_d
+    picture = Heirs53_rails_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 2931 hp86_site = yes }
     option = {
@@ -343,7 +343,7 @@ province_event = {
     id = hp86.5
     title = hp86.5.t
     desc = hp86.5.d
-    picture = COLONIZATION_eventPicture
+    picture = DA_CE_ground_salt_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 4147 hp86_site = yes }
     option = {
@@ -375,7 +375,7 @@ province_event = {
     id = hp86.6
     title = hp86.6.t
     desc = hp86.6.d
-    picture = GREAT_BUILDING_eventPicture
+    picture = DA_The_Dwarven_Workshop_Wonder_eventPicture
     is_triggered_only = yes
     trigger = { province_id = 4236 hp86_site = yes }
     option = {
@@ -407,7 +407,7 @@ country_event = {
     id = hp86.10
     title = hp86.10.t
     desc = hp86.10.d
-    picture = FARMING_eventPicture
+    picture = Heirs53_hull_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes }
     option = {
@@ -428,7 +428,7 @@ province_event = {
     desc = { trigger = { has_global_flag = amld_ogre_vale } desc = hp86.11.d0 }
     desc = { trigger = { NOT = { has_global_flag = amld_ogre_vale } hp86_ogre_council = yes } desc = hp86.11.d1 }
     desc = { trigger = { hp86_ogre_council = no } desc = hp86.11.d2 }
-    picture = FARMING_eventPicture
+    picture = Heirs53_vale_eventPicture
     is_triggered_only = yes
     trigger = { area = castle_hill_area hp86_vale_site = yes hp86_lease = no NOT = { province_id = 4120 } }
     option = {
@@ -463,7 +463,7 @@ province_event = {
     desc = { trigger = { has_global_flag = amld_ogre_vale } desc = hp86.12.d0 }
     desc = { trigger = { NOT = { has_global_flag = amld_ogre_vale } hp86_ogre_council = yes } desc = hp86.12.d1 }
     desc = { trigger = { hp86_ogre_council = no } desc = hp86.12.d2 }
-    picture = FARMING_eventPicture
+    picture = DA_CE_ground_iron_eventPicture
     is_triggered_only = yes
     trigger = { area = royal_terrace_area hp86_vale_site = yes hp86_lease = no NOT = { province_id = 4121 } }
     option = {
@@ -498,7 +498,7 @@ province_event = {
     desc = { trigger = { has_global_flag = amld_ogre_vale } desc = hp86.13.d0 }
     desc = { trigger = { NOT = { has_global_flag = amld_ogre_vale } hp86_ogre_council = yes } desc = hp86.13.d1 }
     desc = { trigger = { hp86_ogre_council = no } desc = hp86.13.d2 }
-    picture = FARMING_eventPicture
+    picture = Heirs53_baker_eventPicture
     is_triggered_only = yes
     trigger = { area = assembly_terrace_area hp86_vale_site = yes hp86_lease = no }
     option = {
@@ -533,7 +533,7 @@ province_event = {
     desc = { trigger = { has_global_flag = amld_ogre_vale } desc = hp86.14.d0 }
     desc = { trigger = { NOT = { has_global_flag = amld_ogre_vale } hp86_ogre_council = yes } desc = hp86.14.d1 }
     desc = { trigger = { hp86_ogre_council = no } desc = hp86.14.d2 }
-    picture = FARMING_eventPicture
+    picture = DA_Marvel_wells_eventPicture
     is_triggered_only = yes
     trigger = { area = common_terrace_area hp86_vale_site = yes hp86_lease = no }
     option = {
@@ -566,7 +566,7 @@ country_event = {
     id = hp86.15
     title = hp86.15.t
     desc = hp86.15.d
-    picture = FARMING_eventPicture
+    picture = Heirs53_vale_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes has_global_flag = serpent_vale_irrigation }
     option = {
@@ -588,7 +588,7 @@ country_event = {
     id = hp86.40
     title = hp86.40.t
     desc = hp86.40.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Sleepers_Hall_desk_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes }
     option = { name = hp86.40.a }

@@ -5,7 +5,7 @@ country_event = {
 	id =  amldihr.101
 	title =  amldihr.101.t
 	desc =  amldihr.101.d
-	picture = PROTESTANT_GREAT_REFORMER_eventPicture
+	picture = Heirs53_epic_eventPicture
 
 	is_triggered_only = yes
 

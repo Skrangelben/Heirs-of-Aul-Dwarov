@@ -4,133 +4,22 @@ country_event = {
     id = ha88.1
     title = ha88.1.t
     desc = ha88.1.d
-    picture = COURT_eventPicture
+    picture = DA_Drowned_Arsenal_loft_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } NOT = { check_variable = { which = ha88_book_crown value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_crown value = 1 } }
+    trigger = { h53_chapter_1 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_crown value = 3 } } }
     option = {
-        name = ha88.1.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 50 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 50 }
-            add_treasury = -50
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
-        }
+        name = ha88.1.opt1
+        trigger = { treasury = 25 }
+        if = { limit = { treasury = 25 } add_treasury = -25 add_country_modifier = { name = h53_wax duration = 1825 } }
     }
     option = {
-        name = ha88.1.b
-        trigger = { ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-            add_country_modifier = { name = ha88_redwax duration = 3650 } random_owned_province = { limit = { ha88_down_seat = yes } anbexp_hold_mood_down = yes }
-        }
+        name = ha88.1.opt2
+        add_adm_power = 15
     }
     option = {
-        name = ha88.1.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } }
-            add_dip_power = 15
-        }
-    }
-}
-
-country_event = {
-    id = ha88.2
-    title = ha88.2.t
-    desc = ha88.2.d
-    picture = BIG_BOOK_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 1 } }
-    immediate = { set_variable = { which = ha88_book_crown value = 2 } }
-    option = {
-        name = ha88.2.a
-        trigger = { treasury = 100 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } treasury = 100 }
-            add_treasury = -100
-            add_country_modifier = { name = ha88_circuit duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.2.b
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
-            add_prestige = -3 add_adm_power = 35
-        }
-    }
-    option = {
-        name = ha88.2.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
-            add_prestige = 2
-        }
-    }
-}
-
-country_event = {
-    id = ha88.3
-    title = ha88.3.t
-    desc = ha88.3.d
-    picture = COURT_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 2 } }
-    immediate = { set_variable = { which = ha88_book_crown value = 3 } }
-    option = {
-        name = ha88.3.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } }
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes } add_prestige = -3
-        }
-    }
-    option = {
-        name = ha88.3.b
-        trigger = { treasury = 120 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } treasury = 120 }
-            add_treasury = -120
-            add_country_modifier = { name = ha88_door duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.3.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_crown } is_variable_equal = { which = ha88_book_crown value = 3 } }
-            add_adm_power = 25
-        }
-    }
-}
-
-country_event = {
-    id = ha88.4
-    title = ha88.4.t
-    desc = ha88.4.d
-    picture = COURT_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } NOT = { check_variable = { which = ha88_book_charters value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_charters value = 1 } }
-    option = {
-        name = ha88.4.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 45 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 45 }
-            add_treasury = -45
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
-        }
-    }
-    option = {
-        name = ha88.4.b
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
-            add_prestige = 3
-        }
-    }
-    option = {
-        name = ha88.4.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_1 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
-            add_dip_power = 20
-        }
+        name = ha88.1.opt3
+        add_prestige = 2
     }
 }
 
@@ -138,68 +27,22 @@ country_event = {
     id = ha88.5
     title = ha88.5.t
     desc = ha88.5.d
-    picture = ARTWORK_eventPicture
+    picture = DA_Drowned_Arsenal_gate_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 1 } }
-    immediate = { set_variable = { which = ha88_book_charters value = 2 } }
+    trigger = { h53_chapter_5 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_charters value = 3 } } }
     option = {
-        name = ha88.5.a
-        trigger = { treasury = 125 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } treasury = 125 }
-            add_treasury = -125
-            add_country_modifier = { name = ha88_span duration = 3650 }
-        }
+        name = ha88.5.opt1
+        trigger = { treasury = 75 }
+        if = { limit = { treasury = 75 } add_treasury = -75 add_country_modifier = { name = h53_span duration = 1825 } }
     }
     option = {
-        name = ha88.5.b
-        trigger = { adm_power = 15 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } adm_power = 15 }
-            add_adm_power = -15 add_dip_power = 35
-        }
+        name = ha88.5.opt2
+        add_dip_power = 15
     }
     option = {
-        name = ha88.5.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_4 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } }
-            add_prestige = 2
-        }
-    }
-}
-
-country_event = {
-    id = ha88.6
-    title = ha88.6.t
-    desc = ha88.6.d
-    picture = BIG_BOOK_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 2 } }
-    immediate = { set_variable = { which = ha88_book_charters value = 3 } }
-    option = {
-        name = ha88.6.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 75 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 75 }
-            add_treasury = -75
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes } add_dip_power = 20
-        }
-    }
-    option = {
-        name = ha88.6.b
-        trigger = { treasury = 90 }
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } treasury = 90 }
-            add_treasury = -90
-            add_country_modifier = { name = ha88_notice duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.6.c
-        if = {
-            limit = { hp86_realm = yes AND = { has_idea = hw51_a11_7 has_country_flag = hw51_charters } is_variable_equal = { which = ha88_book_charters value = 3 } }
-            add_adm_power = 20
-        }
+        name = ha88.5.opt3
+        add_prestige = 3
     }
 }
 
@@ -207,33 +50,23 @@ country_event = {
     id = ha88.7
     title = ha88.7.t
     desc = ha88.7.d
-    picture = COURT_eventPicture
+    picture = DA_research_dwarven_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_industry_1 NOT = { check_variable = { which = ha88_book_industry value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_industry value = 1 } }
+    trigger = { h53_chapter_7 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_industry value = 1 } } }
     option = {
-        name = ha88.7.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_1 is_variable_equal = { which = ha88_book_industry value = 1 } ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-            add_country_modifier = { name = ha88_masters duration = 3650 } random_owned_province = { limit = { ha88_down_seat = yes } anbexp_hold_mood_down = yes }
-        }
+        name = ha88.7.opt1
+        trigger = { treasury = 25 }
+        if = { limit = { treasury = 25 } add_treasury = -25 add_adm_power = 15 }
     }
     option = {
-        name = ha88.7.b
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 70 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_1 is_variable_equal = { which = ha88_book_industry value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 70 }
-            add_treasury = -70
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
-        }
+        name = ha88.7.opt2
+        add_prestige = 2
     }
     option = {
-        name = ha88.7.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_1 is_variable_equal = { which = ha88_book_industry value = 1 } }
-            add_adm_power = 20
-        }
+        name = ha88.7.opt3
+        trigger = { NOT = { treasury = 25 } }
+        if = { limit = { NOT = { treasury = 25 } } add_adm_power = 5 }
     }
 }
 
@@ -243,30 +76,20 @@ country_event = {
     desc = ha88.8.d
     picture = DA_train_image_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_industry_4 is_variable_equal = { which = ha88_book_industry value = 1 } }
-    immediate = { set_variable = { which = ha88_book_industry value = 2 } }
+    trigger = { h53_chapter_8 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_industry value = 2 } } }
     option = {
-        name = ha88.8.a
-        trigger = { ha88_delivery = yes treasury = 85 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_4 is_variable_equal = { which = ha88_book_industry value = 2 } ha88_delivery = yes treasury = 85 }
-            add_treasury = -85
-            add_country_modifier = { name = ha88_axles duration = 3650 }
-        }
+        name = ha88.8.opt1
+        trigger = { treasury = 75 }
+        if = { limit = { treasury = 75 } add_treasury = -75 add_country_modifier = { name = h53_axles duration = 1825 } }
     }
     option = {
-        name = ha88.8.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_4 is_variable_equal = { which = ha88_book_industry value = 2 } }
-            add_treasury = 40 add_prestige = -3
-        }
+        name = ha88.8.opt2
+        add_treasury = 25 add_prestige = -2
     }
     option = {
-        name = ha88.8.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_4 is_variable_equal = { which = ha88_book_industry value = 2 } }
-            add_dip_power = 20
-        }
+        name = ha88.8.opt3
+        add_dip_power = 10
     }
 }
 
@@ -274,77 +97,28 @@ country_event = {
     id = ha88.9
     title = ha88.9.t
     desc = ha88.9.d
-    picture = ARTWORK_eventPicture
+    picture = DA_Dwarven_Workshop_image_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_industry_7 is_variable_equal = { which = ha88_book_industry value = 2 } }
-    immediate = { set_variable = { which = ha88_book_industry value = 3 } }
+    trigger = { h53_chapter_9 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_industry value = 3 } } }
     option = {
-        name = ha88.9.a
-        trigger = { ha88_workshop = yes treasury = 150 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_7 is_variable_equal = { which = ha88_book_industry value = 3 } ha88_workshop = yes treasury = 150 }
-            add_treasury = -150
-            add_country_modifier = { name = ha88_proof duration = 3650 }
-        }
+        name = ha88.9.opt1
+        trigger = { treasury = 150 }
+        if = { limit = { treasury = 150 } add_treasury = -150 add_country_modifier = { name = h53_proof duration = 1825 } }
     }
     option = {
-        name = ha88.9.b
-        trigger = { any_owned_province = { hw87_cannon_foundry_operating = yes } }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_7 is_variable_equal = { which = ha88_book_industry value = 3 } any_owned_province = { hw87_cannon_foundry_operating = yes } }
-            add_mil_power = 30
-        }
+        name = ha88.9.opt2
+        trigger = { any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no } }
+        if = { limit = { any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no } } add_mil_power = 20 }
     }
     option = {
-        name = ha88.9.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_industry_7 is_variable_equal = { which = ha88_book_industry value = 3 } }
-            add_prestige = 4
-        }
-    }
-}
-
-country_event = {
-    id = ha88.10
-    title = ha88.10.t
-    desc = ha88.10.d
-    picture = ARTWORK_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_peoples_1 NOT = { check_variable = { which = ha88_book_peoples value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_peoples value = 1 } }
-    option = {
-        name = ha88.10.a
-        trigger = { any_owned_province = { ha88_home_gnomish = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_1 is_variable_equal = { which = ha88_book_peoples value = 1 } any_owned_province = { ha88_home_gnomish = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_gnomish_tt hidden_effect = { random_owned_province = { limit = { ha88_home_gnomish = yes } hp86_settle_gnomish = yes hw87_register = yes } }
-        }
+        name = ha88.9.opt3
+        add_prestige = 4
     }
     option = {
-        name = ha88.10.b
-        trigger = { any_owned_province = { ha88_home_goblin = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_1 is_variable_equal = { which = ha88_book_peoples value = 1 } any_owned_province = { ha88_home_goblin = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_goblin_tt hidden_effect = { random_owned_province = { limit = { ha88_home_goblin = yes } hp86_settle_goblin = yes hw87_register = yes } }
-        }
-    }
-    option = {
-        name = ha88.10.c
-        trigger = { treasury = 50 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_1 is_variable_equal = { which = ha88_book_peoples value = 1 } treasury = 50 }
-            add_treasury = -50
-            add_country_modifier = { name = ha88_school duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.10.d
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_1 is_variable_equal = { which = ha88_book_peoples value = 1 } }
-            add_prestige = 2
-        }
+        name = ha88.9.opt4
+        trigger = { NOT = { treasury = 150 } NOT = { any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no } } }
+        if = { limit = { NOT = { treasury = 150 } NOT = { any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no } } } add_adm_power = 5 }
     }
 }
 
@@ -352,87 +126,23 @@ country_event = {
     id = ha88.11
     title = ha88.11.t
     desc = ha88.11.d
-    picture = COURT_eventPicture
+    picture = DA_Stramolgiv_kettle_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_peoples_4 is_variable_equal = { which = ha88_book_peoples value = 1 } }
-    immediate = { set_variable = { which = ha88_book_peoples value = 2 } }
+    trigger = { h53_chapter_11 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_bread value = 1 } random_owned_province = { limit = { area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes } save_event_target_as = hw51_place } } }
     option = {
-        name = ha88.11.a
-        trigger = { any_owned_province = { ha88_home_halfling = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_4 is_variable_equal = { which = ha88_book_peoples value = 2 } any_owned_province = { ha88_home_halfling = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_halfling_tt hidden_effect = { random_owned_province = { limit = { ha88_home_halfling = yes } hp86_settle_halfling = yes hw87_register = yes } }
-        }
+        name = ha88.11.opt1
+        trigger = { treasury = 30 event_target:hw51_place = { owned_by = ROOT area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes } }
+        if = { limit = { treasury = 30 event_target:hw51_place = { owned_by = ROOT area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes } } add_treasury = -30 small_increase_of_halfling_tolerance_effect = yes }
     }
     option = {
-        name = ha88.11.b
-        trigger = { any_owned_province = { ha88_home_human = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_4 is_variable_equal = { which = ha88_book_peoples value = 2 } any_owned_province = { ha88_home_human = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_human_tt hidden_effect = { random_owned_province = { limit = { ha88_home_human = yes } hp86_settle_human = yes hw87_register = yes } }
-        }
+        name = ha88.11.opt2
+        add_adm_power = 15
     }
     option = {
-        name = ha88.11.c
-        trigger = { treasury = 70 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_4 is_variable_equal = { which = ha88_book_peoples value = 2 } treasury = 70 }
-            add_treasury = -70
-            add_country_modifier = { name = ha88_meals duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.11.d
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_4 is_variable_equal = { which = ha88_book_peoples value = 2 } }
-            add_dip_power = 25
-        }
-    }
-}
-
-country_event = {
-    id = ha88.12
-    title = ha88.12.t
-    desc = ha88.12.d
-    picture = BIG_BOOK_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_peoples_7 is_variable_equal = { which = ha88_book_peoples value = 2 } }
-    immediate = { set_variable = { which = ha88_book_peoples value = 3 } }
-    option = {
-        name = ha88.12.a
-        trigger = { any_owned_province = { ha88_home_kobold = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_7 is_variable_equal = { which = ha88_book_peoples value = 3 } any_owned_province = { ha88_home_kobold = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_kobold_tt hidden_effect = { random_owned_province = { limit = { ha88_home_kobold = yes } hp86_settle_kobold = yes hw87_register = yes } }
-        }
-    }
-    option = {
-        name = ha88.12.b
-        trigger = { any_owned_province = { ha88_home_elven = yes } treasury = 60 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_7 is_variable_equal = { which = ha88_book_peoples value = 3 } any_owned_province = { ha88_home_elven = yes } treasury = 60 }
-            add_treasury = -60
-            custom_tooltip = ha88_guest_elven_tt hidden_effect = { random_owned_province = { limit = { ha88_home_elven = yes } hp86_settle_elven = yes hw87_register = yes } }
-        }
-    }
-    option = {
-        name = ha88.12.c
-        trigger = { treasury = 90 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_7 is_variable_equal = { which = ha88_book_peoples value = 3 } treasury = 90 }
-            add_treasury = -90
-            add_country_modifier = { name = ha88_maps duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.12.d
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_peoples_7 is_variable_equal = { which = ha88_book_peoples value = 3 } }
-            add_adm_power = 25
-        }
+        name = ha88.11.opt3
+        trigger = { event_target:hw51_place = { owned_by = ROOT area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes } }
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes } } add_treasury = 20 small_decrease_of_halfling_tolerance_effect = yes }
     }
 }
 
@@ -440,84 +150,22 @@ country_event = {
     id = ha88.13
     title = ha88.13.t
     desc = ha88.13.d
-    picture = CAVE_eventPicture
+    picture = DA_EV_expedition_camp_2_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_spine_1 NOT = { check_variable = { which = ha88_book_spine value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_spine value = 1 } }
+    trigger = { h53_chapter_13 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_spine value = 3 } random_owned_province = { limit = { continent = serpentspine units_in_province = ROOT } save_event_target_as = hw51_place } } }
     option = {
-        name = ha88.13.a
-        trigger = { treasury = 65 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_1 is_variable_equal = { which = ha88_book_spine value = 1 } treasury = 65 }
-            add_treasury = -65
-            add_country_modifier = { name = ha88_steps duration = 3650 }
-        }
+        name = ha88.13.opt1
+        add_mil_power = 15
     }
     option = {
-        name = ha88.13.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_1 is_variable_equal = { which = ha88_book_spine value = 1 } }
-            add_adm_power = 20
-        }
+        name = ha88.13.opt2
+        trigger = { treasury = 40 }
+        if = { limit = { treasury = 40 } add_treasury = -40 add_country_modifier = { name = h53_maps duration = 1825 } }
     }
     option = {
-        name = ha88.13.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_1 is_variable_equal = { which = ha88_book_spine value = 1 } }
-            add_mil_power = 20
-        }
-    }
-}
-
-country_event = {
-    id = ha88.14
-    title = ha88.14.t
-    desc = ha88.14.d
-    picture = COURT_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_spine_4 is_variable_equal = { which = ha88_book_spine value = 1 } }
-    immediate = { set_variable = { which = ha88_book_spine value = 2 } }
-    option = {
-        name = ha88.14.a
-        trigger = { treasury = 110 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_4 is_variable_equal = { which = ha88_book_spine value = 2 } treasury = 110 }
-            add_treasury = -110
-            add_country_modifier = { name = ha88_biscuit duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.14.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_4 is_variable_equal = { which = ha88_book_spine value = 2 } }
-            add_mil_power = 25
-        }
-    }
-}
-
-country_event = {
-    id = ha88.15
-    title = ha88.15.t
-    desc = ha88.15.d
-    picture = BIG_BOOK_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_spine_7 is_variable_equal = { which = ha88_book_spine value = 2 } }
-    immediate = { set_variable = { which = ha88_book_spine value = 3 } }
-    option = {
-        name = ha88.15.a
-        trigger = { treasury = 120 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_7 is_variable_equal = { which = ha88_book_spine value = 3 } treasury = 120 }
-            add_treasury = -120
-            add_country_modifier = { name = ha88_escort duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.15.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_spine_7 is_variable_equal = { which = ha88_book_spine value = 3 } }
-            add_prestige = 4
-        }
+        name = ha88.13.opt3
+        add_mil_power = 5 add_prestige = 1
     }
 }
 
@@ -525,85 +173,42 @@ country_event = {
     id = ha88.16
     title = ha88.16.t
     desc = ha88.16.d
-    picture = COURT_eventPicture
+    picture = DA_Vanguard_hall_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_army_1 NOT = { check_variable = { which = ha88_book_army value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_army value = 1 } }
+    trigger = { h53_chapter_16 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_army value = 1 } add_country_modifier = { name = h53_training duration = 1095 hidden = yes } } }
     option = {
-        name = ha88.16.a
-        trigger = { ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 65 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_1 is_variable_equal = { which = ha88_book_army value = 1 } ha88_session = yes any_owned_province = { ha88_up_seat = yes } treasury = 65 }
-            add_treasury = -65
-            random_owned_province = { limit = { ha88_up_seat = yes } anbexp_hold_mood_up = yes }
-        }
+        name = ha88.16.opt1
+        add_prestige = 3 hidden_effect = { set_variable = { which = h53_lamp value = 1 } }
     }
     option = {
-        name = ha88.16.b
-        trigger = { ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_1 is_variable_equal = { which = ha88_book_army value = 1 } ha88_session = yes any_owned_province = { ha88_down_seat = yes } }
-            add_country_modifier = { name = ha88_coat duration = 3650 } random_owned_province = { limit = { ha88_down_seat = yes } anbexp_hold_mood_down = yes }
-        }
-    }
-    option = {
-        name = ha88.16.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_1 is_variable_equal = { which = ha88_book_army value = 1 } }
-            add_mil_power = 20
-        }
-    }
-}
-
-country_event = {
-    id = ha88.17
-    title = ha88.17.t
-    desc = ha88.17.d
-    picture = DA_Amldavhad_yards_eventPicture
-    is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_army_4 is_variable_equal = { which = ha88_book_army value = 1 } }
-    immediate = { set_variable = { which = ha88_book_army value = 2 } }
-    option = {
-        name = ha88.17.a
-        trigger = { ha88_drill = yes treasury = 130 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_4 is_variable_equal = { which = ha88_book_army value = 2 } ha88_drill = yes treasury = 130 }
-            add_treasury = -130
-            add_country_modifier = { name = ha88_yards duration = 3650 }
-        }
-    }
-    option = {
-        name = ha88.17.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_4 is_variable_equal = { which = ha88_book_army value = 2 } }
-            add_mil_power = 25
-        }
+        name = ha88.16.opt2
+        add_mil_power = 15 hidden_effect = { set_variable = { which = h53_lamp value = 2 } }
     }
 }
 
 country_event = {
     id = ha88.18
     title = ha88.18.t
-    desc = ha88.18.d
-    picture = BIG_BOOK_eventPicture
+    desc = { trigger = { is_variable_equal = { which = h53_lamp value = 1 } } desc = ha88.18.d }
+    desc = { trigger = { is_variable_equal = { which = h53_lamp value = 2 } } desc = ha88.18.alt }
+    picture = DA_Amldavhad_yards_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_army_7 is_variable_equal = { which = ha88_book_army value = 2 } }
-    immediate = { set_variable = { which = ha88_book_army value = 3 } }
+    trigger = { h53_chapter_18 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_army value = 3 } } }
     option = {
-        name = ha88.18.a
-        trigger = { treasury = 100 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_7 is_variable_equal = { which = ha88_book_army value = 3 } treasury = 100 }
-            add_treasury = -100
-            add_country_modifier = { name = ha88_college duration = 3650 }
-        }
+        name = ha88.18.opt1
+        trigger = { treasury = 75 }
+        if = { limit = { treasury = 75 } add_treasury = -75 add_country_modifier = { name = h53_college duration = 1825 } }
     }
     option = {
-        name = ha88.18.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_army_7 is_variable_equal = { which = ha88_book_army value = 3 } }
-            add_prestige = 4
-        }
+        name = ha88.18.opt2
+        add_prestige = 4
+    }
+    option = {
+        name = ha88.18.opt3
+        trigger = { NOT = { treasury = 75 } }
+        if = { limit = { NOT = { treasury = 75 } } add_mil_power = 5 }
     }
 }
 
@@ -611,83 +216,108 @@ country_event = {
     id = ha88.19
     title = ha88.19.t
     desc = ha88.19.d
-    picture = ARTWORK_eventPicture
+    picture = DA_Halanna_barrel_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_arsenal_1 NOT = { check_variable = { which = ha88_book_arsenal value = 1 } } }
-    immediate = { set_variable = { which = ha88_book_arsenal value = 1 } }
+    trigger = { h53_chapter_19 = yes }
+    immediate = { hidden_effect = { set_variable = { which = ha88_book_arsenal value = 3 } } }
     option = {
-        name = ha88.19.a
-        trigger = { treasury = 95 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_1 is_variable_equal = { which = ha88_book_arsenal value = 1 } treasury = 95 }
-            add_treasury = -95
-            add_country_modifier = { name = ha88_range duration = 3650 }
-        }
+        name = ha88.19.opt1
+        trigger = { treasury = 75 }
+        if = { limit = { treasury = 75 } add_treasury = -75 add_country_modifier = { name = h53_range duration = 1825 } }
     }
     option = {
-        name = ha88.19.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_1 is_variable_equal = { which = ha88_book_arsenal value = 1 } }
-            add_adm_power = 20
-        }
+        name = ha88.19.opt2
+        add_adm_power = 15
+    }
+    option = {
+        name = ha88.19.opt3
+        add_mil_power = 15
     }
 }
 
 country_event = {
-    id = ha88.20
-    title = ha88.20.t
-    desc = ha88.20.d
-    picture = ARTWORK_eventPicture
+    id = ha88.10
+    title = ha88.10.t
+    desc = ha88.10.d
+    picture = DA_GN_ev_apprentice_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_arsenal_4 is_variable_equal = { which = ha88_book_arsenal value = 1 } }
-    immediate = { set_variable = { which = ha88_book_arsenal value = 2 } }
+    trigger = { h53_chapter_10 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h53_offer_1 value = 1 } add_country_modifier = { name = h53_invite_pause duration = 5475 hidden = yes } } }
     option = {
-        name = ha88.20.a
-        trigger = { hw87_cannon_foundry_route = yes treasury = 140 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_4 is_variable_equal = { which = ha88_book_arsenal value = 2 } hw87_cannon_foundry_route = yes treasury = 140 }
-            add_treasury = -140
-            add_country_modifier = { name = ha88_muzzle duration = 3650 }
-        }
+        name = ha88.10.opt1
+        trigger = { any_owned_province = { ha88_home_gnomish = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_gnomish = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_gnomish_tt hidden_effect = { random_owned_province = { limit = { ha88_home_gnomish = yes has_siege = no } hp86_settle_gnomish = yes hw87_register = yes } } }
     }
     option = {
-        name = ha88.20.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_4 is_variable_equal = { which = ha88_book_arsenal value = 2 } }
-            DA_gain_adk_effect = { add = 2 }
-        }
+        name = ha88.10.opt2
+        trigger = { any_owned_province = { ha88_home_goblin = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_goblin = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_goblin_tt hidden_effect = { random_owned_province = { limit = { ha88_home_goblin = yes has_siege = no } hp86_settle_goblin = yes hw87_register = yes } } }
     }
     option = {
-        name = ha88.20.c
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_4 is_variable_equal = { which = ha88_book_arsenal value = 2 } }
-            add_mil_power = 20
-        }
+        name = ha88.10.opt3
+        trigger = { treasury = 50 }
+        if = { limit = { treasury = 50 } add_treasury = -50 add_country_modifier = { name = ha88_school duration = 3650 } }
+    }
+    option = {
+        name = ha88.10.opt4
+        add_prestige = 2
     }
 }
 
 country_event = {
-    id = ha88.21
-    title = ha88.21.t
-    desc = ha88.21.d
-    picture = BIG_BOOK_eventPicture
+    id = ha88.22
+    title = ha88.22.t
+    desc = ha88.22.d
+    picture = DA_HM_work_charter_eventPicture
     is_triggered_only = yes
-    trigger = { hp86_realm = yes has_idea = ha88_arsenal_7 is_variable_equal = { which = ha88_book_arsenal value = 2 } }
-    immediate = { set_variable = { which = ha88_book_arsenal value = 3 } }
+    trigger = { h53_chapter_22 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h53_offer_2 value = 1 } add_country_modifier = { name = h53_invite_pause duration = 5475 hidden = yes } } }
     option = {
-        name = ha88.21.a
-        trigger = { treasury = 100 }
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_7 is_variable_equal = { which = ha88_book_arsenal value = 3 } treasury = 100 }
-            add_treasury = -100
-            DA_gain_adk_effect = { add = 4 }
-        }
+        name = ha88.22.opt1
+        trigger = { any_owned_province = { ha88_home_halfling = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_halfling = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_halfling_tt hidden_effect = { random_owned_province = { limit = { ha88_home_halfling = yes has_siege = no } hp86_settle_halfling = yes hw87_register = yes } } }
     }
     option = {
-        name = ha88.21.b
-        if = {
-            limit = { hp86_realm = yes has_idea = ha88_arsenal_7 is_variable_equal = { which = ha88_book_arsenal value = 3 } }
-            add_country_modifier = { name = ha88_foil duration = 3650 }
-        }
+        name = ha88.22.opt2
+        trigger = { any_owned_province = { ha88_home_human = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_human = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_human_tt hidden_effect = { random_owned_province = { limit = { ha88_home_human = yes has_siege = no } hp86_settle_human = yes hw87_register = yes } } }
+    }
+    option = {
+        name = ha88.22.opt3
+        trigger = { treasury = 70 }
+        if = { limit = { treasury = 70 } add_treasury = -70 add_country_modifier = { name = ha88_meals duration = 3650 } }
+    }
+    option = {
+        name = ha88.22.opt4
+        add_dip_power = 25
+    }
+}
+
+country_event = {
+    id = ha88.12
+    title = ha88.12.t
+    desc = ha88.12.d
+    picture = DA_research_race_eventPicture
+    is_triggered_only = yes
+    trigger = { h53_chapter_12 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h53_offer_3 value = 1 } add_country_modifier = { name = h53_invite_pause duration = 5475 hidden = yes } } }
+    option = {
+        name = ha88.12.opt1
+        trigger = { any_owned_province = { ha88_home_kobold = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_kobold = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_kobold_tt hidden_effect = { random_owned_province = { limit = { ha88_home_kobold = yes has_siege = no } hp86_settle_kobold = yes hw87_register = yes } } }
+    }
+    option = {
+        name = ha88.12.opt2
+        trigger = { any_owned_province = { ha88_home_elven = yes has_siege = no } treasury = 60 }
+        if = { limit = { any_owned_province = { ha88_home_elven = yes has_siege = no } treasury = 60 } add_treasury = -60 custom_tooltip = ha88_guest_elven_tt hidden_effect = { random_owned_province = { limit = { ha88_home_elven = yes has_siege = no } hp86_settle_elven = yes hw87_register = yes } } }
+    }
+    option = {
+        name = ha88.12.opt3
+        trigger = { treasury = 90 }
+        if = { limit = { treasury = 90 } add_treasury = -90 add_country_modifier = { name = ha88_maps duration = 3650 } }
+    }
+    option = {
+        name = ha88.12.opt4
+        add_adm_power = 25
     }
 }

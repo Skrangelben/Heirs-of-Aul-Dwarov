@@ -555,5 +555,5 @@
  h14_water_train_caption:0 "Water train - [Root.h15_price_get]"
  h14_water_train_tip:0 "[Root.h14_water_get]\n\nSpend [Root.h15_price_get] ducats to remove 5 Devastation. Refill time is [Root.h15_wait_get]. Select a destination first. Selecting it is free."
  h14_yard:0 "[Root.h14_tier_get]"
- heirs_rail.1.d:0 "The brass plate above the dispatcher's desk bears ten years of chalk marks. Tonight the last column fills up. A new pattern means printing fresh timetables for every station and paying the crews to learn them.\n\n[Root.h14_priority_text_get]\n\nChanging service costs 200 ducats and closes the timetable for ten years. Keep the old timetable at no cost."
+ heirs_rail.1.d:0 "\n\n\n\n\n\n\nThe brass plate above the dispatcher's desk bears ten years of chalk marks. Tonight the last column fills up. A new pattern means printing fresh timetables for every station and paying the crews to learn them.\n\n[Root.h14_priority_text_get]\n\nChanging service costs 200 ducats and closes the timetable for ten years. Keep the old timetable at no cost."
  heirs_rail.1.t:0 "The First Train of the Decade"

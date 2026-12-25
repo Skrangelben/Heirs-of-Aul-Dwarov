@@ -25,6 +25,7 @@ aristocracy_ideas = {
 	trigger = {
 		NOT = { h50_realm = yes }
 		OR = {
+			has_reform = amld_t1_mon
 			has_government_attribute = enables_aristocratic_idea_group
 			AND = {
 				government = tribal
@@ -141,6 +142,7 @@ plutocracy_ideas = {
 	trigger = {
 		NOT = { h50_realm = yes }
 		OR = {
+			has_reform = amld_t1_amalharaz_mon
 			has_government_attribute = enables_plutocratic_idea_group
 
 			# ANBENNAR

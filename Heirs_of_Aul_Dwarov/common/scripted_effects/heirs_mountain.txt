@@ -6,6 +6,7 @@ hw51_enrol = {
     if = { limit = { is_city = yes owner = { h50_realm = yes } NOT = { has_province_flag = hw51_roll } } set_province_flag = hw51_roll if = { limit = { DA_has_standard_fort = yes NOT = { has_province_flag = hw51_build } } set_province_flag = hw51_built }
     add_province_triggered_modifier = hw51_scriptorium
     add_province_triggered_modifier = hw51_waterwheels
+    if = { limit = { province_group = hold_province } add_province_triggered_modifier = h53_common_measure }
     add_province_triggered_modifier = hw51_quarter
     add_province_triggered_modifier = hw51_delivered
     add_province_triggered_modifier = hw51_mason
@@ -21,6 +22,7 @@ hw51_clear = {
     if = { limit = { has_province_flag = hw51_roll } clr_province_flag = hw51_roll
     remove_province_triggered_modifier = hw51_scriptorium
     remove_province_triggered_modifier = hw51_waterwheels
+    if = { limit = { province_group = hold_province } remove_province_triggered_modifier = h53_common_measure }
     remove_province_triggered_modifier = hw51_quarter
     remove_province_triggered_modifier = hw51_delivered
     remove_province_triggered_modifier = hw51_mason

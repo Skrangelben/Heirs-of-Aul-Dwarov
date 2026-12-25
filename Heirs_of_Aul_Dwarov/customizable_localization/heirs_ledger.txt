@@ -2358,3 +2358,46 @@ defined_text = {
     text = { localisation_key = h49_loan_cold trigger = { check_variable = { which = hl_erift value = 1 } } }
     text = { localisation_key = h49_loan_early trigger = { always = yes } }
 }
+# Display an empty account as zero.
+defined_text = {
+    name = hl53_show_hl_nhouse
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_nhouse value = 0 } } }
+    text = { localisation_key = hl53_show_hl_nhouse_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_hl_nregard
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_nregard value = 0 } } }
+    text = { localisation_key = hl53_show_hl_nregard_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_hl_edefaults
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_edefaults value = 0 } } }
+    text = { localisation_key = hl53_show_hl_edefaults_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_hl_eyears
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_eyears value = 0 } } }
+    text = { localisation_key = hl53_show_hl_eyears_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_hl_etaken
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_etaken value = 0 } } }
+    text = { localisation_key = hl53_show_hl_etaken_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_hl_egifts
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = hl_egifts value = 0 } } }
+    text = { localisation_key = hl53_show_hl_egifts_number trigger = { always = yes } }
+}
+defined_text = {
+    name = hl53_show_anbexp_khu_power
+    random = no
+    text = { localisation_key = hl53_zero trigger = { is_variable_equal = { which = anbexp_khu_power value = 0 } } }
+    text = { localisation_key = hl53_show_anbexp_khu_power_number trigger = { always = yes } }
+}

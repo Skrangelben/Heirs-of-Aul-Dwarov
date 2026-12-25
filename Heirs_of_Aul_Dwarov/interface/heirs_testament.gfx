@@ -140,7 +140,7 @@ spriteTypes = {
     spriteType = {
         name = "GFX_h44_c_chronology"
         texturefile = "gfx/interface/heirs_testament/h44_c_chronology.dds"
-        noOfFrames = 14
+        noOfFrames = 15
     }
     spriteType = {
         name = "GFX_h44_c_next"
@@ -360,7 +360,7 @@ spriteTypes = {
     spriteType = {
         name = "GFX_h44_l_chronology"
         texturefile = "gfx/interface/heirs_testament/h44_l_chronology.dds"
-        noOfFrames = 14
+        noOfFrames = 15
     }
     spriteType = {
         name = "GFX_h44_l_next"
@@ -850,6 +850,46 @@ spriteTypes = {
     spriteType = {
         name = "GFX_h44_zoom"
         texturefile = "gfx/interface/heirs_testament/h44_zoom.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins1_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins1_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins1_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins1_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins2_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins2_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins2_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins2_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins3_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins3_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins3_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins3_r.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins4_l"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins4_l.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h44_ruins4_r"
+        texturefile = "gfx/interface/heirs_testament/h44_ruins4_r.dds"
         noOfFrames = 1
     }
 }

@@ -4,7 +4,7 @@ country_event = {
     id = heirs_grain.1
     title = heirs_grain.1.t
     desc = heirs_grain.1.d
-    picture = COURT_eventPicture
+    picture = DA_Stramolgiv_cellar_eventPicture
     is_triggered_only = yes
     goto = 4147
     option = {
@@ -59,7 +59,7 @@ province_event = {
     id = heirs_grain.2
     title = heirs_grain.2.t
     desc = heirs_grain.2.d
-    picture = FAMINE_eventPicture
+    picture = Heirs53_ale_eventPicture
     is_triggered_only = yes
     trigger = { h16_hungry = yes }
     option = {
@@ -81,7 +81,7 @@ country_event = {
     id = heirs_grain.3
     title = heirs_grain.3.t
     desc = heirs_grain.3.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_benches_eventPicture
     is_triggered_only = yes
     goto = 4147
     option = { name = heirs_grain.3.a }

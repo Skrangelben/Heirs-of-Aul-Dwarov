@@ -65,4 +65,124 @@ estate_h52_register = {
         key = h52_bore
         trigger = { always = yes }
     }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a1_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_a3_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a4_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a7_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_a10_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a11_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a11_2
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_a12_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_d4_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_d4_2
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_d6_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_d9_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_d10_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_d11_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_d12_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = privileges
+        key = h53_show_m5_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m8_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m10_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m10_2
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m11_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m11_2
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m11_3
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m12_1
+        trigger = { always = yes }
+    }
+    modifier_definition = {
+        type = loyalty
+        key = h53_show_m12_2
+        trigger = { always = yes }
+    }
 }

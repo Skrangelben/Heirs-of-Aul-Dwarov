@@ -15,7 +15,7 @@ country_event = {
 	id = anbexp_orl.1
 	title = anbexp_orl.1.t
 	desc = anbexp_orl.1.d
-	picture = COURT_eventPicture
+	picture = DA_Amldavhad_oath_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -156,7 +156,7 @@ country_event = {
 	id = anbexp_orl.2
 	title = anbexp_orl.2.t
 	desc = anbexp_orl.2.d
-	picture = COURT_eventPicture
+	picture = DA_Stramolgiv_taps_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -179,7 +179,7 @@ country_event = {
 	id = anbexp_orl.3
 	title = anbexp_orl.3.t
 	desc = anbexp_orl.3.d
-	picture = ANGRY_MOB_eventPicture
+	picture = DA_Vanguard_bays_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -203,7 +203,7 @@ country_event = {
 	id = anbexp_orl.4
 	title = anbexp_orl.4.t
 	desc = anbexp_orl.4.d
-	picture = COURT_eventPicture
+	picture = DA_Builders_Guildhall_hall_eventPicture
 	is_triggered_only = yes
 
 	option = {

@@ -63,3 +63,9 @@ hw51_supply = {
     trigger = { owner = { h50_realm = yes has_active_policy = hw51_p_d12_m5 } hw51_fort = yes hw51_freight = yes }
     garrison_growth = 0.10
 }
+
+h53_common_measure = {
+    potential = { always = yes }
+    trigger = { owner = { h50_realm = yes full_idea_group = hw51_a7_ideas } province_group = hold_province NOT = { hw51_water = yes } hw87_open = yes }
+    local_production_efficiency = 0.025
+}

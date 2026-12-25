@@ -5,7 +5,7 @@ country_event = {
     title = heirs_house.1.t
     desc = { trigger = { is_female = no } desc = heirs_house.1.dwalra.d }
     desc = { trigger = { is_female = yes } desc = heirs_house.1.dwalin.d }
-    picture = ROYAL_COUPLE_FUTURE_eventPicture
+    picture = Heirs53_keyring_eventPicture
     is_triggered_only = yes
     trigger = { h52_house_free = yes }
     # Waiting or allowing the event to time out is never consent.

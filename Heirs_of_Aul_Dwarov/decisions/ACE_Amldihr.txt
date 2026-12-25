@@ -63,7 +63,7 @@ country_decisions = {
 			}
 			remove_non_electors_emperors_from_empire_effect = yes
 			country_event = {
-				id = amldihr.101
+				id = h53throne.1
 				days = 1
 			} ### ANBEXP: was 7 days after the base's marcher.1; that event is now skipped for Amldihr
 			every_owned_province = {

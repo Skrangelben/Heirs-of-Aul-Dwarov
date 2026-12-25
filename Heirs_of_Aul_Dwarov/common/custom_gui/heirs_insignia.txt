@@ -1,0 +1,8 @@
+custom_icon = {
+    name = h53_frame_mount
+    potential = { heirs_vault_realm = yes }
+}
+custom_icon = {
+    name = h53_frame_rose
+    potential = { is_variable_equal = { which = hl_page value = 11 } check_variable = { which = hl_nletter value = 1 } }
+}

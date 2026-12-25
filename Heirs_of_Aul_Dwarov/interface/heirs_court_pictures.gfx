@@ -1,0 +1,122 @@
+spriteTypes = {
+    spriteType = {
+        name = "Heirs53_ale_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/ale.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_assay_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/assay.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_assembly_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/assembly.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_baker_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/baker.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_deposit_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/deposit.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_epic_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/epic.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_grain_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/grain.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_hoist_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/hoist.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_hull_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/hull.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_keyring_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/keyring.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_lease_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/lease.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_letter_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/letter.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h53_frame_mount"
+        texturefile = "gfx/interface/heirs_court/h53_frame_mount.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_oath_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/oath.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_overdue_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/overdue.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_rails_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/rails.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_receipts_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/receipts.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_roll_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/roll.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_h53_frame_rose"
+        texturefile = "gfx/interface/heirs_court/h53_frame_rose.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_silver_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/silver.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_survey_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/survey.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_tea_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/tea.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_tube_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/tube.dds"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "Heirs53_vale_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_court/vale.dds"
+        noOfFrames = 1
+    }
+}

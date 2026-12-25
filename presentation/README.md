@@ -1,12 +1,8 @@
 # Under the Serpentspine
 
-**Heirs of Aul-Dwarov** · [Early alpha v0.8.52](../README.md) · [Install the mod](../INSTALLATION.md) · [Read the vision](../UNDER_THE_MOUNTAIN.md) · [Offline edition](Heirs-of-Aul-Dwarov.html)
+[Heirs of Aul-Dwarov](../README.md) · **v0.8.53 early alpha** · [Download the tour](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Tour-v0.8.53.html) · [Installation](../INSTALLATION.md) · [The vision](../UNDER_THE_MOUNTAIN.md)
 
 *I wanted to know what happens to a company of adventurers when they finally get the keys to a kingdom.*
-
-> The screenshots are from an earlier alpha. The public build is v0.8.52. Expect changes to the interface and balance. To use the offline edition, select **Download raw file** on its GitHub page and open the saved HTML file in your browser.
-
-![The old dwarven railway, drawn in Duran’s Company Book](images/dagrinrod.jpg)
 
 [The march](#the-campaign) · [Missions](#missions-and-the-holds) · [Ideas](#ideas-under-the-mountain) · [Rail and banking](#the-asra-bank-and-the-railways) · [The assembly](#the-amlharaz) · [The museum](#the-royal-archives) · [The books](#the-books-of-amldihr-and-mithradhûm)
 
@@ -14,18 +10,26 @@
 
 ### Duran’s Company Book
 
-**Dagrinrod, 1444.** Duran Blueshield is 154 years old. He has spent much of his life thinking about Amldihr. The orcs of the Shattered Crown live there now.
+**Dagrinrod, 1444.** Duran Blueshield sits by the first open fire his company has lit under the mountain. He hears himself say, ‘We’re home.’ Olin asks him to point out the way to his house.
 
-You start as his company, with a halfling spymaster and a human court mage. Open Duran’s book by the fire. The first stretch of road is yours to choose.
+![The first fire on the Dagrinrod in Duran’s Company Book](images/campfire.png)
 
-![Duran writing at the campfire](images/duran.jpg)
+You start as the Company of Duran Blueshield. A halfling spymaster and a human court mage have come a long way with you. The orcs of the Shattered Crown hold Amldihr. The route to its gates is yours to choose.
 
 <details>
-<summary>Look inside Duran’s notebook</summary>
+<summary>Turn the page to Silverforge</summary>
 
-![Serpentbloom, a key, bells and a tally stick in the margins of the book](images/serpentbloom.jpg)
+![A bakehouse in Silverforge and a map of the old kingdom on a kitchen table](images/silverforge.png)
 
 </details>
+
+### The coronation
+
+If Duran reaches the Kronium Throne, his first hour as king belongs to the dwarves who never reached it. He stands for the reading of every name.
+
+![The Coronation of Duran Blueshield in EU4](images/coronation.jpg)
+
+Close the Company Book and pause while you read. Hover over the acclamation to see what the crown means for the realm. Olin’s later entries can still reach you if you found Amldihr early.
 
 ## Missions and the holds
 
@@ -38,6 +42,15 @@ Each hold adds work of its own to the campaign. In Mithradhûm, *The Third File*
 Across the **25 tabs**, 835 distinct missions bring together work from **Hold of Amldihr**, **ACE** and Heirs. I’ve also written branches for places that lacked a tree of their own. Gor Ozumbrog’s 36 missions begin in a market square and follow the merchants who keep the eastern gate alive.
 
 The early capital missions still overlap in places. I want a clear path from retaking a hold to making it useful to its neighbours.
+
+<details>
+<summary>How will I know when a mission is ready in another hold?</summary>
+
+Hover over the green pennant beside EU4’s alerts. Here I’m looking at Mithradhûm and there’s work ready to claim in Amldihr and Orlazam. If a mission is ready on the tab you have open, the ordinary mission flag takes priority.
+
+![The pennant lists Hall of Ancestors and The Northern Roads](images/mission-alert.jpg)
+
+</details>
 
 ## Ideas under the mountain
 
@@ -59,7 +72,7 @@ The early capital missions still overlap in places. I want a clear path from ret
 
 There are 36 groups in the full pool, including AKT’s five schools. Each has a possible event. The planner lets you try both oaths, compare final benefits and see what your next choice would unlock.
 
-[Download the interactive planner](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Ideas-v0.8.52.html) · [Read the idea guide](../BOOK_OF_TRADES.md)
+[Download the interactive planner](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Ideas-v0.8.53.html) · [Read the idea guide](../guide/ideas.md)
 
 ## The Asra Bank and the railways
 
@@ -90,9 +103,9 @@ The Asra Bank will cover the gap. Accept its terms and the clans take the next t
 
 ### A letter from Khugdihr
 
-Erin Asra has a case for you. A widow has two receipts for the same debt. How you handle the letters matters to Erin and to the bank. If circumstances allow, a marriage is possible.
+A small key falls out of the envelope. Erin Asra wants you to meet a widow who paid the bank twice. The directors would prefer to handle the case themselves. In the Grand Ledger, the bank’s trust and Erin’s regard can change independently. If circumstances allow, a marriage is possible.
 
-![Erin Asra at her desk in The Agate Letters](images/erin-letters.png)
+![The agate key and the broken seal from A Key in the Fold](images/agate-key.png)
 
 ## The Amlharaz
 
@@ -147,9 +160,11 @@ Today there are two early hold books. My hope is that one day every hold will ha
 
 ## Before you set out
 
-These are in-game images from an earlier alpha. The story, balance and interface are changing. The public download is **v0.8.52**. Start a fresh campaign and expect unfinished features. I may remove mechanics that don’t earn their place.
+The opening pages, coronation, agate key and mission alert come from **v0.8.53**. Other examples include earlier alpha screenshots. Expect changes to the interface and balance. Start a fresh campaign and keep separate saves.
 
-[Installation and load order](../INSTALLATION.md) · [Known issues](../KNOWN_ISSUES.md) · [Tell me about your campaign](../FEEDBACK.md)
+[Download the mod](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Heirs_of_Aul_Dwarov-v0.8.53.zip) · [Installation and load order](../INSTALLATION.md) · [Known issues](../KNOWN_ISSUES.md)
+
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)
 
 ## Credits
 

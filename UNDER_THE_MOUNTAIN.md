@@ -1,19 +1,23 @@
 # A life under the mountain
 
-[Heirs of Aul-Dwarov](README.md) · [Illustrated tour](presentation/README.md) · [Where Heirs meets AKT](AKT_INTEGRATION.md) · [Plans and testing](ROADMAP.md)
+[Heirs of Aul-Dwarov](README.md) · **[Download v0.8.53](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Heirs_of_Aul_Dwarov-v0.8.53.zip)** · [Installation](INSTALLATION.md) · [Illustrated tour](presentation/README.md) · [Where Heirs meets AKT](AKT_INTEGRATION.md)
+
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)
 
 One of my favourite moments in Anbennar is the day a company of dwarves finally makes it through the gates of a lost hold. I want the next hundred years inside those gates to be just as good.
 
 That’s the idea behind **Heirs of Aul-Dwarov**. I want the geography, history and people of the Serpentspine to change how I play EU4, from the first expedition to the last vote of a reunited kingdom.
 
-![Duran by the fire on the Dagrinrod, writing in the company book](presentation/images/duran.jpg)
+![Duran and Olin by their first fire on the Dagrinrod](presentation/images/campfire.png)
 
 > **Where the project stands**<br>
-> You can play **v0.8.52** now. It’s an early alpha. Much of the campaign has had very little playtesting. I expect to change quite a bit in the next few days, and I may drop entire mechanics if they turn into chores. The sections below distinguish what you can try today from what I’d like to build.
+> **v0.8.53 is an early alpha for new campaigns.** I’ve followed Duran through the founding of Amldihr in a short test. Much of the later campaign still needs playing. I expect frequent changes and I may drop entire mechanics if they turn into chores. [Read what changed](CHANGELOG.md) · [See what needs testing](KNOWN_ISSUES.md)
 
 ## The first march
 
-Start in **1444 as the Company of Duran Blueshield**. Borian Barrows, a halfling, and Gundal Greywind, a human, are among the people who came with you. The Shattered Crown holds Amldihr. How you get there is up to you.
+Start in **1444 as the Company of Duran Blueshield**. Over the first fire on the Dagrinrod, Olin asks Duran how he knows he’s home when he’s never been here before. The answer takes you back to Silverforge, to Borian Barrows, a halfling, and Gundal Greywind, a human, and to the day the company was ambushed. The Shattered Crown still holds Amldihr. How you get there is up to you.
+
+If Duran lives to see Amldihr restored, the company reads out the names of the fallen at [his coronation](presentation/images/coronation.jpg). He accepts the crown of Amldihr. The other holds have yet to say whether they want a High King. That distinction matters when you take your seat in the assembly.
 
 I like the thought that the people who helped you reach the city might have ideas of their own about its future. For instance, I’d love the families who came with Borian to play a part in bringing the flooded vale back into cultivation. That’s an idea for later. For now you can meet the company, reclaim the capital and see how Amldihr remembers its founders.
 
@@ -27,13 +31,15 @@ Much of my work in the capital starts with **dunadan’s [Hold of Amldihr](https
 
 ## What should Exploration mean down here?
 
-In **v0.8.52**, *Surveying the Deeps* helps pay for AKT surveys. Finish the group and new descents take 10% less time. Digging the next level is a separate job. *Fortress Ideas* takes the place of Naval, and *Dwarovrod Freight* takes the place of Maritime.
+*Surveying the Deeps* helps pay for AKT surveys. Finish the group and new descents take 10% less time. Digging the next level is a separate job. *Fortress Ideas* takes the place of Naval, and *Dwarovrod Freight* takes the place of Maritime.
 
-At Administrative Technology 4 you have 30 groups to choose from. Founding Amldihr brings in three more. At ADM 6 and MIL 10 the final three become available, including *Dwarven Industry*. You can take up to 18 groups over a campaign.
+At Administrative Technology 4 you have 30 groups to choose from. Founding Amldihr brings in three more. Once Amldihr reaches ADM 6 and MIL 10, the final three become available, including *Dwarven Industry*. You can take up to 18 groups over a campaign.
 
 Each group has a possible incident. Every pair of completed groups offers a policy, including groups in the same column. The oath you swear in *The Compact* changes some of those policies. I want the seven ideas and the final benefit to earn a slot on their own. An event should be a welcome surprise.
 
-[Compare the groups, their events and all 630 policy pairs for your oath](BOOK_OF_TRADES.md)
+[Compare the groups, their events and all 630 policy pairs for your oath](guide/ideas.md)
+
+One example from v0.8.53 is *The Great Works*. The masons can put a working hold to better use from the day you finish the group. Bring enough water to that hold from Hul-Jorkad and the benefit doubles. That gives you a reason to care about the supply line long after you’ve spent the last point.
 
 ## What happens when the trains stop?
 
@@ -48,6 +54,8 @@ I want the bank to remember how you’ve dealt with it. A loan should feel diffe
 [Follow a shipment through AKT and Heirs](AKT_INTEGRATION.md) · [See the ledger and the night shift](presentation/README.md#the-asra-bank-and-the-railways)
 
 ## A king who can lose a vote
+
+![The benches of the Amlharaz in Amldihr](presentation/images/amlharaz-hall.png)
 
 The guard at the pass needs grain. Orlazam has some, but it’s the seed for next year. You own both places.
 
@@ -82,4 +90,6 @@ I’ve used AI tools to help write and debug code, draft text and create illustr
 
 If you try Heirs, tell me about one hold that made you change your plans. I’d be just as interested to hear which one you forgot about.
 
-[Start a campaign](INSTALLATION.md) · [Send feedback](FEEDBACK.md) · [See what may change](ROADMAP.md)
+[Start a campaign](INSTALLATION.md) · [What I’m working on](guide/plans.md)
+
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)

@@ -1,0 +1,13 @@
+h53_crown_candidate = {
+    tag = I01
+    h43_company = yes
+    h43_duran = yes
+    has_regency = no
+    NOT = { has_country_flag = DA_Halanna_rules }
+    NOT = { has_ruler_flag = DA_Halanna_ruler }
+}
+h53_crown_visible = {
+    is_variable_equal = { which = h53_coronation value = 1 }
+    h53_crown_candidate = yes
+    NOT = { h43_reading = yes }
+}

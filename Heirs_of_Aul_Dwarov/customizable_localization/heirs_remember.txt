@@ -11467,3 +11467,24 @@ defined_text = {
     text = { localisation_key = h49_bill28 trigger = { check_variable = { which = h34_deal28 value = 1 } } }
     text = { localisation_key = h49_none trigger = { always = yes } }
 }
+
+defined_text = {
+    name = h53_accounts_get
+    random = no
+    text = { localisation_key = h53_accounts_total trigger = { check_variable = { which = h34_accounts value = 1 } } }
+    text = { localisation_key = h53_zero_entries trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_repaid_get
+    random = no
+    text = { localisation_key = h53_repaid_total trigger = { check_variable = { which = h34_repaid value = 1 } } }
+    text = { localisation_key = h53_zero_entries trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_reliefs_get
+    random = no
+    text = { localisation_key = h53_reliefs_total trigger = { check_variable = { which = h34_reliefs value = 1 } } }
+    text = { localisation_key = h53_zero_entries trigger = { always = yes } }
+}

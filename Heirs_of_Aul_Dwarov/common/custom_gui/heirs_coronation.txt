@@ -1,0 +1,10 @@
+custom_window = {
+    name = h53_coronation
+    potential = { h53_crown_visible = yes }
+}
+custom_button = {
+    name = h53_acclaim
+    potential = { h53_crown_visible = yes }
+    tooltip = h53_acclaim_tip
+    effect = { hidden_effect = { h53_crown_answer = yes } }
+}

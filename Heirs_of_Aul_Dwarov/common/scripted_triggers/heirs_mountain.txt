@@ -119,146 +119,557 @@ hw51_damaged = {
     province_group = hold_province hw51_fort = yes has_siege = no devastation = 1
 }
 
+h53_teach_Mechanics = {
+    OR = {
+        AND = { NOT = { DA_completed.Mechanics_1 = yes } any_owned_province = { OR = { has_building = DA_Factory_0 has_building = DA_Factory_1 has_building = DA_Factory_2 has_building = DA_Factory_3 } } }
+        AND = { DA_completed.Mechanics_1 = yes NOT = { DA_completed.Mechanics_2 = yes } any_owned_province = { OR = { has_building = DA_Factory_1 has_building = DA_Factory_2 has_building = DA_Factory_3 } } }
+        AND = { DA_completed.Mechanics_2 = yes NOT = { DA_completed.Mechanics_3 = yes } any_owned_province = { OR = { has_building = DA_Factory_2 has_building = DA_Factory_3 } } }
+        AND = { DA_completed.Mechanics_3 = yes NOT = { DA_completed.Mechanics_4 = yes } any_owned_province = { OR = { has_building = DA_Factory_3 } } }
+    }
+}
+
+h53_teach_Magic_Theory = {
+    OR = {
+        AND = { NOT = { DA_completed.Magic_Theory_1 = yes } any_owned_province = { OR = { has_building = DA_Runesmiths_branch_0 has_building = DA_Runesmiths_branch_1 has_building = DA_Runesmiths_branch_2 has_building = DA_Runesmiths_branch_3 } } }
+        AND = { DA_completed.Magic_Theory_1 = yes NOT = { DA_completed.Magic_Theory_2 = yes } any_owned_province = { OR = { has_building = DA_Runesmiths_branch_1 has_building = DA_Runesmiths_branch_2 has_building = DA_Runesmiths_branch_3 } } }
+        AND = { DA_completed.Magic_Theory_2 = yes NOT = { DA_completed.Magic_Theory_3 = yes } any_owned_province = { OR = { has_building = DA_Runesmiths_branch_2 has_building = DA_Runesmiths_branch_3 } } }
+        AND = { DA_completed.Magic_Theory_3 = yes NOT = { DA_completed.Magic_Theory_4 = yes } any_owned_province = { OR = { has_building = DA_Runesmiths_branch_3 } } }
+    }
+}
+
+h53_teach_Alchemy = {
+    OR = {
+        AND = { NOT = { DA_completed.Alchemy_1 = yes } any_owned_province = { OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } }
+        AND = { DA_completed.Alchemy_1 = yes NOT = { DA_completed.Alchemy_2 = yes } any_owned_province = { OR = { has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } }
+        AND = { DA_completed.Alchemy_2 = yes NOT = { DA_completed.Alchemy_3 = yes } any_owned_province = { OR = { has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } }
+        AND = { DA_completed.Alchemy_3 = yes NOT = { DA_completed.Alchemy_4 = yes } any_owned_province = { OR = { has_building = DA_Alchemy_workshop_3 } } }
+    }
+}
+
+h53_teach_Metallurgy = {
+    OR = {
+        AND = { NOT = { DA_completed.Metallurgy_1 = yes } any_owned_province = { OR = { has_building = DA_Smelting_Furnace_0 has_building = DA_Smelting_Furnace_1 has_building = DA_Smelting_Furnace_2 has_building = DA_Smelting_Furnace_3 } } }
+        AND = { DA_completed.Metallurgy_1 = yes NOT = { DA_completed.Metallurgy_2 = yes } any_owned_province = { OR = { has_building = DA_Smelting_Furnace_1 has_building = DA_Smelting_Furnace_2 has_building = DA_Smelting_Furnace_3 } } }
+        AND = { DA_completed.Metallurgy_2 = yes NOT = { DA_completed.Metallurgy_3 = yes } any_owned_province = { OR = { has_building = DA_Smelting_Furnace_2 has_building = DA_Smelting_Furnace_3 } } }
+        AND = { DA_completed.Metallurgy_3 = yes NOT = { DA_completed.Metallurgy_4 = yes } any_owned_province = { OR = { has_building = DA_Smelting_Furnace_3 } } }
+    }
+}
+
+h53_rune_project = {
+    DA_can_receive_random_research_event = yes
+    is_variable_equal = { which = h53_rune_generation which = DA_research_generation }
+    OR = {
+        has_country_flag = DA_research_flag.runes_manufacturing
+        has_country_flag = DA_research_flag.runes_manufacturing_2
+        has_country_flag = DA_research_flag.runes_manufacturing_rune
+        has_country_flag = DA_research_flag.runes_manufacturing_arcane
+        has_country_flag = DA_research_flag.runes_manufacturing_steam
+        has_country_flag = DA_research_flag.runes_manufacturing_electric
+        has_country_flag = DA_research_flag.runes_manufacturing_3
+        has_country_flag = DA_research_flag.runes_manufacturing_4
+        has_country_flag = DA_research_flag.runeforged_fort
+        has_country_flag = DA_research_flag.runeforged_fort_2
+        has_country_flag = DA_research_flag.runeforged_fort_3
+        has_country_flag = DA_research_flag.runeforged_fort_4
+        has_country_flag = DA_research_flag.runes_heritage
+        has_country_flag = DA_research_flag.runes_heritage_2
+    }
+}
+
+h53_incident_1 = {
+    h50_at_table = yes
+    has_idea = hw51_a1_1
+    any_owned_province = { continent = serpentspine }
+}
+
 hw51_ready_1 = {
-    has_idea = hw51_a1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 1 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_1 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 1 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_2 = {
+    h50_at_table = yes
+    has_idea = hw51_a2_1
+    OR = { religion = ancestor_worship religion = dwarven_pantheon } hold_province = { type = any has_discovered = ROOT NOT = { owned_by = ROOT } } NOT = { check_variable = { which = h53_niche_seen value = 1 } }
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } }
 }
 
 hw51_ready_2 = {
-    has_idea = hw51_a2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 2 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_2 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 2 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_3 = {
+    h50_at_table = yes
+    has_idea = hw51_a3_3
+    hp86_realm = yes inflation = 0.10
 }
 
 hw51_ready_3 = {
-    has_idea = hw51_a3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 3 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_3 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 3 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_4 = {
+    h50_at_table = yes
+    has_idea = hw51_a4_1
+    any_owned_province = { continent = serpentspine is_colony = yes colonysize = 300 NOT = { colonysize = 951 } NOT = { check_variable = { which = h53_first_birth value = 1 } } }
 }
 
 hw51_ready_4 = {
-    has_idea = hw51_a4_1 any_owned_province = { is_colony = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 4 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_4 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 4 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_5 = {
+    h50_at_table = yes
+    has_idea = hw51_a5_1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no }
 }
 
 hw51_ready_5 = {
-    has_idea = hw51_a5_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 5 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_5 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 5 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_6 = {
+    h50_at_table = yes
+    has_idea = hw51_a6_1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } any_neighbor_province = { owned_by = ROOT is_city = yes NOT = { religion = PREV } } }
 }
 
 hw51_ready_6 = {
-    has_idea = hw51_a6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 6 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_6 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 6 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_7 = {
+    h50_at_table = yes
+    has_idea = hw51_a7_1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = DA_education_building_1 has_building = DA_education_building_2 has_building = DA_education_building_3 has_building = university } }
 }
 
 hw51_ready_7 = {
-    has_idea = hw51_a7_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 7 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_7 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 7 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_8 = {
+    h50_at_table = yes
+    has_idea = DA_Medicine_ideas1
+    DA_completed.Medicine_1 = yes
+    any_owned_province = { DA_ILL_is_quarantined = yes controlled_by = ROOT }
 }
 
 hw51_ready_8 = {
-    has_idea = DA_Medicine_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 8 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_8 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 8 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_9 = {
+    h50_at_table = yes
+    has_idea = DA_Mechanics_ideas1
+    any_owned_province = { hw87_open = yes has_siege = no DA_mining_has_any_mine = yes }
 }
 
 hw51_ready_9 = {
-    has_idea = DA_Mechanics_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 9 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_9 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 9 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_10 = {
+    h50_at_table = yes
+    has_idea = hw51_a10_2
+    any_owned_province = { hw87_open = yes has_siege = no DA_mining_has_any_mine = yes OR = { has_metal_goods = yes trade_goods = gold trade_goods = silver trade_goods = mithril trade_goods = gems } }
 }
 
 hw51_ready_10 = {
-    has_idea = hw51_a10_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 10 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_10 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 10 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_11 = {
+    h50_at_table = yes
+    has_idea = hw51_a11_1
+    hw51_bound = yes num_of_owned_provinces_with = { value = 2 province_group = hold_province hw87_open = yes has_siege = no }
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no is_capital = no }
 }
 
 hw51_ready_11 = {
-    has_idea = hw51_a11_1 hw51_bound = yes OR = { NOT = { is_variable_equal = { which = h50_prev value = 11 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_11 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 11 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_12 = {
+    h50_at_table = yes
+    has_idea = ha88_industry_5
+    any_owned_province = { OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no }
 }
 
 hw51_ready_12 = {
-    has_idea = ha88_industry_1 any_owned_province = { hw51_workshop = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 12 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_12 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 12 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_13 = {
+    h50_at_table = yes
+    has_idea = hw51_d1_1
+    any_owned_province = { hw87_open = yes has_siege = no OR = { province_group = hold_province has_terrain = dwarven_road } }
 }
 
 hw51_ready_13 = {
-    has_idea = hw51_d1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 13 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_13 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 13 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_14 = {
+    h50_at_table = yes
+    has_idea = hw51_d2_1
+    is_at_war = no capital_scope = { province_group = hold_province hw87_open = yes has_siege = no has_terrain = dwarven_hold }
 }
 
 hw51_ready_14 = {
-    has_idea = hw51_d2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 14 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_14 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 14 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_15 = {
+    h50_at_table = yes
+    has_idea = hw51_d3_1
+    any_owned_province = { continent = serpentspine hw87_open = yes has_siege = no OR = { has_trade_building_trigger = yes province_has_center_of_trade_of_level = 1 } }
 }
 
 hw51_ready_15 = {
-    has_idea = hw51_d3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 15 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_15 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 15 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_16 = {
+    h50_at_table = yes
+    has_idea = hw51_d4_1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_province_modifier = DA_HX_company_below has_province_flag = DA_expedition_in_progress } }
 }
 
 hw51_ready_16 = {
-    has_idea = hw51_d4_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 16 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_16 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 16 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_17 = {
+    h50_at_table = yes
+    has_idea = hw51_d5_1
+    any_owned_province = { hw87_open = yes has_siege = no has_terrain = dwarven_road any_neighbor_province = { owned_by = ROOT is_city = yes } }
 }
 
 hw51_ready_17 = {
-    has_idea = hw51_d5_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 17 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_17 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 17 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_18 = {
+    h50_at_table = yes
+    has_idea = hw51_d6_1
+    ha88_session = yes has_active_debate = yes
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no anbexp_sund_can_petition = yes }
 }
 
 hw51_ready_18 = {
-    has_idea = hw51_d6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 18 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_18 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 18 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_19 = {
+    h50_at_table = yes
+    has_idea = DA_Arcane_arts_ideas1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no }
 }
 
 hw51_ready_19 = {
-    has_idea = DA_Arcane_arts_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 19 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_19 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 19 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_20 = {
+    h50_at_table = yes
+    has_idea = DA_Alchemy_ideas1
+    any_owned_province = { hw87_open = yes has_siege = no OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } }
 }
 
 hw51_ready_20 = {
-    has_idea = DA_Alchemy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 20 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_20 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 20 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_21 = {
+    h50_at_table = yes
+    has_idea = hw51_d9_3
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no has_province_modifier = h53_homecoming NOT = { check_variable = { which = h53_key_returned value = 1 } } }
 }
 
 hw51_ready_21 = {
-    has_idea = hw51_d9_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 21 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_21 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 21 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_22 = {
+    h50_at_table = yes
+    has_idea = hw51_d10_7
+    full_idea_group = hw51_d10_ideas hw51_hosting = yes
 }
 
 hw51_ready_22 = {
-    has_idea = hw51_d10_1 hw51_hosting = yes full_idea_group = hw51_d10_ideas OR = { NOT = { is_variable_equal = { which = h50_prev value = 22 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_22 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 22 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_23 = {
+    h50_at_table = yes
+    has_idea = ha88_peoples_2
+    any_owned_province = { OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { hp86_permit_goblin = yes } }
 }
 
 hw51_ready_23 = {
-    has_idea = ha88_peoples_1 any_owned_province = { hp86_lease = yes hw87_open = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 23 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_23 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 23 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_24 = {
+    h50_at_table = yes
+    has_idea = hw51_d12_1
+    any_owned_province = { hw51_freight = yes }
 }
 
 hw51_ready_24 = {
-    has_idea = hw51_d12_1 any_owned_province = { hw51_freight = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 24 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_24 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 24 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_25 = {
+    h50_at_table = yes
+    has_idea = hw51_m1_1
+    is_at_war = yes num_of_artillery = 1 any_war_enemy_country = { any_owned_province = { sieged_by = ROOT fort_level = 1 } }
 }
 
 hw51_ready_25 = {
-    has_idea = hw51_m1_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 25 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_25 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 25 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_26 = {
+    h50_at_table = yes
+    has_idea = hw51_m2_1
+    is_at_war = yes army_size = 1
+    any_owned_province = { province_group = hold_province has_siege = yes controlled_by = ROOT continent = serpentspine }
 }
 
 hw51_ready_26 = {
-    has_idea = hw51_m2_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 26 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_26 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 26 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_27 = {
+    h50_at_table = yes
+    has_idea = hw51_m3_1
+    army_size = 1
+    any_owned_province = { hw87_open = yes has_siege = no OR = { hw87_metalworking_workshop_operating = yes AND = { province_group = hold_province has_production_building_trigger = yes } } }
 }
 
 hw51_ready_27 = {
-    has_idea = hw51_m3_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 27 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_27 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 27 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_28 = {
+    h50_at_table = yes
+    has_idea = hw51_m4_1
+    army_size = 2
 }
 
 hw51_ready_28 = {
-    has_idea = hw51_m4_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 28 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_28 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 28 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_29 = {
+    h50_at_table = yes
+    has_idea = hw51_m5_2
+    any_owned_province = { hw51_fort = yes has_siege = no }
 }
 
 hw51_ready_29 = {
-    has_idea = hw51_m5_1 any_owned_province = { hw51_fort = yes } OR = { NOT = { is_variable_equal = { which = h50_prev value = 29 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_29 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 29 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_30 = {
+    h50_at_table = yes
+    has_idea = hw51_m6_1
+    num_of_hired_mercenary_companies = 1
 }
 
 hw51_ready_30 = {
-    has_idea = hw51_m6_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 30 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_30 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 30 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_31 = {
+    h50_at_table = yes
+    has_idea = DA_Metallurgy_ideas3
+    any_owned_province = { hw87_open = yes has_siege = no OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes AND = { DA_mining_has_any_mine = yes OR = { trade_goods = iron trade_goods = mithril } } } }
 }
 
 hw51_ready_31 = {
-    has_idea = DA_Metallurgy_ideas1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 31 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_31 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 31 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_32 = {
+    h50_at_table = yes
+    has_idea = ha88_spine_1
+    army_size = 1
+    any_owned_province = { continent = serpentspine units_in_province = ROOT controlled_by = ROOT }
 }
 
 hw51_ready_32 = {
-    has_idea = ha88_spine_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 32 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_32 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 32 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_33 = {
+    h50_at_table = yes
+    has_idea = hw51_m9_3
+    is_at_war = yes army_size = 1
 }
 
 hw51_ready_33 = {
-    has_idea = hw51_m9_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 33 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_33 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 33 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_34 = {
+    h50_at_table = yes
+    has_idea = hw51_m10_1
+    mil_tech = 7 army_size = 1
 }
 
 hw51_ready_34 = {
-    has_idea = hw51_m10_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 34 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_34 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 34 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_35 = {
+    h50_at_table = yes
+    has_idea = ha88_army_4
+    army_size = 1
+    any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } }
 }
 
 hw51_ready_35 = {
-    has_idea = ha88_army_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 35 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_35 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 35 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_incident_36 = {
+    h50_at_table = yes
+    has_idea = ha88_arsenal_3
+    num_of_artillery = 2
+    any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no }
 }
 
 hw51_ready_36 = {
-    has_idea = ha88_arsenal_1 OR = { NOT = { is_variable_equal = { which = h50_prev value = 36 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+    h53_incident_36 = yes
+    OR = { NOT = { is_variable_equal = { which = h50_prev value = 36 } } NOT = { check_variable = { which = h50_wait value = 1 } } }
+}
+
+h53_chapter_1 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = hw51_a11_3
+    NOT = { check_variable = { which = ha88_book_crown value = 1 } } hw51_crown = yes owns = 4119 4119 = { province_group = hold_province hw87_open = yes has_siege = no }
+}
+
+h53_chapter_5 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = hw51_a11_4
+    NOT = { check_variable = { which = ha88_book_charters value = 1 } } hw51_charters = yes ha88_session = yes num_of_owned_provinces_with = { value = 2 province_group = hold_province hw87_open = yes has_siege = no anbexp_sund_can_petition = yes }
+}
+
+h53_chapter_7 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_industry_1
+    NOT = { check_variable = { which = ha88_book_industry value = 1 } } ha88_session = yes any_owned_province = { province_group = hold_province hw87_open = yes has_siege = no anbexp_sund_can_petition = yes } owns = 4119 controls = 4119
+}
+
+h53_chapter_8 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_industry_4
+    is_variable_equal = { which = ha88_book_industry value = 1 } h14_any = yes has_discovered = 2931
+}
+
+h53_chapter_9 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_industry_7
+    is_variable_equal = { which = ha88_book_industry value = 2 } any_owned_province = { OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no } OR = { treasury = 150 any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no } }
+}
+
+h53_chapter_11 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_peoples_5
+    NOT = { check_variable = { which = ha88_book_bread value = 1 } } 
+    any_owned_province = { area = assembly_terrace_area hp86_vale_site = yes controlled_by = ROOT has_siege = no has_province_modifier = hp86_family_halfling has_halfling_minority_trigger = yes }
+}
+
+h53_chapter_13 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_spine_2
+    NOT = { check_variable = { which = ha88_book_spine value = 1 } } army_size = 1
+    any_owned_province = { continent = serpentspine units_in_province = ROOT }
+}
+
+h53_chapter_16 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_army_1
+    NOT = { check_variable = { which = ha88_book_army value = 1 } } army_size = 1 owns = 4119 controls = 4119
+}
+
+h53_chapter_18 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_army_6
+    is_variable_equal = { which = ha88_book_army value = 1 } army_size = 1 owns = 4119 controls = 4119 NOT = { has_country_modifier = h53_training } OR = { is_variable_equal = { which = h53_lamp value = 1 } is_variable_equal = { which = h53_lamp value = 2 } }
+}
+
+h53_chapter_19 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_arsenal_2
+    NOT = { check_variable = { which = ha88_book_arsenal value = 1 } } num_of_artillery = 1 any_owned_province = { hw87_cannon_foundry_operating = yes has_siege = no }
+}
+
+h53_chapter_10 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_peoples_1
+    treasury = 60 NOT = { has_country_modifier = h53_invite_pause } NOT = { check_variable = { which = ha88_book_peoples value = 1 } } NOT = { check_variable = { which = h53_offer_1 value = 1 } } OR = { any_owned_province = { ha88_home_gnomish = yes has_siege = no } any_owned_province = { ha88_home_goblin = yes has_siege = no } }
+}
+
+h53_chapter_22 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_peoples_4
+    treasury = 60 NOT = { has_country_modifier = h53_invite_pause } NOT = { check_variable = { which = ha88_book_peoples value = 2 } } NOT = { check_variable = { which = h53_offer_2 value = 1 } } OR = { any_owned_province = { ha88_home_halfling = yes has_siege = no } any_owned_province = { ha88_home_human = yes has_siege = no } }
+}
+
+h53_chapter_12 = {
+    h50_at_table = yes
+    hp86_realm = yes
+    has_idea = ha88_peoples_7
+    treasury = 60 NOT = { has_country_modifier = h53_invite_pause } NOT = { check_variable = { which = ha88_book_peoples value = 3 } } NOT = { check_variable = { which = h53_offer_3 value = 1 } } OR = { any_owned_province = { ha88_home_kobold = yes has_siege = no } any_owned_province = { ha88_home_elven = yes has_siege = no } }
 }

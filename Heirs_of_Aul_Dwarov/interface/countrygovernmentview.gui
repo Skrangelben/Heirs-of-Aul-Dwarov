@@ -51,8 +51,10 @@ guiTypes = {
 		# modifier frame remains visible when the reform-selection view opens.
 		iconType = {
 			name = "anb_larger_modifiers_panel"
-			spriteType = "GFX_anb_larger_modifiers_panel"
-			position = { x = 543 y = -10 }
+			spriteType = "GFX_h53_government_566"
+            position = { x = 543 y = 10 }
+            if_resolution = { min_height = 868 max_height = 1051 spriteType = "GFX_h53_government_718" }
+            if_resolution = { min_height = 1052 spriteType = "GFX_h53_government_896" }
 			Orientation = "UPPER_LEFT"
 		}
 
@@ -1016,7 +1018,7 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "modifiers_title"
-			position = { x = 564 y = 28 }
+			position = { x = 564 y = 48 }
 			textureFile = ""
 			font = "vic_18"
 			borderSize = {x = 4 y = 4}
@@ -1030,8 +1032,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_1"
-			position = { x = 559 y = 70 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 85 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 88 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 94 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1039,8 +1042,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_2"
-			position = { x = 719 y = 70 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 85 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 88 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 120 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1048,8 +1052,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_3"
-			position = { x = 559 y = 102 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 116 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 129 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 146 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1057,8 +1062,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_4"
-			position = { x = 719 y = 102 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 116 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 129 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 172 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1066,8 +1072,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_5"
-			position = { x = 559 y = 134 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 147 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 170 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 198 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1075,8 +1082,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_6"
-			position = { x = 719 y = 134 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 147 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 170 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 224 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1084,8 +1092,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_7"
-			position = { x = 559 y = 166 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 178 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 211 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 250 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1093,8 +1102,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_8"
-			position = { x = 719 y = 166 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 178 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 211 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 276 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1102,8 +1112,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_9"
-			position = { x = 559 y = 198 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 209 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 252 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 302 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1111,8 +1122,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_10"
-			position = { x = 719 y = 198 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 209 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 252 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 328 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1120,8 +1132,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_11"
-			position = { x = 559 y = 230 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 240 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 293 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 354 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1129,8 +1142,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_12"
-			position = { x = 719 y = 230 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 240 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 293 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 380 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1138,8 +1152,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_13"
-			position = { x = 559 y = 262 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 271 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 334 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 406 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1147,8 +1162,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_14"
-			position = { x = 719 y = 262 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 271 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 334 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 432 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1156,8 +1172,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_15"
-			position = { x = 559 y = 294 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 302 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 375 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 458 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1165,8 +1182,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_16"
-			position = { x = 719 y = 294 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 302 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 375 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 484 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1174,8 +1192,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_17"
-			position = { x = 559 y = 326 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 333 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 416 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 510 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1183,8 +1202,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_18"
-			position = { x = 719 y = 326 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 333 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 416 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 536 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1192,8 +1212,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_19"
-			position = { x = 559 y = 358 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 364 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 457 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 562 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1201,8 +1222,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_20"
-			position = { x = 719 y = 358 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 364 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 457 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 588 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1210,8 +1232,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_21"
-			position = { x = 559 y = 390 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 395 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 498 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 614 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1219,8 +1242,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_22"
-			position = { x = 719 y = 390 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 395 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 498 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 640 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1228,8 +1252,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_23"
-			position = { x = 559 y = 422 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 426 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 539 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 666 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1237,8 +1262,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_24"
-			position = { x = 719 y = 422 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 426 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 539 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 692 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1246,8 +1272,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_25"
-			position = { x = 559 y = 454 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 457 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 580 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 718 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1255,8 +1282,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_26"
-			position = { x = 719 y = 454 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 457 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 580 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 744 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1264,8 +1292,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_27"
-			position = { x = 559 y = 486 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 488 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 621 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 770 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1273,8 +1302,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_28"
-			position = { x = 719 y = 486 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 488 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 621 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 796 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1282,8 +1312,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_29"
-			position = { x = 559 y = 518 }
-			size = { x = 150 y = 32 }
+			position = { x = 559 y = 519 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 559 y = 662 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 822 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -1291,8 +1322,9 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "modifiers_box_30"
-			position = { x = 719 y = 518 }
-			size = { x = 150 y = 32 }
+			position = { x = 719 y = 519 } size = { x = 150 y = 31 }
+			if_resolution = { min_height = 868 max_height = 1051 position = { x = 719 y = 662 } size = { x = 150 y = 41 } }
+			if_resolution = { min_height = 1052 position = { x = 559 y = 848 } size = { x = 310 y = 26 } }
 			Orientation = "UPPER_LEFT"
 			format = left
 			spacing = 0
@@ -3263,7 +3295,8 @@ guiTypes = {
 		name = "gov_view_modifier_entry"
 		backGround =""
 		position = { x=0 y=0 }
-		size = { x=30 y=32 }
+		size = { x = 21 y = 26 }
+		if_resolution = { min_height = 1052 size = { x = 34 y = 26 } }
 		moveable = 0
 		dontRender = ""
 		horizontalBorder = "0"
@@ -3274,7 +3307,9 @@ guiTypes = {
 		{
 			name ="modifier_bg"
 			spriteType = "GFX_country_modifier_frame"
-			position = { x = 0 y = 3 }
+			position = { x = 0 y = 4 }
+			scale = 0.60
+			if_resolution = { min_height = 1052 position = { x = 0 y = 1 } scale = 0.75 }
 			Orientation = "UPPER_LEFT"
 		}
 
@@ -3282,10 +3317,11 @@ guiTypes = {
 		{
 			name ="icon"
 			spriteType = "GFX_idea_unknown"
-			position = { x = 0 y = 3 }
+			position = { x = 0 y = 4 }
 			Orientation = "UPPER_LEFT"
 			frame = 1
-			scale = 0.5
+			scale = 0.29
+			if_resolution = { min_height = 1052 position = { x = 0 y = 1 } scale = 0.36 }
 		}
 	}
 
@@ -3293,7 +3329,8 @@ guiTypes = {
 		name = "gov_view_trade_goods_modifier_entry"
 		backGround =""
 		position = { x=0 y=0 }
-		size = { x=30 y=32 }
+		size = { x = 21 y = 26 }
+		if_resolution = { min_height = 1052 size = { x = 34 y = 26 } }
 		moveable = 0
 		dontRender = ""
 		horizontalBorder = "0"
@@ -3304,7 +3341,9 @@ guiTypes = {
 		{
 			name ="modifier_bg"
 			spriteType = "GFX_country_modifier_frame"
-			position = { x = 0 y = 3 }
+			position = { x = 0 y = 4 }
+			scale = 0.60
+			if_resolution = { min_height = 1052 position = { x = 0 y = 1 } scale = 0.75 }
 			Orientation = "UPPER_LEFT"
 		}
 
@@ -3312,7 +3351,9 @@ guiTypes = {
 		{
 			name ="icon"
 			spriteType = "GFX_resource_icon_small"
-			position = { x = 2 y = 6 }
+			position = { x = 1 y = 5 }
+			scale = 0.60
+			if_resolution = { min_height = 1052 position = { x = 1 y = 2 } scale = 0.75 }
 			Orientation = "UPPER_LEFT"
 		}
 	}

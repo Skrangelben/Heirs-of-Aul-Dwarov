@@ -21,7 +21,7 @@ country_event = {
 	id = anbexp_ghul.2
 	title = anbexp_ghul.2.t
 	desc = anbexp_ghul.2.d
-	picture = USA_EXPLORERS_eventPicture
+	picture = DA_Underground_Flora_image_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 3 } }
 	option = {
@@ -46,7 +46,7 @@ country_event = {
 	id = anbexp_ghul.3
 	title = anbexp_ghul.3.t
 	desc = anbexp_ghul.3.d
-	picture = ARTWORK_eventPicture
+	picture = DA_Balgar_Nath_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 6 } }
 	option = {
@@ -110,7 +110,7 @@ country_event = {
 	id = anbexp_ghul.4
 	title = anbexp_ghul.4.t
 	desc = anbexp_ghul.4.d
-	picture = ARTWORK_eventPicture
+	picture = DA_Balgar_Sunwells_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 9 } }
 	option = {
@@ -203,7 +203,7 @@ country_event = {
 	id = anbexp_ghul.5
 	title = anbexp_ghul.5.t
 	desc = anbexp_ghul.5.d
-	picture = ARTWORK_eventPicture
+	picture = Heirs53_receipts_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_law value = 1 } is_variable_equal = { which = anbexp_ghul_referred value = 1 } }
 	option = {
@@ -235,7 +235,7 @@ country_event = {
 	id = anbexp_ghul.7
 	title = anbexp_ghul.7.t
 	desc = anbexp_ghul.7.d
-	picture = ARTWORK_eventPicture
+	picture = DA_Marvel_gardens_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_roots value = 3 } }
 	option = {
@@ -319,7 +319,7 @@ country_event = {
 	id = anbexp_ghul.8
 	title = anbexp_ghul.8.t
 	desc = anbexp_ghul.8.d
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Drowned_Arsenal_loft_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_stage value = 1 } }
 	option = {
@@ -353,7 +353,7 @@ country_event = {
 	id = anbexp_ghul.9
 	title = anbexp_ghul.9.t
 	desc = anbexp_ghul.9.d
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Sleepers_Hall_desk_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_ghul_stage value = 10 } }
 	option = {
@@ -365,7 +365,7 @@ country_event = {
 	id = anbexp_ghul.10
 	title = anbexp_ghul.10.t
 	desc = anbexp_ghul.10.d
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Balgar_Northgate_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_ghul_law value = 1 } }
 	option = {

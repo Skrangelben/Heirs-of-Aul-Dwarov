@@ -5,7 +5,7 @@ country_event = {
     id = heirs_vault.1
     title = heirs_vault.1.t
     desc = heirs_vault.1.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Dwarven_Rune_image_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_vault.1.a
@@ -29,7 +29,7 @@ country_event = {
     id = heirs_vault.2
     title = heirs_vault.2.t
     desc = heirs_vault.2.d
-    picture = ARTWORK_eventPicture
+    picture = DA_forge_eventPicture
     is_triggered_only = yes
     option = { name = heirs_vault.2.a custom_tooltip = heirs_vault_record_tt }
 }
@@ -38,7 +38,7 @@ country_event = {
     id = heirs_vault.3
     title = heirs_vault.3.t
     desc = heirs_vault.3.d
-    picture = COURT_eventPicture
+    picture = Heirs53_key_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_vault.3.a
@@ -92,7 +92,7 @@ country_event = {
     id = heirs_vault.4
     title = heirs_vault.4.t
     desc = heirs_vault.4.d
-    picture = COURT_eventPicture
+    picture = DA_Rune_Blade_image_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_vault.4.a
@@ -113,7 +113,7 @@ country_event = {
     id = heirs_vault.5
     title = heirs_vault.5.t
     desc = heirs_vault.5.d
-    picture = ANGRY_MOB_eventPicture
+    picture = Heirs53_roll_eventPicture
     is_triggered_only = yes
     trigger = { heirs_vault_realm = yes has_country_modifier = heirs_blade_measured }
     option = {
@@ -131,7 +131,7 @@ country_event = {
     id = heirs_vault.6
     title = heirs_vault.6.t
     desc = heirs_vault.6.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_HM_work_tablets_eventPicture
     is_triggered_only = yes
     trigger = { heirs_vault_realm = yes has_country_modifier = heirs_blade_measured }
     option = { name = heirs_vault.6.a }
@@ -140,7 +140,7 @@ country_event = {
     id = heirs_vault.7
     title = heirs_vault.7.t
     desc = heirs_vault.7.d
-    picture = COURT_eventPicture
+    picture = DA_Magistrates_Vault_door_eventPicture
     is_triggered_only = yes
     option = { name = heirs_vault.7.a custom_tooltip = heirs_vault_risk_tt }
 }
@@ -148,7 +148,7 @@ country_event = {
     id = heirs_vault.8
     title = heirs_vault.8.t
     desc = heirs_vault.8.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_vaults_eventPicture
     is_triggered_only = yes
     option = { name = heirs_vault.8.a custom_tooltip = heirs_vault_seal_tt }
 }
@@ -156,7 +156,7 @@ country_event = {
     id = heirs_vault.9
     title = heirs_vault.9.t
     desc = heirs_vault.9.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Titanium_Vault_Wonder_eventPicture
     is_triggered_only = yes
     option = { name = heirs_vault.9.a }
 }
@@ -164,7 +164,7 @@ country_event = {
     id = heirs_vault.10
     title = heirs_vault.10.t
     desc = heirs_vault.10.d
-    picture = COURT_eventPicture
+    picture = DA_Vanguard_bays_eventPicture
     is_triggered_only = yes
     trigger = { heirs_vault_realm = yes is_variable_equal = { which = heirs_blade value = 4 } }
     option = {

@@ -1,0 +1,1061 @@
+defined_text = {
+    name = h53_show_1
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { AND = {  OR = {
+    AND = { h53_access_1 = yes OR = { h53_eligible_1 = yes h53_eligible_2 = yes h53_eligible_3 = yes h53_eligible_4 = yes h53_eligible_5 = yes h53_eligible_6 = yes h53_eligible_7 = yes h53_eligible_8 = yes h53_eligible_9 = yes h53_eligible_10 = yes h53_eligible_11 = yes h53_eligible_12 = yes h53_eligible_13 = yes h53_eligible_14 = yes h53_eligible_15 = yes h53_eligible_16 = yes h53_eligible_17 = yes h53_eligible_18 = yes h53_eligible_19 = yes h53_eligible_20 = yes h53_eligible_21 = yes h53_eligible_22 = yes h53_eligible_23 = yes h53_eligible_24 = yes h53_eligible_25 = yes } }
+    AND = { h53_access_2 = yes OR = { h53_eligible_26 = yes h53_eligible_27 = yes h53_eligible_28 = yes h53_eligible_29 = yes h53_eligible_30 = yes h53_eligible_31 = yes h53_eligible_32 = yes h53_eligible_33 = yes h53_eligible_34 = yes h53_eligible_35 = yes h53_eligible_36 = yes h53_eligible_37 = yes h53_eligible_38 = yes h53_eligible_39 = yes h53_eligible_40 = yes h53_eligible_41 = yes h53_eligible_42 = yes h53_eligible_43 = yes h53_eligible_44 = yes h53_eligible_45 = yes h53_eligible_46 = yes h53_eligible_47 = yes h53_eligible_48 = yes h53_eligible_49 = yes h53_eligible_50 = yes h53_eligible_51 = yes } }
+    AND = { h53_access_3 = yes OR = { h53_eligible_52 = yes h53_eligible_53 = yes h53_eligible_54 = yes h53_eligible_55 = yes h53_eligible_56 = yes h53_eligible_57 = yes h53_eligible_58 = yes h53_eligible_59 = yes h53_eligible_60 = yes h53_eligible_61 = yes h53_eligible_62 = yes h53_eligible_63 = yes h53_eligible_64 = yes h53_eligible_65 = yes h53_eligible_66 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } h53_eligible_68 = yes h53_eligible_69 = yes } }
+    AND = { h53_access_4 = yes OR = { h53_eligible_70 = yes h53_eligible_71 = yes h53_eligible_72 = yes h53_eligible_73 = yes h53_eligible_74 = yes h53_eligible_75 = yes h53_eligible_76 = yes h53_eligible_77 = yes h53_eligible_78 = yes h53_eligible_79 = yes h53_eligible_80 = yes h53_eligible_81 = yes h53_eligible_82 = yes h53_eligible_83 = yes h53_eligible_84 = yes h53_eligible_85 = yes h53_eligible_86 = yes h53_eligible_87 = yes h53_eligible_88 = yes h53_eligible_89 = yes h53_eligible_90 = yes h53_eligible_91 = yes h53_eligible_92 = yes h53_eligible_93 = yes } }
+    AND = { h53_access_5 = yes OR = { h53_eligible_94 = yes h53_eligible_95 = yes h53_eligible_96 = yes h53_eligible_97 = yes h53_eligible_98 = yes h53_eligible_99 = yes h53_eligible_100 = yes h53_eligible_101 = yes h53_eligible_102 = yes h53_eligible_103 = yes h53_eligible_104 = yes h53_eligible_105 = yes h53_eligible_106 = yes h53_eligible_107 = yes h53_eligible_108 = yes h53_eligible_109 = yes h53_eligible_110 = yes h53_eligible_111 = yes h53_eligible_112 = yes h53_eligible_113 = yes h53_eligible_114 = yes h53_eligible_115 = yes h53_eligible_116 = yes } }
+}  } } } }
+    text = { localisation_key = h53_example_1_1 trigger = { h53_access_1 = yes h53_eligible_1 = yes } }
+    text = { localisation_key = h53_example_1_2 trigger = { h53_access_1 = yes h53_eligible_2 = yes } }
+    text = { localisation_key = h53_example_1_3 trigger = { h53_access_1 = yes h53_eligible_3 = yes } }
+    text = { localisation_key = h53_example_1_4 trigger = { h53_access_1 = yes h53_eligible_4 = yes } }
+    text = { localisation_key = h53_example_1_5 trigger = { h53_access_1 = yes h53_eligible_5 = yes } }
+    text = { localisation_key = h53_example_1_6 trigger = { h53_access_1 = yes h53_eligible_6 = yes } }
+    text = { localisation_key = h53_example_1_7 trigger = { h53_access_1 = yes h53_eligible_7 = yes } }
+    text = { localisation_key = h53_example_1_8 trigger = { h53_access_1 = yes h53_eligible_8 = yes } }
+    text = { localisation_key = h53_example_1_9 trigger = { h53_access_1 = yes h53_eligible_9 = yes } }
+    text = { localisation_key = h53_example_1_10 trigger = { h53_access_1 = yes h53_eligible_10 = yes } }
+    text = { localisation_key = h53_example_1_11 trigger = { h53_access_1 = yes h53_eligible_11 = yes } }
+    text = { localisation_key = h53_example_1_12 trigger = { h53_access_1 = yes h53_eligible_12 = yes } }
+    text = { localisation_key = h53_example_1_13 trigger = { h53_access_1 = yes h53_eligible_13 = yes } }
+    text = { localisation_key = h53_example_1_14 trigger = { h53_access_1 = yes h53_eligible_14 = yes } }
+    text = { localisation_key = h53_example_1_15 trigger = { h53_access_1 = yes h53_eligible_15 = yes } }
+    text = { localisation_key = h53_example_1_16 trigger = { h53_access_1 = yes h53_eligible_16 = yes } }
+    text = { localisation_key = h53_example_1_17 trigger = { h53_access_1 = yes h53_eligible_17 = yes } }
+    text = { localisation_key = h53_example_1_18 trigger = { h53_access_1 = yes h53_eligible_18 = yes } }
+    text = { localisation_key = h53_example_1_19 trigger = { h53_access_1 = yes h53_eligible_19 = yes } }
+    text = { localisation_key = h53_example_1_20 trigger = { h53_access_1 = yes h53_eligible_20 = yes } }
+    text = { localisation_key = h53_example_1_21 trigger = { h53_access_1 = yes h53_eligible_21 = yes } }
+    text = { localisation_key = h53_example_1_22 trigger = { h53_access_1 = yes h53_eligible_22 = yes } }
+    text = { localisation_key = h53_example_1_23 trigger = { h53_access_1 = yes h53_eligible_23 = yes } }
+    text = { localisation_key = h53_example_1_24 trigger = { h53_access_1 = yes h53_eligible_24 = yes } }
+    text = { localisation_key = h53_example_1_25 trigger = { h53_access_1 = yes h53_eligible_25 = yes } }
+    text = { localisation_key = h53_example_1_26 trigger = { h53_access_2 = yes h53_eligible_26 = yes } }
+    text = { localisation_key = h53_example_1_27 trigger = { h53_access_2 = yes h53_eligible_27 = yes } }
+    text = { localisation_key = h53_example_1_28 trigger = { h53_access_2 = yes h53_eligible_28 = yes } }
+    text = { localisation_key = h53_example_1_29 trigger = { h53_access_2 = yes h53_eligible_29 = yes } }
+    text = { localisation_key = h53_example_1_30 trigger = { h53_access_2 = yes h53_eligible_30 = yes } }
+    text = { localisation_key = h53_example_1_31 trigger = { h53_access_2 = yes h53_eligible_31 = yes } }
+    text = { localisation_key = h53_example_1_32 trigger = { h53_access_2 = yes h53_eligible_32 = yes } }
+    text = { localisation_key = h53_example_1_33 trigger = { h53_access_2 = yes h53_eligible_33 = yes } }
+    text = { localisation_key = h53_example_1_34 trigger = { h53_access_2 = yes h53_eligible_34 = yes } }
+    text = { localisation_key = h53_example_1_35 trigger = { h53_access_2 = yes h53_eligible_35 = yes } }
+    text = { localisation_key = h53_example_1_36 trigger = { h53_access_2 = yes h53_eligible_36 = yes } }
+    text = { localisation_key = h53_example_1_37 trigger = { h53_access_2 = yes h53_eligible_37 = yes } }
+    text = { localisation_key = h53_example_1_38 trigger = { h53_access_2 = yes h53_eligible_38 = yes } }
+    text = { localisation_key = h53_example_1_39 trigger = { h53_access_2 = yes h53_eligible_39 = yes } }
+    text = { localisation_key = h53_example_1_40 trigger = { h53_access_2 = yes h53_eligible_40 = yes } }
+    text = { localisation_key = h53_example_1_41 trigger = { h53_access_2 = yes h53_eligible_41 = yes } }
+    text = { localisation_key = h53_example_1_42 trigger = { h53_access_2 = yes h53_eligible_42 = yes } }
+    text = { localisation_key = h53_example_1_43 trigger = { h53_access_2 = yes h53_eligible_43 = yes } }
+    text = { localisation_key = h53_example_1_44 trigger = { h53_access_2 = yes h53_eligible_44 = yes } }
+    text = { localisation_key = h53_example_1_45 trigger = { h53_access_2 = yes h53_eligible_45 = yes } }
+    text = { localisation_key = h53_example_1_46 trigger = { h53_access_2 = yes h53_eligible_46 = yes } }
+    text = { localisation_key = h53_example_1_47 trigger = { h53_access_2 = yes h53_eligible_47 = yes } }
+    text = { localisation_key = h53_example_1_48 trigger = { h53_access_2 = yes h53_eligible_48 = yes } }
+    text = { localisation_key = h53_example_1_49 trigger = { h53_access_2 = yes h53_eligible_49 = yes } }
+    text = { localisation_key = h53_example_1_50 trigger = { h53_access_2 = yes h53_eligible_50 = yes } }
+    text = { localisation_key = h53_example_1_51 trigger = { h53_access_2 = yes h53_eligible_51 = yes } }
+    text = { localisation_key = h53_example_1_52 trigger = { h53_access_3 = yes h53_eligible_52 = yes } }
+    text = { localisation_key = h53_example_1_53 trigger = { h53_access_3 = yes h53_eligible_53 = yes } }
+    text = { localisation_key = h53_example_1_54 trigger = { h53_access_3 = yes h53_eligible_54 = yes } }
+    text = { localisation_key = h53_example_1_55 trigger = { h53_access_3 = yes h53_eligible_55 = yes } }
+    text = { localisation_key = h53_example_1_56 trigger = { h53_access_3 = yes h53_eligible_56 = yes } }
+    text = { localisation_key = h53_example_1_57 trigger = { h53_access_3 = yes h53_eligible_57 = yes } }
+    text = { localisation_key = h53_example_1_58 trigger = { h53_access_3 = yes h53_eligible_58 = yes } }
+    text = { localisation_key = h53_example_1_59 trigger = { h53_access_3 = yes h53_eligible_59 = yes } }
+    text = { localisation_key = h53_example_1_60 trigger = { h53_access_3 = yes h53_eligible_60 = yes } }
+    text = { localisation_key = h53_example_1_61 trigger = { h53_access_3 = yes h53_eligible_61 = yes } }
+    text = { localisation_key = h53_example_1_62 trigger = { h53_access_3 = yes h53_eligible_62 = yes } }
+    text = { localisation_key = h53_example_1_63 trigger = { h53_access_3 = yes h53_eligible_63 = yes } }
+    text = { localisation_key = h53_example_1_64 trigger = { h53_access_3 = yes h53_eligible_64 = yes } }
+    text = { localisation_key = h53_example_1_65 trigger = { h53_access_3 = yes h53_eligible_65 = yes } }
+    text = { localisation_key = h53_example_1_66 trigger = { h53_access_3 = yes h53_eligible_66 = yes } }
+    text = { localisation_key = h53_example_1_67 trigger = { h53_access_3 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } } }
+    text = { localisation_key = h53_example_1_68 trigger = { h53_access_3 = yes h53_eligible_68 = yes } }
+    text = { localisation_key = h53_example_1_69 trigger = { h53_access_3 = yes h53_eligible_69 = yes } }
+    text = { localisation_key = h53_example_1_70 trigger = { h53_access_4 = yes h53_eligible_70 = yes } }
+    text = { localisation_key = h53_example_1_71 trigger = { h53_access_4 = yes h53_eligible_71 = yes } }
+    text = { localisation_key = h53_example_1_72 trigger = { h53_access_4 = yes h53_eligible_72 = yes } }
+    text = { localisation_key = h53_example_1_73 trigger = { h53_access_4 = yes h53_eligible_73 = yes } }
+    text = { localisation_key = h53_example_1_74 trigger = { h53_access_4 = yes h53_eligible_74 = yes } }
+    text = { localisation_key = h53_example_1_75 trigger = { h53_access_4 = yes h53_eligible_75 = yes } }
+    text = { localisation_key = h53_example_1_76 trigger = { h53_access_4 = yes h53_eligible_76 = yes } }
+    text = { localisation_key = h53_example_1_77 trigger = { h53_access_4 = yes h53_eligible_77 = yes } }
+    text = { localisation_key = h53_example_1_78 trigger = { h53_access_4 = yes h53_eligible_78 = yes } }
+    text = { localisation_key = h53_example_1_79 trigger = { h53_access_4 = yes h53_eligible_79 = yes } }
+    text = { localisation_key = h53_example_1_80 trigger = { h53_access_4 = yes h53_eligible_80 = yes } }
+    text = { localisation_key = h53_example_1_81 trigger = { h53_access_4 = yes h53_eligible_81 = yes } }
+    text = { localisation_key = h53_example_1_82 trigger = { h53_access_4 = yes h53_eligible_82 = yes } }
+    text = { localisation_key = h53_example_1_83 trigger = { h53_access_4 = yes h53_eligible_83 = yes } }
+    text = { localisation_key = h53_example_1_84 trigger = { h53_access_4 = yes h53_eligible_84 = yes } }
+    text = { localisation_key = h53_example_1_85 trigger = { h53_access_4 = yes h53_eligible_85 = yes } }
+    text = { localisation_key = h53_example_1_86 trigger = { h53_access_4 = yes h53_eligible_86 = yes } }
+    text = { localisation_key = h53_example_1_87 trigger = { h53_access_4 = yes h53_eligible_87 = yes } }
+    text = { localisation_key = h53_example_1_88 trigger = { h53_access_4 = yes h53_eligible_88 = yes } }
+    text = { localisation_key = h53_example_1_89 trigger = { h53_access_4 = yes h53_eligible_89 = yes } }
+    text = { localisation_key = h53_example_1_90 trigger = { h53_access_4 = yes h53_eligible_90 = yes } }
+    text = { localisation_key = h53_example_1_91 trigger = { h53_access_4 = yes h53_eligible_91 = yes } }
+    text = { localisation_key = h53_example_1_92 trigger = { h53_access_4 = yes h53_eligible_92 = yes } }
+    text = { localisation_key = h53_example_1_93 trigger = { h53_access_4 = yes h53_eligible_93 = yes } }
+    text = { localisation_key = h53_example_1_94 trigger = { h53_access_5 = yes h53_eligible_94 = yes } }
+    text = { localisation_key = h53_example_1_95 trigger = { h53_access_5 = yes h53_eligible_95 = yes } }
+    text = { localisation_key = h53_example_1_96 trigger = { h53_access_5 = yes h53_eligible_96 = yes } }
+    text = { localisation_key = h53_example_1_97 trigger = { h53_access_5 = yes h53_eligible_97 = yes } }
+    text = { localisation_key = h53_example_1_98 trigger = { h53_access_5 = yes h53_eligible_98 = yes } }
+    text = { localisation_key = h53_example_1_99 trigger = { h53_access_5 = yes h53_eligible_99 = yes } }
+    text = { localisation_key = h53_example_1_100 trigger = { h53_access_5 = yes h53_eligible_100 = yes } }
+    text = { localisation_key = h53_example_1_101 trigger = { h53_access_5 = yes h53_eligible_101 = yes } }
+    text = { localisation_key = h53_example_1_102 trigger = { h53_access_5 = yes h53_eligible_102 = yes } }
+    text = { localisation_key = h53_example_1_103 trigger = { h53_access_5 = yes h53_eligible_103 = yes } }
+    text = { localisation_key = h53_example_1_104 trigger = { h53_access_5 = yes h53_eligible_104 = yes } }
+    text = { localisation_key = h53_example_1_105 trigger = { h53_access_5 = yes h53_eligible_105 = yes } }
+    text = { localisation_key = h53_example_1_106 trigger = { h53_access_5 = yes h53_eligible_106 = yes } }
+    text = { localisation_key = h53_example_1_107 trigger = { h53_access_5 = yes h53_eligible_107 = yes } }
+    text = { localisation_key = h53_example_1_108 trigger = { h53_access_5 = yes h53_eligible_108 = yes } }
+    text = { localisation_key = h53_example_1_109 trigger = { h53_access_5 = yes h53_eligible_109 = yes } }
+    text = { localisation_key = h53_example_1_110 trigger = { h53_access_5 = yes h53_eligible_110 = yes } }
+    text = { localisation_key = h53_example_1_111 trigger = { h53_access_5 = yes h53_eligible_111 = yes } }
+    text = { localisation_key = h53_example_1_112 trigger = { h53_access_5 = yes h53_eligible_112 = yes } }
+    text = { localisation_key = h53_example_1_113 trigger = { h53_access_5 = yes h53_eligible_113 = yes } }
+    text = { localisation_key = h53_example_1_114 trigger = { h53_access_5 = yes h53_eligible_114 = yes } }
+    text = { localisation_key = h53_example_1_115 trigger = { h53_access_5 = yes h53_eligible_115 = yes } }
+    text = { localisation_key = h53_example_1_116 trigger = { h53_access_5 = yes h53_eligible_116 = yes } }
+}
+
+defined_text = {
+    name = h53_show_2
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_2 = yes } } }
+    text = { localisation_key = h53_example_2_117 trigger = { h53_access_6 = yes h53_eligible_117 = yes } }
+    text = { localisation_key = h53_example_2_118 trigger = { h53_access_6 = yes h53_eligible_118 = yes } }
+    text = { localisation_key = h53_example_2_119 trigger = { h53_access_6 = yes h53_eligible_119 = yes } }
+}
+
+defined_text = {
+    name = h53_show_3
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_3 = yes } } }
+    text = { localisation_key = h53_example_3_120 trigger = { h53_access_7 = yes h53_eligible_120 = yes } }
+    text = { localisation_key = h53_example_3_121 trigger = { h53_access_7 = yes h53_eligible_121 = yes } }
+    text = { localisation_key = h53_example_3_122 trigger = { h53_access_8 = yes h53_eligible_122 = yes } }
+    text = { localisation_key = h53_example_3_123 trigger = { h53_access_9 = yes h53_eligible_123 = yes } }
+    text = { localisation_key = h53_example_3_124 trigger = { h53_access_9 = yes h53_eligible_124 = yes } }
+    text = { localisation_key = h53_example_3_125 trigger = { h53_access_9 = yes h53_eligible_125 = yes } }
+    text = { localisation_key = h53_example_3_126 trigger = { h53_access_10 = yes h53_eligible_126 = yes } }
+    text = { localisation_key = h53_example_3_127 trigger = { h53_access_10 = yes h53_eligible_127 = yes } }
+    text = { localisation_key = h53_example_3_128 trigger = { h53_access_11 = yes h53_eligible_128 = yes } }
+    text = { localisation_key = h53_example_3_155 trigger = { h53_access_25 = yes h53_eligible_155 = yes } }
+    text = { localisation_key = h53_example_3_156 trigger = { h53_access_25 = yes h53_eligible_156 = yes } }
+    text = { localisation_key = h53_example_3_159 trigger = { h53_access_27 = yes h53_eligible_159 = yes } }
+    text = { localisation_key = h53_example_3_210 trigger = { h53_access_41 = yes h53_eligible_210 = yes } }
+    text = { localisation_key = h53_example_3_211 trigger = { h53_access_41 = yes h53_eligible_211 = yes } }
+    text = { localisation_key = h53_example_3_212 trigger = { h53_access_41 = yes h53_eligible_212 = yes } }
+    text = { localisation_key = h53_example_3_213 trigger = { h53_access_41 = yes h53_eligible_213 = yes } }
+    text = { localisation_key = h53_example_3_214 trigger = { h53_access_41 = yes h53_eligible_214 = yes } }
+}
+
+defined_text = {
+    name = h53_show_4
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_4 = yes } } }
+    text = { localisation_key = h53_example_4_129 trigger = { h53_access_12 = yes h53_eligible_129 = yes } }
+    text = { localisation_key = h53_example_4_130 trigger = { h53_access_13 = yes h53_eligible_130 = yes } }
+    text = { localisation_key = h53_example_4_131 trigger = { h53_access_13 = yes h53_eligible_131 = yes } }
+    text = { localisation_key = h53_example_4_132 trigger = { h53_access_13 = yes h53_eligible_132 = yes } }
+    text = { localisation_key = h53_example_4_133 trigger = { h53_access_13 = yes h53_eligible_133 = yes } }
+    text = { localisation_key = h53_example_4_134 trigger = { h53_access_13 = yes h53_eligible_134 = yes } }
+    text = { localisation_key = h53_example_4_135 trigger = { h53_access_14 = yes h53_eligible_135 = yes } }
+    text = { localisation_key = h53_example_4_136 trigger = { h53_access_14 = yes h53_eligible_136 = yes } }
+    text = { localisation_key = h53_example_4_137 trigger = { h53_access_14 = yes h53_eligible_137 = yes } }
+    text = { localisation_key = h53_example_4_160 trigger = { h53_access_28 = yes h53_eligible_160 = yes } }
+    text = { localisation_key = h53_example_4_161 trigger = { h53_access_29 = yes h53_eligible_161 = yes } }
+    text = { localisation_key = h53_example_4_162 trigger = { h53_access_30 = yes h53_eligible_162 = yes } }
+    text = { localisation_key = h53_example_4_163 trigger = { h53_access_30 = yes h53_eligible_163 = yes } }
+    text = { localisation_key = h53_example_4_215 trigger = { h53_access_42 = yes h53_eligible_215 = yes } }
+    text = { localisation_key = h53_example_4_216 trigger = { h53_access_42 = yes h53_eligible_216 = yes } }
+    text = { localisation_key = h53_example_4_217 trigger = { h53_access_42 = yes h53_eligible_217 = yes } }
+    text = { localisation_key = h53_example_4_218 trigger = { h53_access_42 = yes h53_eligible_218 = yes } }
+    text = { localisation_key = h53_example_4_219 trigger = { h53_access_42 = yes h53_eligible_219 = yes } }
+}
+
+defined_text = {
+    name = h53_show_5
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_5 = yes } } }
+    text = { localisation_key = h53_example_5_138 trigger = { h53_access_15 = yes h53_eligible_138 = yes } }
+    text = { localisation_key = h53_example_5_139 trigger = { h53_access_16 = yes h53_eligible_139 = yes } }
+    text = { localisation_key = h53_example_5_140 trigger = { h53_access_16 = yes h53_eligible_140 = yes } }
+    text = { localisation_key = h53_example_5_141 trigger = { h53_access_17 = yes h53_eligible_141 = yes } }
+    text = { localisation_key = h53_example_5_142 trigger = { h53_access_17 = yes h53_eligible_142 = yes } }
+    text = { localisation_key = h53_example_5_143 trigger = { h53_access_17 = yes h53_eligible_143 = yes } }
+    text = { localisation_key = h53_example_5_144 trigger = { h53_access_17 = yes h53_eligible_144 = yes } }
+    text = { localisation_key = h53_example_5_145 trigger = { h53_access_18 = yes h53_eligible_145 = yes } }
+    text = { localisation_key = h53_example_5_146 trigger = { h53_access_18 = yes h53_eligible_146 = yes } }
+    text = { localisation_key = h53_example_5_147 trigger = { h53_access_19 = yes h53_eligible_147 = yes } }
+    text = { localisation_key = h53_example_5_157 trigger = { h53_access_26 = yes h53_eligible_157 = yes } }
+    text = { localisation_key = h53_example_5_158 trigger = { h53_access_26 = yes h53_eligible_158 = yes } }
+    text = { localisation_key = h53_example_5_159 trigger = { h53_access_27 = yes h53_eligible_159 = yes } }
+    text = { localisation_key = h53_example_5_220 trigger = { h53_access_43 = yes h53_eligible_220 = yes } }
+    text = { localisation_key = h53_example_5_221 trigger = { h53_access_43 = yes h53_eligible_221 = yes } }
+    text = { localisation_key = h53_example_5_222 trigger = { h53_access_43 = yes h53_eligible_222 = yes } }
+    text = { localisation_key = h53_example_5_223 trigger = { h53_access_43 = yes h53_eligible_223 = yes } }
+    text = { localisation_key = h53_example_5_224 trigger = { h53_access_43 = yes h53_eligible_224 = yes } }
+}
+
+defined_text = {
+    name = h53_show_6
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_6 = yes } } }
+    text = { localisation_key = h53_example_6_148 trigger = { h53_access_20 = yes h53_eligible_148 = yes } }
+    text = { localisation_key = h53_example_6_149 trigger = { h53_access_21 = yes h53_eligible_149 = yes } }
+    text = { localisation_key = h53_example_6_150 trigger = { h53_access_22 = yes h53_eligible_150 = yes } }
+    text = { localisation_key = h53_example_6_151 trigger = { h53_access_22 = yes h53_eligible_151 = yes } }
+    text = { localisation_key = h53_example_6_152 trigger = { h53_access_22 = yes h53_eligible_152 = yes } }
+    text = { localisation_key = h53_example_6_153 trigger = { h53_access_23 = yes h53_eligible_153 = yes } }
+    text = { localisation_key = h53_example_6_154 trigger = { h53_access_24 = yes h53_eligible_154 = yes } }
+    text = { localisation_key = h53_example_6_164 trigger = { h53_access_31 = yes h53_eligible_164 = yes } }
+    text = { localisation_key = h53_example_6_165 trigger = { h53_access_31 = yes h53_eligible_165 = yes } }
+    text = { localisation_key = h53_example_6_225 trigger = { h53_access_44 = yes h53_eligible_225 = yes } }
+    text = { localisation_key = h53_example_6_226 trigger = { h53_access_44 = yes h53_eligible_226 = yes } }
+    text = { localisation_key = h53_example_6_227 trigger = { h53_access_44 = yes h53_eligible_227 = yes } }
+    text = { localisation_key = h53_example_6_228 trigger = { h53_access_44 = yes h53_eligible_228 = yes } }
+    text = { localisation_key = h53_example_6_229 trigger = { h53_access_44 = yes h53_eligible_229 = yes } }
+    text = { localisation_key = h53_example_6_235 trigger = { h53_access_46 = yes h53_eligible_235 = yes } }
+    text = { localisation_key = h53_example_6_236 trigger = { h53_access_46 = yes h53_eligible_236 = yes } }
+    text = { localisation_key = h53_example_6_237 trigger = { h53_access_46 = yes h53_eligible_237 = yes } }
+    text = { localisation_key = h53_example_6_238 trigger = { h53_access_46 = yes h53_eligible_238 = yes } }
+    text = { localisation_key = h53_example_6_239 trigger = { h53_access_46 = yes h53_eligible_239 = yes } }
+    text = { localisation_key = h53_example_6_240 trigger = { h53_access_47 = yes h53_eligible_240 = yes } }
+    text = { localisation_key = h53_example_6_241 trigger = { h53_access_47 = yes h53_eligible_241 = yes } }
+    text = { localisation_key = h53_example_6_242 trigger = { h53_access_47 = yes h53_eligible_242 = yes } }
+    text = { localisation_key = h53_example_6_243 trigger = { h53_access_47 = yes h53_eligible_243 = yes } }
+    text = { localisation_key = h53_example_6_244 trigger = { h53_access_47 = yes h53_eligible_244 = yes } }
+}
+
+defined_text = {
+    name = h53_show_7
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_7 = yes } } }
+    text = { localisation_key = h53_example_7_166 trigger = { h53_access_32 = yes h53_eligible_166 = yes } }
+    text = { localisation_key = h53_example_7_167 trigger = { h53_access_33 = yes h53_eligible_167 = yes } }
+    text = { localisation_key = h53_example_7_168 trigger = { h53_access_33 = yes h53_eligible_168 = yes } }
+    text = { localisation_key = h53_example_7_169 trigger = { h53_access_33 = yes h53_eligible_169 = yes } }
+    text = { localisation_key = h53_example_7_170 trigger = { h53_access_33 = yes h53_eligible_170 = yes } }
+    text = { localisation_key = h53_example_7_171 trigger = { h53_access_33 = yes h53_eligible_171 = yes } }
+    text = { localisation_key = h53_example_7_172 trigger = { h53_access_34 = yes h53_eligible_172 = yes } }
+    text = { localisation_key = h53_example_7_173 trigger = { h53_access_34 = yes h53_eligible_173 = yes } }
+    text = { localisation_key = h53_example_7_174 trigger = { h53_access_34 = yes h53_eligible_174 = yes } }
+    text = { localisation_key = h53_example_7_175 trigger = { h53_access_34 = yes h53_eligible_175 = yes } }
+    text = { localisation_key = h53_example_7_176 trigger = { h53_access_34 = yes h53_eligible_176 = yes } }
+    text = { localisation_key = h53_example_7_177 trigger = { h53_access_34 = yes h53_eligible_177 = yes } }
+    text = { localisation_key = h53_example_7_178 trigger = { h53_access_34 = yes h53_eligible_178 = yes } }
+    text = { localisation_key = h53_example_7_179 trigger = { h53_access_35 = yes h53_eligible_179 = yes } }
+    text = { localisation_key = h53_example_7_180 trigger = { h53_access_35 = yes h53_eligible_180 = yes } }
+    text = { localisation_key = h53_example_7_181 trigger = { h53_access_35 = yes h53_eligible_181 = yes } }
+    text = { localisation_key = h53_example_7_182 trigger = { h53_access_35 = yes h53_eligible_182 = yes } }
+    text = { localisation_key = h53_example_7_230 trigger = { h53_access_45 = yes h53_eligible_230 = yes } }
+    text = { localisation_key = h53_example_7_231 trigger = { h53_access_45 = yes h53_eligible_231 = yes } }
+    text = { localisation_key = h53_example_7_232 trigger = { h53_access_45 = yes h53_eligible_232 = yes } }
+    text = { localisation_key = h53_example_7_233 trigger = { h53_access_45 = yes h53_eligible_233 = yes } }
+    text = { localisation_key = h53_example_7_234 trigger = { h53_access_45 = yes h53_eligible_234 = yes } }
+}
+
+defined_text = {
+    name = h53_show_8
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_8 = yes } } }
+    text = { localisation_key = h53_example_8_183 trigger = { h53_access_36 = yes h53_eligible_183 = yes } }
+    text = { localisation_key = h53_example_8_184 trigger = { h53_access_37 = yes h53_eligible_184 = yes } }
+    text = { localisation_key = h53_example_8_185 trigger = { h53_access_37 = yes h53_eligible_185 = yes } }
+    text = { localisation_key = h53_example_8_186 trigger = { h53_access_37 = yes h53_eligible_186 = yes } }
+    text = { localisation_key = h53_example_8_187 trigger = { h53_access_37 = yes h53_eligible_187 = yes } }
+    text = { localisation_key = h53_example_8_188 trigger = { h53_access_37 = yes h53_eligible_188 = yes } }
+    text = { localisation_key = h53_example_8_189 trigger = { h53_access_37 = yes h53_eligible_189 = yes } }
+    text = { localisation_key = h53_example_8_190 trigger = { h53_access_38 = yes h53_eligible_190 = yes } }
+    text = { localisation_key = h53_example_8_191 trigger = { h53_access_38 = yes h53_eligible_191 = yes } }
+    text = { localisation_key = h53_example_8_192 trigger = { h53_access_38 = yes h53_eligible_192 = yes } }
+    text = { localisation_key = h53_example_8_193 trigger = { h53_access_38 = yes h53_eligible_193 = yes } }
+    text = { localisation_key = h53_example_8_194 trigger = { h53_access_38 = yes h53_eligible_194 = yes } }
+    text = { localisation_key = h53_example_8_195 trigger = { h53_access_38 = yes h53_eligible_195 = yes } }
+    text = { localisation_key = h53_example_8_196 trigger = { h53_access_38 = yes h53_eligible_196 = yes } }
+    text = { localisation_key = h53_example_8_197 trigger = { h53_access_38 = yes h53_eligible_197 = yes } }
+    text = { localisation_key = h53_example_8_198 trigger = { h53_access_39 = yes h53_eligible_198 = yes } }
+    text = { localisation_key = h53_example_8_199 trigger = { h53_access_39 = yes h53_eligible_199 = yes } }
+    text = { localisation_key = h53_example_8_200 trigger = { h53_access_39 = yes h53_eligible_200 = yes } }
+    text = { localisation_key = h53_example_8_201 trigger = { h53_access_39 = yes h53_eligible_201 = yes } }
+    text = { localisation_key = h53_example_8_202 trigger = { h53_access_39 = yes h53_eligible_202 = yes } }
+    text = { localisation_key = h53_example_8_203 trigger = { h53_access_39 = yes h53_eligible_203 = yes } }
+    text = { localisation_key = h53_example_8_204 trigger = { h53_access_40 = yes h53_eligible_204 = yes } }
+    text = { localisation_key = h53_example_8_205 trigger = { h53_access_40 = yes h53_eligible_205 = yes } }
+    text = { localisation_key = h53_example_8_206 trigger = { h53_access_40 = yes h53_eligible_206 = yes } }
+    text = { localisation_key = h53_example_8_207 trigger = { h53_access_40 = yes h53_eligible_207 = yes } }
+    text = { localisation_key = h53_example_8_208 trigger = { h53_access_40 = yes h53_eligible_208 = yes } }
+    text = { localisation_key = h53_example_8_209 trigger = { h53_access_40 = yes h53_eligible_209 = yes } }
+}
+
+defined_text = {
+    name = h53_show_9
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_9 = yes } } }
+    text = { localisation_key = h53_example_9_245 trigger = { h53_access_48 = yes h53_eligible_245 = yes } }
+    text = { localisation_key = h53_example_9_246 trigger = { h53_access_48 = yes h53_eligible_246 = yes } }
+    text = { localisation_key = h53_example_9_247 trigger = { h53_access_48 = yes h53_eligible_247 = yes } }
+    text = { localisation_key = h53_example_9_248 trigger = { h53_access_48 = yes h53_eligible_248 = yes } }
+    text = { localisation_key = h53_example_9_249 trigger = { h53_access_48 = yes h53_eligible_249 = yes } }
+    text = { localisation_key = h53_example_9_250 trigger = { h53_access_49 = yes h53_eligible_250 = yes } }
+    text = { localisation_key = h53_example_9_251 trigger = { h53_access_49 = yes h53_eligible_251 = yes } }
+    text = { localisation_key = h53_example_9_252 trigger = { h53_access_49 = yes h53_eligible_252 = yes } }
+    text = { localisation_key = h53_example_9_253 trigger = { h53_access_49 = yes h53_eligible_253 = yes } }
+    text = { localisation_key = h53_example_9_254 trigger = { h53_access_49 = yes h53_eligible_254 = yes } }
+    text = { localisation_key = h53_example_9_255 trigger = { h53_access_50 = yes h53_eligible_255 = yes } }
+    text = { localisation_key = h53_example_9_256 trigger = { h53_access_50 = yes h53_eligible_256 = yes } }
+    text = { localisation_key = h53_example_9_257 trigger = { h53_access_50 = yes h53_eligible_257 = yes } }
+    text = { localisation_key = h53_example_9_258 trigger = { h53_access_50 = yes h53_eligible_258 = yes } }
+    text = { localisation_key = h53_example_9_259 trigger = { h53_access_51 = yes h53_eligible_259 = yes } }
+    text = { localisation_key = h53_example_9_260 trigger = { h53_access_51 = yes h53_eligible_260 = yes } }
+    text = { localisation_key = h53_example_9_261 trigger = { h53_access_51 = yes h53_eligible_261 = yes } }
+    text = { localisation_key = h53_example_9_262 trigger = { h53_access_51 = yes h53_eligible_262 = yes } }
+    text = { localisation_key = h53_example_9_263 trigger = { h53_access_51 = yes h53_eligible_263 = yes } }
+    text = { localisation_key = h53_example_9_264 trigger = { h53_access_51 = yes h53_eligible_264 = yes } }
+    text = { localisation_key = h53_example_9_265 trigger = { h53_access_52 = yes h53_eligible_265 = yes } }
+    text = { localisation_key = h53_example_9_266 trigger = { h53_access_52 = yes h53_eligible_266 = yes } }
+    text = { localisation_key = h53_example_9_267 trigger = { h53_access_52 = yes h53_eligible_267 = yes } }
+    text = { localisation_key = h53_example_9_268 trigger = { h53_access_52 = yes h53_eligible_268 = yes } }
+    text = { localisation_key = h53_example_9_269 trigger = { h53_access_52 = yes h53_eligible_269 = yes } }
+    text = { localisation_key = h53_example_9_270 trigger = { h53_access_52 = yes h53_eligible_270 = yes } }
+}
+
+defined_text = {
+    name = h53_show_10
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_10 = yes } } }
+    text = { localisation_key = h53_example_10_271 trigger = { h53_access_53 = yes h53_eligible_271 = yes } }
+    text = { localisation_key = h53_example_10_272 trigger = { h53_access_53 = yes h53_eligible_272 = yes } }
+    text = { localisation_key = h53_example_10_273 trigger = { h53_access_53 = yes h53_eligible_273 = yes } }
+    text = { localisation_key = h53_example_10_274 trigger = { h53_access_53 = yes h53_eligible_274 = yes } }
+    text = { localisation_key = h53_example_10_275 trigger = { h53_access_53 = yes h53_eligible_275 = yes } }
+    text = { localisation_key = h53_example_10_276 trigger = { h53_access_53 = yes h53_eligible_276 = yes } }
+    text = { localisation_key = h53_example_10_277 trigger = { h53_access_53 = yes h53_eligible_277 = yes } }
+    text = { localisation_key = h53_example_10_278 trigger = { h53_access_53 = yes h53_eligible_278 = yes } }
+    text = { localisation_key = h53_example_10_279 trigger = { h53_access_54 = yes h53_eligible_279 = yes } }
+    text = { localisation_key = h53_example_10_280 trigger = { h53_access_54 = yes h53_eligible_280 = yes } }
+    text = { localisation_key = h53_example_10_281 trigger = { h53_access_54 = yes h53_eligible_281 = yes } }
+    text = { localisation_key = h53_example_10_282 trigger = { h53_access_54 = yes h53_eligible_282 = yes } }
+    text = { localisation_key = h53_example_10_283 trigger = { h53_access_54 = yes h53_eligible_283 = yes } }
+    text = { localisation_key = h53_example_10_284 trigger = { h53_access_54 = yes h53_eligible_284 = yes } }
+    text = { localisation_key = h53_example_10_285 trigger = { h53_access_55 = yes h53_eligible_285 = yes } }
+    text = { localisation_key = h53_example_10_286 trigger = { h53_access_55 = yes h53_eligible_286 = yes } }
+    text = { localisation_key = h53_example_10_287 trigger = { h53_access_55 = yes h53_eligible_287 = yes } }
+    text = { localisation_key = h53_example_10_288 trigger = { h53_access_55 = yes h53_eligible_288 = yes } }
+    text = { localisation_key = h53_example_10_289 trigger = { h53_access_55 = yes h53_eligible_289 = yes } }
+    text = { localisation_key = h53_example_10_290 trigger = { h53_access_55 = yes h53_eligible_290 = yes } }
+    text = { localisation_key = h53_example_10_291 trigger = { h53_access_55 = yes h53_eligible_291 = yes } }
+    text = { localisation_key = h53_example_10_292 trigger = { h53_access_55 = yes h53_eligible_292 = yes } }
+    text = { localisation_key = h53_example_10_293 trigger = { h53_access_55 = yes h53_eligible_293 = yes } }
+    text = { localisation_key = h53_example_10_294 trigger = { h53_access_55 = yes h53_eligible_294 = yes } }
+    text = { localisation_key = h53_example_10_295 trigger = { h53_access_55 = yes h53_eligible_295 = yes } }
+    text = { localisation_key = h53_example_10_296 trigger = { h53_access_56 = yes h53_eligible_296 = yes } }
+    text = { localisation_key = h53_example_10_297 trigger = { h53_access_56 = yes h53_eligible_297 = yes } }
+    text = { localisation_key = h53_example_10_298 trigger = { h53_access_56 = yes h53_eligible_298 = yes } }
+    text = { localisation_key = h53_example_10_299 trigger = { h53_access_56 = yes h53_eligible_299 = yes } }
+    text = { localisation_key = h53_example_10_300 trigger = { h53_access_57 = yes h53_eligible_300 = yes } }
+    text = { localisation_key = h53_example_10_301 trigger = { h53_access_57 = yes h53_eligible_301 = yes } }
+    text = { localisation_key = h53_example_10_302 trigger = { h53_access_57 = yes h53_eligible_302 = yes } }
+}
+
+defined_text = {
+    name = h53_show_11
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_11 = yes } } }
+    text = { localisation_key = h53_example_11_303 trigger = { h53_access_58 = yes h53_eligible_303 = yes } }
+    text = { localisation_key = h53_example_11_304 trigger = { h53_access_58 = yes h53_eligible_304 = yes } }
+    text = { localisation_key = h53_example_11_305 trigger = { h53_access_58 = yes h53_eligible_305 = yes } }
+    text = { localisation_key = h53_example_11_306 trigger = { h53_access_58 = yes h53_eligible_306 = yes } }
+    text = { localisation_key = h53_example_11_307 trigger = { h53_access_58 = yes h53_eligible_307 = yes } }
+    text = { localisation_key = h53_example_11_308 trigger = { h53_access_58 = yes h53_eligible_308 = yes } }
+    text = { localisation_key = h53_example_11_309 trigger = { h53_access_58 = yes h53_eligible_309 = yes } }
+    text = { localisation_key = h53_example_11_310 trigger = { h53_access_59 = yes h53_eligible_310 = yes } }
+    text = { localisation_key = h53_example_11_311 trigger = { h53_access_59 = yes h53_eligible_311 = yes } }
+    text = { localisation_key = h53_example_11_312 trigger = { h53_access_59 = yes h53_eligible_312 = yes } }
+    text = { localisation_key = h53_example_11_313 trigger = { h53_access_59 = yes h53_eligible_313 = yes } }
+    text = { localisation_key = h53_example_11_314 trigger = { h53_access_59 = yes h53_eligible_314 = yes } }
+    text = { localisation_key = h53_example_11_315 trigger = { h53_access_59 = yes h53_eligible_315 = yes } }
+    text = { localisation_key = h53_example_11_316 trigger = { h53_access_59 = yes h53_eligible_316 = yes } }
+    text = { localisation_key = h53_example_11_317 trigger = { h53_access_60 = yes h53_eligible_317 = yes } }
+    text = { localisation_key = h53_example_11_318 trigger = { h53_access_60 = yes h53_eligible_318 = yes } }
+    text = { localisation_key = h53_example_11_319 trigger = { h53_access_60 = yes h53_eligible_319 = yes } }
+    text = { localisation_key = h53_example_11_320 trigger = { h53_access_60 = yes h53_eligible_320 = yes } }
+    text = { localisation_key = h53_example_11_321 trigger = { h53_access_60 = yes h53_eligible_321 = yes } }
+    text = { localisation_key = h53_example_11_322 trigger = { h53_access_60 = yes h53_eligible_322 = yes } }
+    text = { localisation_key = h53_example_11_323 trigger = { h53_access_60 = yes h53_eligible_323 = yes } }
+    text = { localisation_key = h53_example_11_324 trigger = { h53_access_60 = yes h53_eligible_324 = yes } }
+    text = { localisation_key = h53_example_11_325 trigger = { h53_access_60 = yes h53_eligible_325 = yes } }
+    text = { localisation_key = h53_example_11_326 trigger = { h53_access_60 = yes h53_eligible_326 = yes } }
+    text = { localisation_key = h53_example_11_327 trigger = { h53_access_60 = yes h53_eligible_327 = yes } }
+    text = { localisation_key = h53_example_11_328 trigger = { h53_access_61 = yes h53_eligible_328 = yes } }
+    text = { localisation_key = h53_example_11_329 trigger = { h53_access_61 = yes h53_eligible_329 = yes } }
+    text = { localisation_key = h53_example_11_330 trigger = { h53_access_61 = yes h53_eligible_330 = yes } }
+    text = { localisation_key = h53_example_11_331 trigger = { h53_access_61 = yes h53_eligible_331 = yes } }
+    text = { localisation_key = h53_example_11_332 trigger = { h53_access_61 = yes h53_eligible_332 = yes } }
+    text = { localisation_key = h53_example_11_333 trigger = { h53_access_62 = yes h53_eligible_333 = yes } }
+    text = { localisation_key = h53_example_11_334 trigger = { h53_access_62 = yes h53_eligible_334 = yes } }
+    text = { localisation_key = h53_example_11_335 trigger = { h53_access_62 = yes h53_eligible_335 = yes } }
+    text = { localisation_key = h53_example_11_336 trigger = { h53_access_62 = yes h53_eligible_336 = yes } }
+    text = { localisation_key = h53_example_11_337 trigger = { h53_access_62 = yes h53_eligible_337 = yes } }
+    text = { localisation_key = h53_example_11_338 trigger = { h53_access_62 = yes h53_eligible_338 = yes } }
+}
+
+defined_text = {
+    name = h53_show_12
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_12 = yes } } }
+    text = { localisation_key = h53_example_12_339 trigger = { h53_access_63 = yes h53_eligible_339 = yes } }
+    text = { localisation_key = h53_example_12_340 trigger = { h53_access_63 = yes h53_eligible_340 = yes } }
+    text = { localisation_key = h53_example_12_341 trigger = { h53_access_63 = yes h53_eligible_341 = yes } }
+    text = { localisation_key = h53_example_12_342 trigger = { h53_access_63 = yes h53_eligible_342 = yes } }
+    text = { localisation_key = h53_example_12_343 trigger = { h53_access_63 = yes h53_eligible_343 = yes } }
+    text = { localisation_key = h53_example_12_344 trigger = { h53_access_64 = yes h53_eligible_344 = yes } }
+    text = { localisation_key = h53_example_12_345 trigger = { h53_access_64 = yes h53_eligible_345 = yes } }
+    text = { localisation_key = h53_example_12_346 trigger = { h53_access_64 = yes h53_eligible_346 = yes } }
+    text = { localisation_key = h53_example_12_347 trigger = { h53_access_64 = yes h53_eligible_347 = yes } }
+    text = { localisation_key = h53_example_12_348 trigger = { h53_access_64 = yes h53_eligible_348 = yes } }
+    text = { localisation_key = h53_example_12_349 trigger = { h53_access_65 = yes h53_eligible_349 = yes } }
+    text = { localisation_key = h53_example_12_350 trigger = { h53_access_65 = yes h53_eligible_350 = yes } }
+    text = { localisation_key = h53_example_12_351 trigger = { h53_access_65 = yes h53_eligible_351 = yes } }
+    text = { localisation_key = h53_example_12_352 trigger = { h53_access_65 = yes h53_eligible_352 = yes } }
+    text = { localisation_key = h53_example_12_353 trigger = { h53_access_65 = yes h53_eligible_353 = yes } }
+    text = { localisation_key = h53_example_12_354 trigger = { h53_access_65 = yes h53_eligible_354 = yes } }
+    text = { localisation_key = h53_example_12_355 trigger = { h53_access_65 = yes h53_eligible_355 = yes } }
+    text = { localisation_key = h53_example_12_356 trigger = { h53_access_65 = yes h53_eligible_356 = yes } }
+    text = { localisation_key = h53_example_12_357 trigger = { h53_access_65 = yes h53_eligible_357 = yes } }
+    text = { localisation_key = h53_example_12_358 trigger = { h53_access_65 = yes h53_eligible_358 = yes } }
+    text = { localisation_key = h53_example_12_359 trigger = { h53_access_66 = yes h53_eligible_359 = yes } }
+    text = { localisation_key = h53_example_12_360 trigger = { h53_access_66 = yes h53_eligible_360 = yes } }
+    text = { localisation_key = h53_example_12_361 trigger = { h53_access_66 = yes h53_eligible_361 = yes } }
+    text = { localisation_key = h53_example_12_362 trigger = { h53_access_66 = yes h53_eligible_362 = yes } }
+    text = { localisation_key = h53_example_12_363 trigger = { h53_access_66 = yes h53_eligible_363 = yes } }
+    text = { localisation_key = h53_example_12_364 trigger = { h53_access_66 = yes h53_eligible_364 = yes } }
+    text = { localisation_key = h53_example_12_365 trigger = { h53_access_67 = yes h53_eligible_365 = yes } }
+    text = { localisation_key = h53_example_12_366 trigger = { h53_access_67 = yes h53_eligible_366 = yes } }
+}
+
+defined_text = {
+    name = h53_show_13
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_13 = yes } } }
+    text = { localisation_key = h53_example_13_367 trigger = { h53_access_68 = yes h53_eligible_367 = yes } }
+    text = { localisation_key = h53_example_13_368 trigger = { h53_access_68 = yes h53_eligible_368 = yes } }
+    text = { localisation_key = h53_example_13_369 trigger = { h53_access_68 = yes h53_eligible_369 = yes } }
+    text = { localisation_key = h53_example_13_370 trigger = { h53_access_68 = yes h53_eligible_370 = yes } }
+    text = { localisation_key = h53_example_13_371 trigger = { h53_access_68 = yes h53_eligible_371 = yes } }
+    text = { localisation_key = h53_example_13_372 trigger = { h53_access_69 = yes h53_eligible_372 = yes } }
+    text = { localisation_key = h53_example_13_373 trigger = { h53_access_69 = yes h53_eligible_373 = yes } }
+    text = { localisation_key = h53_example_13_374 trigger = { h53_access_69 = yes h53_eligible_374 = yes } }
+    text = { localisation_key = h53_example_13_375 trigger = { h53_access_70 = yes h53_eligible_375 = yes } }
+    text = { localisation_key = h53_example_13_376 trigger = { h53_access_70 = yes h53_eligible_376 = yes } }
+    text = { localisation_key = h53_example_13_377 trigger = { h53_access_70 = yes h53_eligible_377 = yes } }
+    text = { localisation_key = h53_example_13_378 trigger = { h53_access_70 = yes h53_eligible_378 = yes } }
+    text = { localisation_key = h53_example_13_379 trigger = { h53_access_70 = yes h53_eligible_379 = yes } }
+    text = { localisation_key = h53_example_13_380 trigger = { h53_access_70 = yes h53_eligible_380 = yes } }
+    text = { localisation_key = h53_example_13_381 trigger = { h53_access_70 = yes h53_eligible_381 = yes } }
+    text = { localisation_key = h53_example_13_382 trigger = { h53_access_70 = yes h53_eligible_382 = yes } }
+    text = { localisation_key = h53_example_13_383 trigger = { h53_access_70 = yes h53_eligible_383 = yes } }
+    text = { localisation_key = h53_example_13_384 trigger = { h53_access_71 = yes h53_eligible_384 = yes } }
+    text = { localisation_key = h53_example_13_385 trigger = { h53_access_71 = yes h53_eligible_385 = yes } }
+    text = { localisation_key = h53_example_13_386 trigger = { h53_access_71 = yes h53_eligible_386 = yes } }
+    text = { localisation_key = h53_example_13_387 trigger = { h53_access_71 = yes h53_eligible_387 = yes } }
+    text = { localisation_key = h53_example_13_388 trigger = { h53_access_71 = yes h53_eligible_388 = yes } }
+    text = { localisation_key = h53_example_13_389 trigger = { h53_access_71 = yes h53_eligible_389 = yes } }
+    text = { localisation_key = h53_example_13_390 trigger = { h53_access_72 = yes h53_eligible_390 = yes } }
+    text = { localisation_key = h53_example_13_391 trigger = { h53_access_72 = yes h53_eligible_391 = yes } }
+    text = { localisation_key = h53_example_13_392 trigger = { h53_access_72 = yes h53_eligible_392 = yes } }
+    text = { localisation_key = h53_example_13_393 trigger = { h53_access_72 = yes h53_eligible_393 = yes } }
+    text = { localisation_key = h53_example_13_394 trigger = { h53_access_72 = yes h53_eligible_394 = yes } }
+    text = { localisation_key = h53_example_13_395 trigger = { h53_access_72 = yes h53_eligible_395 = yes } }
+    text = { localisation_key = h53_example_13_396 trigger = { h53_access_72 = yes h53_eligible_396 = yes } }
+}
+
+defined_text = {
+    name = h53_show_14
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_14 = yes } } }
+    text = { localisation_key = h53_example_14_397 trigger = { h53_access_73 = yes h53_eligible_397 = yes } }
+    text = { localisation_key = h53_example_14_398 trigger = { h53_access_73 = yes h53_eligible_398 = yes } }
+    text = { localisation_key = h53_example_14_399 trigger = { h53_access_73 = yes h53_eligible_399 = yes } }
+    text = { localisation_key = h53_example_14_400 trigger = { h53_access_73 = yes h53_eligible_400 = yes } }
+    text = { localisation_key = h53_example_14_401 trigger = { h53_access_73 = yes h53_eligible_401 = yes } }
+    text = { localisation_key = h53_example_14_402 trigger = { h53_access_74 = yes h53_eligible_402 = yes } }
+    text = { localisation_key = h53_example_14_403 trigger = { h53_access_74 = yes h53_eligible_403 = yes } }
+    text = { localisation_key = h53_example_14_404 trigger = { h53_access_74 = yes h53_eligible_404 = yes } }
+    text = { localisation_key = h53_example_14_405 trigger = { h53_access_74 = yes h53_eligible_405 = yes } }
+    text = { localisation_key = h53_example_14_406 trigger = { h53_access_74 = yes h53_eligible_406 = yes } }
+    text = { localisation_key = h53_example_14_407 trigger = { h53_access_74 = yes h53_eligible_407 = yes } }
+    text = { localisation_key = h53_example_14_408 trigger = { h53_access_74 = yes h53_eligible_408 = yes } }
+    text = { localisation_key = h53_example_14_409 trigger = { h53_access_75 = yes h53_eligible_409 = yes } }
+    text = { localisation_key = h53_example_14_410 trigger = { h53_access_75 = yes h53_eligible_410 = yes } }
+    text = { localisation_key = h53_example_14_411 trigger = { h53_access_75 = yes h53_eligible_411 = yes } }
+    text = { localisation_key = h53_example_14_412 trigger = { h53_access_75 = yes h53_eligible_412 = yes } }
+    text = { localisation_key = h53_example_14_413 trigger = { h53_access_75 = yes h53_eligible_413 = yes } }
+    text = { localisation_key = h53_example_14_414 trigger = { h53_access_75 = yes h53_eligible_414 = yes } }
+    text = { localisation_key = h53_example_14_415 trigger = { h53_access_75 = yes h53_eligible_415 = yes } }
+    text = { localisation_key = h53_example_14_416 trigger = { h53_access_75 = yes h53_eligible_416 = yes } }
+    text = { localisation_key = h53_example_14_417 trigger = { h53_access_76 = yes h53_eligible_417 = yes } }
+    text = { localisation_key = h53_example_14_418 trigger = { h53_access_76 = yes h53_eligible_418 = yes } }
+    text = { localisation_key = h53_example_14_419 trigger = { h53_access_76 = yes h53_eligible_419 = yes } }
+    text = { localisation_key = h53_example_14_420 trigger = { h53_access_76 = yes h53_eligible_420 = yes } }
+    text = { localisation_key = h53_example_14_421 trigger = { h53_access_76 = yes h53_eligible_421 = yes } }
+    text = { localisation_key = h53_example_14_422 trigger = { h53_access_76 = yes h53_eligible_422 = yes } }
+    text = { localisation_key = h53_example_14_423 trigger = { h53_access_77 = yes h53_eligible_423 = yes } }
+    text = { localisation_key = h53_example_14_424 trigger = { h53_access_77 = yes h53_eligible_424 = yes } }
+    text = { localisation_key = h53_example_14_425 trigger = { h53_access_77 = yes h53_eligible_425 = yes } }
+    text = { localisation_key = h53_example_14_426 trigger = { h53_access_77 = yes h53_eligible_426 = yes } }
+    text = { localisation_key = h53_example_14_427 trigger = { h53_access_77 = yes h53_eligible_427 = yes } }
+    text = { localisation_key = h53_example_14_428 trigger = { h53_access_77 = yes h53_eligible_428 = yes } }
+}
+
+defined_text = {
+    name = h53_show_15
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_15 = yes } } }
+    text = { localisation_key = h53_example_15_429 trigger = { h53_access_78 = yes h53_eligible_429 = yes } }
+    text = { localisation_key = h53_example_15_430 trigger = { h53_access_78 = yes h53_eligible_430 = yes } }
+    text = { localisation_key = h53_example_15_431 trigger = { h53_access_78 = yes h53_eligible_431 = yes } }
+    text = { localisation_key = h53_example_15_432 trigger = { h53_access_78 = yes h53_eligible_432 = yes } }
+    text = { localisation_key = h53_example_15_433 trigger = { h53_access_78 = yes h53_eligible_433 = yes } }
+    text = { localisation_key = h53_example_15_434 trigger = { h53_access_78 = yes h53_eligible_434 = yes } }
+    text = { localisation_key = h53_example_15_435 trigger = { h53_access_79 = yes h53_eligible_435 = yes } }
+    text = { localisation_key = h53_example_15_436 trigger = { h53_access_79 = yes h53_eligible_436 = yes } }
+    text = { localisation_key = h53_example_15_437 trigger = { h53_access_79 = yes h53_eligible_437 = yes } }
+    text = { localisation_key = h53_example_15_438 trigger = { h53_access_79 = yes h53_eligible_438 = yes } }
+    text = { localisation_key = h53_example_15_439 trigger = { h53_access_79 = yes h53_eligible_439 = yes } }
+    text = { localisation_key = h53_example_15_440 trigger = { h53_access_79 = yes h53_eligible_440 = yes } }
+    text = { localisation_key = h53_example_15_441 trigger = { h53_access_80 = yes h53_eligible_441 = yes } }
+    text = { localisation_key = h53_example_15_442 trigger = { h53_access_80 = yes h53_eligible_442 = yes } }
+    text = { localisation_key = h53_example_15_443 trigger = { h53_access_80 = yes h53_eligible_443 = yes } }
+    text = { localisation_key = h53_example_15_444 trigger = { h53_access_80 = yes h53_eligible_444 = yes } }
+    text = { localisation_key = h53_example_15_445 trigger = { h53_access_80 = yes h53_eligible_445 = yes } }
+    text = { localisation_key = h53_example_15_446 trigger = { h53_access_80 = yes h53_eligible_446 = yes } }
+    text = { localisation_key = h53_example_15_447 trigger = { h53_access_80 = yes h53_eligible_447 = yes } }
+    text = { localisation_key = h53_example_15_448 trigger = { h53_access_80 = yes h53_eligible_448 = yes } }
+    text = { localisation_key = h53_example_15_449 trigger = { h53_access_80 = yes h53_eligible_449 = yes } }
+    text = { localisation_key = h53_example_15_450 trigger = { h53_access_81 = yes h53_eligible_450 = yes } }
+    text = { localisation_key = h53_example_15_451 trigger = { h53_access_81 = yes h53_eligible_451 = yes } }
+    text = { localisation_key = h53_example_15_452 trigger = { h53_access_81 = yes h53_eligible_452 = yes } }
+    text = { localisation_key = h53_example_15_453 trigger = { h53_access_81 = yes h53_eligible_453 = yes } }
+    text = { localisation_key = h53_example_15_454 trigger = { h53_access_81 = yes h53_eligible_454 = yes } }
+    text = { localisation_key = h53_example_15_455 trigger = { h53_access_81 = yes h53_eligible_455 = yes } }
+    text = { localisation_key = h53_example_15_456 trigger = { h53_access_81 = yes h53_eligible_456 = yes } }
+    text = { localisation_key = h53_example_15_457 trigger = { h53_access_82 = yes h53_eligible_457 = yes } }
+    text = { localisation_key = h53_example_15_458 trigger = { h53_access_82 = yes h53_eligible_458 = yes } }
+    text = { localisation_key = h53_example_15_459 trigger = { h53_access_82 = yes h53_eligible_459 = yes } }
+    text = { localisation_key = h53_example_15_460 trigger = { h53_access_82 = yes h53_eligible_460 = yes } }
+    text = { localisation_key = h53_example_15_461 trigger = { h53_access_82 = yes h53_eligible_461 = yes } }
+    text = { localisation_key = h53_example_15_462 trigger = { h53_access_82 = yes h53_eligible_462 = yes } }
+}
+
+defined_text = {
+    name = h53_show_16
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_16 = yes } } }
+    text = { localisation_key = h53_example_16_463 trigger = { h53_access_83 = yes h53_eligible_463 = yes } }
+    text = { localisation_key = h53_example_16_464 trigger = { h53_access_83 = yes h53_eligible_464 = yes } }
+    text = { localisation_key = h53_example_16_465 trigger = { h53_access_83 = yes h53_eligible_465 = yes } }
+    text = { localisation_key = h53_example_16_466 trigger = { h53_access_83 = yes h53_eligible_466 = yes } }
+    text = { localisation_key = h53_example_16_467 trigger = { h53_access_83 = yes h53_eligible_467 = yes } }
+    text = { localisation_key = h53_example_16_468 trigger = { h53_access_83 = yes h53_eligible_468 = yes } }
+    text = { localisation_key = h53_example_16_469 trigger = { h53_access_83 = yes h53_eligible_469 = yes } }
+    text = { localisation_key = h53_example_16_470 trigger = { h53_access_84 = yes h53_eligible_470 = yes } }
+    text = { localisation_key = h53_example_16_471 trigger = { h53_access_84 = yes h53_eligible_471 = yes } }
+    text = { localisation_key = h53_example_16_472 trigger = { h53_access_84 = yes h53_eligible_472 = yes } }
+    text = { localisation_key = h53_example_16_473 trigger = { h53_access_84 = yes h53_eligible_473 = yes } }
+    text = { localisation_key = h53_example_16_474 trigger = { h53_access_84 = yes h53_eligible_474 = yes } }
+    text = { localisation_key = h53_example_16_475 trigger = { h53_access_84 = yes h53_eligible_475 = yes } }
+    text = { localisation_key = h53_example_16_476 trigger = { h53_access_84 = yes h53_eligible_476 = yes } }
+    text = { localisation_key = h53_example_16_477 trigger = { h53_access_85 = yes h53_eligible_477 = yes } }
+    text = { localisation_key = h53_example_16_478 trigger = { h53_access_85 = yes h53_eligible_478 = yes } }
+    text = { localisation_key = h53_example_16_479 trigger = { h53_access_85 = yes h53_eligible_479 = yes } }
+    text = { localisation_key = h53_example_16_480 trigger = { h53_access_85 = yes h53_eligible_480 = yes } }
+    text = { localisation_key = h53_example_16_481 trigger = { h53_access_85 = yes h53_eligible_481 = yes } }
+    text = { localisation_key = h53_example_16_482 trigger = { h53_access_85 = yes h53_eligible_482 = yes } }
+    text = { localisation_key = h53_example_16_483 trigger = { h53_access_85 = yes h53_eligible_483 = yes } }
+    text = { localisation_key = h53_example_16_484 trigger = { h53_access_85 = yes h53_eligible_484 = yes } }
+    text = { localisation_key = h53_example_16_485 trigger = { h53_access_85 = yes h53_eligible_485 = yes } }
+    text = { localisation_key = h53_example_16_486 trigger = { h53_access_86 = yes h53_eligible_486 = yes } }
+    text = { localisation_key = h53_example_16_487 trigger = { h53_access_86 = yes h53_eligible_487 = yes } }
+    text = { localisation_key = h53_example_16_488 trigger = { h53_access_86 = yes h53_eligible_488 = yes } }
+    text = { localisation_key = h53_example_16_489 trigger = { h53_access_86 = yes h53_eligible_489 = yes } }
+    text = { localisation_key = h53_example_16_490 trigger = { h53_access_86 = yes h53_eligible_490 = yes } }
+    text = { localisation_key = h53_example_16_491 trigger = { h53_access_86 = yes h53_eligible_491 = yes } }
+    text = { localisation_key = h53_example_16_492 trigger = { h53_access_86 = yes h53_eligible_492 = yes } }
+    text = { localisation_key = h53_example_16_493 trigger = { h53_access_87 = yes h53_eligible_493 = yes } }
+    text = { localisation_key = h53_example_16_494 trigger = { h53_access_87 = yes h53_eligible_494 = yes } }
+    text = { localisation_key = h53_example_16_495 trigger = { h53_access_87 = yes h53_eligible_495 = yes } }
+    text = { localisation_key = h53_example_16_496 trigger = { h53_access_87 = yes h53_eligible_496 = yes } }
+    text = { localisation_key = h53_example_16_497 trigger = { h53_access_87 = yes h53_eligible_497 = yes } }
+    text = { localisation_key = h53_example_16_498 trigger = { h53_access_87 = yes h53_eligible_498 = yes } }
+}
+
+defined_text = {
+    name = h53_show_17
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_17 = yes } } }
+    text = { localisation_key = h53_example_17_499 trigger = { h53_access_88 = yes h53_eligible_499 = yes } }
+    text = { localisation_key = h53_example_17_500 trigger = { h53_access_88 = yes h53_eligible_500 = yes } }
+    text = { localisation_key = h53_example_17_501 trigger = { h53_access_88 = yes h53_eligible_501 = yes } }
+    text = { localisation_key = h53_example_17_502 trigger = { h53_access_88 = yes h53_eligible_502 = yes } }
+    text = { localisation_key = h53_example_17_503 trigger = { h53_access_88 = yes h53_eligible_503 = yes } }
+    text = { localisation_key = h53_example_17_504 trigger = { h53_access_88 = yes h53_eligible_504 = yes } }
+    text = { localisation_key = h53_example_17_505 trigger = { h53_access_88 = yes h53_eligible_505 = yes } }
+    text = { localisation_key = h53_example_17_506 trigger = { h53_access_89 = yes h53_eligible_506 = yes } }
+    text = { localisation_key = h53_example_17_507 trigger = { h53_access_89 = yes h53_eligible_507 = yes } }
+    text = { localisation_key = h53_example_17_508 trigger = { h53_access_89 = yes h53_eligible_508 = yes } }
+    text = { localisation_key = h53_example_17_509 trigger = { h53_access_89 = yes h53_eligible_509 = yes } }
+    text = { localisation_key = h53_example_17_510 trigger = { h53_access_89 = yes h53_eligible_510 = yes } }
+    text = { localisation_key = h53_example_17_511 trigger = { h53_access_89 = yes h53_eligible_511 = yes } }
+    text = { localisation_key = h53_example_17_512 trigger = { h53_access_90 = yes h53_eligible_512 = yes } }
+    text = { localisation_key = h53_example_17_513 trigger = { h53_access_90 = yes h53_eligible_513 = yes } }
+    text = { localisation_key = h53_example_17_514 trigger = { h53_access_90 = yes h53_eligible_514 = yes } }
+    text = { localisation_key = h53_example_17_515 trigger = { h53_access_90 = yes h53_eligible_515 = yes } }
+    text = { localisation_key = h53_example_17_516 trigger = { h53_access_90 = yes h53_eligible_516 = yes } }
+    text = { localisation_key = h53_example_17_517 trigger = { h53_access_90 = yes h53_eligible_517 = yes } }
+    text = { localisation_key = h53_example_17_518 trigger = { h53_access_90 = yes h53_eligible_518 = yes } }
+    text = { localisation_key = h53_example_17_519 trigger = { h53_access_90 = yes h53_eligible_519 = yes } }
+    text = { localisation_key = h53_example_17_520 trigger = { h53_access_90 = yes h53_eligible_520 = yes } }
+    text = { localisation_key = h53_example_17_521 trigger = { h53_access_91 = yes h53_eligible_521 = yes } }
+    text = { localisation_key = h53_example_17_522 trigger = { h53_access_91 = yes h53_eligible_522 = yes } }
+    text = { localisation_key = h53_example_17_523 trigger = { h53_access_91 = yes h53_eligible_523 = yes } }
+    text = { localisation_key = h53_example_17_524 trigger = { h53_access_91 = yes h53_eligible_524 = yes } }
+    text = { localisation_key = h53_example_17_525 trigger = { h53_access_91 = yes h53_eligible_525 = yes } }
+    text = { localisation_key = h53_example_17_526 trigger = { h53_access_91 = yes h53_eligible_526 = yes } }
+    text = { localisation_key = h53_example_17_527 trigger = { h53_access_91 = yes h53_eligible_527 = yes } }
+    text = { localisation_key = h53_example_17_528 trigger = { h53_access_91 = yes h53_eligible_528 = yes } }
+    text = { localisation_key = h53_example_17_529 trigger = { h53_access_92 = yes h53_eligible_529 = yes } }
+    text = { localisation_key = h53_example_17_530 trigger = { h53_access_92 = yes h53_eligible_530 = yes } }
+    text = { localisation_key = h53_example_17_531 trigger = { h53_access_92 = yes h53_eligible_531 = yes } }
+    text = { localisation_key = h53_example_17_532 trigger = { h53_access_92 = yes h53_eligible_532 = yes } }
+    text = { localisation_key = h53_example_17_533 trigger = { h53_access_92 = yes h53_eligible_533 = yes } }
+    text = { localisation_key = h53_example_17_534 trigger = { h53_access_92 = yes h53_eligible_534 = yes } }
+}
+
+defined_text = {
+    name = h53_show_18
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_18 = yes } } }
+    text = { localisation_key = h53_example_18_535 trigger = { h53_access_93 = yes h53_eligible_535 = yes } }
+    text = { localisation_key = h53_example_18_536 trigger = { h53_access_93 = yes h53_eligible_536 = yes } }
+    text = { localisation_key = h53_example_18_537 trigger = { h53_access_93 = yes h53_eligible_537 = yes } }
+    text = { localisation_key = h53_example_18_538 trigger = { h53_access_93 = yes h53_eligible_538 = yes } }
+    text = { localisation_key = h53_example_18_539 trigger = { h53_access_93 = yes h53_eligible_539 = yes } }
+    text = { localisation_key = h53_example_18_540 trigger = { h53_access_93 = yes h53_eligible_540 = yes } }
+    text = { localisation_key = h53_example_18_541 trigger = { h53_access_93 = yes h53_eligible_541 = yes } }
+    text = { localisation_key = h53_example_18_542 trigger = { h53_access_94 = yes h53_eligible_542 = yes } }
+    text = { localisation_key = h53_example_18_543 trigger = { h53_access_94 = yes h53_eligible_543 = yes } }
+    text = { localisation_key = h53_example_18_544 trigger = { h53_access_94 = yes h53_eligible_544 = yes } }
+    text = { localisation_key = h53_example_18_545 trigger = { h53_access_94 = yes h53_eligible_545 = yes } }
+    text = { localisation_key = h53_example_18_546 trigger = { h53_access_94 = yes h53_eligible_546 = yes } }
+    text = { localisation_key = h53_example_18_547 trigger = { h53_access_94 = yes h53_eligible_547 = yes } }
+    text = { localisation_key = h53_example_18_548 trigger = { h53_access_94 = yes h53_eligible_548 = yes } }
+    text = { localisation_key = h53_example_18_549 trigger = { h53_access_95 = yes h53_eligible_549 = yes } }
+    text = { localisation_key = h53_example_18_550 trigger = { h53_access_95 = yes h53_eligible_550 = yes } }
+    text = { localisation_key = h53_example_18_551 trigger = { h53_access_95 = yes h53_eligible_551 = yes } }
+    text = { localisation_key = h53_example_18_552 trigger = { h53_access_95 = yes h53_eligible_552 = yes } }
+    text = { localisation_key = h53_example_18_553 trigger = { h53_access_95 = yes h53_eligible_553 = yes } }
+    text = { localisation_key = h53_example_18_554 trigger = { h53_access_95 = yes h53_eligible_554 = yes } }
+    text = { localisation_key = h53_example_18_555 trigger = { h53_access_95 = yes h53_eligible_555 = yes } }
+    text = { localisation_key = h53_example_18_556 trigger = { h53_access_95 = yes h53_eligible_556 = yes } }
+    text = { localisation_key = h53_example_18_557 trigger = { h53_access_96 = yes h53_eligible_557 = yes } }
+    text = { localisation_key = h53_example_18_558 trigger = { h53_access_96 = yes h53_eligible_558 = yes } }
+    text = { localisation_key = h53_example_18_559 trigger = { h53_access_96 = yes h53_eligible_559 = yes } }
+    text = { localisation_key = h53_example_18_560 trigger = { h53_access_96 = yes h53_eligible_560 = yes } }
+    text = { localisation_key = h53_example_18_561 trigger = { h53_access_96 = yes h53_eligible_561 = yes } }
+    text = { localisation_key = h53_example_18_562 trigger = { h53_access_96 = yes h53_eligible_562 = yes } }
+    text = { localisation_key = h53_example_18_563 trigger = { h53_access_96 = yes h53_eligible_563 = yes } }
+    text = { localisation_key = h53_example_18_564 trigger = { h53_access_96 = yes h53_eligible_564 = yes } }
+    text = { localisation_key = h53_example_18_565 trigger = { h53_access_97 = yes h53_eligible_565 = yes } }
+    text = { localisation_key = h53_example_18_566 trigger = { h53_access_97 = yes h53_eligible_566 = yes } }
+    text = { localisation_key = h53_example_18_567 trigger = { h53_access_97 = yes h53_eligible_567 = yes } }
+    text = { localisation_key = h53_example_18_568 trigger = { h53_access_97 = yes h53_eligible_568 = yes } }
+    text = { localisation_key = h53_example_18_569 trigger = { h53_access_97 = yes h53_eligible_569 = yes } }
+    text = { localisation_key = h53_example_18_570 trigger = { h53_access_97 = yes h53_eligible_570 = yes } }
+    text = { localisation_key = h53_example_18_571 trigger = { h53_access_97 = yes h53_eligible_571 = yes } }
+    text = { localisation_key = h53_example_18_572 trigger = { h53_access_97 = yes h53_eligible_572 = yes } }
+}
+
+defined_text = {
+    name = h53_show_19
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_19 = yes } } }
+    text = { localisation_key = h53_example_19_573 trigger = { h53_access_98 = yes h53_eligible_573 = yes } }
+    text = { localisation_key = h53_example_19_574 trigger = { h53_access_98 = yes h53_eligible_574 = yes } }
+    text = { localisation_key = h53_example_19_575 trigger = { h53_access_98 = yes h53_eligible_575 = yes } }
+    text = { localisation_key = h53_example_19_576 trigger = { h53_access_98 = yes h53_eligible_576 = yes } }
+    text = { localisation_key = h53_example_19_577 trigger = { h53_access_98 = yes h53_eligible_577 = yes } }
+    text = { localisation_key = h53_example_19_578 trigger = { h53_access_98 = yes h53_eligible_578 = yes } }
+    text = { localisation_key = h53_example_19_579 trigger = { h53_access_98 = yes h53_eligible_579 = yes } }
+    text = { localisation_key = h53_example_19_580 trigger = { h53_access_98 = yes h53_eligible_580 = yes } }
+    text = { localisation_key = h53_example_19_581 trigger = { h53_access_99 = yes h53_eligible_581 = yes } }
+    text = { localisation_key = h53_example_19_582 trigger = { h53_access_99 = yes h53_eligible_582 = yes } }
+    text = { localisation_key = h53_example_19_583 trigger = { h53_access_99 = yes h53_eligible_583 = yes } }
+    text = { localisation_key = h53_example_19_584 trigger = { h53_access_99 = yes h53_eligible_584 = yes } }
+    text = { localisation_key = h53_example_19_585 trigger = { h53_access_99 = yes h53_eligible_585 = yes } }
+    text = { localisation_key = h53_example_19_586 trigger = { h53_access_99 = yes h53_eligible_586 = yes } }
+    text = { localisation_key = h53_example_19_587 trigger = { h53_access_99 = yes h53_eligible_587 = yes } }
+    text = { localisation_key = h53_example_19_588 trigger = { h53_access_99 = yes h53_eligible_588 = yes } }
+    text = { localisation_key = h53_example_19_589 trigger = { h53_access_100 = yes h53_eligible_589 = yes } }
+    text = { localisation_key = h53_example_19_590 trigger = { h53_access_100 = yes h53_eligible_590 = yes } }
+    text = { localisation_key = h53_example_19_591 trigger = { h53_access_100 = yes h53_eligible_591 = yes } }
+    text = { localisation_key = h53_example_19_592 trigger = { h53_access_100 = yes h53_eligible_592 = yes } }
+    text = { localisation_key = h53_example_19_593 trigger = { h53_access_100 = yes h53_eligible_593 = yes } }
+    text = { localisation_key = h53_example_19_594 trigger = { h53_access_100 = yes h53_eligible_594 = yes } }
+    text = { localisation_key = h53_example_19_595 trigger = { h53_access_100 = yes h53_eligible_595 = yes } }
+    text = { localisation_key = h53_example_19_596 trigger = { h53_access_100 = yes h53_eligible_596 = yes } }
+    text = { localisation_key = h53_example_19_597 trigger = { h53_access_101 = yes h53_eligible_597 = yes } }
+    text = { localisation_key = h53_example_19_598 trigger = { h53_access_101 = yes h53_eligible_598 = yes } }
+    text = { localisation_key = h53_example_19_599 trigger = { h53_access_101 = yes h53_eligible_599 = yes } }
+    text = { localisation_key = h53_example_19_600 trigger = { h53_access_101 = yes h53_eligible_600 = yes } }
+    text = { localisation_key = h53_example_19_601 trigger = { h53_access_101 = yes h53_eligible_601 = yes } }
+    text = { localisation_key = h53_example_19_602 trigger = { h53_access_101 = yes h53_eligible_602 = yes } }
+    text = { localisation_key = h53_example_19_603 trigger = { h53_access_101 = yes h53_eligible_603 = yes } }
+    text = { localisation_key = h53_example_19_604 trigger = { h53_access_101 = yes h53_eligible_604 = yes } }
+    text = { localisation_key = h53_example_19_605 trigger = { h53_access_102 = yes h53_eligible_605 = yes } }
+    text = { localisation_key = h53_example_19_606 trigger = { h53_access_102 = yes h53_eligible_606 = yes } }
+    text = { localisation_key = h53_example_19_607 trigger = { h53_access_102 = yes h53_eligible_607 = yes } }
+    text = { localisation_key = h53_example_19_608 trigger = { h53_access_102 = yes h53_eligible_608 = yes } }
+    text = { localisation_key = h53_example_19_609 trigger = { h53_access_102 = yes h53_eligible_609 = yes } }
+    text = { localisation_key = h53_example_19_610 trigger = { h53_access_102 = yes h53_eligible_610 = yes } }
+    text = { localisation_key = h53_example_19_611 trigger = { h53_access_102 = yes h53_eligible_611 = yes } }
+    text = { localisation_key = h53_example_19_612 trigger = { h53_access_102 = yes h53_eligible_612 = yes } }
+}
+
+defined_text = {
+    name = h53_show_20
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_20 = yes } } }
+    text = { localisation_key = h53_example_20_613 trigger = { h53_access_103 = yes h53_eligible_613 = yes } }
+    text = { localisation_key = h53_example_20_614 trigger = { h53_access_103 = yes h53_eligible_614 = yes } }
+    text = { localisation_key = h53_example_20_615 trigger = { h53_access_103 = yes h53_eligible_615 = yes } }
+    text = { localisation_key = h53_example_20_616 trigger = { h53_access_103 = yes h53_eligible_616 = yes } }
+    text = { localisation_key = h53_example_20_617 trigger = { h53_access_103 = yes h53_eligible_617 = yes } }
+    text = { localisation_key = h53_example_20_618 trigger = { h53_access_103 = yes h53_eligible_618 = yes } }
+    text = { localisation_key = h53_example_20_619 trigger = { h53_access_103 = yes h53_eligible_619 = yes } }
+    text = { localisation_key = h53_example_20_620 trigger = { h53_access_103 = yes h53_eligible_620 = yes } }
+    text = { localisation_key = h53_example_20_621 trigger = { h53_access_104 = yes h53_eligible_621 = yes } }
+    text = { localisation_key = h53_example_20_622 trigger = { h53_access_104 = yes h53_eligible_622 = yes } }
+    text = { localisation_key = h53_example_20_623 trigger = { h53_access_104 = yes h53_eligible_623 = yes } }
+    text = { localisation_key = h53_example_20_624 trigger = { h53_access_104 = yes h53_eligible_624 = yes } }
+    text = { localisation_key = h53_example_20_625 trigger = { h53_access_104 = yes h53_eligible_625 = yes } }
+    text = { localisation_key = h53_example_20_626 trigger = { h53_access_104 = yes h53_eligible_626 = yes } }
+    text = { localisation_key = h53_example_20_627 trigger = { h53_access_104 = yes h53_eligible_627 = yes } }
+    text = { localisation_key = h53_example_20_628 trigger = { h53_access_105 = yes h53_eligible_628 = yes } }
+    text = { localisation_key = h53_example_20_629 trigger = { h53_access_105 = yes h53_eligible_629 = yes } }
+    text = { localisation_key = h53_example_20_630 trigger = { h53_access_105 = yes h53_eligible_630 = yes } }
+    text = { localisation_key = h53_example_20_631 trigger = { h53_access_105 = yes h53_eligible_631 = yes } }
+    text = { localisation_key = h53_example_20_632 trigger = { h53_access_105 = yes h53_eligible_632 = yes } }
+    text = { localisation_key = h53_example_20_633 trigger = { h53_access_105 = yes h53_eligible_633 = yes } }
+    text = { localisation_key = h53_example_20_634 trigger = { h53_access_106 = yes h53_eligible_634 = yes } }
+    text = { localisation_key = h53_example_20_635 trigger = { h53_access_106 = yes h53_eligible_635 = yes } }
+    text = { localisation_key = h53_example_20_636 trigger = { h53_access_106 = yes h53_eligible_636 = yes } }
+    text = { localisation_key = h53_example_20_637 trigger = { h53_access_106 = yes h53_eligible_637 = yes } }
+    text = { localisation_key = h53_example_20_638 trigger = { h53_access_106 = yes h53_eligible_638 = yes } }
+    text = { localisation_key = h53_example_20_639 trigger = { h53_access_106 = yes h53_eligible_639 = yes } }
+    text = { localisation_key = h53_example_20_640 trigger = { h53_access_106 = yes h53_eligible_640 = yes } }
+    text = { localisation_key = h53_example_20_641 trigger = { h53_access_107 = yes h53_eligible_641 = yes } }
+    text = { localisation_key = h53_example_20_642 trigger = { h53_access_107 = yes h53_eligible_642 = yes } }
+    text = { localisation_key = h53_example_20_643 trigger = { h53_access_107 = yes h53_eligible_643 = yes } }
+    text = { localisation_key = h53_example_20_644 trigger = { h53_access_107 = yes h53_eligible_644 = yes } }
+    text = { localisation_key = h53_example_20_645 trigger = { h53_access_107 = yes h53_eligible_645 = yes } }
+    text = { localisation_key = h53_example_20_646 trigger = { h53_access_107 = yes h53_eligible_646 = yes } }
+    text = { localisation_key = h53_example_20_647 trigger = { h53_access_107 = yes h53_eligible_647 = yes } }
+    text = { localisation_key = h53_example_20_648 trigger = { h53_access_107 = yes h53_eligible_648 = yes } }
+}
+
+defined_text = {
+    name = h53_show_21
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_21 = yes } } }
+    text = { localisation_key = h53_example_21_649 trigger = { h53_access_108 = yes h53_eligible_649 = yes } }
+    text = { localisation_key = h53_example_21_650 trigger = { h53_access_108 = yes h53_eligible_650 = yes } }
+    text = { localisation_key = h53_example_21_651 trigger = { h53_access_108 = yes h53_eligible_651 = yes } }
+    text = { localisation_key = h53_example_21_652 trigger = { h53_access_108 = yes h53_eligible_652 = yes } }
+    text = { localisation_key = h53_example_21_653 trigger = { h53_access_108 = yes h53_eligible_653 = yes } }
+    text = { localisation_key = h53_example_21_654 trigger = { h53_access_108 = yes h53_eligible_654 = yes } }
+    text = { localisation_key = h53_example_21_655 trigger = { h53_access_108 = yes h53_eligible_655 = yes } }
+    text = { localisation_key = h53_example_21_656 trigger = { h53_access_108 = yes h53_eligible_656 = yes } }
+    text = { localisation_key = h53_example_21_657 trigger = { h53_access_109 = yes h53_eligible_657 = yes } }
+    text = { localisation_key = h53_example_21_658 trigger = { h53_access_109 = yes h53_eligible_658 = yes } }
+    text = { localisation_key = h53_example_21_659 trigger = { h53_access_109 = yes h53_eligible_659 = yes } }
+    text = { localisation_key = h53_example_21_660 trigger = { h53_access_109 = yes h53_eligible_660 = yes } }
+    text = { localisation_key = h53_example_21_661 trigger = { h53_access_109 = yes h53_eligible_661 = yes } }
+    text = { localisation_key = h53_example_21_662 trigger = { h53_access_109 = yes h53_eligible_662 = yes } }
+    text = { localisation_key = h53_example_21_663 trigger = { h53_access_109 = yes h53_eligible_663 = yes } }
+    text = { localisation_key = h53_example_21_664 trigger = { h53_access_110 = yes h53_eligible_664 = yes } }
+    text = { localisation_key = h53_example_21_665 trigger = { h53_access_110 = yes h53_eligible_665 = yes } }
+    text = { localisation_key = h53_example_21_666 trigger = { h53_access_110 = yes h53_eligible_666 = yes } }
+    text = { localisation_key = h53_example_21_667 trigger = { h53_access_110 = yes h53_eligible_667 = yes } }
+    text = { localisation_key = h53_example_21_668 trigger = { h53_access_110 = yes h53_eligible_668 = yes } }
+    text = { localisation_key = h53_example_21_669 trigger = { h53_access_110 = yes h53_eligible_669 = yes } }
+    text = { localisation_key = h53_example_21_670 trigger = { h53_access_111 = yes h53_eligible_670 = yes } }
+    text = { localisation_key = h53_example_21_671 trigger = { h53_access_111 = yes h53_eligible_671 = yes } }
+    text = { localisation_key = h53_example_21_672 trigger = { h53_access_111 = yes h53_eligible_672 = yes } }
+    text = { localisation_key = h53_example_21_673 trigger = { h53_access_111 = yes h53_eligible_673 = yes } }
+    text = { localisation_key = h53_example_21_674 trigger = { h53_access_111 = yes h53_eligible_674 = yes } }
+    text = { localisation_key = h53_example_21_675 trigger = { h53_access_111 = yes h53_eligible_675 = yes } }
+    text = { localisation_key = h53_example_21_676 trigger = { h53_access_111 = yes h53_eligible_676 = yes } }
+    text = { localisation_key = h53_example_21_677 trigger = { h53_access_112 = yes h53_eligible_677 = yes } }
+    text = { localisation_key = h53_example_21_678 trigger = { h53_access_112 = yes h53_eligible_678 = yes } }
+    text = { localisation_key = h53_example_21_679 trigger = { h53_access_112 = yes h53_eligible_679 = yes } }
+    text = { localisation_key = h53_example_21_680 trigger = { h53_access_112 = yes h53_eligible_680 = yes } }
+    text = { localisation_key = h53_example_21_681 trigger = { h53_access_112 = yes h53_eligible_681 = yes } }
+    text = { localisation_key = h53_example_21_682 trigger = { h53_access_112 = yes h53_eligible_682 = yes } }
+    text = { localisation_key = h53_example_21_683 trigger = { h53_access_112 = yes h53_eligible_683 = yes } }
+    text = { localisation_key = h53_example_21_684 trigger = { h53_access_112 = yes h53_eligible_684 = yes } }
+}
+
+defined_text = {
+    name = h53_show_22
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_22 = yes } } }
+    text = { localisation_key = h53_example_22_685 trigger = { h53_access_113 = yes h53_eligible_685 = yes } }
+    text = { localisation_key = h53_example_22_686 trigger = { h53_access_113 = yes h53_eligible_686 = yes } }
+    text = { localisation_key = h53_example_22_687 trigger = { h53_access_113 = yes h53_eligible_687 = yes } }
+    text = { localisation_key = h53_example_22_688 trigger = { h53_access_113 = yes h53_eligible_688 = yes } }
+    text = { localisation_key = h53_example_22_689 trigger = { h53_access_113 = yes h53_eligible_689 = yes } }
+    text = { localisation_key = h53_example_22_690 trigger = { h53_access_113 = yes h53_eligible_690 = yes } }
+    text = { localisation_key = h53_example_22_691 trigger = { h53_access_113 = yes h53_eligible_691 = yes } }
+    text = { localisation_key = h53_example_22_692 trigger = { h53_access_113 = yes h53_eligible_692 = yes } }
+    text = { localisation_key = h53_example_22_693 trigger = { h53_access_113 = yes h53_eligible_693 = yes } }
+    text = { localisation_key = h53_example_22_694 trigger = { h53_access_114 = yes h53_eligible_694 = yes } }
+    text = { localisation_key = h53_example_22_695 trigger = { h53_access_114 = yes h53_eligible_695 = yes } }
+    text = { localisation_key = h53_example_22_696 trigger = { h53_access_114 = yes h53_eligible_696 = yes } }
+    text = { localisation_key = h53_example_22_697 trigger = { h53_access_114 = yes h53_eligible_697 = yes } }
+    text = { localisation_key = h53_example_22_698 trigger = { h53_access_114 = yes h53_eligible_698 = yes } }
+    text = { localisation_key = h53_example_22_699 trigger = { h53_access_114 = yes h53_eligible_699 = yes } }
+    text = { localisation_key = h53_example_22_700 trigger = { h53_access_114 = yes h53_eligible_700 = yes } }
+    text = { localisation_key = h53_example_22_701 trigger = { h53_access_115 = yes h53_eligible_701 = yes } }
+    text = { localisation_key = h53_example_22_702 trigger = { h53_access_115 = yes h53_eligible_702 = yes } }
+    text = { localisation_key = h53_example_22_703 trigger = { h53_access_115 = yes h53_eligible_703 = yes } }
+    text = { localisation_key = h53_example_22_704 trigger = { h53_access_115 = yes h53_eligible_704 = yes } }
+    text = { localisation_key = h53_example_22_705 trigger = { h53_access_115 = yes h53_eligible_705 = yes } }
+    text = { localisation_key = h53_example_22_706 trigger = { h53_access_115 = yes h53_eligible_706 = yes } }
+    text = { localisation_key = h53_example_22_707 trigger = { h53_access_116 = yes h53_eligible_707 = yes } }
+    text = { localisation_key = h53_example_22_708 trigger = { h53_access_116 = yes h53_eligible_708 = yes } }
+    text = { localisation_key = h53_example_22_709 trigger = { h53_access_116 = yes h53_eligible_709 = yes } }
+    text = { localisation_key = h53_example_22_710 trigger = { h53_access_116 = yes h53_eligible_710 = yes } }
+    text = { localisation_key = h53_example_22_711 trigger = { h53_access_116 = yes h53_eligible_711 = yes } }
+    text = { localisation_key = h53_example_22_712 trigger = { h53_access_116 = yes h53_eligible_712 = yes } }
+    text = { localisation_key = h53_example_22_713 trigger = { h53_access_116 = yes h53_eligible_713 = yes } }
+    text = { localisation_key = h53_example_22_714 trigger = { h53_access_117 = yes h53_eligible_714 = yes } }
+    text = { localisation_key = h53_example_22_715 trigger = { h53_access_117 = yes h53_eligible_715 = yes } }
+    text = { localisation_key = h53_example_22_716 trigger = { h53_access_117 = yes h53_eligible_716 = yes } }
+    text = { localisation_key = h53_example_22_717 trigger = { h53_access_117 = yes h53_eligible_717 = yes } }
+    text = { localisation_key = h53_example_22_718 trigger = { h53_access_117 = yes h53_eligible_718 = yes } }
+    text = { localisation_key = h53_example_22_719 trigger = { h53_access_117 = yes h53_eligible_719 = yes } }
+    text = { localisation_key = h53_example_22_720 trigger = { h53_access_117 = yes h53_eligible_720 = yes } }
+    text = { localisation_key = h53_example_22_721 trigger = { h53_access_117 = yes h53_eligible_721 = yes } }
+    text = { localisation_key = h53_example_22_722 trigger = { h53_access_117 = yes h53_eligible_722 = yes } }
+}
+
+defined_text = {
+    name = h53_show_23
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_23 = yes } } }
+    text = { localisation_key = h53_example_23_723 trigger = { h53_access_118 = yes h53_eligible_723 = yes } }
+    text = { localisation_key = h53_example_23_724 trigger = { h53_access_118 = yes h53_eligible_724 = yes } }
+    text = { localisation_key = h53_example_23_725 trigger = { h53_access_118 = yes h53_eligible_725 = yes } }
+    text = { localisation_key = h53_example_23_726 trigger = { h53_access_118 = yes h53_eligible_726 = yes } }
+    text = { localisation_key = h53_example_23_727 trigger = { h53_access_118 = yes h53_eligible_727 = yes } }
+    text = { localisation_key = h53_example_23_728 trigger = { h53_access_118 = yes h53_eligible_728 = yes } }
+    text = { localisation_key = h53_example_23_729 trigger = { h53_access_118 = yes h53_eligible_729 = yes } }
+    text = { localisation_key = h53_example_23_730 trigger = { h53_access_119 = yes h53_eligible_730 = yes } }
+    text = { localisation_key = h53_example_23_731 trigger = { h53_access_119 = yes h53_eligible_731 = yes } }
+    text = { localisation_key = h53_example_23_732 trigger = { h53_access_119 = yes h53_eligible_732 = yes } }
+    text = { localisation_key = h53_example_23_733 trigger = { h53_access_119 = yes h53_eligible_733 = yes } }
+    text = { localisation_key = h53_example_23_734 trigger = { h53_access_119 = yes h53_eligible_734 = yes } }
+    text = { localisation_key = h53_example_23_735 trigger = { h53_access_119 = yes h53_eligible_735 = yes } }
+    text = { localisation_key = h53_example_23_736 trigger = { h53_access_119 = yes h53_eligible_736 = yes } }
+    text = { localisation_key = h53_example_23_737 trigger = { h53_access_120 = yes h53_eligible_737 = yes } }
+    text = { localisation_key = h53_example_23_738 trigger = { h53_access_120 = yes h53_eligible_738 = yes } }
+    text = { localisation_key = h53_example_23_739 trigger = { h53_access_120 = yes h53_eligible_739 = yes } }
+    text = { localisation_key = h53_example_23_740 trigger = { h53_access_120 = yes h53_eligible_740 = yes } }
+    text = { localisation_key = h53_example_23_741 trigger = { h53_access_120 = yes h53_eligible_741 = yes } }
+    text = { localisation_key = h53_example_23_742 trigger = { h53_access_120 = yes h53_eligible_742 = yes } }
+    text = { localisation_key = h53_example_23_743 trigger = { h53_access_121 = yes h53_eligible_743 = yes } }
+    text = { localisation_key = h53_example_23_744 trigger = { h53_access_121 = yes h53_eligible_744 = yes } }
+    text = { localisation_key = h53_example_23_745 trigger = { h53_access_121 = yes h53_eligible_745 = yes } }
+    text = { localisation_key = h53_example_23_746 trigger = { h53_access_121 = yes h53_eligible_746 = yes } }
+    text = { localisation_key = h53_example_23_747 trigger = { h53_access_121 = yes h53_eligible_747 = yes } }
+    text = { localisation_key = h53_example_23_748 trigger = { h53_access_121 = yes h53_eligible_748 = yes } }
+    text = { localisation_key = h53_example_23_749 trigger = { h53_access_121 = yes h53_eligible_749 = yes } }
+    text = { localisation_key = h53_example_23_750 trigger = { h53_access_121 = yes h53_eligible_750 = yes } }
+    text = { localisation_key = h53_example_23_751 trigger = { h53_access_122 = yes h53_eligible_751 = yes } }
+    text = { localisation_key = h53_example_23_752 trigger = { h53_access_122 = yes h53_eligible_752 = yes } }
+    text = { localisation_key = h53_example_23_753 trigger = { h53_access_122 = yes h53_eligible_753 = yes } }
+    text = { localisation_key = h53_example_23_754 trigger = { h53_access_122 = yes h53_eligible_754 = yes } }
+    text = { localisation_key = h53_example_23_755 trigger = { h53_access_122 = yes h53_eligible_755 = yes } }
+    text = { localisation_key = h53_example_23_756 trigger = { h53_access_122 = yes h53_eligible_756 = yes } }
+    text = { localisation_key = h53_example_23_757 trigger = { h53_access_122 = yes h53_eligible_757 = yes } }
+    text = { localisation_key = h53_example_23_758 trigger = { h53_access_122 = yes h53_eligible_758 = yes } }
+    text = { localisation_key = h53_example_23_759 trigger = { h53_access_122 = yes h53_eligible_759 = yes } }
+}
+
+defined_text = {
+    name = h53_show_24
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_24 = yes } } }
+    text = { localisation_key = h53_example_24_760 trigger = { h53_access_123 = yes h53_eligible_760 = yes } }
+    text = { localisation_key = h53_example_24_761 trigger = { h53_access_123 = yes h53_eligible_761 = yes } }
+    text = { localisation_key = h53_example_24_762 trigger = { h53_access_123 = yes h53_eligible_762 = yes } }
+    text = { localisation_key = h53_example_24_763 trigger = { h53_access_123 = yes h53_eligible_763 = yes } }
+    text = { localisation_key = h53_example_24_764 trigger = { h53_access_123 = yes h53_eligible_764 = yes } }
+    text = { localisation_key = h53_example_24_765 trigger = { h53_access_123 = yes h53_eligible_765 = yes } }
+    text = { localisation_key = h53_example_24_766 trigger = { h53_access_123 = yes h53_eligible_766 = yes } }
+    text = { localisation_key = h53_example_24_767 trigger = { h53_access_123 = yes h53_eligible_767 = yes } }
+    text = { localisation_key = h53_example_24_768 trigger = { h53_access_123 = yes h53_eligible_768 = yes } }
+    text = { localisation_key = h53_example_24_769 trigger = { h53_access_124 = yes h53_eligible_769 = yes } }
+    text = { localisation_key = h53_example_24_770 trigger = { h53_access_124 = yes h53_eligible_770 = yes } }
+    text = { localisation_key = h53_example_24_771 trigger = { h53_access_124 = yes h53_eligible_771 = yes } }
+    text = { localisation_key = h53_example_24_772 trigger = { h53_access_124 = yes h53_eligible_772 = yes } }
+    text = { localisation_key = h53_example_24_773 trigger = { h53_access_124 = yes h53_eligible_773 = yes } }
+    text = { localisation_key = h53_example_24_774 trigger = { h53_access_124 = yes h53_eligible_774 = yes } }
+    text = { localisation_key = h53_example_24_775 trigger = { h53_access_124 = yes h53_eligible_775 = yes } }
+    text = { localisation_key = h53_example_24_776 trigger = { h53_access_125 = yes h53_eligible_776 = yes } }
+    text = { localisation_key = h53_example_24_777 trigger = { h53_access_125 = yes h53_eligible_777 = yes } }
+    text = { localisation_key = h53_example_24_778 trigger = { h53_access_125 = yes h53_eligible_778 = yes } }
+    text = { localisation_key = h53_example_24_779 trigger = { h53_access_125 = yes h53_eligible_779 = yes } }
+    text = { localisation_key = h53_example_24_780 trigger = { h53_access_125 = yes h53_eligible_780 = yes } }
+    text = { localisation_key = h53_example_24_781 trigger = { h53_access_125 = yes h53_eligible_781 = yes } }
+    text = { localisation_key = h53_example_24_782 trigger = { h53_access_126 = yes h53_eligible_782 = yes } }
+    text = { localisation_key = h53_example_24_783 trigger = { h53_access_126 = yes h53_eligible_783 = yes } }
+    text = { localisation_key = h53_example_24_784 trigger = { h53_access_126 = yes h53_eligible_784 = yes } }
+    text = { localisation_key = h53_example_24_785 trigger = { h53_access_126 = yes h53_eligible_785 = yes } }
+    text = { localisation_key = h53_example_24_786 trigger = { h53_access_126 = yes h53_eligible_786 = yes } }
+    text = { localisation_key = h53_example_24_787 trigger = { h53_access_126 = yes h53_eligible_787 = yes } }
+    text = { localisation_key = h53_example_24_788 trigger = { h53_access_126 = yes h53_eligible_788 = yes } }
+    text = { localisation_key = h53_example_24_789 trigger = { h53_access_127 = yes h53_eligible_789 = yes } }
+    text = { localisation_key = h53_example_24_790 trigger = { h53_access_127 = yes h53_eligible_790 = yes } }
+    text = { localisation_key = h53_example_24_791 trigger = { h53_access_127 = yes h53_eligible_791 = yes } }
+    text = { localisation_key = h53_example_24_792 trigger = { h53_access_127 = yes h53_eligible_792 = yes } }
+    text = { localisation_key = h53_example_24_793 trigger = { h53_access_127 = yes h53_eligible_793 = yes } }
+    text = { localisation_key = h53_example_24_794 trigger = { h53_access_127 = yes h53_eligible_794 = yes } }
+    text = { localisation_key = h53_example_24_795 trigger = { h53_access_127 = yes h53_eligible_795 = yes } }
+    text = { localisation_key = h53_example_24_796 trigger = { h53_access_127 = yes h53_eligible_796 = yes } }
+}
+
+defined_text = {
+    name = h53_show_25
+    random = no
+    text = { localisation_key = h53_no_mission trigger = { NOT = { h53_ready_25 = yes } } }
+    text = { localisation_key = h53_example_25_797 trigger = { h53_access_128 = yes h53_eligible_797 = yes } }
+    text = { localisation_key = h53_example_25_798 trigger = { h53_access_128 = yes h53_eligible_798 = yes } }
+    text = { localisation_key = h53_example_25_799 trigger = { h53_access_128 = yes h53_eligible_799 = yes } }
+    text = { localisation_key = h53_example_25_800 trigger = { h53_access_128 = yes h53_eligible_800 = yes } }
+    text = { localisation_key = h53_example_25_801 trigger = { h53_access_128 = yes h53_eligible_801 = yes } }
+    text = { localisation_key = h53_example_25_802 trigger = { h53_access_128 = yes h53_eligible_802 = yes } }
+    text = { localisation_key = h53_example_25_803 trigger = { h53_access_128 = yes h53_eligible_803 = yes } }
+    text = { localisation_key = h53_example_25_804 trigger = { h53_access_128 = yes h53_eligible_804 = yes } }
+    text = { localisation_key = h53_example_25_805 trigger = { h53_access_129 = yes h53_eligible_805 = yes } }
+    text = { localisation_key = h53_example_25_806 trigger = { h53_access_129 = yes h53_eligible_806 = yes } }
+    text = { localisation_key = h53_example_25_807 trigger = { h53_access_129 = yes h53_eligible_807 = yes } }
+    text = { localisation_key = h53_example_25_808 trigger = { h53_access_129 = yes h53_eligible_808 = yes } }
+    text = { localisation_key = h53_example_25_809 trigger = { h53_access_129 = yes h53_eligible_809 = yes } }
+    text = { localisation_key = h53_example_25_810 trigger = { h53_access_129 = yes h53_eligible_810 = yes } }
+    text = { localisation_key = h53_example_25_811 trigger = { h53_access_129 = yes h53_eligible_811 = yes } }
+    text = { localisation_key = h53_example_25_812 trigger = { h53_access_129 = yes h53_eligible_812 = yes } }
+    text = { localisation_key = h53_example_25_813 trigger = { h53_access_130 = yes h53_eligible_813 = yes } }
+    text = { localisation_key = h53_example_25_814 trigger = { h53_access_130 = yes h53_eligible_814 = yes } }
+    text = { localisation_key = h53_example_25_815 trigger = { h53_access_130 = yes h53_eligible_815 = yes } }
+    text = { localisation_key = h53_example_25_816 trigger = { h53_access_130 = yes h53_eligible_816 = yes } }
+    text = { localisation_key = h53_example_25_817 trigger = { h53_access_130 = yes h53_eligible_817 = yes } }
+    text = { localisation_key = h53_example_25_818 trigger = { h53_access_130 = yes h53_eligible_818 = yes } }
+    text = { localisation_key = h53_example_25_819 trigger = { h53_access_130 = yes h53_eligible_819 = yes } }
+    text = { localisation_key = h53_example_25_820 trigger = { h53_access_130 = yes h53_eligible_820 = yes } }
+    text = { localisation_key = h53_example_25_821 trigger = { h53_access_131 = yes h53_eligible_821 = yes } }
+    text = { localisation_key = h53_example_25_822 trigger = { h53_access_131 = yes h53_eligible_822 = yes } }
+    text = { localisation_key = h53_example_25_823 trigger = { h53_access_131 = yes h53_eligible_823 = yes } }
+    text = { localisation_key = h53_example_25_824 trigger = { h53_access_131 = yes h53_eligible_824 = yes } }
+    text = { localisation_key = h53_example_25_825 trigger = { h53_access_131 = yes h53_eligible_825 = yes } }
+    text = { localisation_key = h53_example_25_826 trigger = { h53_access_131 = yes h53_eligible_826 = yes } }
+    text = { localisation_key = h53_example_25_827 trigger = { h53_access_131 = yes h53_eligible_827 = yes } }
+    text = { localisation_key = h53_example_25_828 trigger = { h53_access_131 = yes h53_eligible_828 = yes } }
+    text = { localisation_key = h53_example_25_829 trigger = { h53_access_132 = yes h53_eligible_829 = yes } }
+    text = { localisation_key = h53_example_25_830 trigger = { h53_access_132 = yes h53_eligible_830 = yes } }
+    text = { localisation_key = h53_example_25_831 trigger = { h53_access_132 = yes h53_eligible_831 = yes } }
+    text = { localisation_key = h53_example_25_832 trigger = { h53_access_132 = yes h53_eligible_832 = yes } }
+    text = { localisation_key = h53_example_25_833 trigger = { h53_access_132 = yes h53_eligible_833 = yes } }
+    text = { localisation_key = h53_example_25_834 trigger = { h53_access_132 = yes h53_eligible_834 = yes } }
+    text = { localisation_key = h53_example_25_835 trigger = { h53_access_132 = yes h53_eligible_835 = yes } }
+}

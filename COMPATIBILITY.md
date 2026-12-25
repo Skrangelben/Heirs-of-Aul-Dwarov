@@ -1,14 +1,14 @@
 # Compatibility & load order
 
-**Heirs of Aul-Dwarov · v0.8.52 early alpha · EU4 1.37.5**
+**Heirs of Aul-Dwarov · v0.8.53 early alpha · EU4 1.37.5**
 
 For your first campaign, create a fresh playset with **just these three mods**, in this order.
 
 1. [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev)
-2. Dwarven Knowledge (AKT, version 1.6 in my test)
+2. [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) (Dwarven Knowledge 1.6 in my launcher)
 3. Heirs of Aul-Dwarov
 
-Please [start a fresh campaign](INSTALLATION.md). Idea and policy identifiers have changed. [Keep v0.8.50](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/tag/v0.8.50) for ongoing games and move its files aside before installing v0.8.52. I tested the GitLab build of Anbennar-PublicFork. Compatibility with the Steam edition, other builds and existing campaigns is unverified.
+Please [start a fresh campaign](INSTALLATION.md). Keep [v0.8.52](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/tag/v0.8.52) or [the matching earlier version](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases) for an ongoing save. Campaigns started before v0.8.53 may lack the records that drive later events. I used the GitLab build of Anbennar-PublicFork. I haven’t verified the Steam edition or multiplayer.
 
 I compared the Heirs files with AKT 1.6 again for this release. The 129 shared paths include exploration timing, all three policy files, idea requirements and the five resized experience icons. [See the integration guide and all shared AKT files](AKT_INTEGRATION.md).
 
@@ -33,8 +33,6 @@ I compared the files in the versions available to me. I haven’t playtested eve
 
 **Music packs are optional.** I found no shared game file paths with Anbennar Flavour Music, Anbennar – Dwarven Music or Anbennar – Insyaa Music Pack. I left them off for the stability test. Other cosmetic mods can still change interface files.
 
-## If something goes wrong
+[Known issues and test results](KNOWN_ISSUES.md) · [Player guide](guide/README.md)
 
-Please tell me your EU4 and mod versions, the full load order, the country and date, and what you clicked just before the problem. A screenshot helps with missing buttons. For a crash, keep a copy of the last working save. If possible, try the same steps in a fresh three-mod playset. Keep your original campaign and its playset intact.
-
-**Known issue under investigation.** A v0.8.48 test session crashed while saving after *The Last Bar of Iron*. In a short v0.8.49 test I repeated the vote in a prepared campaign and successfully saved, reloaded and advanced into the next month. The original cause remains unknown. I found no evidence linking that crash to the flag count.
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)

@@ -4,7 +4,7 @@ country_event = {
     id = hw51.101
     title = hw51.101.t
     desc = hw51.101.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_key_eventPicture
     is_triggered_only = yes
     trigger = { hw51_choose = yes }
     immediate = { hidden_effect = { clr_country_flag = hw51_called } }
@@ -22,7 +22,7 @@ country_event = {
     id = hw51.102
     title = hw51.102.t
     desc = hw51.102.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Builders_Guildhall_benches_eventPicture
     is_triggered_only = yes
     trigger = { h50_realm = yes full_idea_group = hw51_d10_ideas OR = { NOT = { has_country_flag = hw51_tutor } had_country_flag = { flag = hw51_tutor days = 3650 } } }
     option = {
@@ -56,7 +56,7 @@ country_event = {
     id = hw51.103
     title = hw51.103.t
     desc = hw51.103.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Balgar_Northgate_eventPicture
     is_triggered_only = yes
     trigger = { h50_realm = yes full_idea_group = hw51_m5_ideas is_at_war = no has_country_flag = hw51_war OR = { NOT = { has_country_flag = hw51_use_gate } had_country_flag = { flag = hw51_use_gate days = 3650 } } any_owned_province = { hw51_damaged = yes } }
     immediate = { hidden_effect = { random_owned_province = { limit = { hw51_damaged = yes } save_event_target_as = hw51_target } } }
@@ -80,7 +80,7 @@ country_event = {
     id = hw51.104
     title = hw51.104.t
     desc = hw51.104.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_train_image_eventPicture
     is_triggered_only = yes
     trigger = { h50_realm = yes full_idea_group = hw51_d12_ideas  OR = { NOT = { has_country_flag = hw51_use_depot } had_country_flag = { flag = hw51_use_depot days = 1825 } } any_owned_province = { hw51_hungry = yes } }
     immediate = { hidden_effect = { random_owned_province = { limit = { hw51_hungry = yes } save_event_target_as = hw51_target } } }
@@ -99,13 +99,13 @@ country_event = {
     id = hw51.1
     title = hw51.1.t
     desc = hw51.1.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_EV_lyceum_shelves_1_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a1_1 }
+    trigger = { h53_incident_1 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 1 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.1.opt1
-        add_prestige = 5
+        if = { limit = { NOT = { check_variable = { which = h53_archived_lamps value = 1 } } } DA_gain_adk_effect = { add = 1 } hidden_effect = { set_variable = { which = h53_archived_lamps value = 1 } } } else = { add_prestige = 5 }
     }
     option = {
         name = hw51.1.opt2
@@ -122,18 +122,22 @@ country_event = {
     id = hw51.2
     title = hw51.2.t
     desc = hw51.2.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Sleepers_Hall_altar_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a2_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 2 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_2 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 2 } set_variable = { which = h50_wait value = 8 } set_variable = { which = h53_niche_seen value = 1 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.2.opt1
-        add_prestige = 5
+        add_prestige = 3
     }
     option = {
         name = hw51.2.opt2
-        trigger = { treasury = 20 }
-        if = { limit = { treasury = 20 } add_treasury = -20 add_adm_power = 10 }
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = h53_niche duration = 1825 } } }
+    }
+    option = {
+        name = hw51.2.opt3
+        if = { limit = { has_estate = estate_church NOT = { estate_loyalty = { estate = estate_church loyalty = 95.001 } } } add_estate_loyalty = { estate = estate_church loyalty = 5 } } else = { add_adm_power = 5 }
     }
 }
 
@@ -141,9 +145,9 @@ country_event = {
     id = hw51.3
     title = hw51.3.t
     desc = hw51.3.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_coin_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a3_1 }
+    trigger = { h53_incident_3 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 3 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.3.opt1
@@ -154,25 +158,32 @@ country_event = {
         name = hw51.3.opt2
         add_prestige = 2
     }
+    option = {
+        name = hw51.3.opt3
+        if = { limit = { corruption = 0.05 } add_corruption = -0.05 } else = { add_adm_power = 5 }
+    }
 }
 
 country_event = {
     id = hw51.4
     title = hw51.4.t
     desc = hw51.4.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_birth_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a4_1 any_owned_province = { is_colony = yes } }
-    immediate = { hidden_effect = { random_owned_province = { limit = { is_colony = yes } save_event_target_as = hw51_place } set_variable = { which = h50_prev value = 4 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_4 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 4 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { continent = serpentspine is_colony = yes colonysize = 300 NOT = { colonysize = 951 } NOT = { check_variable = { which = h53_first_birth value = 1 } } } save_event_target_as = hw51_place set_variable = { which = h53_first_birth value = 1 } } } }
     option = {
         name = hw51.4.opt1
-        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT is_colony = yes } }
-        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT is_colony = yes } } add_treasury = -20 event_target:hw51_place = { add_colonysize = 30 } }
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT is_colony = yes NOT = { colonysize = 951 } } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT is_colony = yes NOT = { colonysize = 951 } } } add_treasury = -20 event_target:hw51_place = { add_colonysize = 30 } }
     }
     option = {
         name = hw51.4.opt2
-        trigger = { event_target:hw51_place = { owned_by = ROOT is_colony = yes } }
-        if = { limit = { event_target:hw51_place = { owned_by = ROOT is_colony = yes } } add_adm_power = 5 }
+        add_adm_power = 5
+    }
+    option = {
+        name = hw51.4.opt3
+        add_prestige = 2
     }
 }
 
@@ -180,21 +191,26 @@ country_event = {
     id = hw51.5
     title = hw51.5.t
     desc = hw51.5.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Magistrates_Vault_door_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a5_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 5 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_5 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 5 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.5.opt1
-        trigger = { adm_power = 10 }
-        if = { limit = { adm_power = 10 } add_adm_power = -10 capital_scope = { add_province_modifier = { name = hw51_tale_a50 duration = 3650 } } }
+        trigger = { adm_power = 10 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { adm_power = 10 event_target:hw51_place = { owned_by = ROOT  } } add_adm_power = -10 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a50 duration = 3650 } } }
     }
     option = {
         name = hw51.5.opt2
-        add_treasury = 15 capital_scope = { add_province_modifier = { name = hw51_tale_a51 duration = 1825 } }
+        add_dip_power = 5
     }
     option = {
         name = hw51.5.opt3
+        trigger = { event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT  } } add_treasury = 15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a51 duration = 1825 } } }
+    }
+    option = {
+        name = hw51.5.opt4
         trigger = { h50_can_earn = yes adm_power = 10 }
         if = { limit = { h50_can_earn = yes adm_power = 10 } add_adm_power = -10 add_ruler_modifier = { name = h50_honour_scale duration = -1 } }
     }
@@ -204,18 +220,22 @@ country_event = {
     id = hw51.6
     title = hw51.6.t
     desc = hw51.6.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Argrastun_nave_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a6_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 6 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_6 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 6 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } any_neighbor_province = { owned_by = ROOT is_city = yes NOT = { religion = PREV } } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.6.opt1
-        trigger = { treasury = 20 }
-        if = { limit = { treasury = 20 } add_treasury = -20 capital_scope = { add_province_modifier = { name = hw51_tale_a60 duration = 1825 } } }
+        add_dip_power = 5
     }
     option = {
         name = hw51.6.opt2
-        add_dip_power = 5
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a60 duration = 1825 } } }
+    }
+    option = {
+        name = hw51.6.opt3
+        add_prestige = 3
     }
 }
 
@@ -223,21 +243,25 @@ country_event = {
     id = hw51.7
     title = hw51.7.t
     desc = hw51.7.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_school_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a7_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 7 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_7 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 7 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = DA_education_building_1 has_building = DA_education_building_2 has_building = DA_education_building_3 has_building = university } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.7.opt1
-        trigger = { treasury = 15 }
-        if = { limit = { treasury = 15 } add_treasury = -15 capital_scope = { add_province_modifier = { name = hw51_tale_a70 duration = 1825 } } }
+        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a70 duration = 1825 } } }
     }
     option = {
         name = hw51.7.opt2
-        add_adm_power = 5
+        if = { limit = { h53_teach_Mechanics = yes event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = DA_education_building_1 has_building = DA_education_building_2 has_building = DA_education_building_3 has_building = university } } } event_target:hw51_place = { DA_Tech_prov.Mechanics = { amount = 100 } } } else = { add_adm_power = 5 }
     }
     option = {
         name = hw51.7.opt3
+        add_prestige = 2
+    }
+    option = {
+        name = hw51.7.opt4
         trigger = { h50_can_earn = yes adm_power = 10 }
         if = { limit = { h50_can_earn = yes adm_power = 10 } add_adm_power = -10 add_ruler_modifier = { name = h50_honour_scale duration = -1 } }
     }
@@ -247,10 +271,10 @@ country_event = {
     id = hw51.8
     title = hw51.8.t
     desc = hw51.8.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_ILL_quarantine_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = DA_Medicine_ideas1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 8 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_8 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 8 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { DA_ILL_is_quarantined = yes controlled_by = ROOT } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.8.opt1
         trigger = { treasury = 15 }
@@ -260,23 +284,31 @@ country_event = {
         name = hw51.8.opt2
         add_adm_power = 5
     }
+    option = {
+        name = hw51.8.opt3
+        add_country_modifier = { name = h53_med duration = 2190 }
+    }
 }
 
 country_event = {
     id = hw51.9
     title = hw51.9.t
     desc = hw51.9.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_research_steam_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = DA_Mechanics_ideas1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 9 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_9 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 9 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no DA_mining_has_any_mine = yes } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.9.opt1
-        trigger = { treasury = 20 }
-        if = { limit = { treasury = 20 } add_treasury = -20 capital_scope = { add_province_modifier = { name = hw51_tale_a90 duration = 1825 } } }
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a90 duration = 1825 } } }
     }
     option = {
         name = hw51.9.opt2
+        add_country_modifier = { name = h53_mech duration = 2190 }
+    }
+    option = {
+        name = hw51.9.opt3
         add_adm_power = 5
     }
 }
@@ -285,10 +317,10 @@ country_event = {
     id = hw51.10
     title = hw51.10.t
     desc = hw51.10.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_kitchen_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a10_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 10 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_10 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 10 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no DA_mining_has_any_mine = yes OR = { has_metal_goods = yes trade_goods = gold trade_goods = silver trade_goods = mithril trade_goods = gems } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.10.opt1
         trigger = { adm_power = 10 }
@@ -296,26 +328,42 @@ country_event = {
     }
     option = {
         name = hw51.10.opt2
-        add_country_modifier = { name = hw51_tale_a101 duration = 1095 }
+        trigger = { event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no DA_mining_has_any_mine = yes OR = { has_metal_goods = yes trade_goods = gold trade_goods = silver trade_goods = mithril trade_goods = gems } } }
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no DA_mining_has_any_mine = yes OR = { has_metal_goods = yes trade_goods = gold trade_goods = silver trade_goods = mithril trade_goods = gems } } } event_target:hw51_place = { add_province_modifier = { name = h53_partners duration = 1095 } } }
+    }
+    option = {
+        name = hw51.10.opt3
+        add_adm_power = 5
     }
 }
 
 country_event = {
     id = hw51.11
     title = hw51.11.t
-    desc = hw51.11.d
-    picture = BIG_BOOK_eventPicture
+    desc = { trigger = { hw51_crown = yes } desc = hw51.11.d }
+    desc = { trigger = { hw51_charters = yes } desc = hw51.11.alt }
+    picture = DA_Balgar_Northgate_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_a11_1 hw51_bound = yes }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 11 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_11 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 11 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no is_capital = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.11.opt1
-        add_prestige = 5 capital_scope = { add_province_modifier = { name = hw51_tale_a110 duration = 1825 } }
+        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a111 duration = 1825 } } }
     }
     option = {
         name = hw51.11.opt2
-        trigger = { treasury = 15 }
-        if = { limit = { treasury = 15 } add_treasury = -15 capital_scope = { add_province_modifier = { name = hw51_tale_a111 duration = 1825 } } }
+        trigger = { hw51_crown = yes event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { hw51_crown = yes event_target:hw51_place = { owned_by = ROOT  } } add_prestige = 5 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a110 duration = 1825 } } }
+    }
+    option = {
+        name = hw51.11.opt3
+        trigger = { hw51_charters = yes event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { hw51_charters = yes event_target:hw51_place = { owned_by = ROOT  } } add_prestige = 5 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a110 duration = 1825 } } }
+    }
+    option = {
+        name = hw51.11.opt4
+        add_dip_power = 5
     }
 }
 
@@ -323,24 +371,23 @@ country_event = {
     id = hw51.12
     title = hw51.12.t
     desc = hw51.12.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_forge_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = ha88_industry_1 any_owned_province = { hw51_workshop = yes } }
-    immediate = { hidden_effect = { random_owned_province = { limit = { hw51_workshop = yes } save_event_target_as = hw51_place } set_variable = { which = h50_prev value = 12 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_12 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 12 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.12.opt1
-        trigger = { treasury = 25 event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } }
-        if = { limit = { treasury = 25 event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } } add_treasury = -25 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a120 duration = 1825 } } }
+        trigger = { treasury = 25 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 25 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -25 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a120 duration = 1825 } } }
     }
     option = {
         name = hw51.12.opt2
-        trigger = { event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } }
-        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } } event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a121 duration = 1825 } } }
+        trigger = { event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT  } } event_target:hw51_place = { add_province_modifier = { name = hw51_tale_a121 duration = 1825 } } }
     }
     option = {
         name = hw51.12.opt3
-        trigger = { NOT = { event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } } }
-        if = { limit = { NOT = { event_target:hw51_place = { owned_by = ROOT hw51_workshop = yes } } } add_prestige = 1 }
+        add_adm_power = 5
     }
     option = {
         name = hw51.12.opt4
@@ -353,10 +400,10 @@ country_event = {
     id = hw51.13
     title = hw51.13.t
     desc = hw51.13.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_EV_expedition_camp_1_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d1_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 13 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_13 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 13 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no OR = { province_group = hold_province has_terrain = dwarven_road } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.13.opt1
         add_country_modifier = { name = hw51_tale_d10 duration = 1095 }
@@ -371,9 +418,9 @@ country_event = {
     id = hw51.14
     title = hw51.14.t
     desc = hw51.14.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_HM_banquet_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d2_1 }
+    trigger = { h53_incident_14 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 14 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.14.opt1
@@ -382,7 +429,11 @@ country_event = {
     }
     option = {
         name = hw51.14.opt2
-        add_dip_power = 5
+        if = { limit = { has_estate = estate_mages NOT = { estate_loyalty = { estate = estate_mages loyalty = 95.001 } } } add_estate_loyalty = { estate = estate_mages loyalty = 5 } } else = { add_dip_power = 5 }
+    }
+    option = {
+        name = hw51.14.opt3
+        add_prestige = 2
     }
 }
 
@@ -390,10 +441,10 @@ country_event = {
     id = hw51.15
     title = hw51.15.t
     desc = hw51.15.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_weight_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d3_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 15 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_15 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 15 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { continent = serpentspine hw87_open = yes has_siege = no OR = { has_trade_building_trigger = yes province_has_center_of_trade_of_level = 1 } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.15.opt1
         add_treasury = 20
@@ -413,10 +464,10 @@ country_event = {
     id = hw51.16
     title = hw51.16.t
     desc = hw51.16.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_EV_sealed_ring_descent_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d4_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 16 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_16 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 16 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_province_modifier = DA_HX_company_below has_province_flag = DA_expedition_in_progress } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.16.opt1
         trigger = { treasury = 20 }
@@ -426,16 +477,20 @@ country_event = {
         name = hw51.16.opt2
         add_dip_power = 5
     }
+    option = {
+        name = hw51.16.opt3
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no OR = { has_province_modifier = DA_HX_company_below has_province_flag = DA_expedition_in_progress }  } } event_target:hw51_place = { add_province_modifier = { name = h53_passage duration = 730 } } } else = { add_mil_power = 5 }
+    }
 }
 
 country_event = {
     id = hw51.17
     title = hw51.17.t
     desc = hw51.17.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Balgar_Road_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d5_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 17 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_17 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 17 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no has_terrain = dwarven_road any_neighbor_province = { owned_by = ROOT is_city = yes } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.17.opt1
         trigger = { treasury = 15 }
@@ -443,7 +498,11 @@ country_event = {
     }
     option = {
         name = hw51.17.opt2
-        add_dip_power = 5
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no has_terrain = dwarven_road any_neighbor_province = { owned_by = ROOT is_city = yes } province_trade_power = 0.001 } } event_target:hw51_place = { add_province_modifier = { name = h53_receipt duration = 1095 } } } else = { add_dip_power = 5 }
+    }
+    option = {
+        name = hw51.17.opt3
+        add_prestige = 2
     }
 }
 
@@ -451,10 +510,10 @@ country_event = {
     id = hw51.18
     title = hw51.18.t
     desc = hw51.18.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_bench_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d6_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 18 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_18 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 18 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no anbexp_sund_can_petition = yes } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.18.opt1
         trigger = { treasury = 15 }
@@ -462,7 +521,11 @@ country_event = {
     }
     option = {
         name = hw51.18.opt2
-        add_dip_power = 5
+        if = { limit = { ha88_session = yes has_active_debate = yes event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no anbexp_sund_can_petition = yes NOT = { has_province_modifier = anbexp_hold_content } } } event_target:hw51_place = { anbexp_hold_mood_up = yes } } else = { add_dip_power = 5 }
+    }
+    option = {
+        name = hw51.18.opt3
+        add_adm_power = 5
     }
 }
 
@@ -470,18 +533,22 @@ country_event = {
     id = hw51.19
     title = hw51.19.t
     desc = hw51.19.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Dwarven_Rune_image_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = DA_Arcane_arts_ideas1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 19 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_19 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 19 } set_variable = { which = h50_wait value = 8 } set_variable = { which = h53_rune_generation which = DA_research_generation } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.19.opt1
-        trigger = { treasury = 15 }
-        if = { limit = { treasury = 15 } add_treasury = -15 add_country_modifier = { name = hw51_tale_d70 duration = 1095 } }
+        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no } OR = { h53_rune_project = yes h53_teach_Magic_Theory = yes } }
+        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no } OR = { h53_rune_project = yes h53_teach_Magic_Theory = yes } } add_treasury = -15 if = { limit = { h53_rune_project = yes } DA_Research_add = { amount = 2 } } else = { event_target:hw51_place = { DA_Tech_prov.Magic_Theory = { amount = 100 } } } }
     }
     option = {
         name = hw51.19.opt2
         add_dip_power = 5
+    }
+    option = {
+        name = hw51.19.opt3
+        add_prestige = 2
     }
 }
 
@@ -489,18 +556,22 @@ country_event = {
     id = hw51.20
     title = hw51.20.t
     desc = hw51.20.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Alchemy_material_image_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = DA_Alchemy_ideas1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 20 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_20 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 20 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.20.opt1
-        trigger = { treasury = 10 }
-        if = { limit = { treasury = 10 } add_treasury = -10 add_country_modifier = { name = hw51_tale_d80 duration = 1095 } }
+        trigger = { treasury = 15 h53_teach_Alchemy = yes event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } }
+        if = { limit = { treasury = 15 h53_teach_Alchemy = yes event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } } } add_treasury = -15 event_target:hw51_place = { DA_Tech_prov.Alchemy = { amount = 100 } } }
     }
     option = {
         name = hw51.20.opt2
         add_dip_power = 5
+    }
+    option = {
+        name = hw51.20.opt3
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no OR = { has_building = DA_Alchemy_workshop_0 has_building = DA_Alchemy_workshop_1 has_building = DA_Alchemy_workshop_2 has_building = DA_Alchemy_workshop_3 } hw51_water = yes } } event_target:hw51_place = { add_province_modifier = { name = h53_pipes duration = 1095 } } } else = { add_adm_power = 5 }
     }
 }
 
@@ -508,17 +579,22 @@ country_event = {
     id = hw51.21
     title = hw51.21.t
     desc = hw51.21.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_key_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d9_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 21 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_21 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 21 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no has_province_modifier = h53_homecoming NOT = { check_variable = { which = h53_key_returned value = 1 } } } save_event_target_as = hw51_place set_variable = { which = h53_key_returned value = 1 } } } }
     option = {
         name = hw51.21.opt1
         add_prestige = 5
     }
     option = {
         name = hw51.21.opt2
-        add_dip_power = 5
+        trigger = { treasury = 25 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 25 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -25 event_target:hw51_place = { add_province_modifier = { name = h53_home duration = 1825 } } }
+    }
+    option = {
+        name = hw51.21.opt3
+        add_dip_power = 10
     }
 }
 
@@ -526,18 +602,22 @@ country_event = {
     id = hw51.22
     title = hw51.22.t
     desc = hw51.22.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_research_facility_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d10_1 hw51_hosting = yes full_idea_group = hw51_d10_ideas }
+    trigger = { h53_incident_22 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 22 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.22.opt1
-        trigger = { treasury = 20 }
-        if = { limit = { treasury = 20 } add_treasury = -20 if = { limit = { has_country_flag = hw51_master_Medicine } add_country_modifier = { name = hw51_apprentice_Medicine duration = 730 } } if = { limit = { has_country_flag = hw51_master_Mechanics } add_country_modifier = { name = hw51_apprentice_Mechanics duration = 730 } } if = { limit = { has_country_flag = hw51_master_Arcane_Arts } add_country_modifier = { name = hw51_apprentice_Arcane_Arts duration = 730 } } if = { limit = { has_country_flag = hw51_master_Alchemy } add_country_modifier = { name = hw51_apprentice_Alchemy duration = 730 } } if = { limit = { has_country_flag = hw51_master_Metallurgy } add_country_modifier = { name = hw51_apprentice_Metallurgy duration = 730 } } }
+        trigger = { treasury = 20 hw51_hosting = yes }
+        if = { limit = { treasury = 20 hw51_hosting = yes } add_treasury = -20 if = { limit = { has_country_flag = hw51_master_Medicine } add_country_modifier = { name = hw51_apprentice_Medicine duration = 2190 } } else_if = { limit = { has_country_flag = hw51_master_Mechanics } add_country_modifier = { name = hw51_apprentice_Mechanics duration = 2190 } } else_if = { limit = { has_country_flag = hw51_master_Arcane_Arts } add_country_modifier = { name = hw51_apprentice_Arcane_Arts duration = 2190 } } else_if = { limit = { has_country_flag = hw51_master_Alchemy } add_country_modifier = { name = hw51_apprentice_Alchemy duration = 2190 } } else_if = { limit = { has_country_flag = hw51_master_Metallurgy } add_country_modifier = { name = hw51_apprentice_Metallurgy duration = 2190 } } }
     }
     option = {
         name = hw51.22.opt2
         add_dip_power = 5
+    }
+    option = {
+        name = hw51.22.opt3
+        add_prestige = 2
     }
 }
 
@@ -545,22 +625,26 @@ country_event = {
     id = hw51.23
     title = hw51.23.t
     desc = hw51.23.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_forge_goblin_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = ha88_peoples_1 any_owned_province = { hp86_lease = yes hw87_open = yes } }
-    immediate = { hidden_effect = { random_owned_province = { limit = { hp86_lease = yes hw87_open = yes } save_event_target_as = hw51_place } set_variable = { which = h50_prev value = 23 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_23 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 23 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { hp86_permit_goblin = yes } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.23.opt1
-        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT hp86_lease = yes hw87_open = yes } }
-        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT hp86_lease = yes hw87_open = yes } } add_treasury = -15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_d110 duration = 1825 } } }
+        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { hp86_permit_goblin = yes } } }
+        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes } has_siege = no has_province_modifier = hp86_family_goblin has_goblin_minority_trigger = yes owner = { hp86_permit_goblin = yes } } } add_treasury = -15 small_increase_of_goblin_tolerance_effect = yes }
     }
     option = {
         name = hw51.23.opt2
-        trigger = { event_target:hw51_place = { owned_by = ROOT hp86_lease = yes hw87_open = yes } }
-        if = { limit = { event_target:hw51_place = { owned_by = ROOT hp86_lease = yes hw87_open = yes } } add_dip_power = 5 }
+        trigger = { event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT  } } event_target:hw51_place = { add_province_modifier = { name = hw51_tale_d110 duration = 1825 } } }
     }
     option = {
         name = hw51.23.opt3
+        add_dip_power = 5
+    }
+    option = {
+        name = hw51.23.opt4
         trigger = { h50_can_earn = yes dip_power = 10 }
         if = { limit = { h50_can_earn = yes dip_power = 10 } add_dip_power = -10 add_ruler_modifier = { name = h50_honour_bridge duration = -1 } }
     }
@@ -570,19 +654,22 @@ country_event = {
     id = hw51.24
     title = hw51.24.t
     desc = hw51.24.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Railway_HQ_Wonder_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_d12_1 any_owned_province = { hw51_freight = yes } }
-    immediate = { hidden_effect = { random_owned_province = { limit = { hw51_freight = yes } save_event_target_as = hw51_place } set_variable = { which = h50_prev value = 24 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_24 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 24 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw51_freight = yes } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.24.opt1
-        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT hw51_freight = yes } }
-        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT hw51_freight = yes } } add_treasury = -15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_d120 duration = 1095 } } }
+        trigger = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 15 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -15 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_d120 duration = 1095 } } }
     }
     option = {
         name = hw51.24.opt2
-        trigger = { event_target:hw51_place = { owned_by = ROOT hw51_freight = yes } }
-        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw51_freight = yes } } add_treasury = 10 }
+        add_treasury = 10
+    }
+    option = {
+        name = hw51.24.opt3
+        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw51_freight = yes  } } event_target:hw51_place = { add_province_modifier = { name = h53_packing duration = 1095 } } } else = { add_dip_power = 5 }
     }
 }
 
@@ -590,9 +677,9 @@ country_event = {
     id = hw51.25
     title = hw51.25.t
     desc = hw51.25.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Halanna_gun_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m1_1 }
+    trigger = { h53_incident_25 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 25 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.25.opt1
@@ -603,16 +690,20 @@ country_event = {
         name = hw51.25.opt2
         add_mil_power = 5
     }
+    option = {
+        name = hw51.25.opt3
+        add_prestige = 2
+    }
 }
 
 country_event = {
     id = hw51.26
     title = hw51.26.t
     desc = hw51.26.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_cart_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m2_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 26 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_26 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 26 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province has_siege = yes controlled_by = ROOT continent = serpentspine } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.26.opt1
         trigger = { manpower = 0.1 }
@@ -620,7 +711,11 @@ country_event = {
     }
     option = {
         name = hw51.26.opt2
-        add_mil_power = 5
+        if = { limit = { war_exhaustion = 0.25 } add_war_exhaustion = -0.25 } else = { add_mil_power = 5 }
+    }
+    option = {
+        name = hw51.26.opt3
+        add_prestige = 2
     }
 }
 
@@ -628,10 +723,10 @@ country_event = {
     id = hw51.27
     title = hw51.27.t
     desc = hw51.27.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_bell_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m3_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 27 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_27 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 27 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no OR = { hw87_metalworking_workshop_operating = yes AND = { province_group = hold_province has_production_building_trigger = yes } } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.27.opt1
         trigger = { treasury = 15 }
@@ -639,7 +734,11 @@ country_event = {
     }
     option = {
         name = hw51.27.opt2
-        add_mil_power = 5
+        if = { limit = { h53_teach_Metallurgy = yes event_target:hw51_place = { owned_by = ROOT hw87_open = yes has_siege = no OR = { hw87_metalworking_workshop_operating = yes AND = { province_group = hold_province has_production_building_trigger = yes } } OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes has_building = DA_Smelting_Furnace_0 has_building = DA_Smelting_Furnace_1 has_building = DA_Smelting_Furnace_2 has_building = DA_Smelting_Furnace_3 } } } event_target:hw51_place = { DA_Tech_prov.Metallurgy = { amount = 100 } } } else = { add_mil_power = 5 }
+    }
+    option = {
+        name = hw51.27.opt3
+        add_prestige = 2
     }
 }
 
@@ -647,9 +746,9 @@ country_event = {
     id = hw51.28
     title = hw51.28.t
     desc = hw51.28.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_muster_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m4_1 }
+    trigger = { h53_incident_28 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 28 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.28.opt1
@@ -660,28 +759,36 @@ country_event = {
         trigger = { treasury = 15 }
         if = { limit = { treasury = 15 } add_treasury = -15 add_manpower = 0.15 }
     }
+    option = {
+        name = hw51.28.opt3
+        add_prestige = 2
+    }
 }
 
 country_event = {
     id = hw51.29
     title = hw51.29.t
     desc = hw51.29.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Builders_Guildhall_benches_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m5_1 any_owned_province = { hw51_fort = yes } }
-    immediate = { hidden_effect = { random_owned_province = { limit = { hw51_fort = yes } save_event_target_as = hw51_place } set_variable = { which = h50_prev value = 29 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_29 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 29 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw51_fort = yes has_siege = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.29.opt1
-        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT hw51_fort = yes } }
-        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT hw51_fort = yes } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_m50 duration = 1095 } } }
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT  } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = hw51_tale_m50 duration = 1095 } } }
     }
     option = {
         name = hw51.29.opt2
-        trigger = { event_target:hw51_place = { owned_by = ROOT hw51_fort = yes } }
-        if = { limit = { event_target:hw51_place = { owned_by = ROOT hw51_fort = yes } } add_country_modifier = { name = hw51_tale_m51 duration = 1095 } }
+        add_country_modifier = { name = hw51_tale_m51 duration = 2190 }
     }
     option = {
         name = hw51.29.opt3
+        trigger = { NOT = { treasury = 20 } }
+        if = { limit = { NOT = { treasury = 20 } } add_prestige = 2 }
+    }
+    option = {
+        name = hw51.29.opt4
         trigger = { h50_can_earn = yes mil_power = 10 }
         if = { limit = { h50_can_earn = yes mil_power = 10 } add_mil_power = -10 add_ruler_modifier = { name = h50_honour_lamp duration = -1 } }
     }
@@ -691,9 +798,9 @@ country_event = {
     id = hw51.30
     title = hw51.30.t
     desc = hw51.30.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_GN_ev_ledgers_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m6_1 }
+    trigger = { h53_incident_30 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 30 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.30.opt1
@@ -704,24 +811,32 @@ country_event = {
         name = hw51.30.opt2
         add_mil_power = 5
     }
+    option = {
+        name = hw51.30.opt3
+        add_dip_power = 5
+    }
 }
 
 country_event = {
     id = hw51.31
     title = hw51.31.t
     desc = hw51.31.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_forge_rune_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = DA_Metallurgy_ideas1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 31 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_31 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 31 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_open = yes has_siege = no OR = { hw87_metalworking_workshop_operating = yes hw87_cannon_foundry_operating = yes AND = { DA_mining_has_any_mine = yes OR = { trade_goods = iron trade_goods = mithril } } } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.31.opt1
         trigger = { treasury = 15 }
-        if = { limit = { treasury = 15 } add_treasury = -15 add_country_modifier = { name = hw51_tale_m70 duration = 1095 } }
+        if = { limit = { treasury = 15 } add_treasury = -15 add_country_modifier = { name = hw51_tale_m70 duration = 2190 } }
     }
     option = {
         name = hw51.31.opt2
         add_mil_power = 5
+    }
+    option = {
+        name = hw51.31.opt3
+        add_prestige = 3
     }
 }
 
@@ -729,21 +844,26 @@ country_event = {
     id = hw51.32
     title = hw51.32.t
     desc = hw51.32.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Amldavhad_deeps_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = ha88_spine_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 32 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_32 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 32 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { continent = serpentspine units_in_province = ROOT controlled_by = ROOT } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.32.opt1
-        trigger = { manpower = 0.05 }
-        if = { limit = { manpower = 0.05 } add_manpower = -0.05 add_prestige = 5 }
+        trigger = { treasury = 10 }
+        if = { limit = { treasury = 10 } add_treasury = -10 add_country_modifier = { name = h53_silent duration = 730 } }
     }
     option = {
         name = hw51.32.opt2
-        add_mil_power = 5
+        if = { limit = { is_at_war = yes army_size = 1 } add_country_modifier = { name = h53_inspection duration = 365 } } else = { add_mil_power = 5 }
     }
     option = {
         name = hw51.32.opt3
+        trigger = { NOT = { treasury = 10 } }
+        if = { limit = { NOT = { treasury = 10 } } add_prestige = 2 }
+    }
+    option = {
+        name = hw51.32.opt4
         trigger = { h50_can_earn = yes mil_power = 10 }
         if = { limit = { h50_can_earn = yes mil_power = 10 } add_mil_power = -10 add_ruler_modifier = { name = h50_honour_lamp duration = -1 } }
     }
@@ -753,9 +873,9 @@ country_event = {
     id = hw51.33
     title = hw51.33.t
     desc = hw51.33.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Amldavhad_rings_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m9_1 }
+    trigger = { h53_incident_33 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 33 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.33.opt1
@@ -766,15 +886,19 @@ country_event = {
         name = hw51.33.opt2
         add_mil_power = 5
     }
+    option = {
+        name = hw51.33.opt3
+        add_prestige = 3
+    }
 }
 
 country_event = {
     id = hw51.34
     title = hw51.34.t
     desc = hw51.34.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Amldavhad_drill_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = hw51_m10_1 }
+    trigger = { h53_incident_34 = yes }
     immediate = { hidden_effect = { set_variable = { which = h50_prev value = 34 } set_variable = { which = h50_wait value = 8 } } }
     option = {
         name = hw51.34.opt1
@@ -785,20 +909,24 @@ country_event = {
         name = hw51.34.opt2
         add_mil_power = 5
     }
+    option = {
+        name = hw51.34.opt3
+        if = { limit = { has_dlc = "Cradle of Civilization" NOT = { army_professionalism = 0.996 } } add_army_professionalism = 0.005 } else = { add_prestige = 2 }
+    }
 }
 
 country_event = {
     id = hw51.35
     title = hw51.35.t
     desc = hw51.35.d
-    picture = BIG_BOOK_eventPicture
+    picture = Heirs53_shield_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = ha88_army_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 35 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_35 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 35 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.35.opt1
-        trigger = { treasury = 20 }
-        if = { limit = { treasury = 20 } add_treasury = -20 add_country_modifier = { name = hw51_tale_m110 duration = 1095 } }
+        trigger = { treasury = 20 event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } } }
+        if = { limit = { treasury = 20 event_target:hw51_place = { owned_by = ROOT province_group = hold_province hw87_open = yes has_siege = no OR = { has_building = temple has_building = cathedral } } } add_treasury = -20 event_target:hw51_place = { add_province_modifier = { name = h53_household duration = 1825 } } }
     }
     option = {
         name = hw51.35.opt2
@@ -806,13 +934,12 @@ country_event = {
     }
     option = {
         name = hw51.35.opt3
-        trigger = { h50_can_earn = yes mil_power = 10 }
-        if = { limit = { h50_can_earn = yes mil_power = 10 } add_mil_power = -10 add_ruler_modifier = { name = h50_honour_lamp duration = -1 } }
+        add_mil_power = 5 if = { limit = { uses_devotion = yes } add_devotion = 5 }
     }
     option = {
         name = hw51.35.opt4
-        trigger = { OR = { government = theocracy has_government_attribute = enables_divine_idea_group } }
-        if = { limit = { OR = { government = theocracy has_government_attribute = enables_divine_idea_group } } add_devotion = 5 add_mil_power = 5 }
+        trigger = { h50_can_earn = yes mil_power = 10 }
+        if = { limit = { h50_can_earn = yes mil_power = 10 } add_mil_power = -10 add_ruler_modifier = { name = h50_honour_lamp duration = -1 } }
     }
 }
 
@@ -820,17 +947,21 @@ country_event = {
     id = hw51.36
     title = hw51.36.t
     desc = hw51.36.d
-    picture = BIG_BOOK_eventPicture
+    picture = DA_Halanna_foundry_eventPicture
     is_triggered_only = yes
-    trigger = { h50_at_table = yes has_idea = ha88_arsenal_1 }
-    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 36 } set_variable = { which = h50_wait value = 8 } } }
+    trigger = { h53_incident_36 = yes }
+    immediate = { hidden_effect = { set_variable = { which = h50_prev value = 36 } set_variable = { which = h50_wait value = 8 } random_owned_province = { limit = { hw87_cannon_foundry_operating = yes has_siege = no } save_event_target_as = hw51_place } } }
     option = {
         name = hw51.36.opt1
         trigger = { treasury = 25 }
-        if = { limit = { treasury = 25 } add_treasury = -25 add_country_modifier = { name = hw51_tale_m120 duration = 1095 } }
+        if = { limit = { treasury = 25 } add_treasury = -25 add_country_modifier = { name = hw51_tale_m120 duration = 2190 } }
     }
     option = {
         name = hw51.36.opt2
-        add_mil_power = 5
+        add_country_modifier = { name = h53_serial duration = 730 }
+    }
+    option = {
+        name = hw51.36.opt3
+        add_adm_power = 5
     }
 }

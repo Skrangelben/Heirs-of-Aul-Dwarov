@@ -4,7 +4,7 @@ country_event = {
     id = hw87.1
     title = hw87.1.t
     desc = hw87.1.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_benches_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes }
     option = { name = hw87.1.a custom_tooltip = hw87_active_tt custom_tooltip = hw87_routes_tt hidden_effect = { country_event = { id = hw87.2 } } }
@@ -26,7 +26,7 @@ province_event = {
     id = hw87.4
     title = hw87.4.t
     desc = hw87.4.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_room_eventPicture
     is_triggered_only = yes
     trigger = { owned_by = FROM hw87_dispute = yes }
     option = {
@@ -64,7 +64,7 @@ country_event = {
     id = hw87.2
     title = hw87.2.t
     desc = hw87.2.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_floor_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes }
     option = { name = hw87.back hidden_effect = { country_event = { id = hw87.1 } } }
@@ -75,7 +75,7 @@ country_event = {
     id = hw87.3
     title = hw87.3.t
     desc = hw87.3.d
-    picture = COURT_eventPicture
+    picture = DA_The_Dwarven_Workshop_Wonder_eventPicture
     is_triggered_only = yes
     trigger = { hp86_realm = yes }
     option = { name = hw87.back hidden_effect = { country_event = { id = hw87.1 } } }

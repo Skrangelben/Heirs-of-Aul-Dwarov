@@ -1,0 +1,241 @@
+custom_window = {
+    name = h53_mission_signal
+    potential = {
+        ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+        NOT = { AND = {  OR = {
+    AND = { anbexp_page_1_shown = yes AND = {  OR = {
+    AND = { h53_access_1 = yes OR = { h53_eligible_1 = yes h53_eligible_2 = yes h53_eligible_3 = yes h53_eligible_4 = yes h53_eligible_5 = yes h53_eligible_6 = yes h53_eligible_7 = yes h53_eligible_8 = yes h53_eligible_9 = yes h53_eligible_10 = yes h53_eligible_11 = yes h53_eligible_12 = yes h53_eligible_13 = yes h53_eligible_14 = yes h53_eligible_15 = yes h53_eligible_16 = yes h53_eligible_17 = yes h53_eligible_18 = yes h53_eligible_19 = yes h53_eligible_20 = yes h53_eligible_21 = yes h53_eligible_22 = yes h53_eligible_23 = yes h53_eligible_24 = yes h53_eligible_25 = yes } }
+    AND = { h53_access_2 = yes OR = { h53_eligible_26 = yes h53_eligible_27 = yes h53_eligible_28 = yes h53_eligible_29 = yes h53_eligible_30 = yes h53_eligible_31 = yes h53_eligible_32 = yes h53_eligible_33 = yes h53_eligible_34 = yes h53_eligible_35 = yes h53_eligible_36 = yes h53_eligible_37 = yes h53_eligible_38 = yes h53_eligible_39 = yes h53_eligible_40 = yes h53_eligible_41 = yes h53_eligible_42 = yes h53_eligible_43 = yes h53_eligible_44 = yes h53_eligible_45 = yes h53_eligible_46 = yes h53_eligible_47 = yes h53_eligible_48 = yes h53_eligible_49 = yes h53_eligible_50 = yes h53_eligible_51 = yes } }
+    AND = { h53_access_3 = yes OR = { h53_eligible_52 = yes h53_eligible_53 = yes h53_eligible_54 = yes h53_eligible_55 = yes h53_eligible_56 = yes h53_eligible_57 = yes h53_eligible_58 = yes h53_eligible_59 = yes h53_eligible_60 = yes h53_eligible_61 = yes h53_eligible_62 = yes h53_eligible_63 = yes h53_eligible_64 = yes h53_eligible_65 = yes h53_eligible_66 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } h53_eligible_68 = yes h53_eligible_69 = yes } }
+    AND = { h53_access_4 = yes OR = { h53_eligible_70 = yes h53_eligible_71 = yes h53_eligible_72 = yes h53_eligible_73 = yes h53_eligible_74 = yes h53_eligible_75 = yes h53_eligible_76 = yes h53_eligible_77 = yes h53_eligible_78 = yes h53_eligible_79 = yes h53_eligible_80 = yes h53_eligible_81 = yes h53_eligible_82 = yes h53_eligible_83 = yes h53_eligible_84 = yes h53_eligible_85 = yes h53_eligible_86 = yes h53_eligible_87 = yes h53_eligible_88 = yes h53_eligible_89 = yes h53_eligible_90 = yes h53_eligible_91 = yes h53_eligible_92 = yes h53_eligible_93 = yes } }
+    AND = { h53_access_5 = yes OR = { h53_eligible_94 = yes h53_eligible_95 = yes h53_eligible_96 = yes h53_eligible_97 = yes h53_eligible_98 = yes h53_eligible_99 = yes h53_eligible_100 = yes h53_eligible_101 = yes h53_eligible_102 = yes h53_eligible_103 = yes h53_eligible_104 = yes h53_eligible_105 = yes h53_eligible_106 = yes h53_eligible_107 = yes h53_eligible_108 = yes h53_eligible_109 = yes h53_eligible_110 = yes h53_eligible_111 = yes h53_eligible_112 = yes h53_eligible_113 = yes h53_eligible_114 = yes h53_eligible_115 = yes h53_eligible_116 = yes } }
+}  } }
+    AND = { anbexp_page_2_shown = yes h53_ready_2 = yes }
+    AND = { anbexp_page_3_shown = yes h53_ready_3 = yes }
+    AND = { anbexp_page_4_shown = yes h53_ready_4 = yes }
+    AND = { anbexp_page_5_shown = yes h53_ready_5 = yes }
+    AND = { anbexp_page_6_shown = yes h53_ready_6 = yes }
+    AND = { anbexp_page_7_shown = yes h53_ready_7 = yes }
+    AND = { anbexp_page_8_shown = yes h53_ready_8 = yes }
+    AND = { anbexp_page_9_shown = yes h53_ready_9 = yes }
+    AND = { anbexp_page_10_shown = yes h53_ready_10 = yes }
+    AND = { anbexp_page_11_shown = yes h53_ready_11 = yes }
+    AND = { anbexp_page_12_shown = yes h53_ready_12 = yes }
+    AND = { anbexp_page_13_shown = yes h53_ready_13 = yes }
+    AND = { anbexp_page_14_shown = yes h53_ready_14 = yes }
+    AND = { anbexp_page_15_shown = yes h53_ready_15 = yes }
+    AND = { anbexp_page_16_shown = yes h53_ready_16 = yes }
+    AND = { anbexp_page_17_shown = yes h53_ready_17 = yes }
+    AND = { anbexp_page_18_shown = yes h53_ready_18 = yes }
+    AND = { anbexp_page_19_shown = yes h53_ready_19 = yes }
+    AND = { anbexp_page_20_shown = yes h53_ready_20 = yes }
+    AND = { anbexp_page_21_shown = yes h53_ready_21 = yes }
+    AND = { anbexp_page_22_shown = yes h53_ready_22 = yes }
+    AND = { anbexp_page_23_shown = yes h53_ready_23 = yes }
+    AND = { anbexp_page_24_shown = yes h53_ready_24 = yes }
+    AND = { anbexp_page_25_shown = yes h53_ready_25 = yes }
+}  } }
+        AND = {  OR = { AND = {  OR = {
+    AND = { h53_access_1 = yes OR = { h53_eligible_1 = yes h53_eligible_2 = yes h53_eligible_3 = yes h53_eligible_4 = yes h53_eligible_5 = yes h53_eligible_6 = yes h53_eligible_7 = yes h53_eligible_8 = yes h53_eligible_9 = yes h53_eligible_10 = yes h53_eligible_11 = yes h53_eligible_12 = yes h53_eligible_13 = yes h53_eligible_14 = yes h53_eligible_15 = yes h53_eligible_16 = yes h53_eligible_17 = yes h53_eligible_18 = yes h53_eligible_19 = yes h53_eligible_20 = yes h53_eligible_21 = yes h53_eligible_22 = yes h53_eligible_23 = yes h53_eligible_24 = yes h53_eligible_25 = yes } }
+    AND = { h53_access_2 = yes OR = { h53_eligible_26 = yes h53_eligible_27 = yes h53_eligible_28 = yes h53_eligible_29 = yes h53_eligible_30 = yes h53_eligible_31 = yes h53_eligible_32 = yes h53_eligible_33 = yes h53_eligible_34 = yes h53_eligible_35 = yes h53_eligible_36 = yes h53_eligible_37 = yes h53_eligible_38 = yes h53_eligible_39 = yes h53_eligible_40 = yes h53_eligible_41 = yes h53_eligible_42 = yes h53_eligible_43 = yes h53_eligible_44 = yes h53_eligible_45 = yes h53_eligible_46 = yes h53_eligible_47 = yes h53_eligible_48 = yes h53_eligible_49 = yes h53_eligible_50 = yes h53_eligible_51 = yes } }
+    AND = { h53_access_3 = yes OR = { h53_eligible_52 = yes h53_eligible_53 = yes h53_eligible_54 = yes h53_eligible_55 = yes h53_eligible_56 = yes h53_eligible_57 = yes h53_eligible_58 = yes h53_eligible_59 = yes h53_eligible_60 = yes h53_eligible_61 = yes h53_eligible_62 = yes h53_eligible_63 = yes h53_eligible_64 = yes h53_eligible_65 = yes h53_eligible_66 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } h53_eligible_68 = yes h53_eligible_69 = yes } }
+    AND = { h53_access_4 = yes OR = { h53_eligible_70 = yes h53_eligible_71 = yes h53_eligible_72 = yes h53_eligible_73 = yes h53_eligible_74 = yes h53_eligible_75 = yes h53_eligible_76 = yes h53_eligible_77 = yes h53_eligible_78 = yes h53_eligible_79 = yes h53_eligible_80 = yes h53_eligible_81 = yes h53_eligible_82 = yes h53_eligible_83 = yes h53_eligible_84 = yes h53_eligible_85 = yes h53_eligible_86 = yes h53_eligible_87 = yes h53_eligible_88 = yes h53_eligible_89 = yes h53_eligible_90 = yes h53_eligible_91 = yes h53_eligible_92 = yes h53_eligible_93 = yes } }
+    AND = { h53_access_5 = yes OR = { h53_eligible_94 = yes h53_eligible_95 = yes h53_eligible_96 = yes h53_eligible_97 = yes h53_eligible_98 = yes h53_eligible_99 = yes h53_eligible_100 = yes h53_eligible_101 = yes h53_eligible_102 = yes h53_eligible_103 = yes h53_eligible_104 = yes h53_eligible_105 = yes h53_eligible_106 = yes h53_eligible_107 = yes h53_eligible_108 = yes h53_eligible_109 = yes h53_eligible_110 = yes h53_eligible_111 = yes h53_eligible_112 = yes h53_eligible_113 = yes h53_eligible_114 = yes h53_eligible_115 = yes h53_eligible_116 = yes } }
+}  } h53_ready_2 = yes h53_ready_3 = yes h53_ready_4 = yes h53_ready_5 = yes h53_ready_6 = yes h53_ready_7 = yes h53_ready_8 = yes h53_ready_9 = yes h53_ready_10 = yes h53_ready_11 = yes h53_ready_12 = yes h53_ready_13 = yes h53_ready_14 = yes h53_ready_15 = yes h53_ready_16 = yes h53_ready_17 = yes h53_ready_18 = yes h53_ready_19 = yes h53_ready_20 = yes h53_ready_21 = yes h53_ready_22 = yes h53_ready_23 = yes h53_ready_24 = yes h53_ready_25 = yes }  }
+    }
+}
+custom_window = {
+    name = h53_ordinary_row
+    potential = {
+        NOT = { AND = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }
+        NOT = { AND = {  OR = {
+    AND = { anbexp_page_1_shown = yes AND = {  OR = {
+    AND = { h53_access_1 = yes OR = { h53_eligible_1 = yes h53_eligible_2 = yes h53_eligible_3 = yes h53_eligible_4 = yes h53_eligible_5 = yes h53_eligible_6 = yes h53_eligible_7 = yes h53_eligible_8 = yes h53_eligible_9 = yes h53_eligible_10 = yes h53_eligible_11 = yes h53_eligible_12 = yes h53_eligible_13 = yes h53_eligible_14 = yes h53_eligible_15 = yes h53_eligible_16 = yes h53_eligible_17 = yes h53_eligible_18 = yes h53_eligible_19 = yes h53_eligible_20 = yes h53_eligible_21 = yes h53_eligible_22 = yes h53_eligible_23 = yes h53_eligible_24 = yes h53_eligible_25 = yes } }
+    AND = { h53_access_2 = yes OR = { h53_eligible_26 = yes h53_eligible_27 = yes h53_eligible_28 = yes h53_eligible_29 = yes h53_eligible_30 = yes h53_eligible_31 = yes h53_eligible_32 = yes h53_eligible_33 = yes h53_eligible_34 = yes h53_eligible_35 = yes h53_eligible_36 = yes h53_eligible_37 = yes h53_eligible_38 = yes h53_eligible_39 = yes h53_eligible_40 = yes h53_eligible_41 = yes h53_eligible_42 = yes h53_eligible_43 = yes h53_eligible_44 = yes h53_eligible_45 = yes h53_eligible_46 = yes h53_eligible_47 = yes h53_eligible_48 = yes h53_eligible_49 = yes h53_eligible_50 = yes h53_eligible_51 = yes } }
+    AND = { h53_access_3 = yes OR = { h53_eligible_52 = yes h53_eligible_53 = yes h53_eligible_54 = yes h53_eligible_55 = yes h53_eligible_56 = yes h53_eligible_57 = yes h53_eligible_58 = yes h53_eligible_59 = yes h53_eligible_60 = yes h53_eligible_61 = yes h53_eligible_62 = yes h53_eligible_63 = yes h53_eligible_64 = yes h53_eligible_65 = yes h53_eligible_66 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } h53_eligible_68 = yes h53_eligible_69 = yes } }
+    AND = { h53_access_4 = yes OR = { h53_eligible_70 = yes h53_eligible_71 = yes h53_eligible_72 = yes h53_eligible_73 = yes h53_eligible_74 = yes h53_eligible_75 = yes h53_eligible_76 = yes h53_eligible_77 = yes h53_eligible_78 = yes h53_eligible_79 = yes h53_eligible_80 = yes h53_eligible_81 = yes h53_eligible_82 = yes h53_eligible_83 = yes h53_eligible_84 = yes h53_eligible_85 = yes h53_eligible_86 = yes h53_eligible_87 = yes h53_eligible_88 = yes h53_eligible_89 = yes h53_eligible_90 = yes h53_eligible_91 = yes h53_eligible_92 = yes h53_eligible_93 = yes } }
+    AND = { h53_access_5 = yes OR = { h53_eligible_94 = yes h53_eligible_95 = yes h53_eligible_96 = yes h53_eligible_97 = yes h53_eligible_98 = yes h53_eligible_99 = yes h53_eligible_100 = yes h53_eligible_101 = yes h53_eligible_102 = yes h53_eligible_103 = yes h53_eligible_104 = yes h53_eligible_105 = yes h53_eligible_106 = yes h53_eligible_107 = yes h53_eligible_108 = yes h53_eligible_109 = yes h53_eligible_110 = yes h53_eligible_111 = yes h53_eligible_112 = yes h53_eligible_113 = yes h53_eligible_114 = yes h53_eligible_115 = yes h53_eligible_116 = yes } }
+}  } }
+    AND = { anbexp_page_2_shown = yes h53_ready_2 = yes }
+    AND = { anbexp_page_3_shown = yes h53_ready_3 = yes }
+    AND = { anbexp_page_4_shown = yes h53_ready_4 = yes }
+    AND = { anbexp_page_5_shown = yes h53_ready_5 = yes }
+    AND = { anbexp_page_6_shown = yes h53_ready_6 = yes }
+    AND = { anbexp_page_7_shown = yes h53_ready_7 = yes }
+    AND = { anbexp_page_8_shown = yes h53_ready_8 = yes }
+    AND = { anbexp_page_9_shown = yes h53_ready_9 = yes }
+    AND = { anbexp_page_10_shown = yes h53_ready_10 = yes }
+    AND = { anbexp_page_11_shown = yes h53_ready_11 = yes }
+    AND = { anbexp_page_12_shown = yes h53_ready_12 = yes }
+    AND = { anbexp_page_13_shown = yes h53_ready_13 = yes }
+    AND = { anbexp_page_14_shown = yes h53_ready_14 = yes }
+    AND = { anbexp_page_15_shown = yes h53_ready_15 = yes }
+    AND = { anbexp_page_16_shown = yes h53_ready_16 = yes }
+    AND = { anbexp_page_17_shown = yes h53_ready_17 = yes }
+    AND = { anbexp_page_18_shown = yes h53_ready_18 = yes }
+    AND = { anbexp_page_19_shown = yes h53_ready_19 = yes }
+    AND = { anbexp_page_20_shown = yes h53_ready_20 = yes }
+    AND = { anbexp_page_21_shown = yes h53_ready_21 = yes }
+    AND = { anbexp_page_22_shown = yes h53_ready_22 = yes }
+    AND = { anbexp_page_23_shown = yes h53_ready_23 = yes }
+    AND = { anbexp_page_24_shown = yes h53_ready_24 = yes }
+    AND = { anbexp_page_25_shown = yes h53_ready_25 = yes }
+}  } }
+        AND = {  OR = { AND = {  OR = {
+    AND = { h53_access_1 = yes OR = { h53_eligible_1 = yes h53_eligible_2 = yes h53_eligible_3 = yes h53_eligible_4 = yes h53_eligible_5 = yes h53_eligible_6 = yes h53_eligible_7 = yes h53_eligible_8 = yes h53_eligible_9 = yes h53_eligible_10 = yes h53_eligible_11 = yes h53_eligible_12 = yes h53_eligible_13 = yes h53_eligible_14 = yes h53_eligible_15 = yes h53_eligible_16 = yes h53_eligible_17 = yes h53_eligible_18 = yes h53_eligible_19 = yes h53_eligible_20 = yes h53_eligible_21 = yes h53_eligible_22 = yes h53_eligible_23 = yes h53_eligible_24 = yes h53_eligible_25 = yes } }
+    AND = { h53_access_2 = yes OR = { h53_eligible_26 = yes h53_eligible_27 = yes h53_eligible_28 = yes h53_eligible_29 = yes h53_eligible_30 = yes h53_eligible_31 = yes h53_eligible_32 = yes h53_eligible_33 = yes h53_eligible_34 = yes h53_eligible_35 = yes h53_eligible_36 = yes h53_eligible_37 = yes h53_eligible_38 = yes h53_eligible_39 = yes h53_eligible_40 = yes h53_eligible_41 = yes h53_eligible_42 = yes h53_eligible_43 = yes h53_eligible_44 = yes h53_eligible_45 = yes h53_eligible_46 = yes h53_eligible_47 = yes h53_eligible_48 = yes h53_eligible_49 = yes h53_eligible_50 = yes h53_eligible_51 = yes } }
+    AND = { h53_access_3 = yes OR = { h53_eligible_52 = yes h53_eligible_53 = yes h53_eligible_54 = yes h53_eligible_55 = yes h53_eligible_56 = yes h53_eligible_57 = yes h53_eligible_58 = yes h53_eligible_59 = yes h53_eligible_60 = yes h53_eligible_61 = yes h53_eligible_62 = yes h53_eligible_63 = yes h53_eligible_64 = yes h53_eligible_65 = yes h53_eligible_66 = yes AND = { 
+    NOT = { mission_completed = I01_one_heart_one_dream } mission_completed = I01_offense_or_defense
+    AND = { government_rank = 3
+			army_size = 100
+			has_global_modifier_value = {
+				which = land_morale
+				value = 0.7
+			}
+			4119 = {
+				owned_by = ROOT
+				has_dwarven_hold_7 = yes
+			}
+			OR = {
+				4119 = {
+					has_dwarven_hold_8 = yes
+				}
+				in_golden_age = yes
+				current_income_balance = 200
+				has_institution = enlightenment
+				NOT = {
+					great_power_rank = 2
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			} }
+ } h53_eligible_68 = yes h53_eligible_69 = yes } }
+    AND = { h53_access_4 = yes OR = { h53_eligible_70 = yes h53_eligible_71 = yes h53_eligible_72 = yes h53_eligible_73 = yes h53_eligible_74 = yes h53_eligible_75 = yes h53_eligible_76 = yes h53_eligible_77 = yes h53_eligible_78 = yes h53_eligible_79 = yes h53_eligible_80 = yes h53_eligible_81 = yes h53_eligible_82 = yes h53_eligible_83 = yes h53_eligible_84 = yes h53_eligible_85 = yes h53_eligible_86 = yes h53_eligible_87 = yes h53_eligible_88 = yes h53_eligible_89 = yes h53_eligible_90 = yes h53_eligible_91 = yes h53_eligible_92 = yes h53_eligible_93 = yes } }
+    AND = { h53_access_5 = yes OR = { h53_eligible_94 = yes h53_eligible_95 = yes h53_eligible_96 = yes h53_eligible_97 = yes h53_eligible_98 = yes h53_eligible_99 = yes h53_eligible_100 = yes h53_eligible_101 = yes h53_eligible_102 = yes h53_eligible_103 = yes h53_eligible_104 = yes h53_eligible_105 = yes h53_eligible_106 = yes h53_eligible_107 = yes h53_eligible_108 = yes h53_eligible_109 = yes h53_eligible_110 = yes h53_eligible_111 = yes h53_eligible_112 = yes h53_eligible_113 = yes h53_eligible_114 = yes h53_eligible_115 = yes h53_eligible_116 = yes } }
+}  } h53_ready_2 = yes h53_ready_3 = yes h53_ready_4 = yes h53_ready_5 = yes h53_ready_6 = yes h53_ready_7 = yes h53_ready_8 = yes h53_ready_9 = yes h53_ready_10 = yes h53_ready_11 = yes h53_ready_12 = yes h53_ready_13 = yes h53_ready_14 = yes h53_ready_15 = yes h53_ready_16 = yes h53_ready_17 = yes h53_ready_18 = yes h53_ready_19 = yes h53_ready_20 = yes h53_ready_21 = yes h53_ready_22 = yes h53_ready_23 = yes h53_ready_24 = yes h53_ready_25 = yes }  } } }
+    }
+}
+custom_icon = {
+    name = h53_mission_ribbon
+    potential = { always = yes }
+    tooltip = h53_ready_tt
+}
+# EU4 also looks up a hovered top-bar icon as both of these types.
+# Use AKT's tooltip-only aliases. There is no matching button or text box in the layout.
+custom_button = { name = h53_mission_ribbon tooltip = h53_ready_tt }
+custom_text_box = { name = h53_mission_ribbon tooltip = h53_ready_tt }

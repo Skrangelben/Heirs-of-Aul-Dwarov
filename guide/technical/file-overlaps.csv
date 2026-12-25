@@ -57,12 +57,12 @@
 3327090985,ACE - Anbennar Content Expanded,decisions/ACE_Amldihr.txt,Different
 3327090985,ACE - Anbennar Content Expanded,decisions/ACE_Magmascale.txt,Identical
 3327090985,ACE - Anbennar Content Expanded,events/ACE_Flavor_Amldihr_I02.txt,Different
-3327090985,ACE - Anbennar Content Expanded,events/anb_racial_pop_events_human.txt,Different
-3327090985,ACE - Anbennar Content Expanded,events/anb_settings.txt,Different
 3327090985,ACE - Anbennar Content Expanded,events/DiggyDiggySerpentRot.txt,Different
 3327090985,ACE - Anbennar Content Expanded,events/Elections.txt,Different
 3327090985,ACE - Anbennar Content Expanded,events/EstatePrivilegesAndAgendasEvents.txt,Different
 3327090985,ACE - Anbennar Content Expanded,events/Flavour_Magmascales.txt,Identical
+3327090985,ACE - Anbennar Content Expanded,events/anb_racial_pop_events_human.txt,Different
+3327090985,ACE - Anbennar Content Expanded,events/anb_settings.txt,Different
 3327090985,ACE - Anbennar Content Expanded,gfx/flags/AC5.tga,Identical
 3327090985,ACE - Anbennar Content Expanded,gfx/interface/custom_gui/province_UI/province_button_magmascale.dds,Identical
 3327090985,ACE - Anbennar Content Expanded,gfx/interface/estates_icons.dds,Different
@@ -472,9 +472,9 @@
 3738185020,GUIbennar: Reborn,common/custom_gui/provinceview.txt,Different
 3738185020,GUIbennar: Reborn,common/custom_gui/topbar.txt,Identical
 3738185020,GUIbennar: Reborn,common/scripted_effects/anb_scripted_effects_for_racial_tolerances.txt,Different
+3738185020,GUIbennar: Reborn,events/DiggyDiggyHoleEvents.txt,Different
 3738185020,GUIbennar: Reborn,events/anb_racial_pop_calculations.txt,Different
 3738185020,GUIbennar: Reborn,events/anb_settings.txt,Identical
-3738185020,GUIbennar: Reborn,events/DiggyDiggyHoleEvents.txt,Different
 3738185020,GUIbennar: Reborn,events/guisubmod_events.txt,Different
 3738185020,GUIbennar: Reborn,gfx/interface/hre_indicators.dds,Identical
 3738185020,GUIbennar: Reborn,gfx/interface/provinceview_bg_foreign_large_state.dds,Different
@@ -544,13 +544,13 @@
 3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_emulate_greatness_button.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_pick_blessings_button.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_mechanics/ancestor_guidance/amld_record_personality_button.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_merc_reform.dds,Identical
+3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_professional_reform.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_advanced_use_of_water.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_direct_aministration.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_hall_of_the_ancestors_clergy.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_indirect_aministration.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t1_amalharaz.dds,Identical
-3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_merc_reform.dds,Identical
-3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_T5_professional_reform.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t6_strengthen_king.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/government_reform_icons/amld_t6_strengthen_rights.dds,Identical
 3393503483,Hold of Amldihr,gfx/interface/great_projects/great_project_amld_artifice_halls.dds,Identical

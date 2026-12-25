@@ -4,7 +4,7 @@ country_event = {
     id = anbexp_moods.1
     title = anbexp_moods.1.t
     desc = anbexp_moods.1.d
-    picture = COURT_eventPicture
+    picture = DA_Builders_Guildhall_hall_eventPicture
     is_triggered_only = yes
     trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } has_parliament = yes }
     immediate = {

@@ -6,7 +6,7 @@ country_event = {
     desc = { trigger = { is_variable_equal = { which = h43_first value = 1 } } desc = heirs_letters.1.duran }
     desc = { trigger = { is_variable_equal = { which = h43_first value = 2 } } desc = heirs_letters.1.olin }
     desc = { trigger = { is_variable_equal = { which = h43_first value = 3 } } desc = heirs_letters.1.other }
-    picture = GOOD_WITH_MONARCH_eventPicture
+    picture = Heirs53_roll_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.1.roll
@@ -30,7 +30,7 @@ country_event = {
     title = heirs_letters.10.t
     desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.10.erin }
     desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.10.keeper }
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_letter_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.10.read
@@ -49,7 +49,7 @@ country_event = {
     title = heirs_letters.11.t
     desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.11.erin }
     desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.11.keeper }
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_receipts_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.11.read
@@ -68,7 +68,7 @@ country_event = {
     title = heirs_letters.12.t
     desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.12.erin }
     desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.12.keeper }
-    picture = heirs_agate_eventPicture
+    picture = DA_Builders_Guildhall_hall_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.12.read
@@ -87,7 +87,7 @@ country_event = {
     title = heirs_letters.13.t
     desc = { trigger = { NOT = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } } desc = heirs_letters.13.erin }
     desc = { trigger = { OR = { check_variable = { which = hl_nkin value = 1 } check_variable = { which = hl_eretired value = 1 } } } desc = heirs_letters.13.keeper }
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_silver_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.13.read
@@ -105,7 +105,7 @@ country_event = {
     id = heirs_letters.14
     title = heirs_letters.14.t
     desc = heirs_letters.14.d
-    picture = heirs_agate_eventPicture
+    picture = DA_Magistrates_Vault_Wonder_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.14.read
@@ -123,7 +123,7 @@ country_event = {
     id = heirs_letters.15
     title = heirs_letters.15.t
     desc = heirs_letters.15.d
-    picture = heirs_agate_eventPicture
+    picture = DA_Sleepers_Hall_desk_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.15.read
@@ -141,7 +141,7 @@ country_event = {
     id = heirs_letters.17
     title = heirs_letters.17.t
     desc = heirs_letters.17.d
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_tea_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.17.meet
@@ -161,7 +161,7 @@ country_event = {
     desc = { trigger = { has_ruler_flag = h43_olin } desc = heirs_letters.20.olin }
     desc = { trigger = { NOT = { has_ruler_flag = h43_olin } has_heir_flag = h43_olin } desc = heirs_letters.20.heir }
     desc = { trigger = { NOT = { has_ruler_flag = h43_olin } NOT = { has_heir_flag = h43_olin } } desc = heirs_letters.20.court }
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_ale_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.20.own
@@ -192,7 +192,7 @@ country_event = {
     id = heirs_letters.21
     title = heirs_letters.21.t
     desc = heirs_letters.21.d
-    picture = heirs_agate_eventPicture
+    picture = Heirs53_receipts_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_letters.21.visit

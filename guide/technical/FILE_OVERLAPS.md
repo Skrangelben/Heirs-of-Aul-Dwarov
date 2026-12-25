@@ -2,7 +2,7 @@
 
 [Back to compatibility and load order](../../COMPATIBILITY.md) · [Download the path-by-path list](file-overlaps.csv)
 
-For **v0.8.52** I compared the same 28 optional mods and patches with the release files. Across 659 matching paths, each of the 28 had at least one difference. BEUA – Ages now differs in one file because the Age of Monsters recognises the second idea in Surveying the Deeps. [Required AKT files are listed separately](../../AKT_INTEGRATION.md).
+I compared **v0.8.53** with 28 optional mods and patches. I found 659 shared paths across these comparisons. Every mod in the table has at least one difference. [See how the required AKT dependency works with Heirs](../../AKT_INTEGRATION.md).
 
 **Shared** counts matching relative file paths per mod. **Different** counts how many of those files have different contents. For example, ACE and Heirs both supply `missions/Amldihr_Missions.txt`. A file comparison can identify an overlap but cannot tell you whether the combination will crash.
 

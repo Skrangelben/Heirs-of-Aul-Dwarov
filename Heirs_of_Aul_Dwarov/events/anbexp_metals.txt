@@ -3,7 +3,7 @@ namespace = anbexp_metals
 country_event = {
 	id = anbexp_metals.1
 	title = anbexp_metals.1.t
-	picture = COURT_eventPicture
+	picture = DA_Halanna_foundry_eventPicture
 	is_triggered_only = yes
 	desc = { trigger = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } desc = anbexp_metals.1.d0 }
 	desc = { trigger = { is_variable_equal = { which = anbexp_vote_judgement value = 3 } } desc = anbexp_metals.1.d1 }
@@ -16,7 +16,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.2
 	title = anbexp_metals.2.t
-	picture = COURT_eventPicture
+	picture = DA_Amldavhad_truesilver_eventPicture
 	is_triggered_only = yes
 	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } } desc = anbexp_metals.2.d0 }
 	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 2 } } desc = anbexp_metals.2.d1 }
@@ -29,7 +29,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.3
 	title = anbexp_metals.3.t
-	picture = COURT_eventPicture
+	picture = DA_Sleepers_Hall_desk_eventPicture
 	is_triggered_only = yes
 	desc = { trigger = { 4236 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_metals.3.d0 }
 	desc = { trigger = { 4236 = { NOT = { has_province_flag = anbexp_ended_without_find } } } desc = anbexp_metals.3.d1 }
@@ -41,7 +41,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.4
 	title = anbexp_metals.4.t
-	picture = COURT_eventPicture
+	picture = DA_Balgar_Road_eventPicture
 	is_triggered_only = yes
 	desc = { trigger = { 2868 = { has_province_flag = anbexp_ended_without_find } } desc = anbexp_metals.4.d0 }
 	desc = { trigger = { 2868 = { NOT = { has_province_flag = anbexp_ended_without_find } } } desc = anbexp_metals.4.d1 }
@@ -53,7 +53,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.5
 	title = anbexp_metals.5.t
-	picture = COURT_eventPicture
+	picture = DA_EV_titanium_vault_eventPicture
 	is_triggered_only = yes
 	trigger = { owns = 4236 is_variable_equal = { which = anbexp_metal_roll value = 5 } }
 	desc = { trigger = { 4236 = { has_province_flag = DA_AT_book_taught } } desc = anbexp_metals.5.d0 }
@@ -116,7 +116,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.10
 	title = anbexp_metals.10.t
-	picture = COURT_eventPicture
+	picture = DA_Balgar_Homeforge_eventPicture
 	is_triggered_only = yes
 	trigger = { owns = 4236 owns = 2868 NOT = { has_country_flag = anbexp_sund_king } NOT = { has_disaster = anbexp_sundering } is_variable_equal = { which = anbexp_metal_alloy value = 5 } }
 	desc = { trigger = { OR = { is_variable_equal = { which = anbexp_vote_judgement value = 2 } is_variable_equal = { which = anbexp_vote_judgement value = 9 } } } desc = anbexp_metals.10.d0 }
@@ -158,7 +158,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.11
 	title = anbexp_metals.11.t
-	picture = COURT_eventPicture
+	picture = DA_Amldavhad_oath_eventPicture
 	is_triggered_only = yes
 	desc = { trigger = { mission_completed = anbexp_mith_foundry owns = 4236 mission_completed = anbexp_orl_age owns = 2868 } desc = anbexp_metals.11.d0 }
 	desc = { trigger = { mission_completed = anbexp_mith_foundry owns = 4236 NOT = { AND = { mission_completed = anbexp_orl_age owns = 2868 } } } desc = anbexp_metals.11.d1 }
@@ -171,7 +171,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.6
 	title = anbexp_metals.6.t
-	picture = COURT_eventPicture
+	picture = DA_Magistrates_Vault_door_eventPicture
 	is_triggered_only = yes
 	trigger = { is_variable_equal = { which = anbexp_metal_keys value = 5 } anbexp_metal_can_hear = yes }
 	desc = { trigger = { is_variable_equal = { which = anbexp_orl_chains value = 1 } has_country_flag = DA_HO_debts_struck NOT = { has_country_flag = DA_HO_ledger_kept } } desc = anbexp_metals.6.d0 }
@@ -248,7 +248,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.7
 	title = anbexp_metals.7.t
-	picture = COURT_eventPicture
+	picture = DA_Vanguard_court_eventPicture
 	is_triggered_only = yes
 	desc = anbexp_metals.7.d
 	option = {
@@ -259,7 +259,7 @@ country_event = {
 country_event = {
 	id = anbexp_metals.8
 	title = anbexp_metals.8.t
-	picture = COURT_eventPicture
+	picture = DA_HM_work_annals_eventPicture
 	is_triggered_only = yes
 	desc = anbexp_metals.8.d
 	option = {

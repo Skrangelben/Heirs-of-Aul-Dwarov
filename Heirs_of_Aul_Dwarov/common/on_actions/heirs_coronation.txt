@@ -1,0 +1,6 @@
+on_new_monarch = {
+    if = {
+        limit = { is_variable_equal = { which = h53_coronation value = 1 } }
+        country_event = { id = h53throne.2 days = 1 }
+    }
+}

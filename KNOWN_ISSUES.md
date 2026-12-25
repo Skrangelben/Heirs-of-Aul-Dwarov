@@ -1,43 +1,36 @@
-# Known issues and test coverage
+# Known issues and test results
 
-## v0.8.52 early alpha
+[Heirs of Aul-Dwarov](README.md) · **v0.8.53 early alpha** · [Installation](INSTALLATION.md) · [Compatibility](COMPATIBILITY.md)
 
-I’ve started a fresh campaign with Duran in v0.8.52. Much of the new content still needs playtesting, including balance, longer sessions and save stability. Keep separate saves before founding Amldihr and before major votes.
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)
 
-### What I’ve seen
+## Things to watch for
 
-- **Ready missions on other tabs.** The flag tracks your selected tree. If you have taken another hold, check its tab even when there’s no flag. For instance, *Secure the Pass* can be ready in Orlazam while you’re looking at Amldihr.
-- **Mission conditions.** Some tooltips list both the original and the dwarven names for an idea group. In those cases the two names are alternatives. A few Orlazam requirements still show internal names.
-- **Dwarven Industry.** *The Last Wagon* can appear before you know Er-Natvir or have a working railway. Several events can show a line beginning with `Set ha88_book_industry` in place of part of the story. You don’t need to enter a command.
-- **The question mark in the building grid.** This is meant to explain the grid. If it asks you to construct a building, choose *Cancel*.
+| What you see | What to do |
+| --- | --- |
+| A crash while saving, especially after *The Last Bar of Iron* | Keep a copy of the last working save. Please report the date, last vote or action, time spent in the session and whether this was a manual save or an autosave. |
+| Duran’s coronation hasn’t appeared | Close the Company Book and check any open events. Pause manually to read the ceremony. If it stays unanswered for 90 game days, the regular event takes over. Other founders use the regular event. |
+| A mission is ready in another hold | When there’s a reward on your current tab, EU4’s own flag takes priority. Otherwise look for the [green pennant](presentation/images/mission-alert.jpg) beside the ordinary alerts. If both are missing, please include the mission name and selected tab. |
+| An idea’s final benefit seems to be missing | Check the [conditions for that group](guide/ideas.md). Some effects apply in one province or on a later action. Please report any blank preview you still see. |
+| A window extends past the screen | Include your resolution, UI scale and a screenshot. The smaller coronation layouts still need live testing. |
 
-- **Missing final benefit in the idea picker.** Some groups show an empty *When fully unlocked* box. I found 15 groups with separate completion rules. [Check the intended effects](BOOK_OF_TRADES.md). For example, *The Great Works* needs a working hold with tier II or III aqueduct flow for its local production benefit. I’m still checking the effects in play.
-- **Choosing a captain.** An early *Heir needed in Company of Duran Blueshield* asking who follows Captain Duran is an ordinary Anbennar event. In an earlier test, a second event for a *High Priest* replaced an heir at Amldihr’s founding. I changed the transition in v0.8.52. Please tell me if a second appointment still occurs.
-- **Seven policies survived a save and reload in v0.8.51.** That was a short test of the previous build. It covered a few pairs and one oath. The revised icons, founding and marriage offer need more time in v0.8.52.
+**Saving after the iron vote remains an open question.** A nearly six-hour session in v0.8.48 crashed while saving. A shorter repeat in v0.8.49 succeeded. I haven’t established the cause. Please keep separate saves before major votes.
 
-### What I checked in the files
+## What I tested
 
-I compared the 2,022 mod files and the outer launcher file with the release ZIP. I checked all 36 groups, their incidents, 630 policy pairs per oath, 190 AKT payment branches and 200 descent timers. I also checked the planner at seven screen widths. These checks cover the files and planner. The game may still behave differently.
+In a fresh single-player campaign at 1920 × 1080, I used test shortcuts for the territory, cores and technology needed to reach the regular *Refound Amldihr* decision. Duran’s ceremony waited for the book to close. The same heir remained at court, the clerk’s question appeared once and Dwalra’s proposal could be declined. No second coronation appeared by 2 March 1445. I checked the saves before and after the ceremony. This run didn’t include a reload in EU4 or a full conquest.
 
-### Where feedback helps most
+In a separate test with a prepared save, I claimed *Secure the Pass* in Orlazam, saved and restarted EU4. The reward and the next mission alert both survived the reload. I also checked the ordinary alert taking priority and the layout of Erin’s letter. File checks covered 835 missions across 25 tabs, 36 final benefits and the event conditions. Longer campaigns, multiplayer, upgrades from older versions and other playsets remain unverified.
 
-- **At the founding.** Does your existing heir keep their place? An eligible founder may get a separate offer from House Amldihrus about 90 days later. Refusing should carry no penalty.
-- **At the bank.** Let a letter wait and reopen it in The Grand Ledger. Tell me if the next one arrives too soon or if the correspondence gets lost among the bank’s other business.
-- **Under the mountain.** If the price or duration of an AKT expedition looks wrong, include the idea you have, the stated fee, the actual payment and the time until the company returned.
+The game log included checksum warnings for custom interface files across the three mods, including the new ceremony. The window and its button worked in this run. Earlier tests also showed warnings about the heir dialogue and overlapping expedition missions.
 
-## Saving after The Last Bar of Iron
+## Where another campaign would help
 
-**Open · Could not reproduce in a short v0.8.49 test.** A v0.8.48 session crashed while saving after the iron vote. The session had been running for nearly six hours. The cause is unknown.
+- **Found Amldihr early.** Do Olin’s later entries still reach you in 1447, 1450 and 1457?
+- **Try The Great Works.** Compare a working hold before and after tier II or III water reaches it at full pressure.
+- **Watch the railway.** Did a story involving Er-Natvir arrive before you discovered the hold or restored a working section?
+- **Try the bank or assembly.** Could you tell what you would owe before you agreed?
 
-I repeated the vote in a prepared copy of an earlier campaign with 16 delegations and seven stones. The vote passed with 9 in favour, 2 against and 5 open. Military power fell from 488 to 468. The save contained the peacetime production bonus in Mithradhûm and tax relief in Verkal Kozenad and Hul-az-Krakazol.
+GitHub reports are public. Please remove personal information from screenshots and logs. A brief description is helpful even when you can’t reproduce the problem.
 
-Four manual saves, three reloads and two autosaves completed in one run. The decision and its local effects survived into June. The test used a different day in May and did not repeat the original console commands or the full length of that session. I found no evidence linking the earlier crash to the flag count.
-
-If you encounter a crash, keep a separate copy of the last working save and note the steps that led to it. [Report a problem](FEEDBACK.md).
-
-## Other areas to test
-
-- **Supply and bank balance.** Longer campaigns are needed to judge grain shortages, repayment pressure and the value of the night payroll.
-- **Window size.** Try the smaller Amlharaz view if the controls are difficult to reach. Include your resolution and UI scale when reporting layout problems.
-- **Existing campaigns.** Older records may lack the names of affected holds. A new campaign is recommended.
-- **Playsets.** I tested with three mods. See [Compatibility](COMPATIBILITY.md) for known file overlaps.
+[What changed](CHANGELOG.md) · [Plans for the holds](guide/plans.md)

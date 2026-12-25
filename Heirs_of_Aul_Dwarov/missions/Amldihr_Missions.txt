@@ -101,7 +101,7 @@ anbexp_p1_s1 = {
 		effect = {
 			country_event_with_insight = {
 				id = amld.25
-				insight_tooltip = amld_tag_based_rewards_tt
+				insight_tooltip = h53_founder_tt
 			}
 		}
 	}
@@ -1242,8 +1242,8 @@ anbexp_p1_s2 = {
 					value = 4
 				}
 				and = {
-					OR = { full_idea_group = exploration_ideas full_idea_group = hw51_d4_ideas }
-					OR = { full_idea_group = expansion_ideas full_idea_group = hw51_a4_ideas }
+					custom_trigger_tooltip = { tooltip = h53_group_d4_tt OR = { full_idea_group = exploration_ideas full_idea_group = hw51_d4_ideas } }
+					custom_trigger_tooltip = { tooltip = h53_group_a4_tt OR = { full_idea_group = expansion_ideas full_idea_group = hw51_a4_ideas } }
 				}
 			}
 			treasury = 1000 # ANBEXP 0.7.8: HoA has 500
@@ -4175,7 +4175,7 @@ anbexp_p1_s4 = {
 				tooltip = amldihr_lake_fed_tt
 				#Removed explicit tag exclusions to include all member states
 				any_known_country = {
-					has_country_modifier = "Lake Federation Member"
+					has_country_modifier = lake_federation_member
 					has_opinion = {
 						who = ROOT
 						value = 100
@@ -7730,7 +7730,7 @@ anbexp_p7_s2 = {
 		provinces_to_highlight = { province_id = 4147 }
 		trigger = {
 			owns = 4147
-			OR = { AND = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } } AND = { has_country_flag = DA_can_build_ramsteel_forges } AND = { custom_trigger_tooltip = { tooltip = anbexp_ram_survey_tt
+			OR = { custom_trigger_tooltip = { tooltip = h53_plans_find 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp1 } } custom_trigger_tooltip = { tooltip = h53_plans_learn has_country_flag = DA_can_build_ramsteel_forges } AND = { custom_trigger_tooltip = { tooltip = anbexp_ram_survey_tt
 						4147 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } } } }
 		}
 		effect = {
@@ -7850,7 +7850,7 @@ anbexp_p7_s3 = {
 		provinces_to_highlight = { province_id = 4147 }
 		trigger = {
 			owns = 4147
-			OR = { AND = { 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp2 } } AND = { has_country_flag = DA_Dark_Rams_tamed } AND = { custom_trigger_tooltip = { tooltip = anbexp_ram_survey_tt
+			OR = { custom_trigger_tooltip = { tooltip = h53_hooves_find 4147 = { has_province_flag = DA_Orlazam_az_dihr_exp2 } } custom_trigger_tooltip = { tooltip = h53_hooves_learn has_country_flag = DA_Dark_Rams_tamed } AND = { custom_trigger_tooltip = { tooltip = anbexp_ram_survey_tt
 						4147 = { has_province_flag = DA_looked_dig_adk_2 has_province_flag = DA_looked_dig_adk_3 has_province_flag = DA_looked_dig_adk_4 has_province_flag = DA_looked_dig_adk_5 has_province_flag = DA_looked_dig_adk_6 has_province_flag = DA_looked_dig_adk_7 has_province_flag = DA_looked_dig_adk_8 has_province_flag = DA_looked_dig_adk_9 has_province_flag = DA_looked_dig_adk_10 } } } }
 		}
 		effect = {

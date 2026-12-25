@@ -9,6 +9,11 @@ on_monthly_pulse = {
 }
 
 on_province_owner_change = {
+    if = {
+        limit = { province_group = hold_province }
+        if = { limit = { has_province_modifier = h53_homecoming } remove_province_modifier = h53_homecoming }
+        if = { limit = { owner = { h50_realm = yes } } add_province_modifier = { name = h53_homecoming duration = 7300 hidden = yes } }
+    }
     hw51_clear = yes clr_province_flag = hw51_build clr_province_flag = hw51_grain hw51_enrol = yes
     if = { limit = { province_group = hold_province is_city = yes owner = { h50_realm = yes full_idea_group = ha88_spine_ideas } any_neighbor_province = { is_city = yes owner = { h50_realm = yes } } NOT = { has_province_flag = hw51_secured } } set_province_flag = hw51_secured add_province_modifier = { name = hw51_reserves duration = 1825 } }
 }

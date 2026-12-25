@@ -46,7 +46,7 @@ The first contributed population rules and the idea of local quarters. The secon
 
 **[BEUA - Ages](https://steamcommunity.com/sharedfiles/filedetails/?id=3779297673) and [BEUA - Ideas](https://steamcommunity.com/sharedfiles/filedetails/?id=3748145220)**<br>
 *Suetam*<br>
-Fortress Ideas, the two paths in The Compact and other groups draw on Suetam’s work. I adapted them to the holds and AKT’s five schools. An age objective now recognises Surveying the Deeps. [Compare the groups](BOOK_OF_TRADES.md).
+Fortress Ideas, the two paths in The Compact and other groups draw on Suetam’s work. I adapted them to the holds and AKT’s five schools. An age objective now recognises Surveying the Deeps. [Compare the groups](guide/ideas.md).
 
 **[Racial Idea Groups](https://steamcommunity.com/sharedfiles/filedetails/?id=3568709278) and [More Artillery Names](https://steamcommunity.com/sharedfiles/filedetails/?id=3136132030)**<br>
 *Писюлька and Orklord*<br>
@@ -81,4 +81,4 @@ Thank you for [Anbennar Flavour Music](https://steamcommunity.com/sharedfiles/fi
 
 If I’ve missed a credit, misrepresented your contribution or included something of yours that you’d like me to change or remove, please [get in touch](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues). I’ll make it right.
 
-[Back to Heirs](README.md) · [Installation](INSTALLATION.md)
+[Back to Heirs](README.md) · [Installation](INSTALLATION.md) · [Player guide](guide/README.md)

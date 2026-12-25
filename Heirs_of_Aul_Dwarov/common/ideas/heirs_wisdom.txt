@@ -1,7 +1,7 @@
 hw51_a1_ideas = {
     category = ADM
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_a1_1 = 0.10 }
     hw51_a1_1 = {
         global_institution_spread = 0.1
         effect = { on_idea_taken_effect = yes }
@@ -85,7 +85,7 @@ hw51_a2_ideas = {
 hw51_a3_ideas = {
     category = ADM
     trigger = { h50_realm = yes }
-    bonus = { global_tax_modifier = 0.05 }
+    bonus = { global_tax_modifier = 0.05 h53_show_a3_1 = 1 }
     hw51_a3_1 = {
         global_tax_modifier = 0.1
         effect = { on_idea_taken_effect = yes }
@@ -127,7 +127,7 @@ hw51_a3_ideas = {
 hw51_a4_ideas = {
     category = ADM
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_a4_1 = 0.10 }
     hw51_a4_1 = {
         colonists = 1
         effect = { on_idea_taken_effect = yes }
@@ -253,7 +253,7 @@ hw51_a6_ideas = {
 hw51_a7_ideas = {
     category = ADM
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_a7_1 = 0.025 }
     hw51_a7_1 = {
         build_cost = -0.05
         effect = { on_idea_taken_effect = yes }
@@ -295,7 +295,7 @@ hw51_a7_ideas = {
 hw51_a10_ideas = {
     category = ADM
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_a10_1 = 5 }
     hw51_a10_1 = {
         yearly_corruption = -0.02
         effect = { on_idea_taken_effect = yes }
@@ -337,7 +337,7 @@ hw51_a10_ideas = {
 hw51_a11_ideas = {
     category = ADM
     trigger = { hp86_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_a11_1 = 0.10 h53_show_a11_2 = 0.05 }
     hw51_a11_1 = {
         h52_keys = 1
         effect = { on_idea_taken_effect = yes custom_tooltip = hw51_a11_1_tt hw51_summon = yes }
@@ -379,7 +379,7 @@ hw51_a11_ideas = {
 ha88_industry_ideas = {
     category = ADM
     trigger = { hp86_realm = yes adm_tech = 6 mil_tech = 10 }
-    bonus = { production_efficiency = 0.05 }
+    bonus = { production_efficiency = 0.05 h53_show_a12_1 = 0.05 }
     ha88_industry_1 = {
         trade_efficiency = 0.05
         effect = { on_idea_taken_effect = yes }
@@ -547,7 +547,7 @@ hw51_d3_ideas = {
 hw51_d4_ideas = {
     category = DIP
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_d4_1 = 0.10 h53_show_d4_2 = 0.05 }
     hw51_d4_1 = {
         may_explore = yes global_supply_limit_modifier = 0.1
         effect = { on_idea_taken_effect = yes }
@@ -631,7 +631,7 @@ hw51_d5_ideas = {
 hw51_d6_ideas = {
     category = DIP
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_d6_1 = 5 }
     hw51_d6_1 = {
         prestige = 0.5
         effect = { on_idea_taken_effect = yes }
@@ -673,7 +673,7 @@ hw51_d6_ideas = {
 hw51_d9_ideas = {
     category = DIP
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_d9_1 = 10 }
     hw51_d9_1 = {
         global_unrest = -1
         effect = { on_idea_taken_effect = yes }
@@ -715,7 +715,7 @@ hw51_d9_ideas = {
 hw51_d10_ideas = {
     category = DIP
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_d10_1 = 0.05 }
     hw51_d10_1 = {
         advisor_pool = 1
         effect = { on_idea_taken_effect = yes }
@@ -757,7 +757,7 @@ hw51_d10_ideas = {
 ha88_peoples_ideas = {
     category = DIP
     trigger = { hp86_realm = yes }
-    bonus = { num_accepted_cultures = 1 }
+    bonus = { num_accepted_cultures = 1 h53_show_d11_1 = 0.05 }
     ha88_peoples_1 = {
         global_unrest = -1
         effect = { on_idea_taken_effect = yes }
@@ -799,7 +799,7 @@ ha88_peoples_ideas = {
 hw51_d12_ideas = {
     category = DIP
     trigger = { hp86_realm = yes adm_tech = 6 mil_tech = 10 }
-    bonus = {  }
+    bonus = {  h53_show_d12_1 = 3 }
     hw51_d12_1 = {
         caravan_power = 0.1
         effect = { on_idea_taken_effect = yes }
@@ -1009,7 +1009,7 @@ hw51_m4_ideas = {
 hw51_m5_ideas = {
     category = MIL
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_m5_1 = 5 }
     hw51_m5_1 = {
         h52_gate = 20
         effect = { on_idea_taken_effect = yes custom_tooltip = hw51_m5_1_tt }
@@ -1093,7 +1093,7 @@ hw51_m6_ideas = {
 ha88_spine_ideas = {
     category = MIL
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_m8_1 = 0.10 }
     ha88_spine_1 = {
         land_attrition = -0.1
         effect = { on_idea_taken_effect = yes }
@@ -1177,7 +1177,7 @@ hw51_m9_ideas = {
 hw51_m10_ideas = {
     category = MIL
     trigger = { h50_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_m10_1 = 0.05 h53_show_m10_2 = 0.05 }
     hw51_m10_1 = {
         infantry_cost = -0.05
         effect = { on_idea_taken_effect = yes }
@@ -1219,7 +1219,7 @@ hw51_m10_ideas = {
 ha88_army_ideas = {
     category = MIL
     trigger = { hp86_realm = yes }
-    bonus = {  }
+    bonus = {  h53_show_m11_1 = 0.10 h53_show_m11_2 = 0.025 h53_show_m11_3 = 0.05 }
     ha88_army_1 = {
         drill_gain_modifier = 0.2
         effect = { on_idea_taken_effect = yes }
@@ -1261,7 +1261,7 @@ ha88_army_ideas = {
 ha88_arsenal_ideas = {
     category = MIL
     trigger = { hp86_realm = yes adm_tech = 6 mil_tech = 10 }
-    bonus = {  }
+    bonus = {  h53_show_m12_1 = 0.05 h53_show_m12_2 = 0.10 }
     ha88_arsenal_1 = {
         innovativeness_gain = 0.1
         effect = { on_idea_taken_effect = yes }

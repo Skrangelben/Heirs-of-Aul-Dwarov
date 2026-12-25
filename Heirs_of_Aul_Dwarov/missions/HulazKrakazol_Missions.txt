@@ -766,7 +766,7 @@ krakazol_3b = {
 			}
 			OR = {
 				innovativeness = 10
-				OR = { has_idea_group = innovativeness_ideas has_idea_group = hw51_a1_ideas }
+				custom_trigger_tooltip = { tooltip = h53_group_a1_tt OR = { has_idea_group = innovativeness_ideas has_idea_group = hw51_a1_ideas } }
 			}
 		}
 		

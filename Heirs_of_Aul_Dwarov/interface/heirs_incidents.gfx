@@ -1,0 +1,46 @@
+spriteTypes = {
+    spriteType = {
+        name = "Heirs53_coin_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/coin.dds"
+    }
+    spriteType = {
+        name = "Heirs53_birth_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/birth.dds"
+    }
+    spriteType = {
+        name = "Heirs53_school_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/school.dds"
+    }
+    spriteType = {
+        name = "Heirs53_kitchen_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/kitchen.dds"
+    }
+    spriteType = {
+        name = "Heirs53_weight_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/weight.dds"
+    }
+    spriteType = {
+        name = "Heirs53_bench_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/bench.dds"
+    }
+    spriteType = {
+        name = "Heirs53_key_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/key.dds"
+    }
+    spriteType = {
+        name = "Heirs53_cart_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/cart.dds"
+    }
+    spriteType = {
+        name = "Heirs53_bell_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/bell.dds"
+    }
+    spriteType = {
+        name = "Heirs53_muster_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/muster.dds"
+    }
+    spriteType = {
+        name = "Heirs53_shield_eventPicture"
+        texturefile = "gfx/interface/event_pictures/heirs_incidents/shield.dds"
+    }
+}

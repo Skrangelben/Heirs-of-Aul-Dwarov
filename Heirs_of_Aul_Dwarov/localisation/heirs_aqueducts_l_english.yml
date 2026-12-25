@@ -210,7 +210,7 @@
  h15_warrant3_tt:0 "§YWater Reserve§!    6 months. Full pressure restores one measure a month.\n§YOur Serpentspine holds at full pressure§!    +10% Local Production Efficiency, -10% Local Development Cost\n-1 Local Unrest, -10% Local Construction Cost\nChoose a water policy in The Crown / The Great Works / The Waters of Jorkad."
  h15_water_flag_tip:0 "[Root.h15_danger_get]\n[Root.h15_measures_get]\n\n[Root.h15_fix_get]\n§T[Root.h15_target_get]§!"
  h15_writ:0 "The Water Charter"
- heirs_water.1.d:0 "The apprentice who carried those two cups now keeps the keys to the sluice house. He sets them on the table. The wards have made their case. The water still runs downhill.\n\nCurrent order   [Root.h15_chosen_get]\n\nThe crews can divert the first draw for 200 ducats. Their next charter will last at least ten years. Leave the keys with the keeper to retain the current arrangement for free."
+ heirs_water.1.d:0 "\n\n\n\n\n\n\nThe apprentice who carried those two cups now keeps the keys to the sluice house. He sets them on the table. The wards have made their case. The water still runs downhill.\n\nCurrent order   [Root.h15_chosen_get]\n\nThe crews can divert the first draw for 200 ducats. Their next charter will last at least ten years. Leave the keys with the keeper to retain the current arrangement for free."
  heirs_water.1.t:0 "The First Draw"
  h15_wait_hf152:0 "152 days"
  h15_wait_hf167:0 "167 days"

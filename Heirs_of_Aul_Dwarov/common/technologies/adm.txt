@@ -48,9 +48,6 @@ technology = { #Tribal Government
 	#world_tree_dead_root = yes
 	#destroyed_world_tree = yes
 	#destroying_root = yes
-	### ANBEXP merge: start (Anbennar Expanded help button)
-	anbexp_grid_help = yes
-	### ANBEXP merge: end
 }
 
 technology = { #Advanced Tribes

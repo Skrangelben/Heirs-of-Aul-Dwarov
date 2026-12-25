@@ -269,4 +269,7 @@ spriteTypes = {
     spriteType = { name = "hold_military_academy" texturefile = "gfx/interface/ideas_EU4/hold_military_academy.dds" }
     spriteType = { name = "hold_partially_ruined" texturefile = "gfx/interface/ideas_EU4/hold_partially_ruined.dds" }
     spriteType = { name = "hold_ruined" texturefile = "gfx/interface/ideas_EU4/hold_ruined.dds" }
+    spriteType = { name = "GFX_h53_government_566" texturefile = "gfx/interface/anbexp/halls/government_566.dds" }
+    spriteType = { name = "GFX_h53_government_718" texturefile = "gfx/interface/anbexp/halls/government_718.dds" }
+    spriteType = { name = "GFX_h53_government_896" texturefile = "gfx/interface/anbexp/halls/government_896.dds" }
 }

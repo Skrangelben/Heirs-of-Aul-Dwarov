@@ -4,7 +4,7 @@ country_event = {
 	id = anbexp_koz.1
 	title = anbexp_koz.1.t
 	desc = anbexp_koz.1.desc
-	picture = ARTWORK_eventPicture
+	picture = DA_Drowned_Arsenal_gate_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -23,7 +23,7 @@ country_event = {
 	id = anbexp_koz.2
 	title = anbexp_koz.2.t
 	desc = anbexp_koz.2.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Sleepers_Hall_desk_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -35,7 +35,7 @@ country_event = {
 	id = anbexp_koz.3
 	title = anbexp_koz.3.t
 	desc = anbexp_koz.3.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Magistrates_Vault_gold_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -47,7 +47,7 @@ country_event = {
 	id = anbexp_koz.5
 	title = anbexp_koz.5.t
 	desc = anbexp_koz.5.desc
-	picture = BIG_BOOK_eventPicture
+	picture = Heirs53_receipts_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -59,7 +59,7 @@ country_event = {
 	id = anbexp_koz.7
 	title = anbexp_koz.7.t
 	desc = anbexp_koz.7.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Amldavhad_oath_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -71,7 +71,7 @@ country_event = {
 	id = anbexp_koz.8
 	title = anbexp_koz.8.t
 	desc = anbexp_koz.8.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Legend_dream_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_safe = yes }
 	option = {
@@ -83,7 +83,7 @@ country_event = {
 	id = anbexp_koz.4
 	title = anbexp_koz.4.t
 	desc = anbexp_koz.4.desc
-	picture = GOOD_WITH_MONARCH_eventPicture
+	picture = Heirs53_rails_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_train value = 10 } }
 	option = {
@@ -149,7 +149,7 @@ country_event = {
 	id = anbexp_koz.24
 	title = anbexp_koz.24.t
 	desc = anbexp_koz.24.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Builders_Guildhall_hall_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_train value = 1 } NOT = { check_variable = { which = anbexp_koz_train value = 4 } } }
 	option = {
@@ -161,7 +161,7 @@ country_event = {
 	id = anbexp_koz.6
 	title = anbexp_koz.6.t
 	desc = anbexp_koz.6.desc
-	picture = GOOD_WITH_MONARCH_eventPicture
+	picture = DA_Builders_Guildhall_vaults_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_king value = 10 } }
 	option = {
@@ -227,7 +227,7 @@ country_event = {
 	id = anbexp_koz.26
 	title = anbexp_koz.26.t
 	desc = anbexp_koz.26.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Vanguard_hall_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_king value = 1 } NOT = { check_variable = { which = anbexp_koz_king value = 4 } } }
 	option = {
@@ -239,7 +239,7 @@ country_event = {
 	id = anbexp_koz.9
 	title = anbexp_koz.9.t
 	desc = anbexp_koz.9.desc
-	picture = GOOD_WITH_MONARCH_eventPicture
+	picture = DA_Builders_Guildhall_hall_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_ledger value = 10 } }
 	option = {
@@ -305,7 +305,7 @@ country_event = {
 	id = anbexp_koz.29
 	title = anbexp_koz.29.t
 	desc = anbexp_koz.29.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Builders_Guildhall_hall_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_ledger value = 1 } NOT = { check_variable = { which = anbexp_koz_ledger value = 4 } } }
 	option = {
@@ -317,7 +317,7 @@ country_event = {
 	id = anbexp_koz.10
 	title = anbexp_koz.10.t
 	desc = anbexp_koz.10.desc
-	picture = GOOD_WITH_MONARCH_eventPicture
+	picture = DA_Builders_Guildhall_floor_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_koz_fate value = 10 } }
 	option = {
@@ -383,7 +383,7 @@ country_event = {
 	id = anbexp_koz.30
 	title = anbexp_koz.30.t
 	desc = anbexp_koz.30.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Vanguard_hall_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_koz_fate value = 1 } NOT = { check_variable = { which = anbexp_koz_fate value = 4 } } }
 	option = {
@@ -395,7 +395,7 @@ country_event = {
 	id = anbexp_koz.11
 	title = anbexp_koz.11.t
 	desc = anbexp_koz.11.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Builders_Guildhall_benches_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } anbexp_koz_operate = yes }
 	option = {
@@ -552,7 +552,7 @@ country_event = {
 	id = anbexp_koz.12
 	title = anbexp_koz.12.t
 	desc = anbexp_koz.12.desc
-	picture = BIG_BOOK_eventPicture
+	picture = Heirs53_roll_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
 	option = {
@@ -564,7 +564,7 @@ country_event = {
 	id = anbexp_koz.13
 	title = anbexp_koz.13.t
 	desc = anbexp_koz.13.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Builders_Guildhall_home_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
 	option = {
@@ -576,7 +576,7 @@ country_event = {
 	id = anbexp_koz.14
 	title = anbexp_koz.14.t
 	desc = anbexp_koz.14.desc
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Builders_Guildhall_room_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } }  }
 	option = {

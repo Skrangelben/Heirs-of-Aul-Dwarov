@@ -1,0 +1,44 @@
+# 1 awaits an answer. 2 has passed to exactly one path.
+h53_crown_answer = {
+    if = {
+        limit = { h53_crown_visible = yes }
+        set_variable = { which = h53_coronation value = 2 }
+        if = {
+            limit = { NOT = { government = monarchy } }
+            change_government = monarchy
+        }
+        hidden_effect = {
+            unlock_government_reform = {
+                government_reform = amld_t1_mon
+            }
+        }
+        add_country_modifier = { name = amld_empire_1 duration = -1 }
+        set_country_flag = enables_estate_holds_flag
+        add_government_reform = amld_t1_mon
+        if = {
+            limit = { has_heir = yes }
+            custom_tooltip = h52_keep_heir_tt
+        }
+        else = { custom_tooltip = h52_open_roll_tt }
+        hidden_effect = {
+            h43_found = yes
+            if = {
+                limit = { h52_house_free = yes }
+                country_event = { id = heirs_house.1 days = 90 }
+            }
+        }
+        hidden_effect = {
+            add_legitimacy = 100
+            if = { limit = { NOT = { ADM = 6 } } change_adm = 1 }
+            if = { limit = { NOT = { DIP = 6 } } change_dip = 1 }
+            if = { limit = { NOT = { MIL = 6 } } change_mil = 1 }
+        }
+    }
+}
+h53_crown_return = {
+    if = {
+        limit = { is_variable_equal = { which = h53_coronation value = 1 } }
+        set_variable = { which = h53_coronation value = 2 }
+        country_event = { id = amldihr.101 }
+    }
+}

@@ -1,0 +1,38 @@
+namespace = h53throne
+
+country_event = {
+    id = h53throne.1
+    title = amldihr.101.t
+    desc = amldihr.101.d
+    picture = Heirs53_epic_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { NOT = { check_variable = { which = h53_coronation value = 1 } } }
+            if = {
+                limit = { h53_crown_candidate = yes }
+                set_variable = { which = h53_coronation value = 1 }
+                country_event = { id = h53throne.2 days = 90 }
+            }
+            else = {
+                set_variable = { which = h53_coronation value = 2 }
+                country_event = { id = amldihr.101 }
+            }
+        }
+    }
+    option = { name = OK }
+}
+
+country_event = {
+    id = h53throne.2
+    title = amldihr.101.t
+    desc = amldihr.101.d
+    picture = Heirs53_epic_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+        h53_crown_return = yes
+    }
+    option = { name = OK }
+}

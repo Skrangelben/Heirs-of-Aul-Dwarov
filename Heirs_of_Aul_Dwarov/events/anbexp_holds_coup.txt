@@ -6,7 +6,7 @@ country_event = {
 	id = anbexp_holds.1
 	title = anbexp_holds.1.t
 	desc = anbexp_holds.1.d
-	picture = NOBLE_ESTATE_TAKE_OVER_eventPicture
+	picture = DA_Amldavhad_oath_eventPicture
 	major = yes
 	is_triggered_only = yes
 

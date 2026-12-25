@@ -6,7 +6,7 @@ country_event = {
     title = heirs_testament.1.t
     desc = { trigger = { h43_duran = yes } desc = heirs_testament.1.living }
     desc = { trigger = { NOT = { h43_duran = yes } } desc = heirs_testament.1.left }
-    picture = GOOD_WITH_MONARCH_eventPicture
+    picture = DA_Sleepers_Hall_desk_eventPicture
     is_triggered_only = yes
     option = {
         name = heirs_testament.1.keep

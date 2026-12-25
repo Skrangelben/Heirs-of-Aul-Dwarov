@@ -19,7 +19,7 @@ country_event = {
 	id = anbexp_jor.1
 	title = anbexp_jor.1.t
 	desc = anbexp_jor.1.d
-	picture = COURT_eventPicture
+	picture = DA_Builders_Guildhall_benches_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -117,7 +117,7 @@ country_event = {
 	id = anbexp_jor.2
 	title = anbexp_jor.2.t
 	desc = anbexp_jor.2.d
-	picture = ANGRY_MOB_eventPicture
+	picture = Heirs53_ale_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -134,7 +134,7 @@ country_event = {
 	id = anbexp_jor.10
 	title = anbexp_jor.10.t
 	desc = anbexp_jor.10.ds
-	picture = COURT_eventPicture
+	picture = DA_Balgar_Gallery_eventPicture
 	is_triggered_only = yes
 
 	option = {

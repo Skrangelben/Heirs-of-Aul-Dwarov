@@ -3240,10 +3240,23 @@ guiTypes = {
 			position = { x = 354 y = 330 }
 			font = "vic_18"
 			borderSize = {x = 0 y = 0}
-			maxWidth = 220
+			maxWidth = 104
 			maxHeight = 18
 			text = "DA_BW_religion"
-			alwaystransparent = yes
+			alwaystransparent = no
+			tooltip = building_anbexp_grid_help_desc
+        }
+        instantTextBoxType = {
+            name = "h53_grid_guide"
+            position = { x = 458 y = 330 }
+            font = "vic_18"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 116
+            maxHeight = 18
+            text = "anbexp_BW_hint"
+            format = right
+            alwaystransparent = no
+            tooltip = building_anbexp_grid_help_desc
 		}
 
 		iconType = {
@@ -3502,21 +3515,6 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "goblin_cave_system_cost"
 			position = { x = 476 y = 432 }
-			font = "vic_18"
-			borderSize = {x = 0 y = 0}
-			maxWidth = 1
-			maxHeight = 1
-			text = ""
-			fixedsize = yes
-		}
-		checkboxType = {
-			name = "build_anbexp_grid_help"
-			position = { x = 526 y = 432 }
-			quadTextureSprite = "GFX_anbexp_grid_help"
-		}
-		instantTextBoxType = {
-			name = "anbexp_grid_help_cost"
-			position = { x = 526 y = 432 }
 			font = "vic_18"
 			borderSize = {x = 0 y = 0}
 			maxWidth = 1

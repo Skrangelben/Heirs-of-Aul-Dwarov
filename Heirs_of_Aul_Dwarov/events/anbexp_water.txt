@@ -19,7 +19,7 @@ country_event = {
 	id = anbexp_water.2
 	title = anbexp_water.2.t
 	desc = anbexp_water.2.d
-	picture = USA_EXPLORERS_eventPicture
+	picture = DA_CE_ground_herb_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_water_survey value = 3 } }
 	option = {
@@ -50,7 +50,7 @@ country_event = {
 	id = anbexp_water.3
 	title = anbexp_water.3.t
 	desc = anbexp_water.3.d
-	picture = GREAT_BUILDING_eventPicture
+	picture = DA_Marvel_wells_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_works value = 1 } anbexp_water_sound = yes anbexp_water_fault = yes NOT = { check_variable = { which = anbexp_water_reserve value = 1 } } is_variable_equal = { which = anbexp_water_watch value = 3 } }
 	option = {
@@ -93,7 +93,7 @@ country_event = {
 	id = anbexp_water.4
 	title = anbexp_water.4.t
 	desc = anbexp_water.4.d
-	picture = BIG_BOOK_eventPicture
+	picture = DA_Balgar_Nath_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } check_variable = { which = anbexp_water_survey value = 1 } }
 	option = {
@@ -124,7 +124,7 @@ country_event = {
 	id = anbexp_water.5
 	title = anbexp_water.5.t
 	desc = anbexp_water.5.d
-	picture = DA_train_image_eventPicture
+	picture = DA_Railway_HQ_Wonder_eventPicture
 	is_triggered_only = yes
 	trigger = { ai = no OR = { tag = I01 AND = { tag = I24 was_tag = I01 } } is_variable_equal = { which = anbexp_water_works value = 4 } }
 	option = {

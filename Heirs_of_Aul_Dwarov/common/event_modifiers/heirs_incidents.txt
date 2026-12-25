@@ -1,0 +1,23 @@
+h53_partners = { local_production_efficiency = 0.10 }
+h53_passage = { local_friendly_movement_speed = 0.10 }
+h53_receipt = { province_trade_power_modifier = 0.10 }
+h53_pipes = { local_build_cost = -0.10 }
+h53_packing = { local_regiment_cost = -0.05 }
+h53_inspection = { land_attrition = -0.05 }
+h53_household = { local_manpower_modifier = 0.10 }
+h53_serial = { artillery_cost = -0.05 }
+h53_niche = { local_unrest = -1 }
+h53_med = { DA_fake_Medicine_exp_modifier = 0.05 }
+h53_mech = { DA_fake_Mechanics_exp_modifier = 0.05 }
+h53_home = { local_unrest = -2 }
+h53_silent = { movement_speed = 0.05 }
+h53_wax = { state_maintenance_modifier = -0.05 }
+h53_span = { build_cost = -0.05 }
+h53_axles = { trade_steering = 0.05 }
+h53_proof = { global_trade_goods_size_modifier = 0.05 }
+h53_maps = { movement_speed = 0.05 }
+h53_college = { leader_cost = -0.10 }
+h53_range = { DA_fake_Mechanics_exp_modifier = 0.05 }
+h53_training = { }
+h53_invite_pause = { }
+h53_homecoming = { }

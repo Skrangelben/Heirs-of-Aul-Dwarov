@@ -1,0 +1,40 @@
+defined_text = {
+    name = h53_group_d4_get
+    random = no
+    text = { localisation_key = h53_group_d4_heirs trigger = { h50_realm = yes } }
+    text = { localisation_key = h53_group_d4_other trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_group_a4_get
+    random = no
+    text = { localisation_key = h53_group_a4_heirs trigger = { h50_realm = yes } }
+    text = { localisation_key = h53_group_a4_other trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_group_a1_get
+    random = no
+    text = { localisation_key = h53_group_a1_heirs trigger = { h50_realm = yes } }
+    text = { localisation_key = h53_group_a1_other trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_group_d3_get
+    random = no
+    text = { localisation_key = h53_group_d3_heirs trigger = { h50_realm = yes } }
+    text = { localisation_key = h53_group_d3_other trigger = { always = yes } }
+}
+
+defined_text = {
+    name = h53_founder_get
+    random = no
+    text = { localisation_key = h53_founder_company trigger = { was_tag = H70 } }
+    text = { localisation_key = amld_tag_based_rewards_tt trigger = { always = yes } }
+}
+defined_text = {
+    name = h53_founder_story_get
+    random = no
+    text = { localisation_key = h53_founder_origin trigger = { was_tag = H70 } }
+    text = { localisation_key = h53_founder_other trigger = { always = yes } }
+}

@@ -1,6 +1,10 @@
 # Where Heirs meets AKT
 
-**Heirs of Aul-Dwarov v0.8.52 · Early alpha** · [The campaign and the vision](UNDER_THE_MOUNTAIN.md) · [Installation](INSTALLATION.md) · [Full file comparison](guide/technical/akt-files.csv)
+[Heirs of Aul-Dwarov](README.md) · **[Download v0.8.53](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Heirs_of_Aul_Dwarov-v0.8.53.zip)** · [Installation](INSTALLATION.md) · [The vision](UNDER_THE_MOUNTAIN.md) · [Shared AKT files](guide/technical/akt-files.csv)
+
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)
+
+> **Early alpha for new campaigns.** My test setup uses EU4 1.37.5 on Windows, single player. [What changed in v0.8.53](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 **AKT** handles hold exploration, the five schools and the railway controls. **Heirs** uses those systems in the campaign. You can shorten a survey through an idea group, trace a grain shortage to a closed line or ask the Asra Bank to finance a depot.
 
@@ -36,7 +40,7 @@ Choose **Surveying the Deeps** in the diplomatic column. In AKT’s **Hold Explo
 | Completed group, *A Second Reading* | New descents take 10% less time, rounded to whole days. A 20-day descent takes 18. The delay before the report arrives stays the same. |
 | A paid survey with the group complete | +5% Mechanics experience for two years. A second survey renews the benefit. |
 
-The distinction that matters to me is between **digging a new level** and **exploring a level**. This bonus speeds up the second job. It leaves the construction project and passive digging alone.
+The bonus speeds up **exploring a level**. Construction time and passive digging are unchanged.
 
 I checked 190 payment branches and 200 alternate descent timers in the files. I’d like to hear what you paid and how long your company actually spent below.
 
@@ -50,11 +54,19 @@ Try completing **Arcane Arts**, **Fortress Ideas** and **The Great Works**. Thes
 
 | Policy | Groups | What to check |
 |---|---|---|
-| The Weightless Keystones | The Great Works + Arcane Arts | −5% construction cost and −25% state maintenance. |
-| Runes Above the Lintel | Arcane Arts + Fortress Ideas | +5% Arcane Arts experience. A working AKT runic fort also gives +5% local garrison growth. |
-| The Cistern Watch | The Great Works + Fortress Ideas | −5% fort maintenance nationally. Working holds with tier II or III aqueduct flow also gain +10% local garrison growth. |
+| The Weightless Keystones | The Great Works + Arcane Arts | −5% Construction Cost and −25% State Maintenance. |
+| Runes Above the Lintel | Arcane Arts + Fortress Ideas | +5% Arcane Arts Experience Modifier. A working AKT runic fort also gives +5% Local Garrison Growth. |
+| The Cistern Watch | The Great Works + Fortress Ideas | −5% Fort Maintenance nationally. Working holds with tier II or III aqueduct flow also gain +10% Local Garrison Growth. |
 
-[Download the offline planner](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Ideas-v0.8.52.html) and click **Try a fortress plan** to see all three. The [group guide](BOOK_OF_TRADES.md) also lists final benefits that EU4 can leave blank in the selection screen. [Policy table](guide/Policies-v0.8.52.csv) · [Local conditions](Heirs_of_Aul_Dwarov/common/province_triggered_modifiers/heirs_mountain.txt) · [Heirs policies](Heirs_of_Aul_Dwarov/common/policies/heirs_trades.txt)
+In v0.8.53, the final benefit of **The Great Works** gives **+2.5% Local Production Efficiency** in settled holds you own and control that are neither ruined nor infested. Tier I water leaves it at that rate. Tier II or III at full pressure raises the group benefit to **+5% total**. The Cistern Watch and the aqueduct’s own bonuses apply separately.
+
+[Download the planner and event book](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Ideas-v0.8.53.html) and select **Try a fortress plan** to see those three policies. [Final benefits](guide/ideas.md) · [Policy table](guide/Policies-v0.8.53.csv) · [Local conditions](Heirs_of_Aul_Dwarov/common/province_triggered_modifiers/heirs_mountain.txt) · [Heirs policies](Heirs_of_Aul_Dwarov/common/policies/heirs_trades.txt)
+
+## What an AKT school can do in an event
+
+In *A Leak Above the School*, you can ask the surveyors to turn a repair into a lesson. With the right school in the hold and an eligible Mechanics school in the realm, the lesson gives **100 base Mechanics Experience**. Otherwise it gives **5 Administrative Power**. AKT’s own experience modifiers affect the final amount. To qualify, the school must be below level IV and have a building of its current tier or better in the realm.
+
+The five schools have incidents of their own. Other groups can also draw on AKT. A rune in the margin of a book can help an eligible research project. A railway story about Er-Natvir waits for both a working section and discovery of the hold.
 
 ## Shared files in the versions I compared
 
@@ -74,4 +86,6 @@ The links below open the versions shipped in Heirs. Some differences come from a
 
 Matching paths are only one way for mods to interact. Missions, events and interface controls can also refer to the same names across different files. The [comparison with optional mods](guide/technical/FILE_OVERLAPS.md) is separate.
 
-If you spot anything odd, a screenshot of the affected window, the in-game date and the step just before it happened would help me follow it up. [Send feedback](FEEDBACK.md).
+If something looks wrong, include the hold, the in-game date and what you clicked. For an expedition, I’d also like to know the fee shown, the amount paid and when the company returned.
+
+**[Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)** · **[Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)** · [Browse issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues)

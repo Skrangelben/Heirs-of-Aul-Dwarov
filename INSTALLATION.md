@@ -1,19 +1,21 @@
-# Install v0.8.52
+# Install Heirs of Aul-Dwarov v0.8.53
 
-**Early alpha · Please start a new campaign.** Idea groups and policies changed between v0.8.50 and v0.8.52. To finish a v0.8.50 campaign, [keep the previous release](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/tag/v0.8.50) and its original playset. I haven’t tested a conversion of existing saves.
+[Home](README.md) · [Compatibility](COMPATIBILITY.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=bug_report.yml)
 
-**Target game version** · Europa Universalis IV 1.37.5 on Windows, single player. [What I’ve tested](KNOWN_ISSUES.md).
+**Early alpha for new campaigns.** I tested EU4 1.37.5 on Windows in single player. To continue a campaign, keep its original playset and [matching release](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases).
 
-## 1. Prepare the two dependencies
+## 1. Get the three mods
 
-Install [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) and [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) separately. My launcher lists the latter as **Dwarven Knowledge**, version 1.6. Use the same names to check the playset. I tested the GitLab build of Anbennar-PublicFork. The Steam edition and later updates are untested.
+| Load order | Where to get it | What to look for |
+| --- | --- | --- |
+| 1 | [Anbennar-PublicFork](https://gitlab.com/anbennar/anbennar-eu4-dev) | I used the GitLab build. Compatibility with the Steam edition is unverified. |
+| 2 | [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492) | Listed as **Dwarven Knowledge** in my launcher, version 1.6. |
+| 3 | **[Heirs_of_Aul_Dwarov-v0.8.53.zip](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Heirs_of_Aul_Dwarov-v0.8.53.zip)** | The playable ZIP is about 219 MB. The guides and GitHub’s source archives are separate downloads. |
 
-## 2. Copy the mod
+## 2. Install Heirs
 
-1. Close EU4 and the launcher. Back up any existing Heirs installation and saves before replacing a version.
-2. [Download Heirs_of_Aul_Dwarov-v0.8.52.zip](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Heirs_of_Aul_Dwarov-v0.8.52.zip) (196 MB). Choose this named asset from the release. GitHub’s automatic source archives also contain documentation.
-3. Move the old Heirs folder and its outer .mod file out of your active mod directory. Copying over an old folder can leave four retired scripts in play. Extract the ZIP. You should see **both** the file `Heirs_of_Aul_Dwarov.mod` and the folder `Heirs_of_Aul_Dwarov`.
-4. Copy just those two items into the `mod` folder of your EU4 user directory. Keep their names unchanged. The resulting Windows layout should look like this.
+1. Close EU4 and the launcher. Back up your saves. If you have an earlier copy of Heirs, move its folder and matching `.mod` file out of your active mod directory together.
+2. Extract the named ZIP above. Copy the folder and the outer `.mod` file directly into your EU4 user mod directory. Keep both names unchanged.
 
 ```text
 Documents/Paradox Interactive/Europa Universalis IV/mod/
@@ -26,18 +28,23 @@ Documents/Paradox Interactive/Europa Universalis IV/mod/
     └── …
 ```
 
-The outer descriptor uses `path="mod/Heirs_of_Aul_Dwarov"`. If the launcher cannot find the mod, check for a second enclosing folder and make sure Windows has not added a hidden `.txt` extension.
+If the launcher can’t find Heirs, look for a second enclosing folder or a hidden `.txt` extension. The outer descriptor should contain `path="mod/Heirs_of_Aul_Dwarov"`.
 
-## 3. Start a campaign
+## 3. Start with Duran
 
-Use a fresh playset with **Anbennar-PublicFork → Dwarven Knowledge → Heirs of Aul-Dwarov**. Leave extra submods and compatibility patches disabled for this first run.
+Create a fresh playset with only the three mods above in that order. Choose **Company of Duran Blueshield** in **1444**. Close the country overview if it covers the Company Book. You can reopen it from **National Decisions → Read Duran’s Company Book**.
 
-Start as the **Company of Duran Blueshield** in 1444. Close the country overview if it covers the book. Later you can open it again from **Decisions → Read Duran’s Company Book**.
+The first spread is *Under the mountain*. At ADM 4, look for *Fortress Ideas* and *Surveying the Deeps*. If you refound Amldihr as Duran, put the book down to see the coronation. Pause the game while you read.
 
-At **ADM 4**, look for **Fortress Ideas** in the military column and **Surveying the Deeps** in the diplomatic column. The company should have ten groups in each column before choosing any. The comparison guide has moved out of Decisions. [Browse it on GitHub](BOOK_OF_TRADES.md) or [download the offline planner](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.52/Ideas-v0.8.52.html). The optional HTML and CSV files stay outside the mod folder.
+The [planner and event book](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Ideas-v0.8.53.html) and [illustrated tour](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/releases/download/v0.8.53/Tour-v0.8.53.html) are optional. Open each downloaded HTML file in a browser. Keep them outside your mod folder.
 
-**Optional integrity check** · The mod ZIP contains 2,022 files inside the mod folder and one portable .mod file beside it. Its SHA-256 digest is
+<details>
+<summary>Check the ZIP contents and SHA-256</summary>
 
-`55da819074c3ddc7aebaa63bb777bc6510ecfb65357e61b93a072582a4ad6da8`
+The ZIP contains 2,115 files inside the mod folder plus the outer launcher file.
 
-[A life under the mountain](UNDER_THE_MOUNTAIN.md) · [Compatibility](COMPATIBILITY.md) · [Known issues](KNOWN_ISSUES.md) · [Back to the project](README.md)
+`e4ebcdc6b31e05821998ff51986342fb4dfd432c67770d04fb947b858895a540`
+
+</details>
+
+[All guides](guide/README.md) · [Suggest an improvement](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues/new?template=suggestion.yml)

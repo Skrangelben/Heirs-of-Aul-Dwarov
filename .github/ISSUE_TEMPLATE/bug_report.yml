@@ -1,0 +1,42 @@
+name: Report a bug
+description: Something broke, a tooltip looks wrong or a campaign crashed.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Heirs. Check the [known issues](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/blob/main/KNOWN_ISSUES.md) and [existing bug reports](https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/issues?q=is%3Aissue%20label%3Abug) first. If you have new details about an existing report, please add a comment there.
+  - type: input
+    id: version
+    attributes:
+      label: Heirs version
+      description: Which version did you play? If you updated an older save, include the starting version too.
+      placeholder: "v0.8.53, new campaign"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you expect to see, and what did you see instead?
+      placeholder: "Include the name of the mission, decision, event or window if you can."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How did you get there?
+      description: Country, date and the last few steps help. If it only happened once, say so.
+      placeholder: "I was playing Amldihr in 1459. I opened the Orlazam mission tab and…"
+  - type: textarea
+    id: setup
+    attributes:
+      label: Game and playset
+      description: Include EU4, Anbennar source or build, AKT version, load order and any extra mods or console commands you used.
+      placeholder: "EU4 1.37.5 on Windows. Anbennar-PublicFork, Dwarven Knowledge 1.6, Heirs."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or extra details
+      description: For a layout problem, include your resolution and UI scale. For a crash, keep the last working save and note how long you had been playing. Reports are public. Remove personal details from attachments.

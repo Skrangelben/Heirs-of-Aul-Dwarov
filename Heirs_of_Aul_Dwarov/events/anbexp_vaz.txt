@@ -26,7 +26,7 @@ country_event = {
 	id = anbexp_vaz.1
 	title = anbexp_vaz.1.t
 	desc = anbexp_vaz.1.d
-	picture = COMET_SIGHTED_eventPicture
+	picture = DA_LZ_void_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -110,7 +110,7 @@ country_event = {
 	id = anbexp_vaz.10
 	title = anbexp_vaz.10.t
 	desc = anbexp_vaz.10.d
-	picture = COMET_SIGHTED_eventPicture
+	picture = DA_CE_ground_high_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -168,7 +168,7 @@ country_event = {
 	id = anbexp_vaz.11
 	title = anbexp_vaz.11.t
 	desc = anbexp_vaz.11.d
-	picture = PLAGUE_eventPicture
+	picture = DA_Builders_Guildhall_benches_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -243,7 +243,7 @@ country_event = {
 	id = anbexp_vaz.12
 	title = anbexp_vaz.12.t
 	desc = anbexp_vaz.12.d
-	picture = PLAGUE_eventPicture
+	picture = DA_Magistrates_Vault_door_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -318,7 +318,7 @@ country_event = {
 	id = anbexp_vaz.13
 	title = anbexp_vaz.13.t
 	desc = anbexp_vaz.13.d
-	picture = PLAGUE_eventPicture
+	picture = DA_Ancient_Research_facility1_Wonder_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -393,7 +393,7 @@ country_event = {
 	id = anbexp_vaz.14
 	title = anbexp_vaz.14.t
 	desc = anbexp_vaz.14.d
-	picture = PLAGUE_eventPicture
+	picture = DA_Fireglass_Forge_ring_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -468,7 +468,7 @@ country_event = {
 	id = anbexp_vaz.15
 	title = anbexp_vaz.15.t
 	desc = anbexp_vaz.15.d
-	picture = PLAGUE_eventPicture
+	picture = Heirs53_receipts_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -543,7 +543,7 @@ country_event = {
 	id = anbexp_vaz.19
 	title = anbexp_vaz.19.t
 	desc = anbexp_vaz.19.d
-	picture = COMET_SIGHTED_eventPicture
+	picture = DA_Marvel_tower_eventPicture
 	is_triggered_only = yes
 
 	option = {
@@ -601,7 +601,7 @@ country_event = {
 	id = anbexp_vaz.20
 	title = anbexp_vaz.20.t
 	desc = anbexp_vaz.20.d
-	picture = COURT_eventPicture
+	picture = DA_LZ_void_eventPicture
 	is_triggered_only = yes
 
 	option = {

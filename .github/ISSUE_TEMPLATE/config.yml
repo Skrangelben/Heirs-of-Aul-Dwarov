@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Known issues and test results
+    url: "https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/blob/main/KNOWN_ISSUES.md"
+    about: See what has been tested and where I could use another campaign.
+  - name: Installation and load order
+    url: "https://github.com/Skrangelben/Heirs-of-Aul-Dwarov/blob/main/INSTALLATION.md"
+    about: Check the downloads, required mods and launcher setup.

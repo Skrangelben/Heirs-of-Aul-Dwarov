@@ -1,0 +1,8 @@
+spriteTypes = {
+    spriteType = { name = "GFX_h53_crown_large_frame" texturefile = "gfx/interface/heirs_coronation/large_frame.dds" noOfFrames = 1 }
+    spriteType = { name = "GFX_h53_crown_large_button" texturefile = "gfx/interface/heirs_coronation/large_button.dds" noOfFrames = 1 }
+    spriteType = { name = "GFX_h53_crown_middle_frame" texturefile = "gfx/interface/heirs_coronation/middle_frame.dds" noOfFrames = 1 }
+    spriteType = { name = "GFX_h53_crown_middle_button" texturefile = "gfx/interface/heirs_coronation/middle_button.dds" noOfFrames = 1 }
+    spriteType = { name = "GFX_h53_crown_small_frame" texturefile = "gfx/interface/heirs_coronation/small_frame.dds" noOfFrames = 1 }
+    spriteType = { name = "GFX_h53_crown_small_button" texturefile = "gfx/interface/heirs_coronation/small_button.dds" noOfFrames = 1 }
+}
