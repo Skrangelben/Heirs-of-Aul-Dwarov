@@ -29,7 +29,7 @@ I compared the Heirs files with AKT 1.6 again for this release. The 129 shared p
 | BEUA – Ages | Heirs includes the age files and adapts one Age of Monsters condition for Surveying the Deeps. |
 | Compatibility patches for other AKT combinations | Those patches target different playsets. Some edit the same interface and technology files again. |
 
-I compared the files in the versions available to me. I haven’t playtested every combination. [See the complete comparison](FILE_OVERLAPS.md) for individual mods and file names.
+I compared the files in the versions available to me. I haven’t playtested every combination. [See the complete comparison](guide/technical/FILE_OVERLAPS.md) for individual mods and file names.
 
 **Music packs are optional.** I found no shared game file paths with Anbennar Flavour Music, Anbennar – Dwarven Music or Anbennar – Insyaa Music Pack. I left them off for the stability test. Other cosmetic mods can still change interface files.
 

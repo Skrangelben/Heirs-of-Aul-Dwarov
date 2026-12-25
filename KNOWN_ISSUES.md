@@ -6,6 +6,11 @@ I’ve started a fresh campaign with Duran in v0.8.52. Much of the new content s
 
 ### What I’ve seen
 
+- **Ready missions on other tabs.** The flag tracks your selected tree. If you have taken another hold, check its tab even when there’s no flag. For instance, *Secure the Pass* can be ready in Orlazam while you’re looking at Amldihr.
+- **Mission conditions.** Some tooltips list both the original and the dwarven names for an idea group. In those cases the two names are alternatives. A few Orlazam requirements still show internal names.
+- **Dwarven Industry.** *The Last Wagon* can appear before you know Er-Natvir or have a working railway. Several events can show a line beginning with `Set ha88_book_industry` in place of part of the story. You don’t need to enter a command.
+- **The question mark in the building grid.** This is meant to explain the grid. If it asks you to construct a building, choose *Cancel*.
+
 - **Missing final benefit in the idea picker.** Some groups show an empty *When fully unlocked* box. I found 15 groups with separate completion rules. [Check the intended effects](BOOK_OF_TRADES.md). For example, *The Great Works* needs a working hold with tier II or III aqueduct flow for its local production benefit. I’m still checking the effects in play.
 - **Choosing a captain.** An early *Heir needed in Company of Duran Blueshield* asking who follows Captain Duran is an ordinary Anbennar event. In an earlier test, a second event for a *High Priest* replaced an heir at Amldihr’s founding. I changed the transition in v0.8.52. Please tell me if a second appointment still occurs.
 - **Seven policies survived a save and reload in v0.8.51.** That was a short test of the previous build. It covered a few pairs and one oath. The revised icons, founding and marriage offer need more time in v0.8.52.

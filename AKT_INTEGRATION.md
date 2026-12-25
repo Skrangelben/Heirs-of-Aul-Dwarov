@@ -1,14 +1,16 @@
 # Where Heirs meets AKT
 
-**Heirs of Aul-Dwarov v0.8.52 · Early alpha** · [The campaign and the vision](UNDER_THE_MOUNTAIN.md) · [Installation](INSTALLATION.md) · [Full file comparison](akt-files.csv)
+**Heirs of Aul-Dwarov v0.8.52 · Early alpha** · [The campaign and the vision](UNDER_THE_MOUNTAIN.md) · [Installation](INSTALLATION.md) · [Full file comparison](guide/technical/akt-files.csv)
 
-Thank you, **haito3200**, for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). When I first played with the railway I wanted to know where the trains were going and who was waiting at the other end. That question shaped the campaign.
+**AKT** handles hold exploration, the five schools and the railway controls. **Heirs** uses those systems in the campaign. You can shorten a survey through an idea group, trace a grain shortage to a closed line or ask the Asra Bank to finance a depot.
+
+Thank you to **haito3200** for [Ancient Knowledge & Technologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2967823492). These are three ways to try the two mods together. I’m still testing how they interact in longer campaigns.
 
 I built this version against **Dwarven Knowledge 1.6** and the GitLab build of **Anbennar-PublicFork**. Load Heirs last. Everything I changed lives in Heirs. Leave the Workshop installation of AKT intact.
 
 For a new campaign, pick the **Company of Duran Blueshield** in 1444. Open **Racial Heritage → Dwarves → Dwarven Hall** from AKT’s top bar. The company and the refounded Amldihr both have a dwarven primary culture. I expect the same hall to stay available through the change of government.
 
-## Three places to try the integration
+## Three things to try in a campaign
 
 ### 1. Work a railway from both ends
 
@@ -56,7 +58,7 @@ Try completing **Arcane Arts**, **Fortress Ideas** and **The Great Works**. Thes
 
 ## Shared files in the versions I compared
 
-I found **129 shared game file paths**. Of these, **102 were byte-for-byte identical** and **27 differed**. The [comparison table](akt-files.csv) gives both SHA-256 values for every shared path. It excludes descriptors, audio and the two mods’ unrelated files. These counts apply to the copies I compared, and may change with Workshop updates.
+I found **129 shared game file paths**. Of these, **102 were byte-for-byte identical** and **27 differed**. The [comparison table](guide/technical/akt-files.csv) gives both SHA-256 values for every shared path. It excludes descriptors, audio and the two mods’ unrelated files. These counts apply to the copies I compared, and may change with Workshop updates.
 
 The links below open the versions shipped in Heirs. Some differences come from adapting other mods. A difference here does not establish a conflict or who wrote a particular line.
 
@@ -70,6 +72,6 @@ The links below open the versions shipped in Heirs. Some differences come from a
 | Interface | [Province controls](Heirs_of_Aul_Dwarov/common/custom_gui/DA_provinceview.txt), [province window](Heirs_of_Aul_Dwarov/interface/provinceview.gui), [top bar](Heirs_of_Aul_Dwarov/interface/topbar.gui), [macro builder](Heirs_of_Aul_Dwarov/interface/macrobuildinterface.gui) |
 | Backgrounds, map and English text | [Ideas](Heirs_of_Aul_Dwarov/gfx/interface/country_ideas_view_bg.dds), [province](Heirs_of_Aul_Dwarov/gfx/interface/provinceview_bg_new.dds), [map objects](Heirs_of_Aul_Dwarov/map/ambient_object.txt), [English overrides](Heirs_of_Aul_Dwarov/localisation/replace/DA_replace_l_english.yml) |
 
-Matching paths are only one way for mods to interact. Missions, events and interface controls can also refer to the same names across different files. The [comparison with optional mods](FILE_OVERLAPS.md) is separate.
+Matching paths are only one way for mods to interact. Missions, events and interface controls can also refer to the same names across different files. The [comparison with optional mods](guide/technical/FILE_OVERLAPS.md) is separate.
 
 If you spot anything odd, a screenshot of the affected window, the in-game date and the step just before it happened would help me follow it up. [Send feedback](FEEDBACK.md).
